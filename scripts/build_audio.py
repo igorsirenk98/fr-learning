@@ -1,4 +1,5 @@
-"""Озвучивает предложения уроков голосом Piper и сохраняет MP3 в public/audio/dialogues.
+"""Озвучивает голосом Piper предложения уроков (public/audio/dialogues) и отдельные слова, у которых нет записи
+Lingua Libre (public/audio/forms, список в content/form-audio.json).
 
 Запуск: python scripts/build_audio.py --voice путь/к/fr_FR-upmc-medium.onnx
 Нужны пакеты piper-tts и imageio-ffmpeg. Готовые файлы пропускаются, если текст не менялся.
@@ -22,6 +23,17 @@ def sentence_text(tokens):
             nxt = tokens[i + 1]["surface"]
             out += "\u202f" if re.fullmatch(r"[!?:;»]", nxt) or t["surface"] == "«" else " "
     return out
+
+
+def spoken_text(sentence, token):
+    """То же правило, что у spokenText в src/content/text.ts."""
+    tokens = sentence["tokens"]
+    ids = next((u["token_ids"] for u in sentence["units"] if token["token_id"] in u["token_ids"]), [token["token_id"]])
+    at = [i for i, t in enumerate(tokens) if t["token_id"] in ids]
+    last = at[-1]
+    if tokens[last]["surface"].endswith("'") and last + 1 < len(tokens):
+        last += 1
+    return sentence_text(tokens[at[0]:last + 1]).lower()
 
 
 def ascii_name(text):
@@ -56,16 +68,27 @@ def main():
         manifest[path] = digest
         made += 1
 
+    lexicon = json.loads((ROOT / "content/lexicon.json").read_text("utf-8"))
+    recorded = json.loads((ROOT / "content/word-audio.json").read_text("utf-8"))
+    forms = {l["lemma"].lower() for l in lexicon}
     for file in sorted((ROOT / "content/lessons").glob("*.json")):
         lesson = json.loads(file.read_text("utf-8"))
         base = f"audio/dialogues/{lesson['id']}"
         for s in lesson["intro"]["sentences"] + lesson["listening"]["lines"]:
             s["audio"] = f"{base}/{s['id'].removeprefix(lesson['id'] + '-')}.mp3"
+            forms |= {spoken_text(s, t) for t in s["tokens"] if t.get("gloss_ru")}
             render(s["audio"], s.get("voice", "jessica"), sentence_text(s["tokens"]))
         for v in lesson["intro"]["vocabulary"]:
             v["example_audio"] = f"{base}/ex-{ascii_name(v['lemma_id'])}.mp3"
             render(v["example_audio"], "jessica", v["example_fr"])
         file.write_text(json.dumps(lesson, ensure_ascii=False, indent=2) + "\n", "utf-8", newline="\n")
+    form_audio = {}
+    for text in sorted(forms - {l["lemma"].lower() for l in lexicon if l["id"] in recorded}):
+        # Хеш в имени различает a и à.
+        slug = re.sub(r"[^a-z]+", "-", ascii_name(text)).strip("-")
+        form_audio[text] = f"audio/forms/{slug}-{hashlib.sha256(text.encode()).hexdigest()[:4]}.mp3"
+        render(form_audio[text], "jessica", text)
+    (ROOT / "content/form-audio.json").write_text(json.dumps(form_audio, ensure_ascii=False, indent=2) + "\n", "utf-8", newline="\n")
     manifest_path.write_text(json.dumps(dict(sorted(manifest.items())), indent=2) + "\n", "utf-8", newline="\n")
     print(f"Озвучено новых файлов: {made}")
 

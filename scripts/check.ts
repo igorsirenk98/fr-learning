@@ -1,5 +1,5 @@
 import type { Exercise, Sentence } from '../src/content/types';
-import { sentenceText } from '../src/content/text';
+import { sentenceText, spokenText } from '../src/content/text';
 import { audioHash, type ContentSet } from './content';
 
 /** Возвращает список ошибок в учебных данных; пустой список означает, что всё в порядке. */
@@ -23,6 +23,16 @@ export function checkContent(c: ContentSet): string[] {
     if (!a.speaker || !a.license || !a.source_url) err(`word-audio ${id}`, 'нет автора, лицензии или ссылки');
     if (!c.fileExists(a.file)) err(`word-audio ${id}`, `нет файла ${a.file}`);
   }
+
+  // Любое слово должно звучать и без французского голоса на устройстве.
+  const recorded = new Set(c.lexicon.filter(l => c.wordAudio[l.id]).map(l => l.lemma.toLowerCase()));
+  const voiced = (where: string, text: string) => {
+    const path = c.formAudio[text];
+    if (!path) { if (!recorded.has(text)) err(where, `нет озвучки для «${text}», запустите build_audio.py`); }
+    else if (!c.fileExists(path)) err(where, `нет файла ${path}`);
+    else if (c.audioManifest[path] !== audioHash('jessica', text)) err(where, `аудио ${path} устарело, переозвучьте`);
+  };
+  for (const l of c.lexicon) voiced(l.id, l.lemma.toLowerCase());
 
   const lessonIds = new Set(c.lessons.map(l => l.lesson.id));
   const listed = c.course.levels.flatMap(l => l.modules.flatMap(m => m.lesson_ids));
@@ -64,6 +74,7 @@ export function checkContent(c: ContentSet): string[] {
         }
         for (const l of u.lemma_ids) if (!lemmas.has(l)) err(u.unit_id, `нет слова ${l} в словаре`);
       }
+      for (const t of s.tokens) if (t.gloss_ru) voiced(t.token_id, spokenText(s, t));
       if (!s.translation_ru) err(s.id, 'нет перевода');
       audio(s.id, s.audio, s.voice ?? 'jessica', sentenceText(s));
     };

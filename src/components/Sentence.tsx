@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
-import { stop } from '../audio';
+import { preload, pronounce, wordFile } from '../audio';
 import { lexicon } from '../content';
-import { gapAfter, sentenceText } from '../content/text';
+import { gapAfter, sentenceText, spokenText } from '../content/text';
 import type { Lemma, Sentence, Token, Unit } from '../content/types';
 import { hasWord, removeWord, saveWord } from '../db';
 import { confetti, play, pop } from '../motion';
@@ -41,8 +41,17 @@ export function ClickableSentence({ sentence, lessonId }: { sentence: Sentence; 
   const { tokens, units } = sentence;
   const unitOf = (t: Token) => units.find(u => u.token_ids.includes(t.token_id));
 
+  /** Запись диктора есть только у словарной формы: suis или étudiante звучат иначе. */
+  const voiced = (t: Token) => {
+    const unit = unitOf(t), ids = unit?.lemma_ids ?? t.lemma_ids, text = spokenText(sentence, t);
+    return { text, lemmaId: ids.length === 1 && lexicon.get(ids[0]!)!.lemma === text ? ids[0] : undefined };
+  };
+  // Файлы нужны заранее: на iPhone звук должен начаться сразу после нажатия, без ожидания сети.
+  useEffect(() => preload(tokens.filter(t => t.gloss_ru).map(t => { const v = voiced(t); return wordFile(v.lemmaId, v.text); })), [sentence]);
   const open = (t: Token, el: HTMLElement) => {
-    stop(); // текст ждёт на паузе, пока читают перевод
+    // Слово звучит сразу, а текст встаёт на паузу.
+    const { lemmaId, text } = voiced(t);
+    void pronounce(lemmaId, text);
     opener.current = el;
     setTarget({ id: ++opened, token: t, unit: unitOf(t), rect: el.getBoundingClientRect() });
   };
@@ -64,11 +73,11 @@ export function ClickableSentence({ sentence, lessonId }: { sentence: Sentence; 
         {gapAfter(t, tokens[i + 1])}
       </span>;
     })}
-    {target && <WordPopover key={target.id} target={target} sentence={sentence} lessonId={lessonId} onClose={close} />}
+    {target && <WordPopover key={target.id} target={target} sentence={sentence} voice={voiced(target.token)} lessonId={lessonId} onClose={close} />}
   </span>;
 }
 
-function WordPopover({ target, sentence, lessonId, onClose }: { target: Target; sentence: Sentence; lessonId: string; onClose: (box: HTMLElement) => void }) {
+function WordPopover({ target, voice, sentence, lessonId, onClose }: { target: Target; voice: { lemmaId: string | undefined; text: string }; sentence: Sentence; lessonId: string; onClose: (box: HTMLElement) => void }) {
   const { token, unit, rect } = target;
   const profile = useProfile();
   const box = useRef<HTMLDivElement>(null);
@@ -79,7 +88,7 @@ function WordPopover({ target, sentence, lessonId, onClose }: { target: Target; 
   const lemmas = (unit ? unit.lemma_ids : token.lemma_ids).map(id => lexicon.get(id)!);
   const main = lemmas.length === 1 ? lemmas[0] : undefined;
   const contraction = !unit && lemmas.length > 1;
-  const title = parts.map((t, i) => t.surface + (i < parts.length - 1 ? gapAfter(t, parts[i + 1]) : '')).join('');
+  const title = parts.map((t, i) => t.surface + (i === parts.length - 1 ? '' : sentence.tokens[sentence.tokens.indexOf(t) + 1] === parts[i + 1] ? gapAfter(t, parts[i + 1]) : ' … ')).join('');
   // Транскрипция и запись относятся к словарной форме: у suis или étudiante они другие.
   const isLemma = title.toLowerCase() === main?.lemma;
   const translation = unit?.gloss_ru ?? token.gloss_ru!;
@@ -130,7 +139,7 @@ function WordPopover({ target, sentence, lessonId, onClose }: { target: Target; 
     <div class="popover-head">
       <strong lang="fr">{title}</strong>
       {main?.ipa && isLemma && <span class="muted">[{main.ipa}]</span>}
-      <Speak lemmaId={isLemma ? main?.id : undefined} text={title} />
+      <Speak lemmaId={voice.lemmaId} text={voice.text} />
       <button type="button" class="icon close" aria-label="Закрыть" onClick={() => onClose(box.current!)}>×</button>
     </div>
     <p class="translation">{translation}</p>

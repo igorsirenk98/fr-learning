@@ -11,6 +11,8 @@ export interface ContentSet {
   lexicon: Lemma[];
   sources: Source[];
   wordAudio: Record<string, WordAudio>;
+  /** слово или форма строчными буквами → MP3 */
+  formAudio: Record<string, string>;
   lessons: { file: string; lesson: Lesson }[];
   /** путь к MP3 → хеш текста и голоса, из которых он сделан */
   audioManifest: Record<string, string>;
@@ -23,6 +25,7 @@ export function loadContent(): ContentSet {
     lexicon: json('content/lexicon.json'),
     sources: json('content/sources.json'),
     wordAudio: json('content/word-audio.json'),
+    formAudio: json('content/form-audio.json'),
     audioManifest: json('content/audio-manifest.json'),
     lessons: readdirSync(join(root, 'content/lessons')).filter(f => f.endsWith('.json'))
       .map(file => ({ file, lesson: json<Lesson>(`content/lessons/${file}`) })),

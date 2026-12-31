@@ -26,8 +26,25 @@ function App() {
   // Профиль помнится до закрытия вкладки: при следующем входе приложение спросит снова.
   useEffect(() => {
     listProfiles().then(ps => { setProfile(ps.find(p => p.id === sessionStorage.getItem(KEY)) ?? null); setReady(true); }, () => setFailed(true));
-    const apply = registerSW({ onNeedRefresh: () => setUpdate(() => () => void apply(true)) });
+    let sw: ServiceWorkerRegistration | undefined;
+    const apply = registerSW({
+      onNeedRefresh: () => setUpdate(() => () => {
+        // Плагин сам не перезагружает страницу, открытую до установки Service Worker, поэтому делаем это здесь.
+        const next = sw?.waiting;
+        if (!next) { location.reload(); return; }
+        next.addEventListener('statechange', () => { if (next.state === 'activated') location.reload(); });
+        void apply();
+      }),
+      // Свёрнутое приложение не перезагружается, поэтому ищем обновление каждый раз, когда его открыли снова.
+      onRegisteredSW: (_, r) => {
+        sw = r;
+        document.addEventListener('visibilitychange', () => { if (!document.hidden) r?.update().catch(() => undefined); });
+      },
+    });
   }, []);
+  // Ставим обновление сами, но не посреди раздела урока: там пропали бы ответы. В разделе видна кнопка.
+  const busy = route[0] === 'lesson' && !!route[2];
+  useEffect(() => { if (!busy) update?.(); }, [busy, update]);
   const select = (p: Profile) => {
     sessionStorage.setItem(KEY, p.id); setProfile(p);
     void navigator.storage?.persist?.();

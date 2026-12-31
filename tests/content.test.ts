@@ -1,3 +1,4 @@
+import { spokenText } from '../src/content/text';
 import { describe, expect, it } from 'vitest';
 import { checkContent } from '../scripts/check';
 import { loadContent } from '../scripts/content';
@@ -24,4 +25,16 @@ describe('учебные данные', () => {
   it('отсутствующий файл замечен', () => expect(check(c => { c.fileExists = () => false; })).toContain('нет файла'));
   it('пробелы ставятся по французским правилам', () =>
     expect(sentenceText(loadContent().lessons[0]!.lesson.intro.sentences[0]!)).toBe("Bonjour\u202f! Je m'appelle Anna."));
+});
+
+describe('что звучит при нажатии на слово', () => {
+  const { sentences } = loadContent().lessons.find(l => l.lesson.id === 'a1-m1-l1')!.lesson.intro;
+  const said = (surface: string) => {
+    const s = sentences.find(x => x.tokens.some(t => t.surface === surface))!;
+    return spokenText(s, s.tokens.find(t => t.surface === surface)!);
+  };
+  it('одно слово звучит само', () => expect(said('suis')).toBe('suis'));
+  it('конструкция звучит целиком', () => expect(said('appelle')).toBe("m'appelle"));
+  it('отрицание звучит вместе с глаголом', () => expect(said('pas')).toMatch(/^(ne |n').+ pas$/));
+  it("j' звучит со следующим словом", () => expect(said("j'")).toMatch(/^j'.+/));
 });
