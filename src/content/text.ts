@@ -13,7 +13,7 @@ export function sentenceText(s: Pick<Sentence, 'tokens'>): string {
 }
 
 /**
- * Что произнести, когда нажали на слово. Конструкция звучит целиком вместе с тем, что внутри (ne parle pas),
+ * Что произносит кнопка с динамиком в карточке слова. Конструкция звучит целиком вместе с тем, что внутри (ne parle pas),
  * а m', j', n' вместе со следующим словом: отдельно их не произносят. То же правило в scripts/build_audio.py.
  */
 export function spokenText(s: Pick<Sentence, 'tokens' | 'units'>, token: Token): string {

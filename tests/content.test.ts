@@ -27,7 +27,7 @@ describe('учебные данные', () => {
     expect(sentenceText(loadContent().lessons[0]!.lesson.intro.sentences[0]!)).toBe("Bonjour\u202f! Je m'appelle Anna."));
 });
 
-describe('что звучит при нажатии на слово', () => {
+describe('что звучит по кнопке в карточке слова', () => {
   const { sentences } = loadContent().lessons.find(l => l.lesson.id === 'a1-m1-l1')!.lesson.intro;
   const said = (surface: string) => {
     const s = sentences.find(x => x.tokens.some(t => t.surface === surface))!;

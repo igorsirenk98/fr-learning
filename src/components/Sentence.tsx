@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
-import { preload, pronounce, wordFile } from '../audio';
+import { preload, stop, wordFile } from '../audio';
 import { lexicon } from '../content';
 import { gapAfter, sentenceText, spokenText } from '../content/text';
 import type { Lemma, Sentence, Token, Unit } from '../content/types';
@@ -49,9 +49,7 @@ export function ClickableSentence({ sentence, lessonId }: { sentence: Sentence; 
   // Файлы нужны заранее: на iPhone звук должен начаться сразу после нажатия, без ожидания сети.
   useEffect(() => preload(tokens.filter(t => t.gloss_ru).map(t => { const v = voiced(t); return wordFile(v.lemmaId, v.text); })), [sentence]);
   const open = (t: Token, el: HTMLElement) => {
-    // Слово звучит сразу, а текст встаёт на паузу.
-    const { lemmaId, text } = voiced(t);
-    void pronounce(lemmaId, text);
+    stop(); // текст встаёт на паузу, а слово звучит только по кнопке с динамиком
     opener.current = el;
     setTarget({ id: ++opened, token: t, unit: unitOf(t), rect: el.getBoundingClientRect() });
   };
