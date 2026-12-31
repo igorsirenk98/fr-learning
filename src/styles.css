@@ -117,6 +117,7 @@ form .primary { justify-self: start; }
 .dialogue > p { display: grid; grid-template-columns: 1fr auto; align-items: center; }
 .dialogue p > span { grid-column: 1 / -1; }
 .speaker { font-size: .9rem; color: var(--link); }
+.glued { white-space: nowrap; }
 .word { display: inline; min-height: 0; padding: .1rem .05rem; border: 0; border-radius: 3px; background: none; border-bottom: 1px dotted var(--muted); line-height: 1.2; }
 .word:hover, .word.active { background: var(--tint); border-bottom-color: var(--link); }
 

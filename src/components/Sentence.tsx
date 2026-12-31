@@ -1,3 +1,4 @@
+import { Fragment } from 'preact';
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import { preload, stop, wordFile } from '../audio';
 import { lexicon } from '../content';
@@ -39,6 +40,9 @@ export function ClickableSentence({ sentence, lessonId }: { sentence: Sentence; 
   const [target, setTarget] = useState<Target>();
   const opener = useRef<HTMLElement | null>(null);
   const { tokens, units } = sentence;
+  // j'habite и точка после слова не разрываются в конце строки.
+  const groups: Token[][] = [];
+  tokens.forEach((t, i) => { if (i && tokens[i - 1]!.glue_next) groups.at(-1)!.push(t); else groups.push([t]); });
   const unitOf = (t: Token) => units.find(u => u.token_ids.includes(t.token_id));
 
   /** Запись диктора есть только у словарной формы: suis или étudiante звучат иначе. */
@@ -62,15 +66,15 @@ export function ClickableSentence({ sentence, lessonId }: { sentence: Sentence; 
   };
 
   return <span lang="fr" class="fr">
-    {tokens.map((t, i) => {
-      const active = target && (target.token === t || target.unit?.token_ids.includes(t.token_id));
-      return <span key={t.token_id}>
-        {t.gloss_ru
-          ? <button type="button" class={`word${active ? ' active' : ''}`} aria-haspopup="dialog" onClick={e => open(t, e.currentTarget)}>{t.surface}</button>
-          : t.surface}
-        {gapAfter(t, tokens[i + 1])}
-      </span>;
-    })}
+    {groups.map(group => <Fragment key={group[0]!.token_id}>
+      <span class="glued">{group.map(t => {
+        const active = target && (target.token === t || target.unit?.token_ids.includes(t.token_id));
+        return t.gloss_ru
+          ? <button key={t.token_id} type="button" class={`word${active ? ' active' : ''}`} aria-haspopup="dialog" onClick={e => open(t, e.currentTarget)}>{t.surface}</button>
+          : t.surface;
+      })}</span>
+      {gapAfter(group.at(-1)!, tokens[tokens.indexOf(group.at(-1)!) + 1])}
+    </Fragment>)}
     {target && <WordPopover key={target.id} target={target} sentence={sentence} voice={voiced(target.token)} lessonId={lessonId} onClose={close} />}
   </span>;
 }

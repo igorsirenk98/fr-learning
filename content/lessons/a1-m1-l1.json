@@ -78,7 +78,7 @@
       },
       {
         "id": "a1-m1-l1-s02",
-        "translation_ru": "Я русская и живу в Париже.",
+        "translation_ru": "Я украинка и живу в Париже.",
         "tokens": [
           {
             "token_id": "s02-t1",
@@ -99,11 +99,12 @@
           },
           {
             "token_id": "s02-t3",
-            "surface": "russe",
+            "surface": "ukrainienne",
             "lemma_ids": [
-              "russe-adj"
+              "ukrainien-adj"
             ],
-            "gloss_ru": "русская"
+            "gloss_ru": "украинка",
+            "form_ru": "женский род"
           },
           {
             "token_id": "s02-t4",
@@ -578,7 +579,7 @@
       },
       {
         "id": "a1-m1-l1-s08",
-        "translation_ru": "Марк не говорит по-русски.",
+        "translation_ru": "Марк не говорит по-украински.",
         "tokens": [
           {
             "token_id": "s08-t1",
@@ -612,11 +613,11 @@
           },
           {
             "token_id": "s08-t5",
-            "surface": "russe",
+            "surface": "ukrainien",
             "lemma_ids": [
-              "russe-noun"
+              "ukrainien-noun"
             ],
-            "gloss_ru": "по-русски",
+            "gloss_ru": "по-украински",
             "number": "sg",
             "glue_next": true
           },
@@ -685,8 +686,8 @@
       },
       {
         "lemma_id": "oui-adv",
-        "example_fr": "Oui, je suis russe.",
-        "example_ru": "Да, я русская.",
+        "example_fr": "Oui, je suis ukrainienne.",
+        "example_ru": "Да, я украинка.",
         "example_audio": "audio/dialogues/a1-m1-l1/ex-oui-adv.mp3"
       },
       {
@@ -774,10 +775,10 @@
         "example_audio": "audio/dialogues/a1-m1-l1/ex-francais-noun.mp3"
       },
       {
-        "lemma_id": "russe-adj",
-        "example_fr": "Elle est russe.",
-        "example_ru": "Она русская.",
-        "example_audio": "audio/dialogues/a1-m1-l1/ex-russe-adj.mp3"
+        "lemma_id": "ukrainien-adj",
+        "example_fr": "Elle est ukrainienne.",
+        "example_ru": "Она украинка.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-ukrainien-adj.mp3"
       },
       {
         "lemma_id": "belge-adj",
@@ -817,7 +818,7 @@
         "blocks": [
           {
             "type": "text",
-            "text_ru": "Être значит «быть». По-русски мы говорим «я студент», а во французском глагол обязателен."
+            "text_ru": "Être значит «быть». Мы говорим «я студент», а во французском глагол обязателен."
           },
           {
             "type": "table",
@@ -1787,7 +1788,7 @@
         },
         {
           "id": "b",
-          "text": "Русский"
+          "text": "Украинец"
         },
         {
           "id": "c",
@@ -1912,8 +1913,8 @@
       "id": "a1-m1-l1-q016",
       "type": "word_bank",
       "weight": 1,
-      "text": "Tu {1} russe ? — Non, je {2} belge.",
-      "text_ru": "Ты русский? — Нет, я бельгиец.",
+      "text": "Tu {1} ukrainien ? — Non, je {2} belge.",
+      "text_ru": "Ты украинец? — Нет, я бельгиец.",
       "bank": [
         {
           "id": "a",
@@ -2032,7 +2033,7 @@
       "type": "choice",
       "weight": 1,
       "prompt_ru": "Выберите подходящую форму.",
-      "prompt_fr": "Nous ___ russes.",
+      "prompt_fr": "Nous ___ ukrainiens.",
       "options": [
         {
           "id": "a",
@@ -2048,7 +2049,7 @@
         }
       ],
       "answer": "a",
-      "explanation_ru": "С nous глагол être имеет форму sommes: nous sommes russes."
+      "explanation_ru": "С nous глагол être имеет форму sommes: nous sommes ukrainiens."
     },
     {
       "id": "a1-m1-l1-q022",
@@ -2295,8 +2296,8 @@
       "id": "a1-m1-l1-q042",
       "type": "word_bank",
       "weight": 1,
-      "text": "Marc {1} parle {2} russe.",
-      "text_ru": "Марк не говорит по-русски.",
+      "text": "Marc {1} parle {2} ukrainien.",
+      "text_ru": "Марк не говорит по-украински.",
       "bank": [
         {
           "id": "a",
@@ -2385,8 +2386,8 @@
       "id": "a1-m1-l1-q045",
       "type": "word_bank",
       "weight": 1,
-      "text": "Je {1} Anna et je {2} russe.",
-      "text_ru": "Меня зовут Анна, и я русская.",
+      "text": "Je {1} Anna et je {2} ukrainienne.",
+      "text_ru": "Меня зовут Анна, и я украинка.",
       "bank": [
         {
           "id": "a",
