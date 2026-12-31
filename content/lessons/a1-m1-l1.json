@@ -1,0 +1,2637 @@
+{
+  "schema_version": 1,
+  "id": "a1-m1-l1",
+  "title_ru": "Знакомство",
+  "title_fr": "Faire connaissance",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m1-l1-s01",
+        "translation_ru": "Здравствуйте! Меня зовут Анна.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "Anna",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s01-t4",
+              "s01-t5"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут (меня)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l1/s01.mp3"
+      },
+      {
+        "id": "a1-m1-l1-s02",
+        "translation_ru": "Я русская и живу в Париже.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "(я) есть",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "russe",
+            "lemma_ids": [
+              "russe-adj"
+            ],
+            "gloss_ru": "русская"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "habite",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "gloss_ru": "живу",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "Paris",
+            "lemma_ids": [],
+            "gloss_ru": "Париж",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l1/s02.mp3"
+      },
+      {
+        "id": "a1-m1-l1-s03",
+        "translation_ru": "Я студентка, мне двадцать лет.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "(я) есть",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "étudiante",
+            "lemma_ids": [
+              "étudiant-noun"
+            ],
+            "gloss_ru": "студентка",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "gloss_ru": "имею",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "vingt",
+            "lemma_ids": [
+              "vingt-num"
+            ],
+            "gloss_ru": "двадцать"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "gloss_ru": "лет",
+            "number": "pl",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t6",
+              "s03-t7",
+              "s03-t8"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "vingt-num",
+              "an-noun"
+            ],
+            "gloss_ru": "(мне) двадцать лет",
+            "note_ru": "Возраст называют с avoir: буквально «имею … лет»."
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l1/s03.mp3"
+      },
+      {
+        "id": "a1-m1-l1-s04",
+        "translation_ru": "Вот Марк. Это мой друг.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Voici",
+            "lemma_ids": [
+              "voici-prep"
+            ],
+            "gloss_ru": "вот"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "Marc",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "ami",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "gloss_ru": "друг",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t4",
+              "s04-t5"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l1/s04.mp3"
+      },
+      {
+        "id": "a1-m1-l1-s05",
+        "translation_ru": "Он француз и работает преподавателем.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "français",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "француз"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "professeur",
+            "lemma_ids": [
+              "professeur-noun"
+            ],
+            "gloss_ru": "преподаватель",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l1/s05.mp3"
+      },
+      {
+        "id": "a1-m1-l1-s06",
+        "translation_ru": "У Марка есть брат, но нет сестры.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Marc",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "gloss_ru": "имеет",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "один, какой-то",
+            "note_ru": "Неопределённый артикль мужского рода."
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "frère",
+            "lemma_ids": [
+              "frère-noun"
+            ],
+            "gloss_ru": "брат",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "gloss_ru": "имеет",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "(не переводится)",
+            "note_ru": "После отрицания вместо un, une, des ставят de."
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "sœur",
+            "lemma_ids": [
+              "sœur-noun"
+            ],
+            "gloss_ru": "сестра",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "negation",
+            "token_ids": [
+              "s06-t8",
+              "s06-t9",
+              "s06-t10"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "avoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не имеет, (у него) нет"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l1/s06.mp3"
+      },
+      {
+        "id": "a1-m1-l1-s07",
+        "translation_ru": "Мы говорим по-французски.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "parlons",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "gloss_ru": "говорим",
+            "form_ru": "настоящее время, nous"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "français",
+            "lemma_ids": [
+              "français-noun"
+            ],
+            "gloss_ru": "по-французски",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l1/s07.mp3"
+      },
+      {
+        "id": "a1-m1-l1-s08",
+        "translation_ru": "Марк не говорит по-русски.",
+        "tokens": [
+          {
+            "token_id": "s08-t1",
+            "surface": "Marc",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s08-t2",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s08-t3",
+            "surface": "parle",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "gloss_ru": "говорит",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s08-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s08-t5",
+            "surface": "russe",
+            "lemma_ids": [
+              "russe-noun"
+            ],
+            "gloss_ru": "по-русски",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s08-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s08-u1",
+            "type": "negation",
+            "token_ids": [
+              "s08-t2",
+              "s08-t3",
+              "s08-t4"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "parler-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не говорит"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l1/s08.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "bonjour-intj",
+        "example_fr": "Bonjour, Marc !",
+        "example_ru": "Здравствуйте, Марк!",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-bonjour-intj.mp3"
+      },
+      {
+        "lemma_id": "salut-intj",
+        "example_fr": "Salut, Anna !",
+        "example_ru": "Привет, Анна!",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-salut-intj.mp3"
+      },
+      {
+        "lemma_id": "au-revoir-intj",
+        "example_fr": "Au revoir, Sophie !",
+        "example_ru": "До свидания, Софи!",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-au-revoir-intj.mp3"
+      },
+      {
+        "lemma_id": "merci-intj",
+        "example_fr": "Merci, Thomas !",
+        "example_ru": "Спасибо, Тома!",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-merci-intj.mp3"
+      },
+      {
+        "lemma_id": "pardon-intj",
+        "example_fr": "Pardon, vous êtes Marc ?",
+        "example_ru": "Простите, вы Марк?",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-pardon-intj.mp3"
+      },
+      {
+        "lemma_id": "enchanté-adj",
+        "example_fr": "Enchantée, je m'appelle Anna.",
+        "example_ru": "Очень приятно, меня зовут Анна.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-enchante-adj.mp3"
+      },
+      {
+        "lemma_id": "oui-adv",
+        "example_fr": "Oui, je suis russe.",
+        "example_ru": "Да, я русская.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-oui-adv.mp3"
+      },
+      {
+        "lemma_id": "non-adv",
+        "example_fr": "Non, je ne suis pas français.",
+        "example_ru": "Нет, я не француз.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-non-adv.mp3"
+      },
+      {
+        "lemma_id": "s-appeler-verb",
+        "example_fr": "Il s'appelle Marc.",
+        "example_ru": "Его зовут Марк.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-s-appeler-verb.mp3"
+      },
+      {
+        "lemma_id": "être-verb",
+        "example_fr": "Je suis étudiant.",
+        "example_ru": "Я студент.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-etre-verb.mp3"
+      },
+      {
+        "lemma_id": "avoir-verb",
+        "example_fr": "J'ai un frère.",
+        "example_ru": "У меня есть брат.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-avoir-verb.mp3"
+      },
+      {
+        "lemma_id": "habiter-verb",
+        "example_fr": "J'habite à Paris.",
+        "example_ru": "Я живу в Париже.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-habiter-verb.mp3"
+      },
+      {
+        "lemma_id": "parler-verb",
+        "example_fr": "Nous parlons français.",
+        "example_ru": "Мы говорим по-французски.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-parler-verb.mp3"
+      },
+      {
+        "lemma_id": "ami-noun",
+        "example_fr": "Marc est mon ami.",
+        "example_ru": "Марк мой друг.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-ami-noun.mp3"
+      },
+      {
+        "lemma_id": "frère-noun",
+        "example_fr": "J'ai un frère.",
+        "example_ru": "У меня есть брат.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-frere-noun.mp3"
+      },
+      {
+        "lemma_id": "sœur-noun",
+        "example_fr": "Elle a une sœur.",
+        "example_ru": "У неё есть сестра.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-soeur-noun.mp3"
+      },
+      {
+        "lemma_id": "étudiant-noun",
+        "example_fr": "Thomas n'est pas étudiant.",
+        "example_ru": "Тома не студент.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-etudiant-noun.mp3"
+      },
+      {
+        "lemma_id": "professeur-noun",
+        "example_fr": "Marc est professeur.",
+        "example_ru": "Марк преподаватель.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-professeur-noun.mp3"
+      },
+      {
+        "lemma_id": "médecin-noun",
+        "example_fr": "Je suis médecin.",
+        "example_ru": "Я врач.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-medecin-noun.mp3"
+      },
+      {
+        "lemma_id": "français-adj",
+        "example_fr": "Il est français.",
+        "example_ru": "Он француз.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-francais-adj.mp3"
+      },
+      {
+        "lemma_id": "français-noun",
+        "example_fr": "Je parle français.",
+        "example_ru": "Я говорю по-французски.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-francais-noun.mp3"
+      },
+      {
+        "lemma_id": "russe-adj",
+        "example_fr": "Elle est russe.",
+        "example_ru": "Она русская.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-russe-adj.mp3"
+      },
+      {
+        "lemma_id": "belge-adj",
+        "example_fr": "Je suis belge.",
+        "example_ru": "Я бельгиец.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-belge-adj.mp3"
+      },
+      {
+        "lemma_id": "an-noun",
+        "example_fr": "J'ai trente ans.",
+        "example_ru": "Мне тридцать лет.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-an-noun.mp3"
+      },
+      {
+        "lemma_id": "nom-noun",
+        "example_fr": "Mon nom est Petit.",
+        "example_ru": "Моя фамилия Пети.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-nom-noun.mp3"
+      },
+      {
+        "lemma_id": "prénom-noun",
+        "example_fr": "Mon prénom est Anna.",
+        "example_ru": "Моё имя Анна.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-prenom-noun.mp3"
+      },
+      {
+        "lemma_id": "aussi-adv",
+        "example_fr": "Je suis étudiante aussi.",
+        "example_ru": "Я тоже студентка.",
+        "example_audio": "audio/dialogues/a1-m1-l1/ex-aussi-adv.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m1-l1-g01",
+        "title_ru": "Глагол être: кто я",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Être значит «быть». По-русски мы говорим «я студент», а во французском глагол обязателен."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je",
+                "suis",
+                "я"
+              ],
+              [
+                "tu",
+                "es",
+                "ты"
+              ],
+              [
+                "il / elle",
+                "est",
+                "он / она"
+              ],
+              [
+                "nous",
+                "sommes",
+                "мы"
+              ],
+              [
+                "vous",
+                "êtes",
+                "вы"
+              ],
+              [
+                "ils / elles",
+                "sont",
+                "они"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text_ru": "Профессию и национальность называют без артикля."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je suis médecin.",
+                "ru": "Я врач."
+              },
+              {
+                "fr": "Elle est française.",
+                "ru": "Она француженка."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m1-l1-g02",
+        "title_ru": "Глагол avoir: что у меня есть",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Avoir значит «иметь». Им же называют возраст: буквально «я имею двадцать лет»."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "j'",
+                "ai",
+                "я"
+              ],
+              [
+                "tu",
+                "as",
+                "ты"
+              ],
+              [
+                "il / elle",
+                "a",
+                "он / она"
+              ],
+              [
+                "nous",
+                "avons",
+                "мы"
+              ],
+              [
+                "vous",
+                "avez",
+                "вы"
+              ],
+              [
+                "ils / elles",
+                "ont",
+                "они"
+              ]
+            ]
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "J'ai un frère.",
+                "ru": "У меня есть брат."
+              },
+              {
+                "fr": "Il a trente ans.",
+                "ru": "Ему тридцать лет."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m1-l1-g03",
+        "title_ru": "Отрицание ne … pas",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Глагол стоит между двумя частями: ne + глагол + pas. Перед гласной и немым h ne сокращается до n'."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je ne suis pas français.",
+                "ru": "Я не француз."
+              },
+              {
+                "fr": "Il n'habite pas à Paris.",
+                "ru": "Он не живёт в Париже."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text_ru": "После отрицания с avoir вместо un, une, des ставят de."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "J'ai un frère.",
+                "ru": "У меня есть брат."
+              },
+              {
+                "fr": "Je n'ai pas de frère.",
+                "ru": "У меня нет брата."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Тома и Софи знакомятся",
+    "lines": [
+      {
+        "id": "a1-m1-l1-d01",
+        "translation_ru": "Здравствуйте! Меня зовут Тома. А вас?",
+        "speaker": "Тома",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "Thomas",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "а"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d01-t4",
+              "d01-t5"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут (меня)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l1/d01.mp3"
+      },
+      {
+        "id": "a1-m1-l1-d02",
+        "translation_ru": "Очень приятно! Меня зовут Софи. Вы француз?",
+        "speaker": "Софи",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Enchantée",
+            "lemma_ids": [
+              "enchanté-adj"
+            ],
+            "gloss_ru": "очень приятно",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "Sophie",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, vous"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "français",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "француз"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d02-t4",
+              "d02-t5"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут (меня)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l1/d02.mp3"
+      },
+      {
+        "id": "a1-m1-l1-d03",
+        "translation_ru": "Нет, я не француз. Я бельгиец.",
+        "speaker": "Тома",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "(я) есть",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "français",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "француз",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "(я) есть",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": "belge",
+            "lemma_ids": [
+              "belge-adj"
+            ],
+            "gloss_ru": "бельгиец",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "negation",
+            "token_ids": [
+              "d03-t4",
+              "d03-t5",
+              "d03-t6"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "être-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не являюсь"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l1/d03.mp3"
+      },
+      {
+        "id": "a1-m1-l1-d04",
+        "translation_ru": "А я француженка. Живу в Лионе. Вы студент?",
+        "speaker": "Софи",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "а я, что до меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "(я) есть",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "française",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "француженка",
+            "form_ru": "женский род",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "habite",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "gloss_ru": "живу",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "Lyon",
+            "lemma_ids": [],
+            "gloss_ru": "Лион",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, vous"
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": "étudiant",
+            "lemma_ids": [
+              "étudiant-noun"
+            ],
+            "gloss_ru": "студент",
+            "number": "sg"
+          },
+          {
+            "token_id": "d04-t15",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l1/d04.mp3"
+      },
+      {
+        "id": "a1-m1-l1-d05",
+        "translation_ru": "Нет, я врач. Мне тридцать лет. А вы студентка?",
+        "speaker": "Тома",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "(я) есть",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "médecin",
+            "lemma_ids": [
+              "médecin-noun"
+            ],
+            "gloss_ru": "врач",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "gloss_ru": "имею",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "trente",
+            "lemma_ids": [
+              "trente-num"
+            ],
+            "gloss_ru": "тридцать"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "gloss_ru": "лет",
+            "number": "pl",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "а"
+          },
+          {
+            "token_id": "d05-t13",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t14",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t15",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d05-t16",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, vous"
+          },
+          {
+            "token_id": "d05-t17",
+            "surface": "étudiante",
+            "lemma_ids": [
+              "étudiant-noun"
+            ],
+            "gloss_ru": "студентка",
+            "number": "sg"
+          },
+          {
+            "token_id": "d05-t18",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t8",
+              "d05-t9",
+              "d05-t10"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "trente-num",
+              "an-noun"
+            ],
+            "gloss_ru": "(мне) тридцать лет",
+            "note_ru": "Возраст называют с avoir: буквально «имею … лет»."
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l1/d05.mp3"
+      },
+      {
+        "id": "a1-m1-l1-d06",
+        "translation_ru": "Да, я студентка. И у меня тоже есть друг-бельгиец!",
+        "speaker": "Софи",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "(я) есть",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "étudiante",
+            "lemma_ids": [
+              "étudiant-noun"
+            ],
+            "gloss_ru": "студентка",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "gloss_ru": "имею",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "один, какой-то",
+            "note_ru": "Неопределённый артикль мужского рода."
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "ami",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "gloss_ru": "друг",
+            "number": "sg"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "belge",
+            "lemma_ids": [
+              "belge-adj"
+            ],
+            "gloss_ru": "бельгийский, бельгиец"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "aussi",
+            "lemma_ids": [
+              "aussi-adv"
+            ],
+            "gloss_ru": "тоже"
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l1/d06.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m1-l1-q001",
+      "a1-m1-l1-q002",
+      "a1-m1-l1-q003",
+      "a1-m1-l1-q004",
+      "a1-m1-l1-q005"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m1-l1-q001",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Тома француз.",
+      "answer": false,
+      "explanation_ru": "Тома говорит: « Je ne suis pas français. Je suis belge. » Он бельгиец."
+    },
+    {
+      "id": "a1-m1-l1-q002",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Софи живёт в Лионе.",
+      "answer": true,
+      "explanation_ru": "Софи говорит: « J'habite à Lyon. »"
+    },
+    {
+      "id": "a1-m1-l1-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто Тома по профессии?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Врач"
+        },
+        {
+          "id": "b",
+          "text": "Студент"
+        },
+        {
+          "id": "c",
+          "text": "Преподаватель"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Он отвечает: « Non, je suis médecin. » Médecin значит «врач»."
+    },
+    {
+      "id": "a1-m1-l1-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько лет Тома?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Тридцать"
+        },
+        {
+          "id": "b",
+          "text": "Двадцать"
+        },
+        {
+          "id": "c",
+          "text": "Тринадцать"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'ai trente ans. » Trente значит «тридцать»."
+    },
+    {
+      "id": "a1-m1-l1-q005",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто друг Софи?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Бельгиец"
+        },
+        {
+          "id": "b",
+          "text": "Русский"
+        },
+        {
+          "id": "c",
+          "text": "Француз"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Софи говорит: « J'ai un ami belge aussi ! »"
+    },
+    {
+      "id": "a1-m1-l1-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "bonjour",
+          "right": "здравствуйте"
+        },
+        {
+          "id": "p2",
+          "left": "au revoir",
+          "right": "до свидания"
+        },
+        {
+          "id": "p3",
+          "left": "merci",
+          "right": "спасибо"
+        },
+        {
+          "id": "p4",
+          "left": "pardon",
+          "right": "извините"
+        },
+        {
+          "id": "p5",
+          "left": "enchanté",
+          "right": "очень приятно"
+        }
+      ],
+      "explanation_ru": "Bonjour говорят при встрече, au revoir на прощание, enchanté при знакомстве."
+    },
+    {
+      "id": "a1-m1-l1-q012",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Анна студентка.",
+      "answer": true,
+      "explanation_ru": "В тексте: « Je suis étudiante. »"
+    },
+    {
+      "id": "a1-m1-l1-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Je ___ étudiante.",
+      "options": [
+        {
+          "id": "a",
+          "text": "suis"
+        },
+        {
+          "id": "b",
+          "text": "ai"
+        },
+        {
+          "id": "c",
+          "text": "es"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С je глагол être имеет форму suis: je suis étudiante."
+    },
+    {
+      "id": "a1-m1-l1-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Marc ___ professeur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "est"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "es"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Marc = il, а il est. Профессию называют с être и без артикля."
+    },
+    {
+      "id": "a1-m1-l1-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "J'___ un ami à Paris.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ai"
+        },
+        {
+          "id": "b",
+          "text": "as"
+        },
+        {
+          "id": "c",
+          "text": "a"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С je глагол avoir имеет форму ai: j'ai un ami."
+    },
+    {
+      "id": "a1-m1-l1-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Tu {1} russe ? — Non, je {2} belge.",
+      "text_ru": "Ты русский? — Нет, я бельгиец.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "es"
+        },
+        {
+          "id": "b",
+          "text": "suis"
+        },
+        {
+          "id": "c",
+          "text": "as"
+        },
+        {
+          "id": "d",
+          "text": "ai"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Национальность называют с être: tu es, je suis."
+    },
+    {
+      "id": "a1-m1-l1-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините фразы с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "J'ai un frère.",
+          "right": "У меня есть брат."
+        },
+        {
+          "id": "p2",
+          "left": "Je suis étudiant.",
+          "right": "Я студент."
+        },
+        {
+          "id": "p3",
+          "left": "J'ai vingt ans.",
+          "right": "Мне двадцать лет."
+        },
+        {
+          "id": "p4",
+          "left": "Je m'appelle Marc.",
+          "right": "Меня зовут Марк."
+        }
+      ],
+      "explanation_ru": "Avoir: что у меня есть и сколько мне лет. Être: кто я."
+    },
+    {
+      "id": "a1-m1-l1-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} suis {2} français.",
+      "text_ru": "Я не француз.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ne"
+        },
+        {
+          "id": "b",
+          "text": "pas"
+        },
+        {
+          "id": "c",
+          "text": "n'"
+        },
+        {
+          "id": "d",
+          "text": "non"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Отрицание окружает глагол: je ne suis pas. Перед согласной ne не сокращается."
+    },
+    {
+      "id": "a1-m1-l1-q019",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Он не живёт в Париже»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il n'habite pas à Paris."
+        },
+        {
+          "id": "b",
+          "text": "Il ne habite pas à Paris."
+        },
+        {
+          "id": "c",
+          "text": "Il habite ne pas à Paris."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ne стоит перед глаголом, pas после него. Habite начинается с немого h, поэтому ne сокращается до n'."
+    },
+    {
+      "id": "a1-m1-l1-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "У Марка есть сестра.",
+      "answer": false,
+      "explanation_ru": "В тексте: « il n'a pas de sœur ». У Марка есть брат."
+    },
+    {
+      "id": "a1-m1-l1-q021",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Nous ___ russes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sommes"
+        },
+        {
+          "id": "b",
+          "text": "avons"
+        },
+        {
+          "id": "c",
+          "text": "êtes"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С nous глагол être имеет форму sommes: nous sommes russes."
+    },
+    {
+      "id": "a1-m1-l1-q022",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle {1} une sœur, mais elle {2} de frère.",
+      "text_ru": "У неё есть сестра, но нет брата.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "n'a pas"
+        },
+        {
+          "id": "c",
+          "text": "est"
+        },
+        {
+          "id": "d",
+          "text": "n'est pas"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "«У неё есть» передаёт avoir: elle a. В отрицании: elle n'a pas de frère."
+    },
+    {
+      "id": "a1-m1-l1-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Vous ___ français ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "êtes"
+        },
+        {
+          "id": "b",
+          "text": "es"
+        },
+        {
+          "id": "c",
+          "text": "avez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С vous глагол être имеет форму êtes. Национальность называют с être."
+    },
+    {
+      "id": "a1-m1-l1-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Ils ___ étudiants.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sont"
+        },
+        {
+          "id": "b",
+          "text": "ont"
+        },
+        {
+          "id": "c",
+          "text": "est"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils sont (être), ils ont (avoir). Здесь нужен être: они студенты."
+    },
+    {
+      "id": "a1-m1-l1-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Tu ___ vingt ans ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "as"
+        },
+        {
+          "id": "b",
+          "text": "es"
+        },
+        {
+          "id": "c",
+          "text": "a"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Возраст называют с avoir: tu as vingt ans."
+    },
+    {
+      "id": "a1-m1-l1-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Elles ___ une amie à Lyon.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ont"
+        },
+        {
+          "id": "b",
+          "text": "sont"
+        },
+        {
+          "id": "c",
+          "text": "avez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "«У них есть»: elles ont. Форма sont относится к être."
+    },
+    {
+      "id": "a1-m1-l1-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Мне тридцать лет»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "J'ai trente ans."
+        },
+        {
+          "id": "b",
+          "text": "Je suis trente ans."
+        },
+        {
+          "id": "c",
+          "text": "J'ai trente."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Возраст: avoir + число + ans. Слово ans не опускают."
+    },
+    {
+      "id": "a1-m1-l1-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Я не врач»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je ne suis pas médecin."
+        },
+        {
+          "id": "b",
+          "text": "Je suis ne pas médecin."
+        },
+        {
+          "id": "c",
+          "text": "Je n'ai pas médecin."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ne + глагол + pas. Профессию называют с être."
+    },
+    {
+      "id": "a1-m1-l1-q037",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Nous n'avons pas ___ sœur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "un"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После отрицания un, une, des меняются на de: nous n'avons pas de sœur."
+    },
+    {
+      "id": "a1-m1-l1-q038",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Днём вы здороваетесь с незнакомым взрослым человеком. Что вы скажете?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bonjour !"
+        },
+        {
+          "id": "b",
+          "text": "Salut !"
+        },
+        {
+          "id": "c",
+          "text": "Au revoir !"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Salut говорят друзьям, au revoir на прощание. Вежливое приветствие: bonjour."
+    },
+    {
+      "id": "a1-m1-l1-q041",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'{1} vingt ans et je {2} étudiante.",
+      "text_ru": "Мне двадцать лет, и я студентка.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ai"
+        },
+        {
+          "id": "b",
+          "text": "suis"
+        },
+        {
+          "id": "c",
+          "text": "a"
+        },
+        {
+          "id": "d",
+          "text": "es"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Возраст с avoir: j'ai. Кто я: je suis."
+    },
+    {
+      "id": "a1-m1-l1-q042",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Marc {1} parle {2} russe.",
+      "text_ru": "Марк не говорит по-русски.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ne"
+        },
+        {
+          "id": "b",
+          "text": "pas"
+        },
+        {
+          "id": "c",
+          "text": "n'"
+        },
+        {
+          "id": "d",
+          "text": "non"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ne стоит перед глаголом, pas после. Parle начинается с согласной, поэтому ne полное."
+    },
+    {
+      "id": "a1-m1-l1-q043",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Nous {1} français. Nous {2} un ami belge.",
+      "text_ru": "Мы французы. У нас есть друг-бельгиец.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "sommes"
+        },
+        {
+          "id": "b",
+          "text": "avons"
+        },
+        {
+          "id": "c",
+          "text": "sont"
+        },
+        {
+          "id": "d",
+          "text": "ont"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Nous sommes (être), nous avons (avoir)."
+    },
+    {
+      "id": "a1-m1-l1-q044",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il n'{1} pas {2} frère.",
+      "text_ru": "У него нет брата.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "est"
+        },
+        {
+          "id": "d",
+          "text": "un"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "«У него нет»: il n'a pas. После отрицания вместо un ставят de."
+    },
+    {
+      "id": "a1-m1-l1-q045",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} Anna et je {2} russe.",
+      "text_ru": "Меня зовут Анна, и я русская.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "m'appelle"
+        },
+        {
+          "id": "b",
+          "text": "suis"
+        },
+        {
+          "id": "c",
+          "text": "ai"
+        },
+        {
+          "id": "d",
+          "text": "est"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Меня зовут: je m'appelle. Национальность: je suis."
+    },
+    {
+      "id": "a1-m1-l1-q046",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Vous {1} étudiant ? — Non, je {2} professeur.",
+      "text_ru": "Вы студент? — Нет, я преподаватель.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "êtes"
+        },
+        {
+          "id": "b",
+          "text": "suis"
+        },
+        {
+          "id": "c",
+          "text": "avez"
+        },
+        {
+          "id": "d",
+          "text": "ai"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Профессию и занятие называют с être: vous êtes, je suis."
+    },
+    {
+      "id": "a1-m1-l1-q047",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'{1} à Paris et je {2} français.",
+      "text_ru": "Я живу в Париже и говорю по-французски.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "habite"
+        },
+        {
+          "id": "b",
+          "text": "parle"
+        },
+        {
+          "id": "c",
+          "text": "habites"
+        },
+        {
+          "id": "d",
+          "text": "parlons"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "С je глаголы 1-й группы оканчиваются на -e: j'habite, je parle."
+    },
+    {
+      "id": "a1-m1-l1-q051",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините местоимение с формой être.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "je",
+          "right": "suis"
+        },
+        {
+          "id": "p2",
+          "left": "tu",
+          "right": "es"
+        },
+        {
+          "id": "p3",
+          "left": "nous",
+          "right": "sommes"
+        },
+        {
+          "id": "p4",
+          "left": "vous",
+          "right": "êtes"
+        },
+        {
+          "id": "p5",
+          "left": "ils",
+          "right": "sont"
+        }
+      ],
+      "explanation_ru": "Être: je suis, tu es, il est, nous sommes, vous êtes, ils sont."
+    },
+    {
+      "id": "a1-m1-l1-q052",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините местоимение с формой avoir.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "tu",
+          "right": "as"
+        },
+        {
+          "id": "p2",
+          "left": "il",
+          "right": "a"
+        },
+        {
+          "id": "p3",
+          "left": "nous",
+          "right": "avons"
+        },
+        {
+          "id": "p4",
+          "left": "vous",
+          "right": "avez"
+        },
+        {
+          "id": "p5",
+          "left": "elles",
+          "right": "ont"
+        }
+      ],
+      "explanation_ru": "Avoir: j'ai, tu as, il a, nous avons, vous avez, ils ont."
+    },
+    {
+      "id": "a1-m1-l1-q061",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Je n'ai pas de sœur » значит «У меня нет сестры».",
+      "answer": true,
+      "explanation_ru": "Avoir в отрицании: je n'ai pas + de + существительное."
+    },
+    {
+      "id": "a1-m1-l1-q062",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Возраст по-французски называют с глаголом être.",
+      "answer": false,
+      "explanation_ru": "Возраст называют с avoir: j'ai vingt ans."
+    },
+    {
+      "id": "a1-m1-l1-q063",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Перед гласной ne превращается в n'.",
+      "answer": true,
+      "explanation_ru": "Например: il n'a pas, je n'habite pas."
+    },
+    {
+      "id": "a1-m1-l1-q064",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Фраза « Elles ont étudiantes » правильная.",
+      "answer": false,
+      "explanation_ru": "Нужен être: elles sont étudiantes, «они студентки»."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m1-l1-q011",
+      "a1-m1-l1-q012",
+      "a1-m1-l1-q013",
+      "a1-m1-l1-q014",
+      "a1-m1-l1-q015",
+      "a1-m1-l1-q016",
+      "a1-m1-l1-q017",
+      "a1-m1-l1-q018",
+      "a1-m1-l1-q019",
+      "a1-m1-l1-q020",
+      "a1-m1-l1-q021",
+      "a1-m1-l1-q022"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m1-l1-q031",
+          "a1-m1-l1-q032",
+          "a1-m1-l1-q033",
+          "a1-m1-l1-q034",
+          "a1-m1-l1-q035",
+          "a1-m1-l1-q036",
+          "a1-m1-l1-q037",
+          "a1-m1-l1-q038"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l1-q041",
+          "a1-m1-l1-q042",
+          "a1-m1-l1-q043",
+          "a1-m1-l1-q044",
+          "a1-m1-l1-q045",
+          "a1-m1-l1-q046",
+          "a1-m1-l1-q047"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l1-q051",
+          "a1-m1-l1-q052"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l1-q061",
+          "a1-m1-l1-q062",
+          "a1-m1-l1-q063",
+          "a1-m1-l1-q064"
+        ],
+        "pick": 2
+      }
+    ]
+  }
+}

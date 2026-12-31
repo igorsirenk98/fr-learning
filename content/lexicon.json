@@ -1,0 +1,863 @@
+[
+  {
+    "id": "bonjour-intj",
+    "lemma": "bonjour",
+    "pos": "intj",
+    "ipa": "bɔ̃ʒuʁ",
+    "translations_ru": [
+      "здравствуйте",
+      "добрый день"
+    ],
+    "example_fr": "Bonjour, Marc !",
+    "example_ru": "Здравствуйте, Марк!",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "salut-intj",
+    "lemma": "salut",
+    "pos": "intj",
+    "ipa": "saly",
+    "translations_ru": [
+      "привет",
+      "пока"
+    ],
+    "example_fr": "Salut, Anna !",
+    "example_ru": "Привет, Анна!",
+    "note_ru": "Говорят друзьям и близким, и при встрече, и на прощание.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "au-revoir-intj",
+    "lemma": "au revoir",
+    "pos": "intj",
+    "ipa": "o ʁəvwaʁ",
+    "translations_ru": [
+      "до свидания"
+    ],
+    "example_fr": "Au revoir, Sophie !",
+    "example_ru": "До свидания, Софи!",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "merci-intj",
+    "lemma": "merci",
+    "pos": "intj",
+    "ipa": "mɛʁsi",
+    "translations_ru": [
+      "спасибо"
+    ],
+    "example_fr": "Merci, Thomas !",
+    "example_ru": "Спасибо, Тома!",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "pardon-intj",
+    "lemma": "pardon",
+    "pos": "intj",
+    "ipa": "paʁdɔ̃",
+    "translations_ru": [
+      "извините",
+      "простите"
+    ],
+    "example_fr": "Pardon, vous êtes Marc ?",
+    "example_ru": "Простите, вы Марк?",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "enchanté-adj",
+    "lemma": "enchanté",
+    "pos": "adj",
+    "feminine": "enchantée",
+    "ipa": "ɑ̃ʃɑ̃te",
+    "translations_ru": [
+      "очень приятно",
+      "рад знакомству"
+    ],
+    "example_fr": "Enchantée, je m'appelle Anna.",
+    "example_ru": "Очень приятно, меня зовут Анна.",
+    "note_ru": "Мужчина пишет enchanté, женщина enchantée. Звучит одинаково.",
+    "source_ids": [
+      "lexique"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "oui-adv",
+    "lemma": "oui",
+    "pos": "adv",
+    "ipa": "wi",
+    "translations_ru": [
+      "да"
+    ],
+    "example_fr": "Oui, je suis russe.",
+    "example_ru": "Да, я русская.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "non-adv",
+    "lemma": "non",
+    "pos": "adv",
+    "ipa": "nɔ̃",
+    "translations_ru": [
+      "нет"
+    ],
+    "example_fr": "Non, je ne suis pas français.",
+    "example_ru": "Нет, я не француз.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "s-appeler-verb",
+    "lemma": "s'appeler",
+    "pos": "verb",
+    "verb_group": 1,
+    "ipa": "saple",
+    "translations_ru": [
+      "зваться",
+      "называться"
+    ],
+    "example_fr": "Il s'appelle Marc.",
+    "example_ru": "Его зовут Марк.",
+    "note_ru": "В формах je, tu, il, ils удваивается l: je m'appelle, но nous nous appelons.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "être-verb",
+    "lemma": "être",
+    "pos": "verb",
+    "verb_group": 3,
+    "ipa": "ɛtʁ",
+    "translations_ru": [
+      "быть",
+      "являться"
+    ],
+    "example_fr": "Je suis étudiant.",
+    "example_ru": "Я студент.",
+    "note_ru": "Неправильный глагол: спряжение нужно запомнить.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "avoir-verb",
+    "lemma": "avoir",
+    "pos": "verb",
+    "verb_group": 3,
+    "ipa": "avwaʁ",
+    "translations_ru": [
+      "иметь"
+    ],
+    "example_fr": "J'ai un frère.",
+    "example_ru": "У меня есть брат.",
+    "note_ru": "Неправильный глагол. С ним называют возраст: J'ai vingt ans.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "habiter-verb",
+    "lemma": "habiter",
+    "pos": "verb",
+    "verb_group": 1,
+    "ipa": "abite",
+    "translations_ru": [
+      "жить",
+      "проживать"
+    ],
+    "example_fr": "J'habite à Paris.",
+    "example_ru": "Я живу в Париже.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "parler-verb",
+    "lemma": "parler",
+    "pos": "verb",
+    "verb_group": 1,
+    "ipa": "paʁle",
+    "translations_ru": [
+      "говорить"
+    ],
+    "example_fr": "Nous parlons français.",
+    "example_ru": "Мы говорим по-французски.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "ami-noun",
+    "lemma": "ami",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "amis",
+    "feminine": "amie",
+    "ipa": "ami",
+    "translations_ru": [
+      "друг"
+    ],
+    "example_fr": "Marc est mon ami.",
+    "example_ru": "Марк мой друг.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "frère-noun",
+    "lemma": "frère",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "frères",
+    "ipa": "fʁɛʁ",
+    "translations_ru": [
+      "брат"
+    ],
+    "example_fr": "J'ai un frère.",
+    "example_ru": "У меня есть брат.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "sœur-noun",
+    "lemma": "sœur",
+    "pos": "noun",
+    "gender": "f",
+    "plural": "sœurs",
+    "ipa": "sœʁ",
+    "translations_ru": [
+      "сестра"
+    ],
+    "example_fr": "Elle a une sœur.",
+    "example_ru": "У неё есть сестра.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "étudiant-noun",
+    "lemma": "étudiant",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "étudiants",
+    "feminine": "étudiante",
+    "ipa": "etydjɑ̃",
+    "translations_ru": [
+      "студент"
+    ],
+    "example_fr": "Thomas n'est pas étudiant.",
+    "example_ru": "Тома не студент.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "professeur-noun",
+    "lemma": "professeur",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "professeurs",
+    "feminine": "professeure",
+    "ipa": "pʁɔfɛsœʁ",
+    "translations_ru": [
+      "преподаватель",
+      "учитель"
+    ],
+    "example_fr": "Marc est professeur.",
+    "example_ru": "Марк преподаватель.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "médecin-noun",
+    "lemma": "médecin",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "médecins",
+    "ipa": "medsɛ̃",
+    "translations_ru": [
+      "врач"
+    ],
+    "example_fr": "Je suis médecin.",
+    "example_ru": "Я врач.",
+    "note_ru": "О женщине тоже говорят médecin.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "français-adj",
+    "lemma": "français",
+    "pos": "adj",
+    "feminine": "française",
+    "ipa": "fʁɑ̃sɛ",
+    "translations_ru": [
+      "французский",
+      "француз"
+    ],
+    "example_fr": "Il est français.",
+    "example_ru": "Он француз.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "français-noun",
+    "lemma": "français",
+    "pos": "noun",
+    "gender": "m",
+    "ipa": "fʁɑ̃sɛ",
+    "translations_ru": [
+      "французский язык"
+    ],
+    "example_fr": "Je parle français.",
+    "example_ru": "Я говорю по-французски.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "russe-adj",
+    "lemma": "russe",
+    "pos": "adj",
+    "feminine": "russe",
+    "ipa": "ʁys",
+    "translations_ru": [
+      "русский"
+    ],
+    "example_fr": "Elle est russe.",
+    "example_ru": "Она русская.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "russe-noun",
+    "lemma": "russe",
+    "pos": "noun",
+    "gender": "m",
+    "ipa": "ʁys",
+    "translations_ru": [
+      "русский язык"
+    ],
+    "example_fr": "Marc ne parle pas russe.",
+    "example_ru": "Марк не говорит по-русски.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "belge-adj",
+    "lemma": "belge",
+    "pos": "adj",
+    "feminine": "belge",
+    "ipa": "bɛlʒ",
+    "translations_ru": [
+      "бельгийский",
+      "бельгиец"
+    ],
+    "example_fr": "Je suis belge.",
+    "example_ru": "Я бельгиец.",
+    "source_ids": [
+      "lexique"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "an-noun",
+    "lemma": "an",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "ans",
+    "ipa": "ɑ̃",
+    "translations_ru": [
+      "год"
+    ],
+    "example_fr": "J'ai trente ans.",
+    "example_ru": "Мне тридцать лет.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "nom-noun",
+    "lemma": "nom",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "noms",
+    "ipa": "nɔ̃",
+    "translations_ru": [
+      "фамилия",
+      "имя"
+    ],
+    "example_fr": "Mon nom est Petit.",
+    "example_ru": "Моя фамилия Пети.",
+    "note_ru": "В анкете nom означает фамилию, а prénom имя.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "prénom-noun",
+    "lemma": "prénom",
+    "pos": "noun",
+    "gender": "m",
+    "plural": "prénoms",
+    "ipa": "pʁenɔ̃",
+    "translations_ru": [
+      "имя"
+    ],
+    "example_fr": "Mon prénom est Anna.",
+    "example_ru": "Моё имя Анна.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "aussi-adv",
+    "lemma": "aussi",
+    "pos": "adv",
+    "ipa": "osi",
+    "translations_ru": [
+      "тоже",
+      "также"
+    ],
+    "example_fr": "Je suis étudiante aussi.",
+    "example_ru": "Я тоже студентка.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "je-pron",
+    "lemma": "je",
+    "pos": "pron",
+    "ipa": "ʒə",
+    "translations_ru": [
+      "я"
+    ],
+    "example_fr": "Je suis russe.",
+    "example_ru": "Я русская.",
+    "note_ru": "Перед гласной и немым h: j'.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "tu-pron",
+    "lemma": "tu",
+    "pos": "pron",
+    "ipa": "ty",
+    "translations_ru": [
+      "ты"
+    ],
+    "example_fr": "Tu es français ?",
+    "example_ru": "Ты француз?",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "il-pron",
+    "lemma": "il",
+    "pos": "pron",
+    "ipa": "il",
+    "translations_ru": [
+      "он"
+    ],
+    "example_fr": "Il est médecin.",
+    "example_ru": "Он врач.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "elle-pron",
+    "lemma": "elle",
+    "pos": "pron",
+    "ipa": "ɛl",
+    "translations_ru": [
+      "она"
+    ],
+    "example_fr": "Elle est étudiante.",
+    "example_ru": "Она студентка.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "nous-pron",
+    "lemma": "nous",
+    "pos": "pron",
+    "ipa": "nu",
+    "translations_ru": [
+      "мы"
+    ],
+    "example_fr": "Nous sommes russes.",
+    "example_ru": "Мы русские.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "vous-pron",
+    "lemma": "vous",
+    "pos": "pron",
+    "ipa": "vu",
+    "translations_ru": [
+      "вы"
+    ],
+    "example_fr": "Vous êtes étudiant ?",
+    "example_ru": "Вы студент?",
+    "note_ru": "Вежливое «вы» к одному человеку или обращение к нескольким.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "ils-pron",
+    "lemma": "ils",
+    "pos": "pron",
+    "ipa": "il",
+    "translations_ru": [
+      "они"
+    ],
+    "example_fr": "Ils sont français.",
+    "example_ru": "Они французы.",
+    "note_ru": "О мужчинах или смешанной группе.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "elles-pron",
+    "lemma": "elles",
+    "pos": "pron",
+    "ipa": "ɛl",
+    "translations_ru": [
+      "они"
+    ],
+    "example_fr": "Elles sont russes.",
+    "example_ru": "Они русские.",
+    "note_ru": "Только о женщинах.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "moi-pron",
+    "lemma": "moi",
+    "pos": "pron",
+    "ipa": "mwa",
+    "translations_ru": [
+      "я",
+      "меня"
+    ],
+    "example_fr": "Moi, je suis belge.",
+    "example_ru": "А я бельгиец.",
+    "note_ru": "Ударная форма: выделяет, о ком речь.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "ce-pron",
+    "lemma": "ce",
+    "pos": "pron",
+    "ipa": "sə",
+    "translations_ru": [
+      "это"
+    ],
+    "example_fr": "C'est Marc.",
+    "example_ru": "Это Марк.",
+    "note_ru": "Перед est сокращается: c'est.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "se-pron",
+    "lemma": "se",
+    "pos": "pron",
+    "ipa": "sə",
+    "translations_ru": [
+      "себя",
+      "-ся"
+    ],
+    "example_fr": "Il s'appelle Thomas.",
+    "example_ru": "Его зовут Тома.",
+    "note_ru": "Меняется по лицам: je me, tu te, il se, nous nous, vous vous, ils se.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "mon-det",
+    "lemma": "mon",
+    "pos": "det",
+    "plural": "mes",
+    "feminine": "ma",
+    "ipa": "mɔ̃",
+    "translations_ru": [
+      "мой"
+    ],
+    "example_fr": "Mon frère est médecin.",
+    "example_ru": "Мой брат врач.",
+    "source_ids": [],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "un-det",
+    "lemma": "un",
+    "pos": "det",
+    "feminine": "une",
+    "ipa": "œ̃",
+    "translations_ru": [
+      "один, какой-то (артикль)"
+    ],
+    "example_fr": "J'ai un ami.",
+    "example_ru": "У меня есть друг.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "et-conj",
+    "lemma": "et",
+    "pos": "conj",
+    "ipa": "e",
+    "translations_ru": [
+      "и",
+      "а"
+    ],
+    "example_fr": "Anna et Marc parlent français.",
+    "example_ru": "Анна и Марк говорят по-французски.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "mais-conj",
+    "lemma": "mais",
+    "pos": "conj",
+    "ipa": "mɛ",
+    "translations_ru": [
+      "но"
+    ],
+    "example_fr": "Je suis russe, mais j'habite à Paris.",
+    "example_ru": "Я русская, но живу в Париже.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "à-prep",
+    "lemma": "à",
+    "pos": "prep",
+    "ipa": "a",
+    "translations_ru": [
+      "в",
+      "на",
+      "к"
+    ],
+    "example_fr": "Elle habite à Lyon.",
+    "example_ru": "Она живёт в Лионе.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "de-prep",
+    "lemma": "de",
+    "pos": "prep",
+    "ipa": "də",
+    "translations_ru": [
+      "из",
+      "от",
+      "(после отрицания не переводится)"
+    ],
+    "example_fr": "Je n'ai pas de frère.",
+    "example_ru": "У меня нет брата.",
+    "source_ids": [
+      "lexique",
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "ne-particle",
+    "lemma": "ne",
+    "pos": "particle",
+    "ipa": "nə",
+    "translations_ru": [
+      "не"
+    ],
+    "example_fr": "Il ne parle pas russe.",
+    "example_ru": "Он не говорит по-русски.",
+    "note_ru": "Ставится перед глаголом, а pas после него. Перед гласной: n'.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "pas-particle",
+    "lemma": "pas",
+    "pos": "particle",
+    "ipa": "pa",
+    "translations_ru": [
+      "не"
+    ],
+    "example_fr": "Je ne suis pas médecin.",
+    "example_ru": "Я не врач.",
+    "note_ru": "Вторая часть отрицания ne … pas.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "voici-prep",
+    "lemma": "voici",
+    "pos": "prep",
+    "ipa": "vwasi",
+    "translations_ru": [
+      "вот"
+    ],
+    "example_fr": "Voici Anna.",
+    "example_ru": "Вот Анна.",
+    "source_ids": [
+      "lexique"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "vingt-num",
+    "lemma": "vingt",
+    "pos": "num",
+    "ipa": "vɛ̃",
+    "translations_ru": [
+      "двадцать"
+    ],
+    "example_fr": "J'ai vingt ans.",
+    "example_ru": "Мне двадцать лет.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "trente-num",
+    "lemma": "trente",
+    "pos": "num",
+    "ipa": "tʁɑ̃t",
+    "translations_ru": [
+      "тридцать"
+    ],
+    "example_fr": "Il a trente ans.",
+    "example_ru": "Ему тридцать лет.",
+    "source_ids": [
+      "kaikki-ru"
+    ],
+    "review_status": "needs_review"
+  },
+  {
+    "id": "ah-intj",
+    "lemma": "ah",
+    "pos": "intj",
+    "ipa": "a",
+    "translations_ru": [
+      "а",
+      "ах"
+    ],
+    "example_fr": "Ah, vous êtes belge !",
+    "example_ru": "А, вы бельгиец!",
+    "source_ids": [
+      "lexique"
+    ],
+    "review_status": "needs_review"
+  }
+]
