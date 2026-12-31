@@ -96,7 +96,7 @@ function WordPopover({ target, sentence, lessonId, onClose }: { target: Target; 
     });
     // Шторка на телефоне не должна закрывать само слово.
     const covered = rect.bottom + 24 - (innerHeight - height);
-    if (innerWidth < 700 && covered > 0) scrollBy({ top: covered, behavior: 'smooth' });
+    if (innerWidth < 700 && covered > 0) scrollBy({ top: covered });
     el.focus({ preventScroll: true });
     const outside = (e: PointerEvent) => { if (!el.contains(e.target as Node)) onClose(); };
     const key = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
@@ -138,6 +138,6 @@ function WordPopover({ target, sentence, lessonId, onClose }: { target: Target; 
       {(token.note_ru ?? main.note_ru) && <p>{token.note_ru ?? main.note_ru}</p>}
       <p class="example"><span lang="fr">{main.example_fr}</span><br />{main.example_ru}</p>
     </>}
-    {saved !== undefined && <button type="button" class={saved ? '' : 'primary'} onClick={toggle}>{saved ? 'Убрать из словаря' : 'Добавить в словарь'}</button>}
+    <button type="button" class={saved ? '' : 'primary'} disabled={saved === undefined} onClick={toggle}>{saved ? 'Убрать из словаря' : 'Добавить в словарь'}</button>
   </div>;
 }

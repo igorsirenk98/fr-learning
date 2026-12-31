@@ -1,5 +1,6 @@
 import { useRef, useState } from 'preact/hooks';
 import { createProfile, importBackup, listProfiles, parseBackup, type Backup, type Profile } from '../db';
+import { Sign } from '../components/ui';
 import { useLoad } from '../state';
 
 /** Импорт файла прогресса. Если такой профиль уже есть, сначала спрашивает подтверждение. */
@@ -38,7 +39,7 @@ export function ProfilesPage({ onSelect }: { onSelect: (p: Profile) => void }) {
   const [name, setName] = useState('');
   if (!profiles) return null;
   return <main class="narrow">
-    <header class="plaque"><p>французский с нуля</p><h1>Кто занимается?</h1></header>
+    <Sign title="Bonjour !" /><h2>Кто занимается?</h2>
     {profiles.length > 0 && <div class="profiles">{profiles.map(p =>
       <button type="button" class="profile" key={p.id} onClick={() => onSelect(p)}>{p.name}</button>)}</div>}
     <form onSubmit={e => { e.preventDefault(); if (name.trim()) void createProfile(name).then(onSelect); }}>

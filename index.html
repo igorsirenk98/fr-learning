@@ -4,9 +4,17 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="description" content="Французский язык A1–B1: уроки, словарь и упражнения, которые работают без интернета" />
-    <meta name="theme-color" content="#1b3f94" />
+    <meta name="theme-color" content="#0f6a50" />
     <link rel="icon" href="icons/icon-192.png" />
     <link rel="apple-touch-icon" href="icons/icon-180.png" />
+    <script>
+      // Тема ставится до первой отрисовки. Остальное в src/theme.ts.
+      (function () {
+        var t = localStorage.getItem('fr-learning-theme');
+        var dark = t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      })();
+    </script>
     <title>Французский A1–B1</title>
   </head>
   <body>

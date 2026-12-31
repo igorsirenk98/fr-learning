@@ -33,7 +33,7 @@ export function ExerciseView(p: Props) {
     {e.type === 'word_bank' && <WordBank {...p} exercise={e} />}
     {e.type === 'matching' && <Matching {...p} exercise={e} />}
     {revealed && <div class={`feedback ${f === 1 ? 'good' : 'bad'}`} role="status">
-      <strong>{f === 1 ? 'Верно' : f > 0 ? 'Есть ошибки' : 'Ошибка'}</strong> {e.explanation_ru}
+      <strong>{f === 1 ? 'Верно' : f > 0 ? 'Есть ошибки' : 'Ошибка'}</strong> {e.explanation_ru.replace(/« /g, '«\u00a0').replace(/ »/g, '\u00a0»')}
     </div>}
   </section>;
 }

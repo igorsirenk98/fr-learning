@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { preload, stop } from '../audio';
 import { ClickableSentence, lemmaFacts } from '../components/Sentence';
-import { PlayAll, Plaque, Speak } from '../components/ui';
+import { PlayAll, Sign, Speak, Coaster } from '../components/ui';
 import { exercisesByIds, lexicon } from '../content';
 import { sentenceText } from '../content/text';
 import type { Exercise, GrammarBlock, Lesson } from '../content/types';
@@ -46,16 +46,20 @@ function Overview({ lesson }: { lesson: Lesson }) {
   const profile = useProfile();
   const [attempts] = useLoad(() => listAttempts(profile.id), [profile.id]);
   if (!attempts) return null;
+  const has = (s: Section) => attempts.find(a => a.lesson_id === lesson.id && a.section === s);
+  const next = SECTIONS.find(s => s.id === 'test' ? !has('test')?.passed_at : !has(s.id));
+  const done = SECTIONS.length - SECTIONS.filter(s => s.id === 'test' ? !has('test')?.passed_at : !has(s.id)).length;
   return <main>
     <a class="back" href="#/">← Программа</a>
-    <Plaque small={lesson.id.slice(0, 2).toUpperCase()} title={lesson.title_ru} sub={lesson.title_fr} />
+    <Sign title={lesson.title_ru} sub={lesson.title_fr}><Coaster value={`${done} из ${SECTIONS.length}`} note="пройдено" /></Sign>
     <ol class="steps">{SECTIONS.map(s => {
       const a = attempts.find(x => x.lesson_id === lesson.id && x.section === s.id);
-      return <li key={s.id}><a href={`#/lesson/${lesson.id}/${s.id}`}>
+      return <li key={s.id} class={next?.id === s.id ? 'next' : a ? 'done' : ''}><a href={`#/lesson/${lesson.id}/${s.id}`}>
         <span><b>{s.title}</b><span class="muted">{s.hint}</span></span>
         <span class="status">{!a ? '' : a.percent === null ? 'прочитано' : `${a.percent}%${s.id === 'test' ? a.passed_at ? ', сдан' : ', не сдан' : ''}`}</span>
       </a></li>;
     })}</ol>
+    {next && <a class="button primary big" href={`#/lesson/${lesson.id}/${next.id}`}>{done ? 'Продолжить' : 'Начать'}: {next.title.toLowerCase()}</a>}
   </main>;
 }
 
@@ -205,9 +209,9 @@ function Result({ exercises, responses, verdict, notice, children }: {
 }) {
   const wrong = exercises.filter(e => fraction(e, responses[e.id]) < 1);
   return <>
-    <section class="score" role="status"><p class="percent">{percent(exercises, responses)}%</p>
-      {verdict && <p>{verdict}</p>}
-      <p class="muted">Без ошибок: {exercises.length - wrong.length} из {exercises.length}</p></section>
+    <section class="score" role="status"><Coaster value={`${percent(exercises, responses)}%`} />
+      <div>{verdict && <p>{verdict}</p>}
+      <p class="muted">Без ошибок: {exercises.length - wrong.length} из {exercises.length}</p></div></section>
     {notice}
     <div class="row">{children}</div>
     {wrong.length > 0 && <><h2>Разбор ошибок</h2>

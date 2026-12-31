@@ -1,4 +1,5 @@
-import '@fontsource-variable/golos-text';
+import '@fontsource-variable/rubik';
+import '@fontsource/yeseva-one';
 import './styles.css';
 import { render } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
@@ -9,6 +10,7 @@ import { HomePage } from './pages/Home';
 import { LessonPage } from './pages/Lesson';
 import { MistakesPage, ProfilePage, SourcesPage, WordsPage } from './pages/Other';
 import { ProfilesPage } from './pages/Profiles';
+import { watchTheme } from './theme';
 import { go, ProfileContext, useRoute } from './state';
 
 const KEY = 'fr-learning-profile';
@@ -52,4 +54,5 @@ function App() {
   </ProfileContext.Provider>;
 }
 
+watchTheme();
 render(<App />, document.getElementById('app')!);

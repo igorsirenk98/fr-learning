@@ -1,3 +1,4 @@
+import { Sign } from '../components/ui';
 import { course, lessons } from '../content';
 import { listAttempts } from '../db';
 import { useLoad, useProfile } from '../state';
@@ -8,7 +9,7 @@ export function HomePage() {
   if (!attempts) return null;
   let n = 0;
   return <main>
-    <h1>Программа</h1>
+    <Sign title="Французский" sub="De A1 à B1" />
     {course.levels.map(level => <section key={level.id}>
       <h2>{level.title}</h2>
       <ol class="modules">{level.modules.map(m => {
@@ -25,7 +26,7 @@ export function HomePage() {
                 <span class="sr">: {lessons.get(id)!.title_ru}</span></a>;
             })}
           </div>
-          {!ready && <span class="muted">позже</span>}
+          {!ready && <span class="muted small">позже</span>}
         </li>;
       })}</ol>
     </section>)}

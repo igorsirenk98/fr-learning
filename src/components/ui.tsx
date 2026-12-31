@@ -35,8 +35,15 @@ export function PlayAll({ files, onStep }: { files: string[]; onStep?: (i: numbe
   </div>;
 }
 
-export function Plaque({ small, title, sub }: { small: string; title: string; sub?: string }) {
-  return <header class="plaque"><p>{small}</p><h1>{title}</h1>{sub && <p lang="fr">{sub}</p>}</header>;
+/** Кружок с прогрессом или результатом, как подставка под чашку. */
+export function Coaster({ value, note }: { value: string; note?: string }) {
+  return <div class="coaster"><b>{value}</b>{note && <span>{note}</span>}</div>;
+}
+
+/** Вывеска кафе под полосатым навесом. */
+export function Sign({ title, sub, children }: { title: string; sub?: string; children?: ComponentChildren }) {
+  return <header class="sign"><div class="awning" aria-hidden="true" />
+    <div class="sign-text"><div><h1>{title}</h1>{sub && <p lang="fr">{sub}</p>}</div>{children}</div></header>;
 }
 
 export const Empty = ({ children }: { children: ComponentChildren }) => <p class="empty">{children}</p>;

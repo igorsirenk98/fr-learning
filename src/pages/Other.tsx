@@ -5,6 +5,9 @@ import { findExercise, lessons, lexicon, sources, wordAudio } from '../content';
 import { deleteProfile, exportProfile, listMistakes, listWords, removeWord, type Profile } from '../db';
 import { ExerciseView } from '../exercises/ExerciseView';
 import { useLoad, useProfile } from '../state';
+import { getTheme, setTheme, type Theme } from '../theme';
+
+const THEMES: [Theme, string][] = [['light', 'Светлая'], ['dark', 'Чёрная'], ['auto', 'Как на устройстве']];
 
 export function WordsPage() {
   const profile = useProfile();
@@ -56,6 +59,7 @@ export function ProfilePage({ onSwitch, onSelect }: { onSwitch: () => void; onSe
   const profile = useProfile();
   const [asking, setAsking] = useState(false);
   const [message, setMessage] = useState('');
+  const [theme, chooseTheme] = useState(getTheme);
   const save = async () => {
     const backup = await exportProfile(profile.id);
     const url = URL.createObjectURL(new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' }));
@@ -67,6 +71,10 @@ export function ProfilePage({ onSwitch, onSelect }: { onSwitch: () => void; onSe
     setMessage('Файл с прогрессом сохранён в загрузки.');
   };
   return <main class="narrow"><h1>{profile.name}</h1>
+    <section><h2>Тема</h2>
+      <div class="themes">{THEMES.map(([id, title]) =>
+        <button type="button" key={id} aria-pressed={theme === id} onClick={() => { setTheme(id); chooseTheme(id); }}>{title}</button>)}</div>
+    </section>
     <section><h2>Перенос прогресса</h2>
       <p>Прогресс хранится только в этом браузере. Сохраняйте файл время от времени: с ним можно продолжить на другом устройстве.</p>
       <div class="row"><button type="button" class="primary" onClick={() => void save()}>Экспорт в файл</button>
