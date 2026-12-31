@@ -1,0 +1,2422 @@
+{
+  "schema_version": 1,
+  "id": "a1-m6-l1",
+  "title_ru": "Что вы будете делать?",
+  "title_fr": "Qu'est-ce que tu vas faire ?",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m6-l1-s01",
+        "translation_ru": "Завтра суббота: я буду отдыхать.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Demain",
+            "lemma_ids": [
+              "demain-adv"
+            ],
+            "gloss_ru": "завтра",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "samedi",
+            "lemma_ids": [
+              "samedi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суббота"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "reposer",
+            "lemma_ids": [
+              "se-reposer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "отдыхать",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t3",
+              "s01-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          },
+          {
+            "unit_id": "s01-u2",
+            "type": "near_future",
+            "token_ids": [
+              "s01-t8",
+              "s01-t9",
+              "s01-t10"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "se-reposer-verb"
+            ],
+            "gloss_ru": "отдохну"
+          }
+        ],
+        "note_ru": "Ближайшее будущее: aller + инфинитив. В возвратных глаголах me стоит перед инфинитивом.",
+        "audio": "audio/dialogues/a1-m6-l1/s01.mp3"
+      },
+      {
+        "id": "a1-m6-l1-s02",
+        "translation_ru": "Утром мы пойдём в музей.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "allons",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "идём"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "visiter",
+            "lemma_ids": [
+              "visiter-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "посещать (место)"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "musée",
+            "lemma_ids": [
+              "musée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "музей",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "near_future",
+            "token_ids": [
+              "s02-t5",
+              "s02-t6"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "visiter-verb"
+            ],
+            "gloss_ru": "посетим"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l1/s02.mp3"
+      },
+      {
+        "id": "a1-m6-l1-s03",
+        "translation_ru": "Днём муж будет собирать наши чемоданы.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "après-midi",
+            "lemma_ids": [
+              "après-midi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "время после полудня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "préparer",
+            "lemma_ids": [
+              "préparer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "готовить"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "nos",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наши",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "valises",
+            "lemma_ids": [
+              "valise-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "чемоданы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t2"
+            ],
+            "lemma_ids": [
+              "après-midi-noun"
+            ],
+            "gloss_ru": "после полудня"
+          },
+          {
+            "unit_id": "s03-u2",
+            "type": "near_future",
+            "token_ids": [
+              "s03-t6",
+              "s03-t7"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "préparer-verb"
+            ],
+            "gloss_ru": "приготовит"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l1/s03.mp3"
+      },
+      {
+        "id": "a1-m6-l1-s04",
+        "translation_ru": "На следующей неделе мы уезжаем в отпуск!",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "semaine",
+            "lemma_ids": [
+              "semaine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "неделя"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "prochaine",
+            "lemma_ids": [
+              "prochain-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "следующая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "allons",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "идём"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "partir",
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "уходить"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "vacances",
+            "lemma_ids": [
+              "vacances-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "отпуск"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "near_future",
+            "token_ids": [
+              "s04-t6",
+              "s04-t7"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "partir-verb"
+            ],
+            "gloss_ru": "уедем"
+          }
+        ],
+        "note_ru": "Prochain после слова: la semaine prochaine, le mois prochain. Предлог не нужен.",
+        "audio": "audio/dialogues/a1-m6-l1/s04.mp3"
+      },
+      {
+        "id": "a1-m6-l1-s05",
+        "translation_ru": "Мы снимем домик в горах.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "allons",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "идём"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "louer",
+            "lemma_ids": [
+              "louer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "снимать"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "petite",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "маленькая"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "maison",
+            "lemma_ids": [
+              "maison-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дом"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "montagne",
+            "lemma_ids": [
+              "montagne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "гора",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "near_future",
+            "token_ids": [
+              "s05-t2",
+              "s05-t3"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "louer-verb"
+            ],
+            "gloss_ru": "снимем"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l1/s05.mp3"
+      },
+      {
+        "id": "a1-m6-l1-s06",
+        "translation_ru": "Дети не будут смотреть телевизор.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "vont",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "идут"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "regarder",
+            "lemma_ids": [
+              "regarder-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "смотреть"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "télévision",
+            "lemma_ids": [
+              "télévision-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "телевизор",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "near_future",
+            "token_ids": [
+              "s06-t3",
+              "s06-t4",
+              "s06-t5",
+              "s06-t6"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "regarder-verb"
+            ],
+            "gloss_ru": "не будут смотреть"
+          }
+        ],
+        "note_ru": "Отрицание обнимает только aller: ne vont pas regarder.",
+        "audio": "audio/dialogues/a1-m6-l1/s06.mp3"
+      },
+      {
+        "id": "a1-m6-l1-s07",
+        "translation_ru": "А в следующем году я буду учить испанский!",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "année",
+            "lemma_ids": [
+              "année-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "год"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "prochaine",
+            "lemma_ids": [
+              "prochain-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "следующая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "apprendre",
+            "lemma_ids": [
+              "apprendre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "учить"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "espagnol",
+            "lemma_ids": [
+              "espagnol-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "испанский язык"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "near_future",
+            "token_ids": [
+              "s07-t7",
+              "s07-t8"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "apprendre-verb"
+            ],
+            "gloss_ru": "выучу"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l1/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "projet-noun",
+        "example_fr": "Quels sont tes projets ?",
+        "example_ru": "Какие у тебя планы?",
+        "example_audio": "audio/dialogues/a1-m6-l1/ex-projet-noun.mp3"
+      },
+      {
+        "lemma_id": "vacances-noun",
+        "example_fr": "Alors, tes vacances, c'est bientôt ?",
+        "example_ru": "Ну что, скоро отпуск?",
+        "example_audio": "audio/dialogues/a1-m6-l1/ex-vacances-noun.mp3"
+      },
+      {
+        "lemma_id": "demain-adv",
+        "example_fr": "Moi, c'est demain, le quatorze janvier !",
+        "example_ru": "А у меня завтра, четырнадцатого января!",
+        "example_audio": "audio/dialogues/a1-m6-l1/ex-demain-adv.mp3"
+      },
+      {
+        "lemma_id": "prochain-adj",
+        "example_fr": "Et l'année prochaine, je vais apprendre l'espagnol !",
+        "example_ru": "А в следующем году я буду учить испанский!",
+        "example_audio": "audio/dialogues/a1-m6-l1/ex-prochain-adj.mp3"
+      },
+      {
+        "lemma_id": "bientôt-adv",
+        "example_fr": "Alors, tes vacances, c'est bientôt ?",
+        "example_ru": "Ну что, скоро отпуск?",
+        "example_audio": "audio/dialogues/a1-m6-l1/ex-bientot-adv.mp3"
+      },
+      {
+        "lemma_id": "voyager-verb",
+        "example_fr": "Moi, je ne vais pas voyager.",
+        "example_ru": "А я не поеду никуда.",
+        "example_audio": "audio/dialogues/a1-m6-l1/ex-voyager-verb.mp3"
+      },
+      {
+        "lemma_id": "voyage-noun",
+        "example_fr": "C'est un long voyage.",
+        "example_ru": "Это долгая поездка.",
+        "example_audio": "audio/dialogues/a1-m6-l1/ex-voyage-noun.mp3"
+      },
+      {
+        "lemma_id": "valise-noun",
+        "example_fr": "L'après-midi, mon mari va préparer nos valises.",
+        "example_ru": "Днём муж будет собирать наши чемоданы.",
+        "example_audio": "audio/dialogues/a1-m6-l1/ex-valise-noun.mp3"
+      },
+      {
+        "lemma_id": "louer-verb",
+        "example_fr": "Nous allons louer une petite maison à la montagne.",
+        "example_ru": "Мы снимем домик в горах.",
+        "example_audio": "audio/dialogues/a1-m6-l1/ex-louer-verb.mp3"
+      },
+      {
+        "lemma_id": "apprendre-verb",
+        "example_fr": "Et l'année prochaine, je vais apprendre l'espagnol !",
+        "example_ru": "А в следующем году я буду учить испанский!",
+        "example_audio": "audio/dialogues/a1-m6-l1/ex-apprendre-verb.mp3"
+      },
+      {
+        "lemma_id": "commencer-verb",
+        "example_fr": "Le cours commence maintenant.",
+        "example_ru": "Занятие начинается сейчас.",
+        "example_audio": "audio/dialogues/a1-m6-l1/ex-commencer-verb.mp3"
+      },
+      {
+        "lemma_id": "envie-noun",
+        "example_fr": "J'ai envie de dormir.",
+        "example_ru": "Мне хочется спать.",
+        "example_audio": "audio/dialogues/a1-m6-l1/ex-envie-noun.mp3"
+      },
+      {
+        "lemma_id": "peut-être-adv",
+        "example_fr": "Il est peut-être malade.",
+        "example_ru": "Может быть, он болен.",
+        "example_audio": "audio/dialogues/a1-m6-l1/ex-peut-etre-adv.mp3"
+      },
+      {
+        "lemma_id": "tranquille-adj",
+        "example_fr": "Je vais rester tranquille à la maison.",
+        "example_ru": "Буду спокойно сидеть дома.",
+        "example_audio": "audio/dialogues/a1-m6-l1/ex-tranquille-adj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m6-l1-g01",
+        "title_ru": "Futur proche: собираюсь сделать",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Aller в настоящем времени + инфинитив."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je",
+                "vais partir",
+                "я уеду"
+              ],
+              [
+                "tu",
+                "vas partir",
+                "ты уедешь"
+              ],
+              [
+                "il / elle",
+                "va partir",
+                "он / она уедет"
+              ],
+              [
+                "nous",
+                "allons partir",
+                "мы уедем"
+              ],
+              [
+                "vous",
+                "allez partir",
+                "вы уедете"
+              ],
+              [
+                "ils / elles",
+                "vont partir",
+                "они уедут"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "По-русски «поеду», «буду есть», «съем». По-французски одна формула на всё."
+          }
+        ]
+      },
+      {
+        "id": "a1-m6-l1-g02",
+        "title_ru": "Отрицание и возвратные глаголы",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je ne vais pas partir.",
+                "ru": "Я не уеду."
+              },
+              {
+                "fr": "Nous allons nous promener.",
+                "ru": "Мы пойдём гулять."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Ne … pas вокруг aller, а me, te, se перед инфинитивом."
+          }
+        ]
+      },
+      {
+        "id": "a1-m6-l1-g03",
+        "title_ru": "Когда?",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "demain",
+                "завтра",
+                "demain matin"
+              ],
+              [
+                "dans",
+                "через",
+                "dans trois jours"
+              ],
+              [
+                "prochain",
+                "следующий",
+                "le mois prochain"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Планы на отпуск",
+    "lines": [
+      {
+        "id": "a1-m6-l1-d01",
+        "translation_ru": "Ну что, скоро отпуск?",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "tes",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "vacances",
+            "lemma_ids": [
+              "vacances-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "отпуска",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "bientôt",
+            "lemma_ids": [
+              "bientôt-adv"
+            ],
+            "gloss_ru": "скоро"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t6",
+              "d01-t7"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l1/d01.mp3"
+      },
+      {
+        "id": "a1-m6-l1-d02",
+        "translation_ru": "Да, через две недели еду в Украину.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "partir",
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "уходить"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "Ukraine",
+            "lemma_ids": [],
+            "gloss_ru": "Украина"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "semaines",
+            "lemma_ids": [
+              "semaine-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "недели",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "near_future",
+            "token_ids": [
+              "d02-t4",
+              "d02-t5"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "partir-verb"
+            ],
+            "gloss_ru": "уеду"
+          }
+        ],
+        "note_ru": "Dans + срок: «через». Dans deux semaines: «через две недели».",
+        "audio": "audio/dialogues/a1-m6-l1/d02.mp3"
+      },
+      {
+        "id": "a1-m6-l1-d03",
+        "translation_ru": "Увидишься с семьёй?",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "vas",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "идёшь"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "voir",
+            "lemma_ids": [
+              "voir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "видеть"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "ta",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твоя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "famille",
+            "lemma_ids": [
+              "famille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "семья"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "near_future",
+            "token_ids": [
+              "d03-t2",
+              "d03-t3"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "voir-verb"
+            ],
+            "gloss_ru": "увидишь"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l1/d03.mp3"
+      },
+      {
+        "id": "a1-m6-l1-d04",
+        "translation_ru": "Да, проведу десять дней у родителей.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "passer",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "берите"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "jours",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дни"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "chez",
+            "lemma_ids": [
+              "chez-prep"
+            ],
+            "gloss_ru": "у, к"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "parents",
+            "lemma_ids": [
+              "parents-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "родители",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Passer + время: «провести».",
+        "audio": "audio/dialogues/a1-m6-l1/d04.mp3"
+      },
+      {
+        "id": "a1-m6-l1-d05",
+        "translation_ru": "А потом что будешь делать?",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "après",
+            "lemma_ids": [
+              "après-prep"
+            ],
+            "gloss_ru": "после",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "vas",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "идёшь"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "faire",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "делать"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t4",
+              "d05-t5",
+              "d05-t6"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "что"
+          },
+          {
+            "unit_id": "d05-u2",
+            "type": "near_future",
+            "token_ids": [
+              "d05-t8",
+              "d05-t9"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "faire-verb"
+            ],
+            "gloss_ru": "сделаешь"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l1/d05.mp3"
+      },
+      {
+        "id": "a1-m6-l1-d06",
+        "translation_ru": "Поеду с подругой в Харьков. А ты?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "visiter",
+            "lemma_ids": [
+              "visiter-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "посещать (место)"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "Kharkiv",
+            "lemma_ids": [],
+            "gloss_ru": "Харьков"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "amie",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "подруга",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "toi",
+            "lemma_ids": [
+              "toi-pron"
+            ],
+            "gloss_ru": "ты, тебя"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "near_future",
+            "token_ids": [
+              "d06-t2",
+              "d06-t3"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "visiter-verb"
+            ],
+            "gloss_ru": "посещу"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l1/d06.mp3"
+      },
+      {
+        "id": "a1-m6-l1-d07",
+        "translation_ru": "А я не поеду никуда. Буду спокойно сидеть дома.",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "voyager",
+            "lemma_ids": [
+              "voyager-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "путешествовать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "rester",
+            "lemma_ids": [
+              "rester-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "оставаться"
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": "tranquille",
+            "lemma_ids": [
+              "tranquille-adj"
+            ],
+            "gloss_ru": "спокойный"
+          },
+          {
+            "token_id": "d07-t13",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d07-t14",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t15",
+            "surface": "maison",
+            "lemma_ids": [
+              "maison-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дом",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t13",
+              "d07-t14",
+              "d07-t15"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "le-det",
+              "maison-noun"
+            ],
+            "gloss_ru": "дома"
+          },
+          {
+            "unit_id": "d07-u2",
+            "type": "near_future",
+            "token_ids": [
+              "d07-t4",
+              "d07-t5",
+              "d07-t6",
+              "d07-t7"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "voyager-verb"
+            ],
+            "gloss_ru": "не буду путешествовать"
+          },
+          {
+            "unit_id": "d07-u3",
+            "type": "near_future",
+            "token_ids": [
+              "d07-t10",
+              "d07-t11"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "rester-verb"
+            ],
+            "gloss_ru": "останусь"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l1/d07.mp3"
+      },
+      {
+        "id": "a1-m6-l1-d08",
+        "translation_ru": "Тоже хорошая идея!",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "idée",
+            "lemma_ids": [
+              "idée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "идея"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "aussi",
+            "lemma_ids": [
+              "aussi-adv"
+            ],
+            "gloss_ru": "тоже"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m6-l1/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m6-l1-q001",
+      "a1-m6-l1-q002",
+      "a1-m6-l1-q003",
+      "a1-m6-l1-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m6-l1-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Куда едет Нина?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В Украину"
+        },
+        {
+          "id": "b",
+          "text": "В Испанию"
+        },
+        {
+          "id": "c",
+          "text": "В горы"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je vais partir en Ukraine. »"
+    },
+    {
+      "id": "a1-m6-l1-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Когда она уезжает?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Через две недели"
+        },
+        {
+          "id": "b",
+          "text": "Завтра"
+        },
+        {
+          "id": "c",
+          "text": "Через десять дней"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Dans deux semaines. »"
+    },
+    {
+      "id": "a1-m6-l1-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько дней она проведёт у родителей?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Dix jours chez mes parents. »"
+    },
+    {
+      "id": "a1-m6-l1-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Поль поедет в путешествие.",
+      "answer": false,
+      "explanation_ru": "« Je ne vais pas voyager. »"
+    },
+    {
+      "id": "a1-m6-l1-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Demain, je ___ partir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vais"
+        },
+        {
+          "id": "b",
+          "text": "va"
+        },
+        {
+          "id": "c",
+          "text": "allons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Je vais + инфинитив."
+    },
+    {
+      "id": "a1-m6-l1-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous allons ___ un musée.",
+      "options": [
+        {
+          "id": "a",
+          "text": "visiter"
+        },
+        {
+          "id": "b",
+          "text": "visitons"
+        },
+        {
+          "id": "c",
+          "text": "visitez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После aller инфинитив."
+    },
+    {
+      "id": "a1-m6-l1-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где правильное отрицание?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il ne va pas venir."
+        },
+        {
+          "id": "b",
+          "text": "Il va ne pas venir."
+        },
+        {
+          "id": "c",
+          "text": "Il ne va venir pas."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ne и pas вокруг va."
+    },
+    {
+      "id": "a1-m6-l1-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je vais ___ reposer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "me"
+        },
+        {
+          "id": "b",
+          "text": "se"
+        },
+        {
+          "id": "c",
+          "text": "te"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Je → me, даже перед инфинитивом."
+    },
+    {
+      "id": "a1-m6-l1-q015",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ils {1} {2} une maison.",
+      "text_ru": "Они снимут дом.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "vont"
+        },
+        {
+          "id": "b",
+          "text": "louer"
+        },
+        {
+          "id": "c",
+          "text": "va"
+        },
+        {
+          "id": "d",
+          "text": "louent"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ils vont + инфинитив."
+    },
+    {
+      "id": "a1-m6-l1-q016",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «через три дня»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "dans trois jours"
+        },
+        {
+          "id": "b",
+          "text": "après trois jours"
+        },
+        {
+          "id": "c",
+          "text": "en trois jours"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Dans + срок в будущем."
+    },
+    {
+      "id": "a1-m6-l1-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "les vacances",
+          "right": "отпуск"
+        },
+        {
+          "id": "p2",
+          "left": "la valise",
+          "right": "чемодан"
+        },
+        {
+          "id": "p3",
+          "left": "le voyage",
+          "right": "поездка"
+        },
+        {
+          "id": "p4",
+          "left": "bientôt",
+          "right": "скоро"
+        },
+        {
+          "id": "p5",
+          "left": "peut-être",
+          "right": "может быть"
+        }
+      ],
+      "explanation_ru": "Vacances всегда во множественном числе."
+    },
+    {
+      "id": "a1-m6-l1-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La semaine ___, je vais à Nice.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prochaine"
+        },
+        {
+          "id": "b",
+          "text": "prochain"
+        },
+        {
+          "id": "c",
+          "text": "prochaines"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Semaine женского рода."
+    },
+    {
+      "id": "a1-m6-l1-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Qu'est-ce que tu {1} {2} ce week-end ?",
+      "text_ru": "Что ты будешь делать на выходных?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "vas"
+        },
+        {
+          "id": "b",
+          "text": "faire"
+        },
+        {
+          "id": "c",
+          "text": "va"
+        },
+        {
+          "id": "d",
+          "text": "fais"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Tu vas faire."
+    },
+    {
+      "id": "a1-m6-l1-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Семья едет на море.",
+      "answer": false,
+      "explanation_ru": "« Une petite maison à la montagne »: в горы."
+    },
+    {
+      "id": "a1-m6-l1-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous ___ prendre le train ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "allez"
+        },
+        {
+          "id": "b",
+          "text": "allons"
+        },
+        {
+          "id": "c",
+          "text": "vont"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vous allez prendre."
+    },
+    {
+      "id": "a1-m6-l1-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mes parents vont ___ demain.",
+      "options": [
+        {
+          "id": "a",
+          "text": "arriver"
+        },
+        {
+          "id": "b",
+          "text": "arrivent"
+        },
+        {
+          "id": "c",
+          "text": "arrivez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Инфинитив после vont."
+    },
+    {
+      "id": "a1-m6-l1-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous n'allons pas ___ coucher tard.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nous"
+        },
+        {
+          "id": "b",
+          "text": "se"
+        },
+        {
+          "id": "c",
+          "text": "vous"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous … nous coucher."
+    },
+    {
+      "id": "a1-m6-l1-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le mois ___, il va commencer un nouveau travail.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prochain"
+        },
+        {
+          "id": "b",
+          "text": "prochaine"
+        },
+        {
+          "id": "c",
+          "text": "dernier"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Mois мужского рода. Dernier: прошлый."
+    },
+    {
+      "id": "a1-m6-l1-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Она не будет есть»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle ne va pas manger."
+        },
+        {
+          "id": "b",
+          "text": "Elle va pas ne manger."
+        },
+        {
+          "id": "c",
+          "text": "Elle ne pas va manger."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ne + va + pas + инфинитив."
+    },
+    {
+      "id": "a1-m6-l1-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu vas ___ brosser les dents ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "te"
+        },
+        {
+          "id": "b",
+          "text": "se"
+        },
+        {
+          "id": "c",
+          "text": "me"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tu → te."
+    },
+    {
+      "id": "a1-m6-l1-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je vais {1} mes vacances {2} mes grands-parents.",
+      "text_ru": "Я проведу отпуск у бабушки с дедушкой.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "passer"
+        },
+        {
+          "id": "b",
+          "text": "chez"
+        },
+        {
+          "id": "c",
+          "text": "passe"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Passer ses vacances. Chez + люди."
+    },
+    {
+      "id": "a1-m6-l1-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} deux jours, nous allons {2} pour Kyiv.",
+      "text_ru": "Через два дня мы уезжаем в Киев.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Dans"
+        },
+        {
+          "id": "b",
+          "text": "partir"
+        },
+        {
+          "id": "c",
+          "text": "En"
+        },
+        {
+          "id": "d",
+          "text": "partons"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Partir pour: уехать в."
+    },
+    {
+      "id": "a1-m6-l1-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il {1} va pas {2} : il est malade.",
+      "text_ru": "Он не будет работать: он болен.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ne"
+        },
+        {
+          "id": "b",
+          "text": "travailler"
+        },
+        {
+          "id": "c",
+          "text": "n'"
+        },
+        {
+          "id": "d",
+          "text": "travaille"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ne va pas travailler."
+    },
+    {
+      "id": "a1-m6-l1-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините местоимение с продолжением.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "je",
+          "right": "vais lire"
+        },
+        {
+          "id": "p2",
+          "left": "nous",
+          "right": "allons lire"
+        },
+        {
+          "id": "p3",
+          "left": "vous",
+          "right": "allez lire"
+        },
+        {
+          "id": "p4",
+          "left": "ils",
+          "right": "vont lire"
+        }
+      ],
+      "explanation_ru": "Меняется только aller."
+    },
+    {
+      "id": "a1-m6-l1-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После aller глагол стоит в инфинитиве.",
+      "answer": true,
+      "explanation_ru": "Je vais lire, tu vas lire."
+    },
+    {
+      "id": "a1-m6-l1-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Dans une semaine значит «через неделю».",
+      "answer": true,
+      "explanation_ru": "Срок отсчитывают от сейчас."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m6-l1-q011",
+      "a1-m6-l1-q012",
+      "a1-m6-l1-q013",
+      "a1-m6-l1-q014",
+      "a1-m6-l1-q015",
+      "a1-m6-l1-q016",
+      "a1-m6-l1-q017",
+      "a1-m6-l1-q018",
+      "a1-m6-l1-q019",
+      "a1-m6-l1-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m6-l1-q031",
+          "a1-m6-l1-q032",
+          "a1-m6-l1-q033",
+          "a1-m6-l1-q034",
+          "a1-m6-l1-q035",
+          "a1-m6-l1-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m6-l1-q037",
+          "a1-m6-l1-q038",
+          "a1-m6-l1-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m6-l1-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m6-l1-q041",
+          "a1-m6-l1-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

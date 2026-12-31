@@ -1,0 +1,2562 @@
+{
+  "schema_version": 1,
+  "id": "a1-m5-l5",
+  "title_ru": "Погода и времена года",
+  "title_fr": "Quel temps fait-il ?",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m5-l5-s01",
+        "translation_ru": "Во Франции четыре времени года.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "France",
+            "lemma_ids": [],
+            "gloss_ru": "Франция",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "quatre",
+            "lemma_ids": [
+              "quatre-num"
+            ],
+            "gloss_ru": "четыре"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "saisons",
+            "lemma_ids": [
+              "saison-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "времена года",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t4",
+              "s01-t5",
+              "s01-t6"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l5/s01.mp3"
+      },
+      {
+        "id": "a1-m5-l5-s02",
+        "translation_ru": "Весной приятно тепло, и повсюду цветы.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "printemps",
+            "lemma_ids": [
+              "printemps-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "весна",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "делает"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "bon",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "gloss_ru": "хороший"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "fleurs",
+            "lemma_ids": [
+              "fleur-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "цветы"
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "partout",
+            "lemma_ids": [
+              "partout-adv"
+            ],
+            "gloss_ru": "повсюду",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t4",
+              "s02-t5"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "faire-verb"
+            ],
+            "gloss_ru": "(о погоде) стоит"
+          },
+          {
+            "unit_id": "s02-u2",
+            "type": "expression",
+            "token_ids": [
+              "s02-t8",
+              "s02-t9",
+              "s02-t10"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Весной: au printemps. Остальные сезоны с en: en été, en automne, en hiver.",
+        "audio": "audio/dialogues/a1-m5-l5/s02.mp3"
+      },
+      {
+        "id": "a1-m5-l5-s03",
+        "translation_ru": "Летом жарко и солнечно: все едут на море.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "été",
+            "lemma_ids": [
+              "été-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лето",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "делает"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "chaud",
+            "lemma_ids": [
+              "chaud-adj"
+            ],
+            "gloss_ru": "жарко"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "soleil",
+            "lemma_ids": [
+              "soleil-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "солнце"
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s03-t15",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "s03-t16",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s03-t17",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t18",
+            "surface": "mer",
+            "lemma_ids": [
+              "mer-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "море",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t19",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t4",
+              "s03-t5",
+              "s03-t6"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "faire-verb",
+              "chaud-adj"
+            ],
+            "gloss_ru": "жарко"
+          },
+          {
+            "unit_id": "s03-u2",
+            "type": "expression",
+            "token_ids": [
+              "s03-t8",
+              "s03-t9",
+              "s03-t10"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "О погоде говорят il fait: il fait chaud, il fait froid. Не c'est chaud!",
+        "audio": "audio/dialogues/a1-m5-l5/s03.mp3"
+      },
+      {
+        "id": "a1-m5-l5-s04",
+        "translation_ru": "Осенью часто идёт дождь, и небо серое.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "automne",
+            "lemma_ids": [
+              "automne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "осень",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "pleut",
+            "lemma_ids": [
+              "pleuvoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт дождь"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "souvent",
+            "lemma_ids": [
+              "souvent-adv"
+            ],
+            "gloss_ru": "часто"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "ciel",
+            "lemma_ids": [
+              "ciel-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "небо"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "gris",
+            "lemma_ids": [
+              "gris-adj"
+            ],
+            "gloss_ru": "серый",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Il pleut, il neige: il здесь ничего не значит, как в русском «темнеет».",
+        "audio": "audio/dialogues/a1-m5-l5/s04.mp3"
+      },
+      {
+        "id": "a1-m5-l5-s05",
+        "translation_ru": "Зимой холодно, и в Альпах идёт снег.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "hiver",
+            "lemma_ids": [
+              "hiver-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "зима",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "делает"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "froid",
+            "lemma_ids": [
+              "froid-adj"
+            ],
+            "gloss_ru": "холодно"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "neige",
+            "lemma_ids": [
+              "neiger-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "Alpes",
+            "lemma_ids": [],
+            "gloss_ru": "Альпы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t4",
+              "s05-t5",
+              "s05-t6"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "faire-verb",
+              "froid-adj"
+            ],
+            "gloss_ru": "холодно"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l5/s05.mp3"
+      },
+      {
+        "id": "a1-m5-l5-s06",
+        "translation_ru": "Я надеваю пальто, беру зонт и выхожу!",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "mets",
+            "lemma_ids": [
+              "mettre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "надеваю"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "manteau",
+            "lemma_ids": [
+              "manteau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пальто",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "prends",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "беру"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "parapluie",
+            "lemma_ids": [
+              "parapluie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "зонт"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "sors",
+            "lemma_ids": [
+              "sortir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "выхожу"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Mettre: je mets, nous mettons.",
+        "audio": "audio/dialogues/a1-m5-l5/s06.mp3"
+      },
+      {
+        "id": "a1-m5-l5-s07",
+        "translation_ru": "Когда ветер, кот остаётся на кровати.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Quand",
+            "lemma_ids": [
+              "quand-adv"
+            ],
+            "gloss_ru": "когда"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "vent",
+            "lemma_ids": [
+              "vent-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ветер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "chat",
+            "lemma_ids": [
+              "chat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кошка"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "reste",
+            "lemma_ids": [
+              "rester-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "остаётся"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "lit",
+            "lemma_ids": [
+              "lit-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кровать",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t2",
+              "s07-t3",
+              "s07-t4"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l5/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "temps-noun",
+        "example_fr": "Quel temps fait-il à Lille ?",
+        "example_ru": "Какая погода в Лилле?",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-temps-noun.mp3"
+      },
+      {
+        "lemma_id": "soleil-noun",
+        "example_fr": "Il y a du soleil et vingt-cinq degrés.",
+        "example_ru": "Солнце и двадцать пять градусов.",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-soleil-noun.mp3"
+      },
+      {
+        "lemma_id": "pluie-noun",
+        "example_fr": "J'aime la pluie.",
+        "example_ru": "Я люблю дождь.",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-pluie-noun.mp3"
+      },
+      {
+        "lemma_id": "neige-noun",
+        "example_fr": "En hiver, il fait froid et il neige dans les Alpes.",
+        "example_ru": "Зимой холодно, и в Альпах идёт снег.",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-neige-noun.mp3"
+      },
+      {
+        "lemma_id": "vent-noun",
+        "example_fr": "Non, il y a trop de vent.",
+        "example_ru": "Нет, слишком ветрено.",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-vent-noun.mp3"
+      },
+      {
+        "lemma_id": "nuage-noun",
+        "example_fr": "Il y a des nuages.",
+        "example_ru": "Облачно.",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-nuage-noun.mp3"
+      },
+      {
+        "lemma_id": "ciel-noun",
+        "example_fr": "Ici, le ciel est gris depuis lundi…",
+        "example_ru": "А здесь небо серое с понедельника…",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-ciel-noun.mp3"
+      },
+      {
+        "lemma_id": "degré-noun",
+        "example_fr": "Il y a du soleil et vingt-cinq degrés.",
+        "example_ru": "Солнце и двадцать пять градусов.",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-degre-noun.mp3"
+      },
+      {
+        "lemma_id": "saison-noun",
+        "example_fr": "En France, il y a quatre saisons.",
+        "example_ru": "Во Франции четыре времени года.",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-saison-noun.mp3"
+      },
+      {
+        "lemma_id": "printemps-noun",
+        "example_fr": "Au printemps, il fait bon et il y a des fleurs partout.",
+        "example_ru": "Весной приятно тепло, и повсюду цветы.",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-printemps-noun.mp3"
+      },
+      {
+        "lemma_id": "été-noun",
+        "example_fr": "En été, il fait chaud et il y a du soleil : on va à la mer.",
+        "example_ru": "Летом жарко и солнечно: все едут на море.",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-ete-noun.mp3"
+      },
+      {
+        "lemma_id": "automne-noun",
+        "example_fr": "En automne, il pleut souvent et le ciel est gris.",
+        "example_ru": "Осенью часто идёт дождь, и небо серое.",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-automne-noun.mp3"
+      },
+      {
+        "lemma_id": "hiver-noun",
+        "example_fr": "En hiver, il fait froid et il neige dans les Alpes.",
+        "example_ru": "Зимой холодно, и в Альпах идёт снег.",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-hiver-noun.mp3"
+      },
+      {
+        "lemma_id": "pleuvoir-verb",
+        "example_fr": "Il pleut.",
+        "example_ru": "Идёт дождь.",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-pleuvoir-verb.mp3"
+      },
+      {
+        "lemma_id": "neiger-verb",
+        "example_fr": "En hiver, il fait froid et il neige dans les Alpes.",
+        "example_ru": "Зимой холодно, и в Альпах идёт снег.",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-neiger-verb.mp3"
+      },
+      {
+        "lemma_id": "mer-noun",
+        "example_fr": "Tu vas à la mer ?",
+        "example_ru": "Ходишь на море?",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-mer-noun.mp3"
+      },
+      {
+        "lemma_id": "parapluie-noun",
+        "example_fr": "Alors, mets ton manteau et prends un parapluie !",
+        "example_ru": "Тогда надень пальто и возьми зонт!",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-parapluie-noun.mp3"
+      },
+      {
+        "lemma_id": "manteau-noun",
+        "example_fr": "Alors, mets ton manteau et prends un parapluie !",
+        "example_ru": "Тогда надень пальто и возьми зонт!",
+        "example_audio": "audio/dialogues/a1-m5-l5/ex-manteau-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m5-l5-g01",
+        "title_ru": "Погода: il fait, il y a, il pleut",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "il fait",
+                "beau, mauvais, chaud, froid, gris",
+                "хорошо, плохо, жарко, холодно, пасмурно"
+              ],
+              [
+                "il y a",
+                "du soleil, du vent, des nuages",
+                "солнце, ветер, облака"
+              ],
+              [
+                "глагол",
+                "il pleut, il neige",
+                "идёт дождь, снег"
+              ]
+            ]
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Il fait vingt degrés.",
+                "ru": "Двадцать градусов."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Il fait chaud: на улице жарко. J'ai chaud: мне жарко. C'est chaud: предмет горячий."
+          }
+        ]
+      },
+      {
+        "id": "a1-m5-l5-g02",
+        "title_ru": "Времена года",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "весной",
+                "au printemps",
+                "март, апрель, май"
+              ],
+              [
+                "летом",
+                "en été",
+                "июнь, июль, август"
+              ],
+              [
+                "осенью",
+                "en automne",
+                "сентябрь, октябрь, ноябрь"
+              ],
+              [
+                "зимой",
+                "en hiver",
+                "декабрь, январь, февраль"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Только printemps начинается с согласной, поэтому только у него au."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Звонок из Одессы",
+    "lines": [
+      {
+        "id": "a1-m5-l5-d01",
+        "translation_ru": "Алло, Тарас? Какая погода в Лилле?",
+        "speaker": "Мама",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Allô",
+            "lemma_ids": [],
+            "gloss_ru": "алло",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Taras",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "Quel",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какой"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "temps",
+            "lemma_ids": [
+              "temps-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "погода"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "fait-il",
+            "lemma_ids": [
+              "faire-verb",
+              "il-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "делает",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "Lille",
+            "lemma_ids": [],
+            "gloss_ru": "Лилль"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l5/d01.mp3"
+      },
+      {
+        "id": "a1-m5-l5-d02",
+        "translation_ru": "Дождь и холодно: восемь градусов. А в Одессе?",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "pleut",
+            "lemma_ids": [
+              "pleuvoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт дождь"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "делает"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "froid",
+            "lemma_ids": [
+              "froid-adj"
+            ],
+            "gloss_ru": "холодно"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "huit",
+            "lemma_ids": [
+              "huit-num"
+            ],
+            "gloss_ru": "восемь"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "degrés",
+            "lemma_ids": [
+              "degré-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "градусы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": "Odessa",
+            "lemma_ids": [],
+            "gloss_ru": "Одесса"
+          },
+          {
+            "token_id": "d02-t14",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t4",
+              "d02-t5",
+              "d02-t6"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "faire-verb",
+              "froid-adj"
+            ],
+            "gloss_ru": "холодно"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l5/d02.mp3"
+      },
+      {
+        "id": "a1-m5-l5-d03",
+        "translation_ru": "Прекрасная погода! Солнце и двадцать пять градусов.",
+        "speaker": "Мама",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "делает"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "beau",
+            "lemma_ids": [
+              "beau-adj"
+            ],
+            "gloss_ru": "красивый"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "soleil",
+            "lemma_ids": [
+              "soleil-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "солнце"
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t12",
+            "surface": "vingt-cinq",
+            "lemma_ids": [],
+            "gloss_ru": "двадцать пять"
+          },
+          {
+            "token_id": "d03-t13",
+            "surface": "degrés",
+            "lemma_ids": [
+              "degré-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "градусы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t1",
+              "d03-t2",
+              "d03-t3",
+              "d03-t4"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "faire-verb",
+              "très-adv",
+              "beau-adj"
+            ],
+            "gloss_ru": "очень хорошая погода"
+          },
+          {
+            "unit_id": "d03-u2",
+            "type": "expression",
+            "token_ids": [
+              "d03-t6",
+              "d03-t7",
+              "d03-t8"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Il fait beau: «хорошая погода». Il fait mauvais: «плохая».",
+        "audio": "audio/dialogues/a1-m5-l5/d03.mp3"
+      },
+      {
+        "id": "a1-m5-l5-d04",
+        "translation_ru": "Ходишь на море?",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "vas",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "идёшь"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "mer",
+            "lemma_ids": [
+              "mer-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "море"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l5/d04.mp3"
+      },
+      {
+        "id": "a1-m5-l5-d05",
+        "translation_ru": "Нет, слишком ветрено. Гуляю в парке.",
+        "speaker": "Мама",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "trop",
+            "lemma_ids": [
+              "trop-adv"
+            ],
+            "gloss_ru": "слишком"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "vent",
+            "lemma_ids": [
+              "vent-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ветер",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "promène",
+            "lemma_ids": [
+              "se-promener-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "гуляю"
+          },
+          {
+            "token_id": "d05-t13",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d05-t14",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t15",
+            "surface": "parc",
+            "lemma_ids": [
+              "parc-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "парк",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t3",
+              "d05-t4",
+              "d05-t5"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          },
+          {
+            "unit_id": "d05-u2",
+            "type": "reflexive",
+            "token_ids": [
+              "d05-t11",
+              "d05-t12"
+            ],
+            "lemma_ids": [
+              "se-promener-verb"
+            ],
+            "gloss_ru": "гуляю"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l5/d05.mp3"
+      },
+      {
+        "id": "a1-m5-l5-d06",
+        "translation_ru": "А здесь небо серое с понедельника…",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Ici",
+            "lemma_ids": [
+              "ici-adv"
+            ],
+            "gloss_ru": "здесь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "ciel",
+            "lemma_ids": [
+              "ciel-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "небо"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "gris",
+            "lemma_ids": [
+              "gris-adj"
+            ],
+            "gloss_ru": "серый"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "lundi",
+            "lemma_ids": [
+              "lundi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "понедельник",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "…",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l5/d06.mp3"
+      },
+      {
+        "id": "a1-m5-l5-d07",
+        "translation_ru": "Тогда надень пальто и возьми зонт!",
+        "speaker": "Мама",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "mets",
+            "lemma_ids": [
+              "mettre-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "надень"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "ton",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твой"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "manteau",
+            "lemma_ids": [
+              "manteau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пальто"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "prends",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "возьми"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "parapluie",
+            "lemma_ids": [
+              "parapluie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "зонт"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l5/d07.mp3"
+      },
+      {
+        "id": "a1-m5-l5-d08",
+        "translation_ru": "Да, мам…",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "maman",
+            "lemma_ids": [],
+            "gloss_ru": "мама",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "…",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l5/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m5-l5-q001",
+      "a1-m5-l5-q002",
+      "a1-m5-l5-q003",
+      "a1-m5-l5-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m5-l5-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какая погода в Лилле?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Дождь и холодно"
+        },
+        {
+          "id": "b",
+          "text": "Солнце и ветер"
+        },
+        {
+          "id": "c",
+          "text": "Снег"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Il pleut et il fait froid. »"
+    },
+    {
+      "id": "a1-m5-l5-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько градусов в Одессе?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Vingt-cinq degrés. »"
+    },
+    {
+      "id": "a1-m5-l5-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Почему мама не идёт на море?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сильный ветер"
+        },
+        {
+          "id": "b",
+          "text": "Холодно"
+        },
+        {
+          "id": "c",
+          "text": "Дождь"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Il y a trop de vent. »"
+    },
+    {
+      "id": "a1-m5-l5-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Мама советует взять зонт.",
+      "answer": true,
+      "explanation_ru": "« Prends un parapluie ! »"
+    },
+    {
+      "id": "a1-m5-l5-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le soleil",
+          "right": "солнце"
+        },
+        {
+          "id": "p2",
+          "left": "la pluie",
+          "right": "дождь"
+        },
+        {
+          "id": "p3",
+          "left": "la neige",
+          "right": "снег"
+        },
+        {
+          "id": "p4",
+          "left": "le vent",
+          "right": "ветер"
+        },
+        {
+          "id": "p5",
+          "left": "le ciel",
+          "right": "небо"
+        }
+      ],
+      "explanation_ru": "Pluie и neige женского рода."
+    },
+    {
+      "id": "a1-m5-l5-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il ___ froid.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fait"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "a"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "О погоде: il fait."
+    },
+    {
+      "id": "a1-m5-l5-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il y a ___ soleil.",
+      "options": [
+        {
+          "id": "a",
+          "text": "du"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "un"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Солнце «сколько-то»: du soleil."
+    },
+    {
+      "id": "a1-m5-l5-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ printemps, il y a des fleurs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au"
+        },
+        {
+          "id": "b",
+          "text": "En"
+        },
+        {
+          "id": "c",
+          "text": "Dans le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Только printemps с au."
+    },
+    {
+      "id": "a1-m5-l5-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ hiver, il neige.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En"
+        },
+        {
+          "id": "b",
+          "text": "Au"
+        },
+        {
+          "id": "c",
+          "text": "À l'"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "En hiver."
+    },
+    {
+      "id": "a1-m5-l5-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il {1} souvent et il y {2} du vent.",
+      "text_ru": "Часто идёт дождь, и дует ветер.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "pleut"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "pleure"
+        },
+        {
+          "id": "d",
+          "text": "fait"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Pleurer значит «плакать»."
+    },
+    {
+      "id": "a1-m5-l5-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините время года с погодой.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "en été",
+          "right": "il fait chaud"
+        },
+        {
+          "id": "p2",
+          "left": "en hiver",
+          "right": "il neige"
+        },
+        {
+          "id": "p3",
+          "left": "en automne",
+          "right": "il pleut"
+        },
+        {
+          "id": "p4",
+          "left": "au printemps",
+          "right": "il fait bon"
+        }
+      ],
+      "explanation_ru": "Так это описывают в учебниках."
+    },
+    {
+      "id": "a1-m5-l5-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Человеку жарко. Что он скажет?",
+      "options": [
+        {
+          "id": "a",
+          "text": "J'ai chaud."
+        },
+        {
+          "id": "b",
+          "text": "Je suis chaud."
+        },
+        {
+          "id": "c",
+          "text": "Je fais chaud."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Avoir chaud, avoir froid: о самочувствии."
+    },
+    {
+      "id": "a1-m5-l5-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Quand il pleut, je {1} mon {2}.",
+      "text_ru": "Когда идёт дождь, я беру зонт.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "prends"
+        },
+        {
+          "id": "b",
+          "text": "parapluie"
+        },
+        {
+          "id": "c",
+          "text": "mets"
+        },
+        {
+          "id": "d",
+          "text": "manteau"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Mettre mon manteau: надеваю пальто. Зонт берут."
+    },
+    {
+      "id": "a1-m5-l5-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Осенью во Франции часто идёт дождь.",
+      "answer": true,
+      "explanation_ru": "« En automne, il pleut souvent. »"
+    },
+    {
+      "id": "a1-m5-l5-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить о погоде?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quel temps fait-il ?"
+        },
+        {
+          "id": "b",
+          "text": "Quelle heure fait-il ?"
+        },
+        {
+          "id": "c",
+          "text": "Quel temps est-il ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Temps + faire."
+    },
+    {
+      "id": "a1-m5-l5-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il ___ dans les Alpes. (снег)",
+      "options": [
+        {
+          "id": "a",
+          "text": "neige"
+        },
+        {
+          "id": "b",
+          "text": "pleut"
+        },
+        {
+          "id": "c",
+          "text": "fait neige"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Neiger: идёт снег."
+    },
+    {
+      "id": "a1-m5-l5-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Aujourd'hui, il fait ___ : on va à la plage !",
+      "options": [
+        {
+          "id": "a",
+          "text": "beau"
+        },
+        {
+          "id": "b",
+          "text": "bien"
+        },
+        {
+          "id": "c",
+          "text": "belle"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Il fait beau."
+    },
+    {
+      "id": "a1-m5-l5-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ été, nous allons à la mer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En"
+        },
+        {
+          "id": "b",
+          "text": "Au"
+        },
+        {
+          "id": "c",
+          "text": "Dans"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "En été."
+    },
+    {
+      "id": "a1-m5-l5-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il fait vingt ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "degrés"
+        },
+        {
+          "id": "b",
+          "text": "degré"
+        },
+        {
+          "id": "c",
+          "text": "heures"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Двадцать градусов."
+    },
+    {
+      "id": "a1-m5-l5-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le ciel est ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gris"
+        },
+        {
+          "id": "b",
+          "text": "grise"
+        },
+        {
+          "id": "c",
+          "text": "grises"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ciel мужского рода."
+    },
+    {
+      "id": "a1-m5-l5-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il fait {1} : je mets mon {2}.",
+      "text_ru": "Холодно: я надеваю пальто.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "froid"
+        },
+        {
+          "id": "b",
+          "text": "manteau"
+        },
+        {
+          "id": "c",
+          "text": "chaud"
+        },
+        {
+          "id": "d",
+          "text": "parapluie"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Mettre: надевать."
+    },
+    {
+      "id": "a1-m5-l5-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il y a des {1} et il y a {2} vent.",
+      "text_ru": "Облачно и ветрено.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "nuages"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "nuage"
+        },
+        {
+          "id": "d",
+          "text": "de la"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Vent мужского рода."
+    },
+    {
+      "id": "a1-m5-l5-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} automne, nous nous {2} dans le parc.",
+      "text_ru": "Осенью мы гуляем в парке.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "En"
+        },
+        {
+          "id": "b",
+          "text": "promenons"
+        },
+        {
+          "id": "c",
+          "text": "Au"
+        },
+        {
+          "id": "d",
+          "text": "promènent"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Nous nous promenons."
+    },
+    {
+      "id": "a1-m5-l5-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "il fait",
+          "right": "beau"
+        },
+        {
+          "id": "p2",
+          "left": "il y a",
+          "right": "du soleil"
+        },
+        {
+          "id": "p3",
+          "left": "j'ai",
+          "right": "froid"
+        },
+        {
+          "id": "p4",
+          "left": "il",
+          "right": "pleut"
+        }
+      ],
+      "explanation_ru": "Каждое выражение со своим глаголом."
+    },
+    {
+      "id": "a1-m5-l5-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Il est froid » говорят о погоде.",
+      "answer": false,
+      "explanation_ru": "О погоде: il fait froid."
+    },
+    {
+      "id": "a1-m5-l5-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Temps значит и «погода», и «время».",
+      "answer": true,
+      "explanation_ru": "Je n'ai pas le temps: у меня нет времени."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m5-l5-q011",
+      "a1-m5-l5-q012",
+      "a1-m5-l5-q013",
+      "a1-m5-l5-q014",
+      "a1-m5-l5-q015",
+      "a1-m5-l5-q016",
+      "a1-m5-l5-q017",
+      "a1-m5-l5-q018",
+      "a1-m5-l5-q019",
+      "a1-m5-l5-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m5-l5-q031",
+          "a1-m5-l5-q032",
+          "a1-m5-l5-q033",
+          "a1-m5-l5-q034",
+          "a1-m5-l5-q035",
+          "a1-m5-l5-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m5-l5-q037",
+          "a1-m5-l5-q038",
+          "a1-m5-l5-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m5-l5-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m5-l5-q041",
+          "a1-m5-l5-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

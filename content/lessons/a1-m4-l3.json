@@ -1,0 +1,2376 @@
+{
+  "schema_version": 1,
+  "id": "a1-m4-l3",
+  "title_ru": "В кафе",
+  "title_fr": "Au café",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m4-l3-s01",
+        "translation_ru": "Олена и Марк в ресторане, и они голодные.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Olena",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "Marc",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "restaurant",
+            "lemma_ids": [
+              "restaurant-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ресторан"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "ils",
+            "lemma_ids": [
+              "ils-pron"
+            ],
+            "gloss_ru": "они"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "ont",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "имеют"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "faim",
+            "lemma_ids": [
+              "faim-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "голод",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t9",
+              "s01-t10"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "faim-noun"
+            ],
+            "gloss_ru": "хочется есть"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l3/s01.mp3"
+      },
+      {
+        "id": "a1-m4-l3-s02",
+        "translation_ru": "«Столик на двоих, пожалуйста».",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "Une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "table",
+            "lemma_ids": [
+              "table-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "стол"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "personnes",
+            "lemma_ids": [
+              "personne-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "люди",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "»",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t8",
+              "s02-t9",
+              "s02-t10",
+              "s02-t11"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "vous-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l3/s02.mp3"
+      },
+      {
+        "id": "a1-m4-l3-s03",
+        "translation_ru": "Марк заказывает луковый суп и курицу с картошкой фри.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Marc",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "commande",
+            "lemma_ids": [
+              "commander-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "заказывает"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "soupe",
+            "lemma_ids": [
+              "soupe-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суп"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "oignon",
+            "lemma_ids": [
+              "oignon-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лук"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "poulet",
+            "lemma_ids": [
+              "poulet-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "курица"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": "frites",
+            "lemma_ids": [
+              "frites-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "картошки фри",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Одно блюдо, поэтому un poulet. «Поесть курицы» было бы du poulet.",
+        "audio": "audio/dialogues/a1-m4-l3/s03.mp3"
+      },
+      {
+        "id": "a1-m4-l3-s04",
+        "translation_ru": "Олена хотела бы салат и стакан воды.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Olena",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "voudrait",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "conditionnel, il",
+            "gloss_ru": "хотела бы"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "salade",
+            "lemma_ids": [
+              "salade-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "салат"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "verre",
+            "lemma_ids": [
+              "verre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "стакан"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "eau",
+            "lemma_ids": [
+              "eau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вода",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Je voudrais «я хотел бы»: главная фраза в кафе. Je veux «хочу» звучит резко.",
+        "audio": "audio/dialogues/a1-m4-l3/s04.mp3"
+      },
+      {
+        "id": "a1-m4-l3-s05",
+        "translation_ru": "Блюдо горячее и очень вкусное.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "plat",
+            "lemma_ids": [
+              "plat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "блюдо"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "chaud",
+            "lemma_ids": [
+              "chaud-adj"
+            ],
+            "gloss_ru": "горячий"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "délicieux",
+            "lemma_ids": [
+              "délicieux-adj"
+            ],
+            "gloss_ru": "очень вкусный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l3/s05.mp3"
+      },
+      {
+        "id": "a1-m4-l3-s06",
+        "translation_ru": "На десерт она берёт шоколадное мороженое, а он чашку кофе.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "dessert",
+            "lemma_ids": [
+              "dessert-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "десерт",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "prend",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "берёт"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "glace",
+            "lemma_ids": [
+              "glace-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мороженое"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "chocolat",
+            "lemma_ids": [
+              "chocolat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "шоколад"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "prend",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "берёт"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": "tasse",
+            "lemma_ids": [
+              "tasse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "чашка"
+          },
+          {
+            "token_id": "s06-t15",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t16",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кофе",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Вкус называют с à: une glace au chocolat, une soupe à l'oignon.",
+        "audio": "audio/dialogues/a1-m4-l3/s06.mp3"
+      },
+      {
+        "id": "a1-m4-l3-s07",
+        "translation_ru": "«Счёт, пожалуйста!»",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "addition",
+            "lemma_ids": [
+              "addition-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "счёт",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "»",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t5",
+              "s07-t6",
+              "s07-t7",
+              "s07-t8"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "vous-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l3/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "carte-noun",
+        "example_fr": "Voici ma carte.",
+        "example_ru": "Вот моя карточка.",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-carte-noun.mp3"
+      },
+      {
+        "lemma_id": "menu-noun",
+        "example_fr": "Le menu coûte vingt euros.",
+        "example_ru": "Комплексный обед стоит двадцать евро.",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-menu-noun.mp3"
+      },
+      {
+        "lemma_id": "plat-noun",
+        "example_fr": "Le plat est chaud et délicieux.",
+        "example_ru": "Блюдо горячее и очень вкусное.",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-plat-noun.mp3"
+      },
+      {
+        "lemma_id": "entrée-noun",
+        "example_fr": "En entrée, je prends une salade.",
+        "example_ru": "На закуску я беру салат.",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-entree-noun.mp3"
+      },
+      {
+        "lemma_id": "dessert-noun",
+        "example_fr": "Vous prenez un dessert ?",
+        "example_ru": "Десерт берёте?",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-dessert-noun.mp3"
+      },
+      {
+        "lemma_id": "boisson-noun",
+        "example_fr": "Et comme boisson ?",
+        "example_ru": "А из напитков?",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-boisson-noun.mp3"
+      },
+      {
+        "lemma_id": "addition-noun",
+        "example_fr": "« L'addition, s'il vous plaît !",
+        "example_ru": "«Счёт, пожалуйста!",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-addition-noun.mp3"
+      },
+      {
+        "lemma_id": "salade-noun",
+        "example_fr": "Je voudrais une salade et le plat du jour.",
+        "example_ru": "Я хотела бы салат и блюдо дня.",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-salade-noun.mp3"
+      },
+      {
+        "lemma_id": "soupe-noun",
+        "example_fr": "Marc commande une soupe à l'oignon et un poulet avec des frites.",
+        "example_ru": "Марк заказывает луковый суп и курицу с картошкой фри.",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-soupe-noun.mp3"
+      },
+      {
+        "lemma_id": "glace-noun",
+        "example_fr": "Des crêpes, une glace au chocolat ou un gâteau aux pommes.",
+        "example_ru": "Блинчики, шоколадное мороженое или яблочный пирог.",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-glace-noun.mp3"
+      },
+      {
+        "lemma_id": "verre-noun",
+        "example_fr": "Un verre de vin rouge, s'il vous plaît.",
+        "example_ru": "Бокал красного вина, пожалуйста.",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-verre-noun.mp3"
+      },
+      {
+        "lemma_id": "tasse-noun",
+        "example_fr": "En dessert, elle prend une glace au chocolat et il prend une tasse de café.",
+        "example_ru": "На десерт она берёт шоколадное мороженое, а он чашку кофе.",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-tasse-noun.mp3"
+      },
+      {
+        "lemma_id": "commander-verb",
+        "example_fr": "Marc commande une soupe à l'oignon et un poulet avec des frites.",
+        "example_ru": "Марк заказывает луковый суп и курицу с картошкой фри.",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-commander-verb.mp3"
+      },
+      {
+        "lemma_id": "chaud-adj",
+        "example_fr": "Le plat est chaud et délicieux.",
+        "example_ru": "Блюдо горячее и очень вкусное.",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-chaud-adj.mp3"
+      },
+      {
+        "lemma_id": "froid-adj",
+        "example_fr": "Mon café est froid.",
+        "example_ru": "Мой кофе холодный.",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-froid-adj.mp3"
+      },
+      {
+        "lemma_id": "délicieux-adj",
+        "example_fr": "Le plat est chaud et délicieux.",
+        "example_ru": "Блюдо горячее и очень вкусное.",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-delicieux-adj.mp3"
+      },
+      {
+        "lemma_id": "table-noun",
+        "example_fr": "Dans le salon, il y a une table et de vieux journaux.",
+        "example_ru": "В гостиной стоит стол и лежат старые газеты.",
+        "example_audio": "audio/dialogues/a1-m4-l3/ex-table-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m4-l3-g01",
+        "title_ru": "Вежливый заказ",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je voudrais",
+                "Je voudrais un café.",
+                "я хотел(а) бы"
+              ],
+              [
+                "je prends",
+                "Je prends la salade.",
+                "я возьму"
+              ],
+              [
+                "pour moi",
+                "Pour moi, une soupe.",
+                "а мне"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Добавляйте s'il vous plaît. А garçon, крикнутое официанту, звучит грубо: скажите monsieur, madame или s'il vous plaît."
+          }
+        ]
+      },
+      {
+        "id": "a1-m4-l3-g02",
+        "title_ru": "Une glace au chocolat",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Вкус или главную начинку вводит à с артиклем."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "une glace à la vanille",
+                "ru": "ванильное мороженое"
+              },
+              {
+                "fr": "une soupe à l'oignon",
+                "ru": "луковый суп"
+              },
+              {
+                "fr": "un gâteau aux pommes",
+                "ru": "яблочный пирог"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m4-l3-g03",
+        "title_ru": "Стакан чего или стакан для чего",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "un verre de vin",
+                "полный",
+                "бокал вина"
+              ],
+              [
+                "un verre à vin",
+                "пустой",
+                "бокал для вина"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Заказ в кафе",
+    "lines": [
+      {
+        "id": "a1-m4-l3-d01",
+        "translation_ru": "Здравствуйте, мадам! Вы выбрали?",
+        "speaker": "Официант",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "avez",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "choisi",
+            "lemma_ids": [
+              "choisir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "выбрали"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d01-t6",
+              "d01-t7"
+            ],
+            "lemma_ids": [
+              "choisir-verb"
+            ],
+            "gloss_ru": "выбрали"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l3/d01.mp3"
+      },
+      {
+        "id": "a1-m4-l3-d02",
+        "translation_ru": "Да. Я хотела бы салат и блюдо дня.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "voudrais",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "хотела бы"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "salade",
+            "lemma_ids": [
+              "salade-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "салат"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "plat",
+            "lemma_ids": [
+              "plat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "блюдо"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "jour",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t3",
+              "d02-t4"
+            ],
+            "lemma_ids": [
+              "je-pron",
+              "vouloir-verb"
+            ],
+            "gloss_ru": "я хотел бы"
+          }
+        ],
+        "note_ru": "Le plat du jour: «блюдо дня», обычно недорогое.",
+        "audio": "audio/dialogues/a1-m4-l3/d02.mp3"
+      },
+      {
+        "id": "a1-m4-l3-d03",
+        "translation_ru": "Очень хорошо. А из напитков?",
+        "speaker": "Официант",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "comme",
+            "lemma_ids": [
+              "comme-conj"
+            ],
+            "gloss_ru": "как"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "boisson",
+            "lemma_ids": [
+              "boisson-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "напиток"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Comme boisson: «в качестве напитка», без артикля.",
+        "audio": "audio/dialogues/a1-m4-l3/d03.mp3"
+      },
+      {
+        "id": "a1-m4-l3-d04",
+        "translation_ru": "Бокал красного вина, пожалуйста.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "verre",
+            "lemma_ids": [
+              "verre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "стакан"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "vin",
+            "lemma_ids": [
+              "vin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вино"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "rouge",
+            "lemma_ids": [
+              "rouge-adj"
+            ],
+            "gloss_ru": "красный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t7",
+              "d04-t8",
+              "d04-t9",
+              "d04-t10"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "vous-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l3/d04.mp3"
+      },
+      {
+        "id": "a1-m4-l3-d05",
+        "translation_ru": "Десерт берёте?",
+        "speaker": "Официант",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "prenez",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "берёте"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "dessert",
+            "lemma_ids": [
+              "dessert-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "десерт"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l3/d05.mp3"
+      },
+      {
+        "id": "a1-m4-l3-d06",
+        "translation_ru": "А что у вас есть?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "avez",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t1",
+              "d06-t2",
+              "d06-t3"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "что"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l3/d06.mp3"
+      },
+      {
+        "id": "a1-m4-l3-d07",
+        "translation_ru": "Блинчики, шоколадное мороженое или яблочный пирог.",
+        "speaker": "Официант",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "crêpes",
+            "lemma_ids": [
+              "crêpe-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "блинчики",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "glace",
+            "lemma_ids": [
+              "glace-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мороженое"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "chocolat",
+            "lemma_ids": [
+              "chocolat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "шоколад"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "ou",
+            "lemma_ids": [
+              "ou-conj"
+            ],
+            "gloss_ru": "или"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "gâteau",
+            "lemma_ids": [
+              "gâteau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "торт"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "aux",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и les всегда сливаются в aux."
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": "pommes",
+            "lemma_ids": [
+              "pomme-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "яблоки",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l3/d07.mp3"
+      },
+      {
+        "id": "a1-m4-l3-d08",
+        "translation_ru": "Блинчик и кофе. И счёт, пожалуйста.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "crêpe",
+            "lemma_ids": [
+              "crêpe-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "блинчик"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кофе",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "addition",
+            "lemma_ids": [
+              "addition-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "счёт",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d08-t14",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t11",
+              "d08-t12",
+              "d08-t13",
+              "d08-t14"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "vous-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l3/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m4-l3-q001",
+      "a1-m4-l3-q002",
+      "a1-m4-l3-q003",
+      "a1-m4-l3-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m4-l3-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что заказывает Нина?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Салат и блюдо дня"
+        },
+        {
+          "id": "b",
+          "text": "Суп и курицу"
+        },
+        {
+          "id": "c",
+          "text": "Только салат"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Une salade et le plat du jour. »"
+    },
+    {
+      "id": "a1-m4-l3-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что она пьёт за едой?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Красное вино"
+        },
+        {
+          "id": "b",
+          "text": "Воду"
+        },
+        {
+          "id": "c",
+          "text": "Сок"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Un verre de vin rouge. »"
+    },
+    {
+      "id": "a1-m4-l3-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что она берёт на десерт?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Блинчик"
+        },
+        {
+          "id": "b",
+          "text": "Мороженое"
+        },
+        {
+          "id": "c",
+          "text": "Яблочный пирог"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Une crêpe et un café. »"
+    },
+    {
+      "id": "a1-m4-l3-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В конце Нина просит счёт.",
+      "answer": true,
+      "explanation_ru": "« Et l'addition, s'il vous plaît. »"
+    },
+    {
+      "id": "a1-m4-l3-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "l'addition",
+          "right": "счёт"
+        },
+        {
+          "id": "p2",
+          "left": "le plat",
+          "right": "блюдо"
+        },
+        {
+          "id": "p3",
+          "left": "la boisson",
+          "right": "напиток"
+        },
+        {
+          "id": "p4",
+          "left": "l'entrée",
+          "right": "закуска"
+        },
+        {
+          "id": "p5",
+          "left": "la carte",
+          "right": "меню"
+        }
+      ],
+      "explanation_ru": "Menu во Франции это комплексный обед, а список блюд la carte."
+    },
+    {
+      "id": "a1-m4-l3-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как вежливо заказать кофе?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je voudrais un café, s'il vous plaît."
+        },
+        {
+          "id": "b",
+          "text": "Je veux un café !"
+        },
+        {
+          "id": "c",
+          "text": "Donne un café."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Je voudrais вежливее, чем je veux."
+    },
+    {
+      "id": "a1-m4-l3-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Une glace ___ chocolat.",
+      "options": [
+        {
+          "id": "a",
+          "text": "au"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Вкус: à + le = au."
+    },
+    {
+      "id": "a1-m4-l3-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Une soupe ___ oignon.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à l'"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "de l'"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед гласной: à l'."
+    },
+    {
+      "id": "a1-m4-l3-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Un verre ___ eau.",
+      "options": [
+        {
+          "id": "a",
+          "text": "d'"
+        },
+        {
+          "id": "b",
+          "text": "à l'"
+        },
+        {
+          "id": "c",
+          "text": "de l'"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Содержимое: de или d'."
+    },
+    {
+      "id": "a1-m4-l3-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Une {1} de café et un {2} de vin.",
+      "text_ru": "Чашка кофе и бокал вина.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "tasse"
+        },
+        {
+          "id": "b",
+          "text": "verre"
+        },
+        {
+          "id": "c",
+          "text": "table"
+        },
+        {
+          "id": "d",
+          "text": "plat"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Кофе в чашке, вино в бокале."
+    },
+    {
+      "id": "a1-m4-l3-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините противоположности и пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "chaud",
+          "right": "froid"
+        },
+        {
+          "id": "p2",
+          "left": "une entrée",
+          "right": "un dessert"
+        },
+        {
+          "id": "p3",
+          "left": "une tasse",
+          "right": "un café"
+        },
+        {
+          "id": "p4",
+          "left": "une carte",
+          "right": "un menu"
+        }
+      ],
+      "explanation_ru": "Chaud горячий, froid холодный."
+    },
+    {
+      "id": "a1-m4-l3-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La soupe est ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "chaude"
+        },
+        {
+          "id": "b",
+          "text": "chaud"
+        },
+        {
+          "id": "c",
+          "text": "chauds"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Soupe женского рода, d слышна."
+    },
+    {
+      "id": "a1-m4-l3-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Une {1} pour quatre {2}, s'il vous plaît.",
+      "text_ru": "Столик на четверых, пожалуйста.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "table"
+        },
+        {
+          "id": "b",
+          "text": "personnes"
+        },
+        {
+          "id": "c",
+          "text": "tasse"
+        },
+        {
+          "id": "d",
+          "text": "personne"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Четыре человека: personnes."
+    },
+    {
+      "id": "a1-m4-l3-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Олена заказывает луковый суп.",
+      "answer": false,
+      "explanation_ru": "Суп заказывает Марк."
+    },
+    {
+      "id": "a1-m4-l3-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Un gâteau ___ pommes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aux"
+        },
+        {
+          "id": "b",
+          "text": "des"
+        },
+        {
+          "id": "c",
+          "text": "à la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "À + les = aux."
+    },
+    {
+      "id": "a1-m4-l3-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Официант спрашивает: « Et comme boisson ? » О чём он?",
+      "options": [
+        {
+          "id": "a",
+          "text": "О напитке"
+        },
+        {
+          "id": "b",
+          "text": "О десерте"
+        },
+        {
+          "id": "c",
+          "text": "О счёте"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Boisson: напиток."
+    },
+    {
+      "id": "a1-m4-l3-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ___ une salade, s'il vous plaît.",
+      "options": [
+        {
+          "id": "a",
+          "text": "voudrais"
+        },
+        {
+          "id": "b",
+          "text": "voudrait"
+        },
+        {
+          "id": "c",
+          "text": "veut"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Je voudrais, с -s."
+    },
+    {
+      "id": "a1-m4-l3-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как попросить счёт?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'addition, s'il vous plaît."
+        },
+        {
+          "id": "b",
+          "text": "La carte, s'il vous plaît."
+        },
+        {
+          "id": "c",
+          "text": "Le plat, s'il vous plaît."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Addition: счёт."
+    },
+    {
+      "id": "a1-m4-l3-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Cette glace est ___ !",
+      "options": [
+        {
+          "id": "a",
+          "text": "délicieuse"
+        },
+        {
+          "id": "b",
+          "text": "délicieux"
+        },
+        {
+          "id": "c",
+          "text": "délicieuses"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "-eux в женском роде -euse."
+    },
+    {
+      "id": "a1-m4-l3-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils ___ deux cafés.",
+      "options": [
+        {
+          "id": "a",
+          "text": "commandent"
+        },
+        {
+          "id": "b",
+          "text": "commande"
+        },
+        {
+          "id": "c",
+          "text": "commandons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils: -ent."
+    },
+    {
+      "id": "a1-m4-l3-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je voudrais une {1} à {2} vanille.",
+      "text_ru": "Я хотела бы ванильное мороженое.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "glace"
+        },
+        {
+          "id": "b",
+          "text": "la"
+        },
+        {
+          "id": "c",
+          "text": "verre"
+        },
+        {
+          "id": "d",
+          "text": "le"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Vanille женского рода."
+    },
+    {
+      "id": "a1-m4-l3-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le café est {1}, mais la soupe est {2}.",
+      "text_ru": "Кофе горячий, а суп холодный.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "chaud"
+        },
+        {
+          "id": "b",
+          "text": "froide"
+        },
+        {
+          "id": "c",
+          "text": "chaude"
+        },
+        {
+          "id": "d",
+          "text": "froid"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Café м. р., soupe ж. р."
+    },
+    {
+      "id": "a1-m4-l3-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} moi, le {2} du jour.",
+      "text_ru": "А мне блюдо дня.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Pour"
+        },
+        {
+          "id": "b",
+          "text": "plat"
+        },
+        {
+          "id": "c",
+          "text": "Avec"
+        },
+        {
+          "id": "d",
+          "text": "dessert"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Pour moi: удобное начало заказа."
+    },
+    {
+      "id": "a1-m4-l3-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "une glace",
+          "right": "au chocolat"
+        },
+        {
+          "id": "p2",
+          "left": "une soupe",
+          "right": "à l'oignon"
+        },
+        {
+          "id": "p3",
+          "left": "un gâteau",
+          "right": "aux pommes"
+        },
+        {
+          "id": "p4",
+          "left": "un verre",
+          "right": "de vin"
+        }
+      ],
+      "explanation_ru": "Вкус: à. Содержимое: de."
+    },
+    {
+      "id": "a1-m4-l3-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Un verre à vin это бокал с вином.",
+      "answer": false,
+      "explanation_ru": "Это бокал для вина. С вином: un verre de vin."
+    },
+    {
+      "id": "a1-m4-l3-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Je voudrais вежливее, чем je veux.",
+      "answer": true,
+      "explanation_ru": "Поэтому в кафе и магазине говорят je voudrais."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m4-l3-q011",
+      "a1-m4-l3-q012",
+      "a1-m4-l3-q013",
+      "a1-m4-l3-q014",
+      "a1-m4-l3-q015",
+      "a1-m4-l3-q016",
+      "a1-m4-l3-q017",
+      "a1-m4-l3-q018",
+      "a1-m4-l3-q019",
+      "a1-m4-l3-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m4-l3-q031",
+          "a1-m4-l3-q032",
+          "a1-m4-l3-q033",
+          "a1-m4-l3-q034",
+          "a1-m4-l3-q035",
+          "a1-m4-l3-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l3-q037",
+          "a1-m4-l3-q038",
+          "a1-m4-l3-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l3-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l3-q041",
+          "a1-m4-l3-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

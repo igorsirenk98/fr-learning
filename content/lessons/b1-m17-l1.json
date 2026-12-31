@@ -1,0 +1,2494 @@
+{
+  "schema_version": 1,
+  "id": "b1-m17-l1",
+  "title_ru": "Заголовки",
+  "title_fr": "À la une",
+  "intro": {
+    "sentences": [
+      {
+        "id": "b1-m17-l1-s01",
+        "translation_ru": "Газетные заголовки короткие: часто в них нет глагола.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "titres",
+            "lemma_ids": [
+              "titre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "заголовки"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(чего?)"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "journaux",
+            "lemma_ids": [
+              "journal-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "газеты"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "courts",
+            "lemma_ids": [
+              "court-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "короткие"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "souvent",
+            "lemma_ids": [
+              "souvent-adv"
+            ],
+            "gloss_ru": "часто",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s01-t16",
+            "surface": "verbe",
+            "lemma_ids": [
+              "verbe-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "глагол",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t10",
+              "s01-t11",
+              "s01-t12",
+              "s01-t13",
+              "s01-t14"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "ne-particle",
+              "y-pron",
+              "avoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "нет"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m17-l1/s01.mp3"
+      },
+      {
+        "id": "b1-m17-l1-s02",
+        "translation_ru": "«Открытие нового музея в Лионе».",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "Ouverture",
+            "lemma_ids": [
+              "ouverture-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "открытие"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "nouveau",
+            "lemma_ids": [
+              "nouveau-adj"
+            ],
+            "gloss_ru": "новый"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "musée",
+            "lemma_ids": [
+              "musée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "музей"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "Lyon",
+            "lemma_ids": [],
+            "gloss_ru": "Лион",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "»",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Ouvrir → l'ouverture. Заголовок превращает глагол в существительное, и артикль обычно пропадает.",
+        "audio": "audio/dialogues/b1-m17-l1/s02.mp3"
+      },
+      {
+        "id": "b1-m17-l1-s03",
+        "translation_ru": "«Рост цен на хлеб: покупатели обеспокоены».",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "Hausse",
+            "lemma_ids": [
+              "hausse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рост"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "prix",
+            "lemma_ids": [
+              "prix-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "цена"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "pain",
+            "lemma_ids": [
+              "pain-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "хлеб"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "clients",
+            "lemma_ids": [
+              "client-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "покупатели"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "inquiets",
+            "lemma_ids": [
+              "inquiet-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "обеспокоенные",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "»",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Глагола être тоже нет: les clients (sont) inquiets.",
+        "audio": "audio/dialogues/b1-m17-l1/s03.mp3"
+      },
+      {
+        "id": "b1-m17-l1-s04",
+        "translation_ru": "«Забастовка транспорта: десять линий закрыто».",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "Grève",
+            "lemma_ids": [
+              "grève-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "забастовка"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(чего?)"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "transports",
+            "lemma_ids": [
+              "transport-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "транспорты"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "lignes",
+            "lemma_ids": [
+              "ligne-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "линии"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "fermées",
+            "lemma_ids": [
+              "fermé-adj"
+            ],
+            "form_ru": "женский род, множественное число",
+            "gloss_ru": "закрытые",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "»",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l1/s04.mp3"
+      },
+      {
+        "id": "b1-m17-l1-s05",
+        "translation_ru": "«Спасение кота: три часа на крыше».",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "Sauvetage",
+            "lemma_ids": [
+              "sauvetage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "спасение"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "chat",
+            "lemma_ids": [
+              "chat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кошка"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "toit",
+            "lemma_ids": [
+              "toit-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "крыша",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "»",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l1/s05.mp3"
+      },
+      {
+        "id": "b1-m17-l1-s06",
+        "translation_ru": "В самой статье фразы снова полные.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "article",
+            "lemma_ids": [
+              "article-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "статья",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "retrouve",
+            "lemma_ids": [
+              "retrouver-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "найдёт"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "phrases",
+            "lemma_ids": [
+              "phrase-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "фразы"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "complètes",
+            "lemma_ids": [
+              "complet-adj"
+            ],
+            "form_ru": "женский род, множественное число",
+            "gloss_ru": "полные",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l1/s06.mp3"
+      },
+      {
+        "id": "b1-m17-l1-s07",
+        "translation_ru": "«Вчера в Лионе открылся новый музей. Пришли три тысячи человек».",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "Un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "nouveau",
+            "lemma_ids": [
+              "nouveau-adj"
+            ],
+            "gloss_ru": "новый"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "musée",
+            "lemma_ids": [
+              "musée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "музей"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "ouvert",
+            "lemma_ids": [
+              "ouvert-adj"
+            ],
+            "gloss_ru": "открытый"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "hier",
+            "lemma_ids": [
+              "hier-adv"
+            ],
+            "gloss_ru": "вчера"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "Lyon",
+            "lemma_ids": [],
+            "gloss_ru": "Лион",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "Trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "mille",
+            "lemma_ids": [
+              "mille-num"
+            ],
+            "gloss_ru": "тысяча"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "personnes",
+            "lemma_ids": [
+              "personne-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "люди"
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t15",
+            "surface": "venues",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "пришли",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t16",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t17",
+            "surface": "»",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s07-t14",
+              "s07-t15"
+            ],
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "gloss_ru": "пришли"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m17-l1/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "journal-noun",
+        "example_fr": "Il y a des journaux sur la table.",
+        "example_ru": "На столе газеты.",
+        "example_audio": "audio/dialogues/b1-m17-l1/ex-journal-noun.mp3"
+      },
+      {
+        "lemma_id": "titre-noun",
+        "example_fr": "Bonjour à tous, voici les titres de l'actualité.",
+        "example_ru": "Здравствуйте, вот главные новости.",
+        "example_audio": "audio/dialogues/b1-m17-l1/ex-titre-noun.mp3"
+      },
+      {
+        "lemma_id": "actualité-noun",
+        "example_fr": "Bonjour à tous, voici les titres de l'actualité.",
+        "example_ru": "Здравствуйте, вот главные новости.",
+        "example_audio": "audio/dialogues/b1-m17-l1/ex-actualite-noun.mp3"
+      },
+      {
+        "lemma_id": "événement-noun",
+        "example_fr": "C'est un grand événement.",
+        "example_ru": "Это большое событие.",
+        "example_audio": "audio/dialogues/b1-m17-l1/ex-evenement-noun.mp3"
+      },
+      {
+        "lemma_id": "ouverture-noun",
+        "example_fr": "« Ouverture d'un nouveau musée à Lyon.",
+        "example_ru": "«Открытие нового музея в Лионе».",
+        "example_audio": "audio/dialogues/b1-m17-l1/ex-ouverture-noun.mp3"
+      },
+      {
+        "lemma_id": "fermeture-noun",
+        "example_fr": "La fermeture est à sept heures.",
+        "example_ru": "Закрытие в семь часов.",
+        "example_audio": "audio/dialogues/b1-m17-l1/ex-fermeture-noun.mp3"
+      },
+      {
+        "lemma_id": "hausse-noun",
+        "example_fr": "« Hausse du prix du pain : les clients inquiets.",
+        "example_ru": "«Рост цен на хлеб: покупатели обеспокоены».",
+        "example_audio": "audio/dialogues/b1-m17-l1/ex-hausse-noun.mp3"
+      },
+      {
+        "lemma_id": "baisse-noun",
+        "example_fr": "Baisse du prix de l'essence : moins trois pour cent.",
+        "example_ru": "Снижение цен на бензин: минус три процента.",
+        "example_audio": "audio/dialogues/b1-m17-l1/ex-baisse-noun.mp3"
+      },
+      {
+        "lemma_id": "arrivée-noun",
+        "example_fr": "L'arrivée est à midi.",
+        "example_ru": "Прибытие в полдень.",
+        "example_audio": "audio/dialogues/b1-m17-l1/ex-arrivee-noun.mp3"
+      },
+      {
+        "lemma_id": "départ-noun",
+        "example_fr": "Oui, jusqu'à la veille du départ.",
+        "example_ru": "Да, до дня накануне отправления.",
+        "example_audio": "audio/dialogues/b1-m17-l1/ex-depart-noun.mp3"
+      },
+      {
+        "lemma_id": "augmentation-noun",
+        "example_fr": "Demain, je demanderai une augmentation à mon chef.",
+        "example_ru": "Завтра я попрошу у начальника повышение.",
+        "example_audio": "audio/dialogues/b1-m17-l1/ex-augmentation-noun.mp3"
+      },
+      {
+        "lemma_id": "grève-noun",
+        "example_fr": "« Grève des transports : dix lignes fermées.",
+        "example_ru": "«Забастовка транспорта: десять линий закрыто».",
+        "example_audio": "audio/dialogues/b1-m17-l1/ex-greve-noun.mp3"
+      },
+      {
+        "lemma_id": "incendie-noun",
+        "example_fr": "Incendie dans le sud : les pompiers travaillent depuis hier soir.",
+        "example_ru": "Пожар на юге: пожарные работают со вчерашнего вечера.",
+        "example_audio": "audio/dialogues/b1-m17-l1/ex-incendie-noun.mp3"
+      },
+      {
+        "lemma_id": "prix-noun",
+        "example_fr": "Oui, et les prix sont bien.",
+        "example_ru": "Да, и цены хорошие.",
+        "example_audio": "audio/dialogues/b1-m17-l1/ex-prix-noun.mp3"
+      },
+      {
+        "lemma_id": "sauvetage-noun",
+        "example_fr": "« Sauvetage d'un chat : trois heures sur un toit.",
+        "example_ru": "«Спасение кота: три часа на крыше».",
+        "example_audio": "audio/dialogues/b1-m17-l1/ex-sauvetage-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "b1-m17-l1-g01",
+        "title_ru": "Из глагола в существительное",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "-tion",
+                "augmenter, construire",
+                "l'augmentation, la construction"
+              ],
+              [
+                "-ment",
+                "changer, développer",
+                "le changement, le développement"
+              ],
+              [
+                "-ure",
+                "ouvrir, fermer",
+                "l'ouverture, la fermeture"
+              ],
+              [
+                "-ée",
+                "arriver, entrer",
+                "l'arrivée, l'entrée"
+              ],
+              [
+                "без суффикса",
+                "partir, retourner",
+                "le départ, le retour"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Слова на -tion и -ure женского рода, на -ment мужского. Это надёжное правило."
+          }
+        ]
+      },
+      {
+        "id": "b1-m17-l1-g02",
+        "title_ru": "Развернуть заголовок в фразу",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Fermeture de l'école.",
+                "ru": "Закрытие школы."
+              },
+              {
+                "fr": "L'école a fermé.",
+                "ru": "Школа закрылась."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b1-m17-l1-g03",
+        "title_ru": "Статистика",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "un sur deux",
+                "ru": "каждый второй"
+              },
+              {
+                "fr": "la moitié des gens",
+                "ru": "половина людей"
+              },
+              {
+                "fr": "dix pour cent",
+                "ru": "десять процентов"
+              },
+              {
+                "fr": "la plupart des gens",
+                "ru": "большинство людей"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "После la plupart des глагол во множественном числе: la plupart des gens savent."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Утренний выпуск",
+    "lines": [
+      {
+        "id": "b1-m17-l1-d01",
+        "translation_ru": "Здравствуйте, вот главные новости.",
+        "speaker": "Ведущая",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "tous",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "все",
+            "form_ru": "множественное число",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "voici",
+            "lemma_ids": [
+              "voici-prep"
+            ],
+            "gloss_ru": "вот"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "titres",
+            "lemma_ids": [
+              "titre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "заголовки"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "actualité",
+            "lemma_ids": [
+              "actualité-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "новости",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l1/d01.mp3"
+      },
+      {
+        "id": "b1-m17-l1-d02",
+        "translation_ru": "Забастовка на транспорте: в Париже закрыта каждая вторая линия метро.",
+        "speaker": "Ведущий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Grève",
+            "lemma_ids": [
+              "grève-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "забастовка"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "transports",
+            "lemma_ids": [
+              "transport-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "транспорты"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "ligne",
+            "lemma_ids": [
+              "ligne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "линия"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "métro",
+            "lemma_ids": [
+              "métro-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "метро"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": "fermée",
+            "lemma_ids": [
+              "fermé-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "закрытая"
+          },
+          {
+            "token_id": "d02-t14",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d02-t15",
+            "surface": "Paris",
+            "lemma_ids": [],
+            "gloss_ru": "Париж",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Un sur deux: «один из двух», каждый второй.",
+        "audio": "audio/dialogues/b1-m17-l1/d02.mp3"
+      },
+      {
+        "id": "b1-m17-l1-d03",
+        "translation_ru": "Пожар на юге: пожарные работают со вчерашнего вечера.",
+        "speaker": "Ведущая",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Incendie",
+            "lemma_ids": [
+              "incendie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пожар"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "sud",
+            "lemma_ids": [
+              "sud-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "юг"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "pompiers",
+            "lemma_ids": [
+              "pompier-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "пожарные"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "travaillent",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "работают"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "hier",
+            "lemma_ids": [
+              "hier-adv"
+            ],
+            "gloss_ru": "вчера"
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l1/d03.mp3"
+      },
+      {
+        "id": "b1-m17-l1-d04",
+        "translation_ru": "Пострадавших нет.",
+        "speaker": "Ведущий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "blessés",
+            "lemma_ids": [
+              "blessé-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "раненые",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t1",
+              "d04-t2",
+              "d04-t3",
+              "d04-t4",
+              "d04-t5"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "ne-particle",
+              "y-pron",
+              "avoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "нет"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m17-l1/d04.mp3"
+      },
+      {
+        "id": "b1-m17-l1-d05",
+        "translation_ru": "Снижение цен на бензин: минус три процента.",
+        "speaker": "Ведущая",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Baisse",
+            "lemma_ids": [
+              "baisse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "снижение"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "prix",
+            "lemma_ids": [
+              "prix-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "цена"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "essence",
+            "lemma_ids": [
+              "essence-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бензин"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "moins",
+            "lemma_ids": [
+              "moins-adv"
+            ],
+            "gloss_ru": "минус"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "cent",
+            "lemma_ids": [
+              "cent-num"
+            ],
+            "gloss_ru": "сто",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l1/d05.mp3"
+      },
+      {
+        "id": "b1-m17-l1-d06",
+        "translation_ru": "И наконец, хорошая новость: в зоопарке родились две панды.",
+        "speaker": "Ведущий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "enfin",
+            "lemma_ids": [
+              "enfin-adv"
+            ],
+            "gloss_ru": "наконец",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "nouvelle",
+            "lemma_ids": [
+              "nouvelle-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "новость"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "naissance",
+            "lemma_ids": [
+              "naissance-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рождение"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "pandas",
+            "lemma_ids": [
+              "panda-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "панды"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": "zoo",
+            "lemma_ids": [
+              "zoo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "зоопарк",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l1/d06.mp3"
+      },
+      {
+        "id": "b1-m17-l1-d07",
+        "translation_ru": "А теперь погода: завтра утром вернутся дожди.",
+        "speaker": "Ведущая",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "météo",
+            "lemma_ids": [
+              "météo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "прогноз погоды",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "maintenant",
+            "lemma_ids": [
+              "maintenant-adv"
+            ],
+            "gloss_ru": "сейчас"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "retour",
+            "lemma_ids": [
+              "retour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "возвращение"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "pluie",
+            "lemma_ids": [
+              "pluie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дождь"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "demain",
+            "lemma_ids": [
+              "demain-adv"
+            ],
+            "gloss_ru": "завтра"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l1/d07.mp3"
+      },
+      {
+        "id": "b1-m17-l1-d08",
+        "translation_ru": "Спасибо за внимание, хорошего дня!",
+        "speaker": "Ведущий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "attention",
+            "lemma_ids": [
+              "Attention-intj"
+            ],
+            "gloss_ru": "внимание",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "journée",
+            "lemma_ids": [
+              "journée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l1/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "b1-m17-l1-q001",
+      "b1-m17-l1-q002",
+      "b1-m17-l1-q003",
+      "b1-m17-l1-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "b1-m17-l1-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что бастует?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Транспорт"
+        },
+        {
+          "id": "b",
+          "text": "Школы"
+        },
+        {
+          "id": "c",
+          "text": "Больницы"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Grève dans les transports. »"
+    },
+    {
+      "id": "b1-m17-l1-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Есть ли пострадавшие при пожаре?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Нет"
+        },
+        {
+          "id": "b",
+          "text": "Двое"
+        },
+        {
+          "id": "c",
+          "text": "Трое"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Il n'y a pas de blessés. »"
+    },
+    {
+      "id": "b1-m17-l1-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что случилось с ценой бензина?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Снизилась на 3 "
+        },
+        {
+          "id": "b",
+          "text": "Выросла на 3 "
+        },
+        {
+          "id": "c",
+          "text": "Не изменилась"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Baisse du prix : moins trois pour cent. »"
+    },
+    {
+      "id": "b1-m17-l1-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто родился в зоопарке?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Две панды"
+        },
+        {
+          "id": "b",
+          "text": "Два тигра"
+        },
+        {
+          "id": "c",
+          "text": "Панда"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« La naissance de deux pandas. »"
+    },
+    {
+      "id": "b1-m17-l1-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините глагол с существительным.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "ouvrir",
+          "right": "l'ouverture"
+        },
+        {
+          "id": "p2",
+          "left": "fermer",
+          "right": "la fermeture"
+        },
+        {
+          "id": "p3",
+          "left": "partir",
+          "right": "le départ"
+        },
+        {
+          "id": "p4",
+          "left": "arriver",
+          "right": "l'arrivée"
+        },
+        {
+          "id": "p5",
+          "left": "augmenter",
+          "right": "l'augmentation"
+        }
+      ],
+      "explanation_ru": "Заголовки любят правый столбик."
+    },
+    {
+      "id": "b1-m17-l1-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Род слов на -tion:",
+      "options": [
+        {
+          "id": "a",
+          "text": "женский"
+        },
+        {
+          "id": "b",
+          "text": "мужской"
+        },
+        {
+          "id": "c",
+          "text": "любой"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "La situation, la question."
+    },
+    {
+      "id": "b1-m17-l1-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Род слов на -ment:",
+      "options": [
+        {
+          "id": "a",
+          "text": "мужской"
+        },
+        {
+          "id": "b",
+          "text": "женский"
+        },
+        {
+          "id": "c",
+          "text": "любой"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Le changement."
+    },
+    {
+      "id": "b1-m17-l1-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Развёрнутая фраза для «Ouverture d'une école»:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une école a ouvert."
+        },
+        {
+          "id": "b",
+          "text": "Une école ouvrira peut-être."
+        },
+        {
+          "id": "c",
+          "text": "On ferme une école."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Событие: passé composé."
+    },
+    {
+      "id": "b1-m17-l1-q015",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} des prix : le pain coûte plus {2}.",
+      "text_ru": "Рост цен: хлеб стоит дороже.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Hausse"
+        },
+        {
+          "id": "b",
+          "text": "cher"
+        },
+        {
+          "id": "c",
+          "text": "Baisse"
+        },
+        {
+          "id": "d",
+          "text": "chère"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Hausse: рост. Coûter cher не меняется."
+    },
+    {
+      "id": "b1-m17-l1-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la grève",
+          "right": "забастовка"
+        },
+        {
+          "id": "p2",
+          "left": "l'incendie",
+          "right": "пожар"
+        },
+        {
+          "id": "p3",
+          "left": "l'événement",
+          "right": "событие"
+        },
+        {
+          "id": "p4",
+          "left": "la baisse",
+          "right": "снижение"
+        },
+        {
+          "id": "p5",
+          "left": "le titre",
+          "right": "заголовок"
+        }
+      ],
+      "explanation_ru": "L'incendie мужского рода."
+    },
+    {
+      "id": "b1-m17-l1-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Une personne ___ trois a un chien.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sur"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "en"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Каждый третий: une sur trois."
+    },
+    {
+      "id": "b1-m17-l1-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La plupart des gens ___ d'accord.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sont"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "a"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Множественное число."
+    },
+    {
+      "id": "b1-m17-l1-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le {1} du ministre est un {2} important.",
+      "text_ru": "Уход министра важное событие.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "départ"
+        },
+        {
+          "id": "b",
+          "text": "événement"
+        },
+        {
+          "id": "c",
+          "text": "partir"
+        },
+        {
+          "id": "d",
+          "text": "titre"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Departure: le départ."
+    },
+    {
+      "id": "b1-m17-l1-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Музей в Лионе посетили три тысячи человек.",
+      "answer": true,
+      "explanation_ru": "« Trois mille personnes. »"
+    },
+    {
+      "id": "b1-m17-l1-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Существительное от naître:",
+      "options": [
+        {
+          "id": "a",
+          "text": "la naissance"
+        },
+        {
+          "id": "b",
+          "text": "la naîtrement"
+        },
+        {
+          "id": "c",
+          "text": "le né"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "La naissance."
+    },
+    {
+      "id": "b1-m17-l1-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Существительное от retourner:",
+      "options": [
+        {
+          "id": "a",
+          "text": "le retour"
+        },
+        {
+          "id": "b",
+          "text": "la retournation"
+        },
+        {
+          "id": "c",
+          "text": "le retourne"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Le retour."
+    },
+    {
+      "id": "b1-m17-l1-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Существительное от changer:",
+      "options": [
+        {
+          "id": "a",
+          "text": "le changement"
+        },
+        {
+          "id": "b",
+          "text": "la changure"
+        },
+        {
+          "id": "c",
+          "text": "le changeage"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "-ment."
+    },
+    {
+      "id": "b1-m17-l1-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Заголовок для « Le musée a fermé » :",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fermeture du musée"
+        },
+        {
+          "id": "b",
+          "text": "Ouverture du musée"
+        },
+        {
+          "id": "c",
+          "text": "Le musée ferme-t-il ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Fermer → fermeture."
+    },
+    {
+      "id": "b1-m17-l1-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ arrivée du train est à midi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'"
+        },
+        {
+          "id": "b",
+          "text": "Le"
+        },
+        {
+          "id": "c",
+          "text": "La"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед гласной."
+    },
+    {
+      "id": "b1-m17-l1-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Dix ___ cent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pour"
+        },
+        {
+          "id": "b",
+          "text": "sur"
+        },
+        {
+          "id": "c",
+          "text": "par"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Pour cent."
+    },
+    {
+      "id": "b1-m17-l1-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} de deux lignes : les {2} attendent.",
+      "text_ru": "Закрытие двух линий: пассажиры ждут.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Fermeture"
+        },
+        {
+          "id": "b",
+          "text": "voyageurs"
+        },
+        {
+          "id": "c",
+          "text": "Fermé"
+        },
+        {
+          "id": "d",
+          "text": "voyages"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Существительное вместо глагола."
+    },
+    {
+      "id": "b1-m17-l1-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Une {1} importante : la {2} d'un hôpital.",
+      "text_ru": "Важная новость: строительство больницы.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "nouvelle"
+        },
+        {
+          "id": "b",
+          "text": "construction"
+        },
+        {
+          "id": "c",
+          "text": "nouveau"
+        },
+        {
+          "id": "d",
+          "text": "constructeur"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Construire → construction."
+    },
+    {
+      "id": "b1-m17-l1-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Deux personnes sur {1} lisent les {2} sur leur portable.",
+      "text_ru": "Двое из трёх читают новости с телефона.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "trois"
+        },
+        {
+          "id": "b",
+          "text": "actualités"
+        },
+        {
+          "id": "c",
+          "text": "troisième"
+        },
+        {
+          "id": "d",
+          "text": "journal"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Sur trois."
+    },
+    {
+      "id": "b1-m17-l1-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините заголовок с фразой.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Baisse des prix",
+          "right": "Les prix ont baissé."
+        },
+        {
+          "id": "p2",
+          "left": "Hausse des prix",
+          "right": "Les prix ont augmenté."
+        },
+        {
+          "id": "p3",
+          "left": "Départ du chef",
+          "right": "Le chef est parti."
+        },
+        {
+          "id": "p4",
+          "left": "Retour du soleil",
+          "right": "Il fait de nouveau beau."
+        }
+      ],
+      "explanation_ru": "Учитесь разворачивать заголовки."
+    },
+    {
+      "id": "b1-m17-l1-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В заголовках часто нет глагола.",
+      "answer": true,
+      "explanation_ru": "Grève des transports."
+    },
+    {
+      "id": "b1-m17-l1-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "La changement: правильный род.",
+      "answer": false,
+      "explanation_ru": "Le changement."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "b1-m17-l1-q011",
+      "b1-m17-l1-q012",
+      "b1-m17-l1-q013",
+      "b1-m17-l1-q014",
+      "b1-m17-l1-q015",
+      "b1-m17-l1-q016",
+      "b1-m17-l1-q017",
+      "b1-m17-l1-q018",
+      "b1-m17-l1-q019",
+      "b1-m17-l1-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "b1-m17-l1-q031",
+          "b1-m17-l1-q032",
+          "b1-m17-l1-q033",
+          "b1-m17-l1-q034",
+          "b1-m17-l1-q035",
+          "b1-m17-l1-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "b1-m17-l1-q037",
+          "b1-m17-l1-q038",
+          "b1-m17-l1-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "b1-m17-l1-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "b1-m17-l1-q041",
+          "b1-m17-l1-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

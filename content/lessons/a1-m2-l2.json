@@ -1,0 +1,2191 @@
+{
+  "schema_version": 1,
+  "id": "a1-m2-l2",
+  "title_ru": "Какой он?",
+  "title_fr": "Il est comment ?",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m2-l2-s01",
+        "translation_ru": "Моей подруге Оксане тридцать лет.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "amie",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "подруга"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "Oksana",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "trente",
+            "lemma_ids": [
+              "trente-num"
+            ],
+            "gloss_ru": "тридцать"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t4",
+              "s01-t5",
+              "s01-t6"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "trente-num",
+              "an-noun"
+            ],
+            "gloss_ru": "(возраст) тридцать лет"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l2/s01.mp3"
+      },
+      {
+        "id": "a1-m2-l2-s02",
+        "translation_ru": "Она высокая и стройная.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "grande",
+            "lemma_ids": [
+              "grand-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "большая"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "mince",
+            "lemma_ids": [
+              "mince-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "стройная",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "В женском роде слышно [d]: grand [gʁɑ̃], но grande [gʁɑ̃d].",
+        "audio": "audio/dialogues/a1-m2-l2/s02.mp3"
+      },
+      {
+        "id": "a1-m2-l2-s03",
+        "translation_ru": "У неё длинные волосы и голубые глаза.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "cheveux",
+            "lemma_ids": [
+              "cheveu-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "волосы"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "longs",
+            "lemma_ids": [
+              "long-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "длинные"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "yeux",
+            "lemma_ids": [
+              "œil-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "глаза"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "bleus",
+            "lemma_ids": [
+              "bleu-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "голубые",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "О внешности говорят avoir + les: elle a les yeux bleus.",
+        "audio": "audio/dialogues/a1-m2-l2/s03.mp3"
+      },
+      {
+        "id": "a1-m2-l2-s04",
+        "translation_ru": "Она темноволосая и носит очки.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "brune",
+            "lemma_ids": [
+              "brun-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "темноволосая"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "porte",
+            "lemma_ids": [
+              "porter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "носит"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "lunettes",
+            "lemma_ids": [
+              "lunettes-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "очки",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l2/s04.mp3"
+      },
+      {
+        "id": "a1-m2-l2-s05",
+        "translation_ru": "Её муж Люка невысокий и светловолосый.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "Lucas",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "petit",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "gloss_ru": "маленький"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "blond",
+            "lemma_ids": [
+              "blond-adj"
+            ],
+            "gloss_ru": "светловолосый",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l2/s05.mp3"
+      },
+      {
+        "id": "a1-m2-l2-s06",
+        "translation_ru": "Он немного застенчивый, но очень добрый.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "peu",
+            "lemma_ids": [
+              "peu-adv"
+            ],
+            "gloss_ru": "мало"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "timide",
+            "lemma_ids": [
+              "timide-adj"
+            ],
+            "gloss_ru": "застенчивый",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "gentil",
+            "lemma_ids": [
+              "gentil-adj"
+            ],
+            "gloss_ru": "добрый",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t3",
+              "s06-t4"
+            ],
+            "lemma_ids": [
+              "un-det",
+              "peu-adv"
+            ],
+            "gloss_ru": "немного"
+          }
+        ],
+        "note_ru": "В gentil последняя l не читается. В gentille слышно [j].",
+        "audio": "audio/dialogues/a1-m2-l2/s06.mp3"
+      },
+      {
+        "id": "a1-m2-l2-s07",
+        "translation_ru": "Их дочь Эмма забавная и всегда довольная.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Leur",
+            "lemma_ids": [
+              "leur-det"
+            ],
+            "gloss_ru": "их"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дочь"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "Emma",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "drôle",
+            "lemma_ids": [
+              "drôle-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "забавная"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "toujours",
+            "lemma_ids": [
+              "toujours-adv"
+            ],
+            "gloss_ru": "всегда"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "contente",
+            "lemma_ids": [
+              "content-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "довольная",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Drôle, timide, mince уже кончаются на -e: в женском роде они не меняются.",
+        "audio": "audio/dialogues/a1-m2-l2/s07.mp3"
+      },
+      {
+        "id": "a1-m2-l2-s08",
+        "translation_ru": "Это красивая маленькая девочка.",
+        "tokens": [
+          {
+            "token_id": "s08-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s08-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s08-t3",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s08-t4",
+            "surface": "belle",
+            "lemma_ids": [
+              "beau-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "красивая"
+          },
+          {
+            "token_id": "s08-t5",
+            "surface": "petite",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "маленькая"
+          },
+          {
+            "token_id": "s08-t6",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "девочка, девушка",
+            "glue_next": true
+          },
+          {
+            "token_id": "s08-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s08-u1",
+            "type": "expression",
+            "token_ids": [
+              "s08-t1",
+              "s08-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "Короткие частые слова beau, petit, grand, jeune, vieux стоят перед существительным.",
+        "audio": "audio/dialogues/a1-m2-l2/s08.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "comment-adv",
+        "example_fr": "Il est comment ?",
+        "example_ru": "Какой он?",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-comment-adv.mp3"
+      },
+      {
+        "lemma_id": "homme-noun",
+        "example_fr": "Qui est cet homme, sur la photo ?",
+        "example_ru": "Кто этот мужчина на фотографии?",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-homme-noun.mp3"
+      },
+      {
+        "lemma_id": "jeune-adj",
+        "example_fr": "Et la jeune femme blonde avec les cheveux courts ?",
+        "example_ru": "А молодая блондинка с короткими волосами?",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-jeune-adj.mp3"
+      },
+      {
+        "lemma_id": "vieux-adj",
+        "example_fr": "Mon grand-père est vieux.",
+        "example_ru": "Мой дедушка старый.",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-vieux-adj.mp3"
+      },
+      {
+        "lemma_id": "beau-adj",
+        "example_fr": "Ton fils est beau.",
+        "example_ru": "Твой сын красивый.",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-beau-adj.mp3"
+      },
+      {
+        "lemma_id": "gentil-adj",
+        "example_fr": "Elle est très gentille.",
+        "example_ru": "Она очень добрая.",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-gentil-adj.mp3"
+      },
+      {
+        "lemma_id": "drôle-adj",
+        "example_fr": "Il est timide, mais très drôle.",
+        "example_ru": "Он застенчивый, но очень забавный.",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-drole-adj.mp3"
+      },
+      {
+        "lemma_id": "timide-adj",
+        "example_fr": "Il est timide, mais très drôle.",
+        "example_ru": "Он застенчивый, но очень забавный.",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-timide-adj.mp3"
+      },
+      {
+        "lemma_id": "brun-adj",
+        "example_fr": "Elle est brune et elle porte des lunettes.",
+        "example_ru": "Она темноволосая и носит очки.",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-brun-adj.mp3"
+      },
+      {
+        "lemma_id": "blond-adj",
+        "example_fr": "Son mari Lucas est petit et blond.",
+        "example_ru": "Её муж Люка невысокий и светловолосый.",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-blond-adj.mp3"
+      },
+      {
+        "lemma_id": "cheveu-noun",
+        "example_fr": "Elle a les cheveux longs et les yeux bleus.",
+        "example_ru": "У неё длинные волосы и голубые глаза.",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-cheveu-noun.mp3"
+      },
+      {
+        "lemma_id": "œil-noun",
+        "example_fr": "Elle a de beaux yeux !",
+        "example_ru": "У неё красивые глаза!",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-oeil-noun.mp3"
+      },
+      {
+        "lemma_id": "yeux-noun",
+        "example_fr": "Elle a de beaux yeux !",
+        "example_ru": "У неё красивые глаза!",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-yeux-noun.mp3"
+      },
+      {
+        "lemma_id": "bleu-adj",
+        "example_fr": "Elle a les cheveux longs et les yeux bleus.",
+        "example_ru": "У неё длинные волосы и голубые глаза.",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-bleu-adj.mp3"
+      },
+      {
+        "lemma_id": "long-adj",
+        "example_fr": "Elle a les cheveux longs.",
+        "example_ru": "У неё длинные волосы.",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-long-adj.mp3"
+      },
+      {
+        "lemma_id": "court-adj",
+        "example_fr": "Et la jeune femme blonde avec les cheveux courts ?",
+        "example_ru": "А молодая блондинка с короткими волосами?",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-court-adj.mp3"
+      },
+      {
+        "lemma_id": "mince-adj",
+        "example_fr": "Elle est grande et mince.",
+        "example_ru": "Она высокая и стройная.",
+        "example_audio": "audio/dialogues/a1-m2-l2/ex-mince-adj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m2-l2-g01",
+        "title_ru": "Мужчина и женщина",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Прилагательное получает -e в женском роде и -s во множественном числе."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "он",
+                "grand, petit, blond",
+                "он высокий"
+              ],
+              [
+                "она",
+                "grande, petite, blonde",
+                "она высокая"
+              ],
+              [
+                "они",
+                "grands, petits, blonds",
+                "они высокие"
+              ],
+              [
+                "они (ж.)",
+                "grandes, petites, blondes",
+                "они высокие"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "От -e оживает последняя согласная: petit [pəti], petite [pətit]."
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l2-g02",
+        "title_ru": "Особые формы",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "beau",
+                "belle",
+                "красивый"
+              ],
+              [
+                "vieux",
+                "vieille",
+                "старый"
+              ],
+              [
+                "gentil",
+                "gentille",
+                "добрый"
+              ],
+              [
+                "long",
+                "longue",
+                "длинный"
+              ],
+              [
+                "timide, jeune",
+                "timide, jeune",
+                "не меняются"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l2-g03",
+        "title_ru": "Куда поставить прилагательное",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Обычно после существительного: les yeux bleus. Но короткие частые слова стоят перед ним: petit, grand, beau, jeune, vieux, bon."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "une femme blonde",
+                "ru": "светловолосая женщина"
+              },
+              {
+                "fr": "une petite fille",
+                "ru": "маленькая девочка"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Запомните: внешность и характер человека называют с être (elle est grande), а глаза и волосы с avoir (elle a les yeux bleus)."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Кто этот человек?",
+    "lines": [
+      {
+        "id": "a1-m2-l2-d01",
+        "translation_ru": "Кто этот мужчина на фотографии?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "cet",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "homme",
+            "lemma_ids": [
+              "homme-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мужчина",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "photo",
+            "lemma_ids": [
+              "photo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "фотография"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Перед гласной и немым h вместо ce говорят cet: cet homme.",
+        "audio": "audio/dialogues/a1-m2-l2/d01.mp3"
+      },
+      {
+        "id": "a1-m2-l2-d02",
+        "translation_ru": "Высокий брюнет? Это Марк, мой коллега.",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "grand",
+            "lemma_ids": [
+              "grand-adj"
+            ],
+            "gloss_ru": "большой"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "brun",
+            "lemma_ids": [
+              "brun-adj"
+            ],
+            "gloss_ru": "темноволосый"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "Marc",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "collègue",
+            "lemma_ids": [
+              "collègue-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "коллега",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t5",
+              "d02-t6"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l2/d02.mp3"
+      },
+      {
+        "id": "a1-m2-l2-d03",
+        "translation_ru": "Он красивый! Какой он?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "beau",
+            "lemma_ids": [
+              "beau-adj"
+            ],
+            "gloss_ru": "красивый"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "comment",
+            "lemma_ids": [
+              "comment-adv"
+            ],
+            "gloss_ru": "как"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Il est comment ? спрашивает и о внешности, и о характере.",
+        "audio": "audio/dialogues/a1-m2-l2/d03.mp3"
+      },
+      {
+        "id": "a1-m2-l2-d04",
+        "translation_ru": "Он застенчивый, но очень забавный.",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "timide",
+            "lemma_ids": [
+              "timide-adj"
+            ],
+            "gloss_ru": "застенчивый",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "drôle",
+            "lemma_ids": [
+              "drôle-adj"
+            ],
+            "gloss_ru": "забавный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l2/d04.mp3"
+      },
+      {
+        "id": "a1-m2-l2-d05",
+        "translation_ru": "А молодая блондинка с короткими волосами?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "jeune",
+            "lemma_ids": [
+              "jeune-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "молодая"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "femme",
+            "lemma_ids": [
+              "femme-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "женщина"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "blonde",
+            "lemma_ids": [
+              "blond-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "светловолосая"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "cheveux",
+            "lemma_ids": [
+              "cheveu-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "волосы"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "courts",
+            "lemma_ids": [
+              "court-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "короткие"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l2/d05.mp3"
+      },
+      {
+        "id": "a1-m2-l2-d06",
+        "translation_ru": "Это Леа, его сестра. Она очень добрая.",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "Léa",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "sa",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "sœur",
+            "lemma_ids": [
+              "sœur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сестра",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "gentille",
+            "lemma_ids": [
+              "gentil-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "добрая",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t1",
+              "d06-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l2/d06.mp3"
+      },
+      {
+        "id": "a1-m2-l2-d07",
+        "translation_ru": "У неё красивые глаза!",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "beaux",
+            "lemma_ids": [
+              "beau-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "красивые"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "yeux",
+            "lemma_ids": [
+              "œil-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "глаза"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Перед прилагательным во множественном числе вместо des ставят de: de beaux yeux.",
+        "audio": "audio/dialogues/a1-m2-l2/d07.mp3"
+      },
+      {
+        "id": "a1-m2-l2-d08",
+        "translation_ru": "Это правда!",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "vrai",
+            "lemma_ids": [
+              "vrai-adj"
+            ],
+            "gloss_ru": "правда"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t1",
+              "d08-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l2/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m2-l2-q001",
+      "a1-m2-l2-q002",
+      "a1-m2-l2-q003",
+      "a1-m2-l2-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m2-l2-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто такой Марк?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Коллега Поля"
+        },
+        {
+          "id": "b",
+          "text": "Брат Поля"
+        },
+        {
+          "id": "c",
+          "text": "Муж Нины"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« C'est Marc, mon collègue. »"
+    },
+    {
+      "id": "a1-m2-l2-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какой Марк?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Застенчивый, но забавный"
+        },
+        {
+          "id": "b",
+          "text": "Серьёзный и строгий"
+        },
+        {
+          "id": "c",
+          "text": "Пожилой и добрый"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Il est timide, mais très drôle. »"
+    },
+    {
+      "id": "a1-m2-l2-q003",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "У Леи длинные волосы.",
+      "answer": false,
+      "explanation_ru": "« Avec les cheveux courts »: у неё короткие волосы."
+    },
+    {
+      "id": "a1-m2-l2-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Леа сестра Марка.",
+      "answer": true,
+      "explanation_ru": "« C'est Léa, sa sœur. »"
+    },
+    {
+      "id": "a1-m2-l2-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините противоположности.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "grand",
+          "right": "petit"
+        },
+        {
+          "id": "p2",
+          "left": "jeune",
+          "right": "vieux"
+        },
+        {
+          "id": "p3",
+          "left": "long",
+          "right": "court"
+        },
+        {
+          "id": "p4",
+          "left": "brun",
+          "right": "blond"
+        }
+      ],
+      "explanation_ru": "Так слова запоминаются быстрее."
+    },
+    {
+      "id": "a1-m2-l2-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle est ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "grande"
+        },
+        {
+          "id": "b",
+          "text": "grand"
+        },
+        {
+          "id": "c",
+          "text": "grands"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "О женщине: grande, и d слышна."
+    },
+    {
+      "id": "a1-m2-l2-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Oksana a les yeux ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bleus"
+        },
+        {
+          "id": "b",
+          "text": "bleu"
+        },
+        {
+          "id": "c",
+          "text": "bleue"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Yeux мужского рода, множественное число."
+    },
+    {
+      "id": "a1-m2-l2-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Она красивая»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est belle."
+        },
+        {
+          "id": "b",
+          "text": "Elle est beau."
+        },
+        {
+          "id": "c",
+          "text": "Elle a belle."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Beau в женском роде belle."
+    },
+    {
+      "id": "a1-m2-l2-q015",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il {1} blond et il {2} les yeux bleus.",
+      "text_ru": "Он светловолосый, и у него голубые глаза.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "est"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "es"
+        },
+        {
+          "id": "d",
+          "text": "ont"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Он какой: est. У него глаза: a."
+    },
+    {
+      "id": "a1-m2-l2-q016",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где правильный порядок слов?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une petite fille"
+        },
+        {
+          "id": "b",
+          "text": "une fille petite"
+        },
+        {
+          "id": "c",
+          "text": "petite une fille"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Petit стоит перед существительным."
+    },
+    {
+      "id": "a1-m2-l2-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините мужскую и женскую форму.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "gentil",
+          "right": "gentille"
+        },
+        {
+          "id": "p2",
+          "left": "vieux",
+          "right": "vieille"
+        },
+        {
+          "id": "p3",
+          "left": "beau",
+          "right": "belle"
+        },
+        {
+          "id": "p4",
+          "left": "long",
+          "right": "longue"
+        },
+        {
+          "id": "p5",
+          "left": "timide",
+          "right": "timide"
+        }
+      ],
+      "explanation_ru": "Эти формы нужно просто запомнить."
+    },
+    {
+      "id": "a1-m2-l2-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ homme est très gentil.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cet"
+        },
+        {
+          "id": "b",
+          "text": "Ce"
+        },
+        {
+          "id": "c",
+          "text": "Cette"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Homme мужского рода с немым h: cet homme."
+    },
+    {
+      "id": "a1-m2-l2-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle a les cheveux {1} et elle est {2}.",
+      "text_ru": "У неё короткие волосы, и она стройная.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "courts"
+        },
+        {
+          "id": "b",
+          "text": "mince"
+        },
+        {
+          "id": "c",
+          "text": "court"
+        },
+        {
+          "id": "d",
+          "text": "minces"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Cheveux множественное число: courts. Mince не меняется."
+    },
+    {
+      "id": "a1-m2-l2-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Люка высокий брюнет.",
+      "answer": false,
+      "explanation_ru": "В тексте: « Lucas est petit et blond. »"
+    },
+    {
+      "id": "a1-m2-l2-q021",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mes grands-parents sont ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vieux"
+        },
+        {
+          "id": "b",
+          "text": "vieille"
+        },
+        {
+          "id": "c",
+          "text": "vieil"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vieux уже кончается на -x, во множественном числе не меняется."
+    },
+    {
+      "id": "a1-m2-l2-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ma sœur est ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "blonde"
+        },
+        {
+          "id": "b",
+          "text": "blond"
+        },
+        {
+          "id": "c",
+          "text": "blonds"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "О женщине: blonde."
+    },
+    {
+      "id": "a1-m2-l2-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est une ___ photo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "belle"
+        },
+        {
+          "id": "b",
+          "text": "beau"
+        },
+        {
+          "id": "c",
+          "text": "bel"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Photo женского рода: belle photo."
+    },
+    {
+      "id": "a1-m2-l2-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils ont les cheveux ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "longs"
+        },
+        {
+          "id": "b",
+          "text": "long"
+        },
+        {
+          "id": "c",
+          "text": "longue"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Cheveux множественное число мужского рода."
+    },
+    {
+      "id": "a1-m2-l2-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить «Какой он?» о человеке",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est comment ?"
+        },
+        {
+          "id": "b",
+          "text": "Il est qui ?"
+        },
+        {
+          "id": "c",
+          "text": "Il est où ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Comment: как, какой."
+    },
+    {
+      "id": "a1-m2-l2-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mon père ___ des lunettes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "porte"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "a les"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Porter des lunettes: носить очки."
+    },
+    {
+      "id": "a1-m2-l2-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Leurs filles sont ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gentilles"
+        },
+        {
+          "id": "b",
+          "text": "gentils"
+        },
+        {
+          "id": "c",
+          "text": "gentille"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Женский род, множественное число."
+    },
+    {
+      "id": "a1-m2-l2-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle est {1}, mais son mari est {2}.",
+      "text_ru": "Она высокая, а её муж невысокий.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "grande"
+        },
+        {
+          "id": "b",
+          "text": "petit"
+        },
+        {
+          "id": "c",
+          "text": "grand"
+        },
+        {
+          "id": "d",
+          "text": "petite"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Она: grande. Он: petit."
+    },
+    {
+      "id": "a1-m2-l2-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "C'est un {1} homme avec les yeux {2}.",
+      "text_ru": "Это молодой человек с голубыми глазами.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "jeune"
+        },
+        {
+          "id": "b",
+          "text": "bleus"
+        },
+        {
+          "id": "c",
+          "text": "jeunes"
+        },
+        {
+          "id": "d",
+          "text": "bleu"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Jeune перед существительным, bleus после."
+    },
+    {
+      "id": "a1-m2-l2-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Emma {1} petite et elle {2} les cheveux courts.",
+      "text_ru": "Эмма маленькая, и у неё короткие волосы.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "est"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "ont"
+        },
+        {
+          "id": "d",
+          "text": "es"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Est: какая. A: что у неё есть."
+    },
+    {
+      "id": "a1-m2-l2-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "drôle",
+          "right": "забавный"
+        },
+        {
+          "id": "p2",
+          "left": "timide",
+          "right": "застенчивый"
+        },
+        {
+          "id": "p3",
+          "left": "gentil",
+          "right": "добрый"
+        },
+        {
+          "id": "p4",
+          "left": "mince",
+          "right": "стройный"
+        }
+      ],
+      "explanation_ru": "Drôle, timide, mince одинаковы для мужчин и женщин."
+    },
+    {
+      "id": "a1-m2-l2-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Слова timide и drôle в женском роде не меняются.",
+      "answer": true,
+      "explanation_ru": "Они уже оканчиваются на -e."
+    },
+    {
+      "id": "a1-m2-l2-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "О цвете глаз говорят с глаголом être: elle est les yeux bleus.",
+      "answer": false,
+      "explanation_ru": "Нужен avoir: elle a les yeux bleus."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m2-l2-q011",
+      "a1-m2-l2-q012",
+      "a1-m2-l2-q013",
+      "a1-m2-l2-q014",
+      "a1-m2-l2-q015",
+      "a1-m2-l2-q016",
+      "a1-m2-l2-q017",
+      "a1-m2-l2-q018",
+      "a1-m2-l2-q019",
+      "a1-m2-l2-q020",
+      "a1-m2-l2-q021"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m2-l2-q031",
+          "a1-m2-l2-q032",
+          "a1-m2-l2-q033",
+          "a1-m2-l2-q034",
+          "a1-m2-l2-q035",
+          "a1-m2-l2-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l2-q037",
+          "a1-m2-l2-q038",
+          "a1-m2-l2-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l2-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l2-q041",
+          "a1-m2-l2-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

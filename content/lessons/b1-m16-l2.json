@@ -1,0 +1,2501 @@
+{
+  "schema_version": 1,
+  "id": "b1-m16-l2",
+  "title_ru": "На вашем месте",
+  "title_fr": "À votre place…",
+  "intro": {
+    "sentences": [
+      {
+        "id": "b1-m16-l2-s01",
+        "translation_ru": "«Я полгода живу в Лилле и чувствую себя одинокой. Что бы вы сделали на моём месте? Ирина»",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "vis",
+            "lemma_ids": [
+              "voir-verb"
+            ],
+            "gloss_ru": "видеть"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "Lille",
+            "lemma_ids": [],
+            "gloss_ru": "Лилль"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "six",
+            "lemma_ids": [
+              "six-num"
+            ],
+            "gloss_ru": "шесть"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "mois",
+            "lemma_ids": [
+              "mois-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месяц"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "sens",
+            "lemma_ids": [
+              "se-sentir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "чувствую себя"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "seule",
+            "lemma_ids": [
+              "seul-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "одна",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": "Que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s01-t16",
+            "surface": "feriez-vous",
+            "lemma_ids": [
+              "faire-verb",
+              "vous-pron"
+            ],
+            "form_ru": "conditionnel, vous",
+            "gloss_ru": "сделали бы",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "s01-t17",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t18",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s01-t19",
+            "surface": "place",
+            "lemma_ids": [
+              "place-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "площадь"
+          },
+          {
+            "token_id": "s01-t20",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t21",
+            "surface": "Iryna",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t22",
+            "surface": "»",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s01-t11",
+              "s01-t12"
+            ],
+            "lemma_ids": [
+              "se-sentir-verb"
+            ],
+            "gloss_ru": "чувствую себя"
+          }
+        ],
+        "note_ru": "À ma place, à votre place + conditionnel: самый частый способ посоветовать.",
+        "audio": "audio/dialogues/b1-m16-l2/s01.mp3"
+      },
+      {
+        "id": "b1-m16-l2-s02",
+        "translation_ru": "Дорогая Ирина, на вашем месте я начала бы с какого-нибудь занятия.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Chère",
+            "lemma_ids": [
+              "cher-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "дорога"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "Iryna",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "place",
+            "lemma_ids": [
+              "place-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "площадь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "commencerais",
+            "lemma_ids": [
+              "commencer-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "начала бы"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "activité",
+            "lemma_ids": [
+              "activité-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "занятие",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Commencer par: «начать с».",
+        "audio": "audio/dialogues/b1-m16-l2/s02.mp3"
+      },
+      {
+        "id": "b1-m16-l2-s03",
+        "translation_ru": "Вы могли бы записаться в танцевальный или книжный клуб.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "pourriez",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "conditionnel, vous",
+            "gloss_ru": "смогли бы"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "inscrire",
+            "lemma_ids": [
+              "s-inscrire-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "записываться"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "club",
+            "lemma_ids": [
+              "club-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "клуб"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "danse",
+            "lemma_ids": [
+              "danse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "танец"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "ou",
+            "lemma_ids": [
+              "ou-conj"
+            ],
+            "gloss_ru": "или"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "lecture",
+            "lemma_ids": [
+              "lecture-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "чтение",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s03-t3",
+              "s03-t4"
+            ],
+            "lemma_ids": [
+              "s-inscrire-verb"
+            ],
+            "gloss_ru": "записываться"
+          }
+        ],
+        "note_ru": "Vous pourriez «вы могли бы», vous devriez «вам следовало бы»: мягкие советы.",
+        "audio": "audio/dialogues/b1-m16-l2/s03.mp3"
+      },
+      {
+        "id": "b1-m16-l2-s04",
+        "translation_ru": "Вам стоило бы и пригласить коллегу на кофе.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "devriez",
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "form_ru": "conditionnel, vous",
+            "gloss_ru": "должны были бы"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "aussi",
+            "lemma_ids": [
+              "aussi-adv"
+            ],
+            "gloss_ru": "тоже"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "inviter",
+            "lemma_ids": [
+              "inviter-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "приглашать"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "collègue",
+            "lemma_ids": [
+              "collègue-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "коллега"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "prendre",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "брать"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кофе",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m16-l2/s04.mp3"
+      },
+      {
+        "id": "b1-m16-l2-s05",
+        "translation_ru": "Лучше не ждать: часто другие тоже не решаются.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "vaudrait",
+            "lemma_ids": [
+              "valoir-verb"
+            ],
+            "form_ru": "conditionnel, il",
+            "gloss_ru": "стоило бы"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "mieux",
+            "lemma_ids": [
+              "mieux-adv"
+            ],
+            "gloss_ru": "лучше"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "attendre",
+            "lemma_ids": [
+              "attendre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "ждать"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "souvent",
+            "lemma_ids": [
+              "souvent-adv"
+            ],
+            "gloss_ru": "часто",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "autres",
+            "lemma_ids": [
+              "autre-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "другие"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "osent",
+            "lemma_ids": [
+              "oser-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "осмеливаются"
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": "non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет"
+          },
+          {
+            "token_id": "s05-t16",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "больше",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t1",
+              "s05-t2",
+              "s05-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "valoir-verb",
+              "mieux-adv"
+            ],
+            "gloss_ru": "лучше бы"
+          },
+          {
+            "unit_id": "s05-u2",
+            "type": "negation",
+            "token_ids": [
+              "s05-t12",
+              "s05-t13",
+              "s05-t14"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "oser-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не осмеливаются"
+          }
+        ],
+        "note_ru": "Il vaudrait mieux: «лучше бы». Non plus «тоже» с отрицанием, вместо aussi.",
+        "audio": "audio/dialogues/b1-m16-l2/s05.mp3"
+      },
+      {
+        "id": "b1-m16-l2-s06",
+        "translation_ru": "А не написать ли вам в нашу газету, чтобы познакомиться с другими читателями?",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "si",
+            "lemma_ids": [
+              "si-conj"
+            ],
+            "gloss_ru": "если"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "écriviez",
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "form_ru": "imparfait, vous",
+            "gloss_ru": "писали"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "notre",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наш"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "journal",
+            "lemma_ids": [
+              "journal-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "газета"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "rencontrer",
+            "lemma_ids": [
+              "rencontrer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "встретить"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "autres",
+            "lemma_ids": [
+              "autre-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "другие"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "lecteurs",
+            "lemma_ids": [
+              "lecteur-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "читатели"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Et si + imparfait ? «А что, если…?» предложение.",
+        "audio": "audio/dialogues/b1-m16-l2/s06.mp3"
+      },
+      {
+        "id": "b1-m16-l2-s07",
+        "translation_ru": "Держитесь: первый шаг самый трудный.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Courage",
+            "lemma_ids": [
+              "courage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "смелость"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "premier",
+            "lemma_ids": [
+              "premier-adj"
+            ],
+            "gloss_ru": "первый"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "difficile",
+            "lemma_ids": [
+              "difficile-adj"
+            ],
+            "gloss_ru": "трудный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m16-l2/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "conseiller-verb",
+        "example_fr": "Elle va te conseiller.",
+        "example_ru": "Она тебе посоветует.",
+        "example_audio": "audio/dialogues/b1-m16-l2/ex-conseiller-verb.mp3"
+      },
+      {
+        "lemma_id": "problème-noun",
+        "example_fr": "Excusez-moi, il y a un problème : la douche ne marche pas.",
+        "example_ru": "Извините, есть проблема: душ не работает.",
+        "example_audio": "audio/dialogues/b1-m16-l2/ex-probleme-noun.mp3"
+      },
+      {
+        "lemma_id": "situation-noun",
+        "example_fr": "C'est une situation difficile.",
+        "example_ru": "Это трудная ситуация.",
+        "example_audio": "audio/dialogues/b1-m16-l2/ex-situation-noun.mp3"
+      },
+      {
+        "lemma_id": "choix-noun",
+        "example_fr": "Chaque choix a ses avantages et ses inconvénients.",
+        "example_ru": "У каждого выбора свои плюсы и минусы.",
+        "example_audio": "audio/dialogues/b1-m16-l2/ex-choix-noun.mp3"
+      },
+      {
+        "lemma_id": "décision-noun",
+        "example_fr": "Il faut prendre une décision.",
+        "example_ru": "Нужно принять решение.",
+        "example_audio": "audio/dialogues/b1-m16-l2/ex-decision-noun.mp3"
+      },
+      {
+        "lemma_id": "attendre-verb",
+        "example_fr": "Après, j'ai attendu le bus vingt minutes.",
+        "example_ru": "Потом я двадцать минут ждала автобус.",
+        "example_audio": "audio/dialogues/b1-m16-l2/ex-attendre-verb.mp3"
+      },
+      {
+        "lemma_id": "patience-noun",
+        "example_fr": "Un peu de patience !",
+        "example_ru": "Немного терпения!",
+        "example_audio": "audio/dialogues/b1-m16-l2/ex-patience-noun.mp3"
+      },
+      {
+        "lemma_id": "courrier-noun",
+        "example_fr": "C'est elle qui garde les clés et qui distribue le courrier.",
+        "example_ru": "Это она хранит ключи и разносит почту.",
+        "example_audio": "audio/dialogues/b1-m16-l2/ex-courrier-noun.mp3"
+      },
+      {
+        "lemma_id": "lecteur-noun",
+        "example_fr": "Hier, l'écrivaine Oksana Marchenko a rencontré ses lecteurs à la librairie.",
+        "example_ru": "Вчера писательница Оксана Марченко встретилась с читателями в книжном магазине.",
+        "example_audio": "audio/dialogues/b1-m16-l2/ex-lecteur-noun.mp3"
+      },
+      {
+        "lemma_id": "solitude-noun",
+        "example_fr": "Elle aime la solitude.",
+        "example_ru": "Она любит одиночество.",
+        "example_audio": "audio/dialogues/b1-m16-l2/ex-solitude-noun.mp3"
+      },
+      {
+        "lemma_id": "se-sentir-verb",
+        "example_fr": "« Je vis à Lille depuis six mois et je me sens seule.",
+        "example_ru": "«Я полгода живу в Лилле и чувствую себя одинокой.",
+        "example_audio": "audio/dialogues/b1-m16-l2/ex-se-sentir-verb.mp3"
+      },
+      {
+        "lemma_id": "oser-verb",
+        "example_fr": "Il vaudrait mieux ne pas attendre : souvent, les autres n'osent pas non plus.",
+        "example_ru": "Лучше не ждать: часто другие тоже не решаются.",
+        "example_audio": "audio/dialogues/b1-m16-l2/ex-oser-verb.mp3"
+      },
+      {
+        "lemma_id": "hésiter-verb",
+        "example_fr": "J'hésite.",
+        "example_ru": "Сомневаюсь.",
+        "example_audio": "audio/dialogues/b1-m16-l2/ex-hesiter-verb.mp3"
+      },
+      {
+        "lemma_id": "mériter-verb",
+        "example_fr": "Tu mérites mieux.",
+        "example_ru": "Ты заслуживаешь большего.",
+        "example_audio": "audio/dialogues/b1-m16-l2/ex-meriter-verb.mp3"
+      },
+      {
+        "lemma_id": "soutenir-verb",
+        "example_fr": "Mes amis me soutiennent.",
+        "example_ru": "Друзья меня поддерживают.",
+        "example_audio": "audio/dialogues/b1-m16-l2/ex-soutenir-verb.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "b1-m16-l2-g01",
+        "title_ru": "Пять способов посоветовать",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "à ta place",
+                "+ conditionnel",
+                "À ta place, j'attendrais."
+              ],
+              [
+                "tu devrais",
+                "+ инфинитив",
+                "Tu devrais dormir."
+              ],
+              [
+                "tu pourrais",
+                "+ инфинитив",
+                "Tu pourrais l'appeler."
+              ],
+              [
+                "il vaudrait mieux",
+                "+ инфинитив",
+                "Il vaudrait mieux partir."
+              ],
+              [
+                "et si",
+                "+ imparfait",
+                "Et si on sortait ?"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Приказ (Dors !) звучит резче. Чем меньше вы знакомы, тем больше conditionnel."
+          }
+        ]
+      },
+      {
+        "id": "b1-m16-l2-g02",
+        "title_ru": "Si j'étais toi",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Si j'étais vous, je refuserais.",
+                "ru": "Будь я на вашем месте, я бы отказался."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b1-m16-l2-g03",
+        "title_ru": "Aussi и non plus",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "J'aime ça. — Moi aussi.",
+                "ru": "Мне нравится. — Мне тоже."
+              },
+              {
+                "fr": "Je n'aime pas ça. — Moi non plus.",
+                "ru": "Мне не нравится. — Мне тоже."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "По-русски «тоже» одно на оба случая, по-французски два."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Письмо в газету",
+    "lines": [
+      {
+        "id": "b1-m16-l2-d01",
+        "translation_ru": "Не знаю, что делать. Начальник даёт мне слишком много работы.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "sais",
+            "lemma_ids": [
+              "savoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "знаю"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "quoi",
+            "lemma_ids": [
+              "quoi-pron"
+            ],
+            "gloss_ru": "что"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "faire",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "делать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "chef",
+            "lemma_ids": [
+              "chef-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "начальник"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "donne",
+            "lemma_ids": [
+              "donner-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "даёт"
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": "trop",
+            "lemma_ids": [
+              "trop-adv"
+            ],
+            "gloss_ru": "слишком"
+          },
+          {
+            "token_id": "d01-t13",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d01-t14",
+            "surface": "travail",
+            "lemma_ids": [
+              "travail-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "работа",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "negation",
+            "token_ids": [
+              "d01-t2",
+              "d01-t3",
+              "d01-t4"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "savoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не знаю"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l2/d01.mp3"
+      },
+      {
+        "id": "b1-m16-l2-d02",
+        "translation_ru": "На твоём месте я бы с ним об этом поговорила.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "ta",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твоя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "place",
+            "lemma_ids": [
+              "place-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "площадь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "en",
+            "lemma_ids": [
+              "en-pron"
+            ],
+            "gloss_ru": "этого, оттуда"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "parlerais",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "говорила бы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Lui en: «ему об этом». Порядок: сначала lui, потом en.",
+        "audio": "audio/dialogues/b1-m16-l2/d02.mp3"
+      },
+      {
+        "id": "b1-m16-l2-d03",
+        "translation_ru": "Сомневаюсь. Он может рассердиться.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "hésite",
+            "lemma_ids": [
+              "hésiter-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "сомневаюсь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "pourrait",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "conditionnel, il",
+            "gloss_ru": "смог бы"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "se",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "fâcher",
+            "lemma_ids": [
+              "se-fâcher-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "сердиться",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d03-t6",
+              "d03-t7"
+            ],
+            "lemma_ids": [
+              "se-fâcher-verb"
+            ],
+            "gloss_ru": "сердиться"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l2/d03.mp3"
+      },
+      {
+        "id": "b1-m16-l2-d04",
+        "translation_ru": "Тебе стоит подготовить доводы и сохранять спокойствие.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "devrais",
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "form_ru": "conditionnel, tu",
+            "gloss_ru": "должен был бы"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "préparer",
+            "lemma_ids": [
+              "préparer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "готовить"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "arguments",
+            "lemma_ids": [
+              "argument-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "доводы"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "rester",
+            "lemma_ids": [
+              "rester-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "оставаться"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "calme",
+            "lemma_ids": [
+              "calme-adj"
+            ],
+            "gloss_ru": "спокойный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m16-l2/d04.mp3"
+      },
+      {
+        "id": "b1-m16-l2-d05",
+        "translation_ru": "А если он откажет?",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "refusait",
+            "lemma_ids": [
+              "refuser-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "отказывался"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m16-l2/d05.mp3"
+      },
+      {
+        "id": "b1-m16-l2-d06",
+        "translation_ru": "В таком случае лучше поискать другое место. Ты заслуживаешь большего.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "cas",
+            "lemma_ids": [
+              "cas-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "случай",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "vaudrait",
+            "lemma_ids": [
+              "valoir-verb"
+            ],
+            "form_ru": "conditionnel, il",
+            "gloss_ru": "стоило бы"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "mieux",
+            "lemma_ids": [
+              "mieux-adv"
+            ],
+            "gloss_ru": "лучше"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "chercher",
+            "lemma_ids": [
+              "chercher-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "искать"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "autre",
+            "lemma_ids": [
+              "autre-adj"
+            ],
+            "gloss_ru": "другой"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "poste",
+            "lemma_ids": [
+              "poste-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "почта",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": "mérites",
+            "lemma_ids": [
+              "mériter-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "заслуживаешь"
+          },
+          {
+            "token_id": "d06-t15",
+            "surface": "mieux",
+            "lemma_ids": [
+              "mieux-adv"
+            ],
+            "gloss_ru": "лучше",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t5",
+              "d06-t6",
+              "d06-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "valoir-verb",
+              "mieux-adv"
+            ],
+            "gloss_ru": "лучше бы"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l2/d06.mp3"
+      },
+      {
+        "id": "b1-m16-l2-d07",
+        "translation_ru": "А может, пойдёшь со мной?",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "si",
+            "lemma_ids": [
+              "si-conj"
+            ],
+            "gloss_ru": "если"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "venais",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "imparfait, tu",
+            "gloss_ru": "приезжал"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m16-l2/d07.mp3"
+      },
+      {
+        "id": "b1-m16-l2-d08",
+        "translation_ru": "Я? Нет, но я подождала бы тебя в кафе!",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "t'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "тебе, тебя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "attendrais",
+            "lemma_ids": [
+              "attendre-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "ждала бы"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кафе"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m16-l2/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "b1-m16-l2-q001",
+      "b1-m16-l2-q002",
+      "b1-m16-l2-q003",
+      "b1-m16-l2-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "b1-m16-l2-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какая проблема у Тараса?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Слишком много работы"
+        },
+        {
+          "id": "b",
+          "text": "Мало платят"
+        },
+        {
+          "id": "c",
+          "text": "Поссорился с коллегой"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Trop de travail. »"
+    },
+    {
+      "id": "b1-m16-l2-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что советует Нина?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Поговорить с начальником"
+        },
+        {
+          "id": "b",
+          "text": "Уволиться сразу"
+        },
+        {
+          "id": "c",
+          "text": "Молчать"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je lui en parlerais. »"
+    },
+    {
+      "id": "b1-m16-l2-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "А если начальник откажет?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Искать другое место"
+        },
+        {
+          "id": "b",
+          "text": "Подождать год"
+        },
+        {
+          "id": "c",
+          "text": "Пожаловаться"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Chercher un autre poste. »"
+    },
+    {
+      "id": "b1-m16-l2-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Нина пойдёт к начальнику вместе с Тарасом.",
+      "answer": false,
+      "explanation_ru": "« Je t'attendrais au café ! »"
+    },
+    {
+      "id": "b1-m16-l2-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "À ta place, je ___ un médecin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "consulterais"
+        },
+        {
+          "id": "b",
+          "text": "consultais"
+        },
+        {
+          "id": "c",
+          "text": "consulterai"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "À ta place + conditionnel."
+    },
+    {
+      "id": "b1-m16-l2-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu ___ dormir plus. (тебе стоило бы)",
+      "options": [
+        {
+          "id": "a",
+          "text": "devrais"
+        },
+        {
+          "id": "b",
+          "text": "devais"
+        },
+        {
+          "id": "c",
+          "text": "devras"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tu devrais."
+    },
+    {
+      "id": "b1-m16-l2-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Et si on ___ au cinéma ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "allait"
+        },
+        {
+          "id": "b",
+          "text": "irait"
+        },
+        {
+          "id": "c",
+          "text": "ira"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Et si + imparfait."
+    },
+    {
+      "id": "b1-m16-l2-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il ___ mieux attendre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vaudrait"
+        },
+        {
+          "id": "b",
+          "text": "valait que"
+        },
+        {
+          "id": "c",
+          "text": "vaudra que"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Il vaudrait mieux."
+    },
+    {
+      "id": "b1-m16-l2-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "— Je n'aime pas le froid.",
+      "prompt_fr": "— Moi ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "non plus"
+        },
+        {
+          "id": "b",
+          "text": "aussi"
+        },
+        {
+          "id": "c",
+          "text": "si"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С отрицанием: non plus."
+    },
+    {
+      "id": "b1-m16-l2-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "oser",
+          "right": "осмеливаться"
+        },
+        {
+          "id": "p2",
+          "left": "hésiter",
+          "right": "сомневаться"
+        },
+        {
+          "id": "p3",
+          "left": "mériter",
+          "right": "заслуживать"
+        },
+        {
+          "id": "p4",
+          "left": "soutenir",
+          "right": "поддерживать"
+        },
+        {
+          "id": "p5",
+          "left": "la solitude",
+          "right": "одиночество"
+        }
+      ],
+      "explanation_ru": "Je n'ose pas: не решаюсь."
+    },
+    {
+      "id": "b1-m16-l2-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините проблему с советом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Je suis fatigué.",
+          "right": "Tu devrais te coucher tôt."
+        },
+        {
+          "id": "p2",
+          "left": "J'ai mal aux dents.",
+          "right": "À ta place, j'irais chez le dentiste."
+        },
+        {
+          "id": "p3",
+          "left": "Je m'ennuie.",
+          "right": "Et si tu sortais ?"
+        },
+        {
+          "id": "p4",
+          "left": "J'ai perdu mon chat.",
+          "right": "Tu pourrais mettre une affiche."
+        }
+      ],
+      "explanation_ru": "Четыре способа посоветовать."
+    },
+    {
+      "id": "b1-m16-l2-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Si j'{1} toi, je {2} oui.",
+      "text_ru": "На твоём месте я бы согласился.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "étais"
+        },
+        {
+          "id": "b",
+          "text": "dirais"
+        },
+        {
+          "id": "c",
+          "text": "serais"
+        },
+        {
+          "id": "d",
+          "text": "disais"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Si + imparfait."
+    },
+    {
+      "id": "b1-m16-l2-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Vous {1} {2} de ce problème avec elle.",
+      "text_ru": "Вы могли бы поговорить с ней об этой проблеме.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "pourriez"
+        },
+        {
+          "id": "b",
+          "text": "parler"
+        },
+        {
+          "id": "c",
+          "text": "pouviez"
+        },
+        {
+          "id": "d",
+          "text": "parlez"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Pouvoir + инфинитив."
+    },
+    {
+      "id": "b1-m16-l2-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Ирина живёт в Лилле шесть лет.",
+      "answer": false,
+      "explanation_ru": "« Depuis six mois. »"
+    },
+    {
+      "id": "b1-m16-l2-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "À votre place, nous ___ patience.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aurions"
+        },
+        {
+          "id": "b",
+          "text": "avions"
+        },
+        {
+          "id": "c",
+          "text": "aurons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Avoir patience: avoir → aurions."
+    },
+    {
+      "id": "b1-m16-l2-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous ___ essayer cette méthode. (могли бы)",
+      "options": [
+        {
+          "id": "a",
+          "text": "pourriez"
+        },
+        {
+          "id": "b",
+          "text": "pourrez"
+        },
+        {
+          "id": "c",
+          "text": "pouvez bien"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vous pourriez."
+    },
+    {
+      "id": "b1-m16-l2-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Et si tu lui ___ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "téléphonais"
+        },
+        {
+          "id": "b",
+          "text": "téléphonerais"
+        },
+        {
+          "id": "c",
+          "text": "téléphoneras"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Et si + imparfait."
+    },
+    {
+      "id": "b1-m16-l2-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "— J'adore ce film !",
+      "prompt_fr": "— Moi ___ !",
+      "options": [
+        {
+          "id": "a",
+          "text": "aussi"
+        },
+        {
+          "id": "b",
+          "text": "non plus"
+        },
+        {
+          "id": "c",
+          "text": "si"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Без отрицания: aussi."
+    },
+    {
+      "id": "b1-m16-l2-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu ne ___ pas fumer. (не стоило бы)",
+      "options": [
+        {
+          "id": "a",
+          "text": "devrais"
+        },
+        {
+          "id": "b",
+          "text": "devrai"
+        },
+        {
+          "id": "c",
+          "text": "devras"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tu ne devrais pas."
+    },
+    {
+      "id": "b1-m16-l2-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je commencerais ___ le plus facile.",
+      "options": [
+        {
+          "id": "a",
+          "text": "par"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "avec le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Commencer par."
+    },
+    {
+      "id": "b1-m16-l2-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il vaudrait {1} {2} la vérité.",
+      "text_ru": "Лучше сказать правду.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "mieux"
+        },
+        {
+          "id": "b",
+          "text": "dire"
+        },
+        {
+          "id": "c",
+          "text": "meilleur"
+        },
+        {
+          "id": "d",
+          "text": "dis"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Il vaudrait mieux + инфинитив."
+    },
+    {
+      "id": "b1-m16-l2-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "À sa {1}, j'{2} parlé plus tôt.",
+      "text_ru": "На его месте я поговорил бы раньше.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "place"
+        },
+        {
+          "id": "b",
+          "text": "aurais"
+        },
+        {
+          "id": "c",
+          "text": "lieu"
+        },
+        {
+          "id": "d",
+          "text": "avais"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Прошедшее conditionnel, о нём последний урок модуля."
+    },
+    {
+      "id": "b1-m16-l2-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Et si nous {1} un club de {2} ?",
+      "text_ru": "А не открыть ли нам книжный клуб?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ouvrions"
+        },
+        {
+          "id": "b",
+          "text": "lecture"
+        },
+        {
+          "id": "c",
+          "text": "ouvririons"
+        },
+        {
+          "id": "d",
+          "text": "lecteur"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Et si + imparfait."
+    },
+    {
+      "id": "b1-m16-l2-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините фразу и силу совета.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Pars !",
+          "right": "приказ"
+        },
+        {
+          "id": "p2",
+          "left": "Tu dois partir.",
+          "right": "настойчиво"
+        },
+        {
+          "id": "p3",
+          "left": "Tu devrais partir.",
+          "right": "совет"
+        },
+        {
+          "id": "p4",
+          "left": "Tu pourrais partir.",
+          "right": "мягкое предложение"
+        }
+      ],
+      "explanation_ru": "От резкого к мягкому."
+    },
+    {
+      "id": "b1-m16-l2-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Et si on partait ? это предложение.",
+      "answer": true,
+      "explanation_ru": "«А может, уедем?»"
+    },
+    {
+      "id": "b1-m16-l2-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Moi aussi отвечают на фразу с отрицанием.",
+      "answer": false,
+      "explanation_ru": "Moi non plus."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "b1-m16-l2-q011",
+      "b1-m16-l2-q012",
+      "b1-m16-l2-q013",
+      "b1-m16-l2-q014",
+      "b1-m16-l2-q015",
+      "b1-m16-l2-q016",
+      "b1-m16-l2-q017",
+      "b1-m16-l2-q018",
+      "b1-m16-l2-q019",
+      "b1-m16-l2-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "b1-m16-l2-q031",
+          "b1-m16-l2-q032",
+          "b1-m16-l2-q033",
+          "b1-m16-l2-q034",
+          "b1-m16-l2-q035",
+          "b1-m16-l2-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "b1-m16-l2-q037",
+          "b1-m16-l2-q038",
+          "b1-m16-l2-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "b1-m16-l2-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "b1-m16-l2-q041",
+          "b1-m16-l2-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,2432 @@
+{
+  "schema_version": 1,
+  "id": "a1-m3-l2",
+  "title_ru": "Как пройти?",
+  "title_fr": "Demander son chemin",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m3-l2-s01",
+        "translation_ru": "Дойти до вокзала просто.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "aller",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "идти"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "gare",
+            "lemma_ids": [
+              "gare-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вокзал",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "facile",
+            "lemma_ids": [],
+            "gloss_ru": "просто",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t7",
+              "s01-t8"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "Pour + инфинитив: «чтобы дойти».",
+        "audio": "audio/dialogues/a1-m3-l2/s01.mp3"
+      },
+      {
+        "id": "a1-m3-l2-s02",
+        "translation_ru": "Идите прямо до моста.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "allez",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "идёте"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "droit",
+            "lemma_ids": [
+              "droit-adv"
+            ],
+            "gloss_ru": "прямо"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "jusqu'",
+            "lemma_ids": [
+              "jusque-prep"
+            ],
+            "gloss_ru": "до",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "pont",
+            "lemma_ids": [
+              "pont-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мост",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t3",
+              "s02-t4"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "droit-adv"
+            ],
+            "gloss_ru": "прямо"
+          }
+        ],
+        "note_ru": "Droit «прямо» и droite «направо» на слух отличает только последняя [t].",
+        "audio": "audio/dialogues/a1-m3-l2/s02.mp3"
+      },
+      {
+        "id": "a1-m3-l2-s03",
+        "translation_ru": "Переходите мост и поворачиваете направо.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "traversez",
+            "lemma_ids": [
+              "traverser-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "переходите"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "pont",
+            "lemma_ids": [
+              "pont-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мост"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "tournez",
+            "lemma_ids": [
+              "tourner-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "поворачиваете"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "droite",
+            "lemma_ids": [
+              "droite-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "правая сторона",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t8",
+              "s03-t9"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "droite-noun"
+            ],
+            "gloss_ru": "направо, справа"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l2/s03.mp3"
+      },
+      {
+        "id": "a1-m3-l2-s04",
+        "translation_ru": "Сворачиваете на вторую улицу налево.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "prenez",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "берёте"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "deuxième",
+            "lemma_ids": [
+              "deuxième-adj"
+            ],
+            "gloss_ru": "второй"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "rue",
+            "lemma_ids": [
+              "rue-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "улица"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "gauche",
+            "lemma_ids": [
+              "gauche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "левая сторона",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t6",
+              "s04-t7"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "gauche-noun"
+            ],
+            "gloss_ru": "налево, слева"
+          }
+        ],
+        "note_ru": "Prendre la rue: «пойти по улице», буквально «взять улицу».",
+        "audio": "audio/dialogues/a1-m3-l2/s04.mp3"
+      },
+      {
+        "id": "a1-m3-l2-s05",
+        "translation_ru": "У светофора идёте дальше прямо.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "feu",
+            "lemma_ids": [
+              "feu-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "светофор",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "continuez",
+            "lemma_ids": [
+              "continuer-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "продолжаете"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "droit",
+            "lemma_ids": [
+              "droit-adv"
+            ],
+            "gloss_ru": "прямо",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t6",
+              "s05-t7"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "droit-adv"
+            ],
+            "gloss_ru": "прямо"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l2/s05.mp3"
+      },
+      {
+        "id": "a1-m3-l2-s06",
+        "translation_ru": "Вокзал на площади, справа от почты.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "gare",
+            "lemma_ids": [
+              "gare-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вокзал"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "place",
+            "lemma_ids": [
+              "place-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "площадь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "droite",
+            "lemma_ids": [
+              "droite-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "правая сторона"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "poste",
+            "lemma_ids": [
+              "poste-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "почта",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t8",
+              "s06-t9",
+              "s06-t10"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "droite-noun",
+              "de-prep"
+            ],
+            "gloss_ru": "справа от"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l2/s06.mp3"
+      },
+      {
+        "id": "a1-m3-l2-s07",
+        "translation_ru": "Это недалеко: десять минут пешком.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "loin",
+            "lemma_ids": [
+              "loin-adv"
+            ],
+            "gloss_ru": "далеко"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "minutes",
+            "lemma_ids": [
+              "minute-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "минуты"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "pied",
+            "lemma_ids": [
+              "pied-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "нога",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t1",
+              "s07-t2",
+              "s07-t3",
+              "s07-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "ne-particle",
+              "être-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "это не"
+          },
+          {
+            "unit_id": "s07-u2",
+            "type": "expression",
+            "token_ids": [
+              "s07-t9",
+              "s07-t10"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "pied-noun"
+            ],
+            "gloss_ru": "пешком"
+          }
+        ],
+        "note_ru": "«Пешком» всегда à pied, без артикля.",
+        "audio": "audio/dialogues/a1-m3-l2/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "musée-noun",
+        "example_fr": "Le musée est à côté de la poste.",
+        "example_ru": "Музей рядом с почтой.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-musee-noun.mp3"
+      },
+      {
+        "lemma_id": "pharmacie-noun",
+        "example_fr": "Vous allez tout droit jusqu'à la pharmacie.",
+        "example_ru": "Идите прямо до аптеки.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-pharmacie-noun.mp3"
+      },
+      {
+        "lemma_id": "poste-noun",
+        "example_fr": "Le musée est à côté de la poste.",
+        "example_ru": "Музей рядом с почтой.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-poste-noun.mp3"
+      },
+      {
+        "lemma_id": "pont-noun",
+        "example_fr": "Vous allez tout droit jusqu'au pont.",
+        "example_ru": "Идите прямо до моста.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-pont-noun.mp3"
+      },
+      {
+        "lemma_id": "place-noun",
+        "example_fr": "À gauche, puis la place.",
+        "example_ru": "Налево, потом площадь.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-place-noun.mp3"
+      },
+      {
+        "lemma_id": "feu-noun",
+        "example_fr": "Au feu, vous continuez tout droit.",
+        "example_ru": "У светофора идёте дальше прямо.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-feu-noun.mp3"
+      },
+      {
+        "lemma_id": "chemin-noun",
+        "example_fr": "Je cherche mon chemin.",
+        "example_ru": "Я ищу дорогу.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-chemin-noun.mp3"
+      },
+      {
+        "lemma_id": "plan-noun",
+        "example_fr": "J'ai un plan de la ville.",
+        "example_ru": "У меня есть план города.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-plan-noun.mp3"
+      },
+      {
+        "lemma_id": "tourner-verb",
+        "example_fr": "Vous traversez le pont et vous tournez à droite.",
+        "example_ru": "Переходите мост и поворачиваете направо.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-tourner-verb.mp3"
+      },
+      {
+        "lemma_id": "traverser-verb",
+        "example_fr": "Vous traversez le pont et vous tournez à droite.",
+        "example_ru": "Переходите мост и поворачиваете направо.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-traverser-verb.mp3"
+      },
+      {
+        "lemma_id": "continuer-verb",
+        "example_fr": "Au feu, vous continuez tout droit.",
+        "example_ru": "У светофора идёте дальше прямо.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-continuer-verb.mp3"
+      },
+      {
+        "lemma_id": "prendre-verb",
+        "example_fr": "Je prends la première rue.",
+        "example_ru": "Я сворачиваю на первую улицу.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-prendre-verb.mp3"
+      },
+      {
+        "lemma_id": "droite-noun",
+        "example_fr": "La gare est sur la place, à droite de la poste.",
+        "example_ru": "Вокзал на площади, справа от почты.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-droite-noun.mp3"
+      },
+      {
+        "lemma_id": "gauche-noun",
+        "example_fr": "Vous prenez la deuxième rue à gauche.",
+        "example_ru": "Сворачиваете на вторую улицу налево.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-gauche-noun.mp3"
+      },
+      {
+        "lemma_id": "droit-adv",
+        "example_fr": "Au feu, vous continuez tout droit.",
+        "example_ru": "У светофора идёте дальше прямо.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-droit-adv.mp3"
+      },
+      {
+        "lemma_id": "loin-adv",
+        "example_fr": "Ce n'est pas loin : dix minutes à pied.",
+        "example_ru": "Это недалеко: десять минут пешком.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-loin-adv.mp3"
+      },
+      {
+        "lemma_id": "minute-noun",
+        "example_fr": "Ce n'est pas loin : dix minutes à pied.",
+        "example_ru": "Это недалеко: десять минут пешком.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-minute-noun.mp3"
+      },
+      {
+        "lemma_id": "excuser-verb",
+        "example_fr": "Excusez-moi, madame.",
+        "example_ru": "Извините, мадам.",
+        "example_audio": "audio/dialogues/a1-m3-l2/ex-excuser-verb.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m3-l2-g01",
+        "title_ru": "Как спросить дорогу",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Excusez-moi, je cherche la gare.",
+                "ru": "Извините, я ищу вокзал."
+              },
+              {
+                "fr": "Où est le musée, s'il vous plaît ?",
+                "ru": "Где музей, скажите, пожалуйста?"
+              },
+              {
+                "fr": "Pour aller à la poste ?",
+                "ru": "Как пройти на почту?"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Начинайте с bonjour или excusez-moi. Вопрос без приветствия во Франции звучит грубо."
+          }
+        ]
+      },
+      {
+        "id": "a1-m3-l2-g02",
+        "title_ru": "Направления",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "tout droit",
+                "прямо",
+                "[tu dʁwa]"
+              ],
+              [
+                "à droite",
+                "направо",
+                "[a dʁwat]"
+              ],
+              [
+                "à gauche",
+                "налево",
+                "[a goʃ]"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Tout droit и à droite звучат похоже. Слушайте первое слово: tout или à."
+          }
+        ]
+      },
+      {
+        "id": "a1-m3-l2-g03",
+        "title_ru": "Глагол prendre",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je prends",
+                "tu prends",
+                "il prend"
+              ],
+              [
+                "nous prenons",
+                "vous prenez",
+                "ils prennent"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text_ru": "Prendre значит «брать», но с ним говорят и о дороге, и о транспорте: prendre la rue, prendre le bus."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Как пройти к музею?",
+    "lines": [
+      {
+        "id": "a1-m3-l2-d01",
+        "translation_ru": "Извините, месье, я ищу музей.",
+        "speaker": "Туристка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Excusez-moi",
+            "lemma_ids": [
+              "excuser-verb",
+              "moi-pron"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "извиняйте",
+            "note_ru": "Повелительная форма: местоимение стоит после глагола, через дефис.",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "monsieur",
+            "lemma_ids": [
+              "monsieur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месье",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "cherche",
+            "lemma_ids": [
+              "chercher-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "ищу"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "musée",
+            "lemma_ids": [
+              "musée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "музей",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Незнакомого человека сначала приветствуют или извиняются, и добавляют monsieur или madame.",
+        "audio": "audio/dialogues/a1-m3-l2/d01.mp3"
+      },
+      {
+        "id": "a1-m3-l2-d02",
+        "translation_ru": "Это просто. Идите прямо до аптеки.",
+        "speaker": "Прохожий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "simple",
+            "lemma_ids": [],
+            "gloss_ru": "просто",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "allez",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "идёте"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "droit",
+            "lemma_ids": [
+              "droit-adv"
+            ],
+            "gloss_ru": "прямо"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "jusqu'",
+            "lemma_ids": [
+              "jusque-prep"
+            ],
+            "gloss_ru": "до",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "pharmacie",
+            "lemma_ids": [
+              "pharmacie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "аптека",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t7",
+              "d02-t8"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "droit-adv"
+            ],
+            "gloss_ru": "прямо"
+          },
+          {
+            "unit_id": "d02-u2",
+            "type": "expression",
+            "token_ids": [
+              "d02-t1",
+              "d02-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l2/d02.mp3"
+      },
+      {
+        "id": "a1-m3-l2-d03",
+        "translation_ru": "Прямо, хорошо. А потом?",
+        "speaker": "Туристка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "droit",
+            "lemma_ids": [
+              "droit-adv"
+            ],
+            "gloss_ru": "прямо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "accord",
+            "lemma_ids": [
+              "accord-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "согласие",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "après",
+            "lemma_ids": [
+              "après-prep"
+            ],
+            "gloss_ru": "после"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t1",
+              "d03-t2"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "droit-adv"
+            ],
+            "gloss_ru": "прямо"
+          },
+          {
+            "unit_id": "d03-u2",
+            "type": "expression",
+            "token_ids": [
+              "d03-t4",
+              "d03-t5"
+            ],
+            "lemma_ids": [
+              "de-prep",
+              "accord-noun"
+            ],
+            "gloss_ru": "хорошо, согласен"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l2/d03.mp3"
+      },
+      {
+        "id": "a1-m3-l2-d04",
+        "translation_ru": "Поворачиваете налево и переходите площадь.",
+        "speaker": "Прохожий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "tournez",
+            "lemma_ids": [
+              "tourner-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "поворачиваете"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "gauche",
+            "lemma_ids": [
+              "gauche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "левая сторона"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "traversez",
+            "lemma_ids": [
+              "traverser-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "переходите"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "place",
+            "lemma_ids": [
+              "place-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "площадь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t3",
+              "d04-t4"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "gauche-noun"
+            ],
+            "gloss_ru": "налево, слева"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l2/d04.mp3"
+      },
+      {
+        "id": "a1-m3-l2-d05",
+        "translation_ru": "Это далеко?",
+        "speaker": "Туристка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "loin",
+            "lemma_ids": [
+              "loin-adv"
+            ],
+            "gloss_ru": "далеко"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t1",
+              "d05-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l2/d05.mp3"
+      },
+      {
+        "id": "a1-m3-l2-d06",
+        "translation_ru": "Нет, пять минут пешком. Музей рядом с почтой.",
+        "speaker": "Прохожий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "cinq",
+            "lemma_ids": [
+              "cinq-num"
+            ],
+            "gloss_ru": "пять"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "minutes",
+            "lemma_ids": [
+              "minute-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "минуты"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "pied",
+            "lemma_ids": [
+              "pied-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "нога",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "musée",
+            "lemma_ids": [
+              "musée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "музей"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "côté",
+            "lemma_ids": [
+              "côté-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сторона"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t15",
+            "surface": "poste",
+            "lemma_ids": [
+              "poste-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "почта",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t11",
+              "d06-t12",
+              "d06-t13"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "côté-noun",
+              "de-prep"
+            ],
+            "gloss_ru": "рядом с"
+          },
+          {
+            "unit_id": "d06-u2",
+            "type": "expression",
+            "token_ids": [
+              "d06-t5",
+              "d06-t6"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "pied-noun"
+            ],
+            "gloss_ru": "пешком"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l2/d06.mp3"
+      },
+      {
+        "id": "a1-m3-l2-d07",
+        "translation_ru": "Налево, потом площадь. Большое спасибо, месье!",
+        "speaker": "Туристка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "gauche",
+            "lemma_ids": [
+              "gauche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "левая сторона",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "puis",
+            "lemma_ids": [
+              "puis-adv"
+            ],
+            "gloss_ru": "затем"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "place",
+            "lemma_ids": [
+              "place-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "площадь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "Merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "monsieur",
+            "lemma_ids": [
+              "monsieur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месье"
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t1",
+              "d07-t2"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "gauche-noun"
+            ],
+            "gloss_ru": "налево, слева"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l2/d07.mp3"
+      },
+      {
+        "id": "a1-m3-l2-d08",
+        "translation_ru": "Не за что, мадам. Хорошего дня!",
+        "speaker": "Прохожий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "De",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "rien",
+            "lemma_ids": [
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "Bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "journée",
+            "lemma_ids": [
+              "journée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t1",
+              "d08-t2"
+            ],
+            "lemma_ids": [
+              "de-prep",
+              "rien-pron"
+            ],
+            "gloss_ru": "не за что"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l2/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m3-l2-q001",
+      "a1-m3-l2-q002",
+      "a1-m3-l2-q003",
+      "a1-m3-l2-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m3-l2-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что ищет туристка?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Музей"
+        },
+        {
+          "id": "b",
+          "text": "Аптеку"
+        },
+        {
+          "id": "c",
+          "text": "Почту"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je cherche le musée. »"
+    },
+    {
+      "id": "a1-m3-l2-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Куда повернуть у аптеки?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Налево"
+        },
+        {
+          "id": "b",
+          "text": "Направо"
+        },
+        {
+          "id": "c",
+          "text": "Никуда, идти прямо"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Vous tournez à gauche. »"
+    },
+    {
+      "id": "a1-m3-l2-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько идти пешком?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 минут"
+        },
+        {
+          "id": "b",
+          "text": "10 минут"
+        },
+        {
+          "id": "c",
+          "text": "15 минут"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Cinq minutes à pied. »"
+    },
+    {
+      "id": "a1-m3-l2-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Музей рядом с почтой.",
+      "answer": true,
+      "explanation_ru": "« Le musée est à côté de la poste. »"
+    },
+    {
+      "id": "a1-m3-l2-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините выражения с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "tout droit",
+          "right": "прямо"
+        },
+        {
+          "id": "p2",
+          "left": "à droite",
+          "right": "направо"
+        },
+        {
+          "id": "p3",
+          "left": "à gauche",
+          "right": "налево"
+        },
+        {
+          "id": "p4",
+          "left": "à pied",
+          "right": "пешком"
+        },
+        {
+          "id": "p5",
+          "left": "loin",
+          "right": "далеко"
+        }
+      ],
+      "explanation_ru": "Droit и droite различайте по последней [t]."
+    },
+    {
+      "id": "a1-m3-l2-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous ___ le pont.",
+      "options": [
+        {
+          "id": "a",
+          "text": "traversez"
+        },
+        {
+          "id": "b",
+          "text": "tournez"
+        },
+        {
+          "id": "c",
+          "text": "allez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Traverser: переходить мост, площадь, улицу."
+    },
+    {
+      "id": "a1-m3-l2-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous tournez ___ gauche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "À gauche, à droite: без артикля."
+    },
+    {
+      "id": "a1-m3-l2-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ___ la première rue à droite.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prends"
+        },
+        {
+          "id": "b",
+          "text": "prend"
+        },
+        {
+          "id": "c",
+          "text": "prenez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Je prends, с -s на конце."
+    },
+    {
+      "id": "a1-m3-l2-q015",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Vous {1} tout droit {2} la place.",
+      "text_ru": "Идите прямо до площади.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "allez"
+        },
+        {
+          "id": "b",
+          "text": "jusqu'à"
+        },
+        {
+          "id": "c",
+          "text": "tournez"
+        },
+        {
+          "id": "d",
+          "text": "dans"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Jusqu'à: до какого-то места."
+    },
+    {
+      "id": "a1-m3-l2-q016",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как вежливо обратиться к незнакомому мужчине?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Excusez-moi, monsieur."
+        },
+        {
+          "id": "b",
+          "text": "Salut, tu es où ?"
+        },
+        {
+          "id": "c",
+          "text": "Merci, monsieur."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Excusez-moi: извините."
+    },
+    {
+      "id": "a1-m3-l2-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le pont",
+          "right": "мост"
+        },
+        {
+          "id": "p2",
+          "left": "la place",
+          "right": "площадь"
+        },
+        {
+          "id": "p3",
+          "left": "le feu",
+          "right": "светофор"
+        },
+        {
+          "id": "p4",
+          "left": "la rue",
+          "right": "улица"
+        },
+        {
+          "id": "p5",
+          "left": "la poste",
+          "right": "почта"
+        }
+      ],
+      "explanation_ru": "Place значит ещё и «место»."
+    },
+    {
+      "id": "a1-m3-l2-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ aller à la gare, s'il vous plaît ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour"
+        },
+        {
+          "id": "b",
+          "text": "Où"
+        },
+        {
+          "id": "c",
+          "text": "Chez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Pour aller à…: как пройти к…."
+    },
+    {
+      "id": "a1-m3-l2-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "La pharmacie est à {1} et le musée est à {2}.",
+      "text_ru": "Аптека справа, а музей слева.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "droite"
+        },
+        {
+          "id": "b",
+          "text": "gauche"
+        },
+        {
+          "id": "c",
+          "text": "droit"
+        },
+        {
+          "id": "d",
+          "text": "loin"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Справа: à droite, с -e."
+    },
+    {
+      "id": "a1-m3-l2-q020",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как ответить на merci?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De rien."
+        },
+        {
+          "id": "b",
+          "text": "S'il vous plaît."
+        },
+        {
+          "id": "c",
+          "text": "Excusez-moi."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "De rien: не за что."
+    },
+    {
+      "id": "a1-m3-l2-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ la rue.",
+      "options": [
+        {
+          "id": "a",
+          "text": "traversons"
+        },
+        {
+          "id": "b",
+          "text": "traversez"
+        },
+        {
+          "id": "c",
+          "text": "traversent"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous: -ons."
+    },
+    {
+      "id": "a1-m3-l2-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils ___ la deuxième rue à gauche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prennent"
+        },
+        {
+          "id": "b",
+          "text": "prend"
+        },
+        {
+          "id": "c",
+          "text": "prenons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils prennent, с двумя n."
+    },
+    {
+      "id": "a1-m3-l2-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Это недалеко»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce n'est pas loin."
+        },
+        {
+          "id": "b",
+          "text": "Ce est pas loin."
+        },
+        {
+          "id": "c",
+          "text": "C'est loin."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ce n'est pas + слово."
+    },
+    {
+      "id": "a1-m3-l2-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous continuez ___ droit.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tout"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "au"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tout droit: прямо."
+    },
+    {
+      "id": "a1-m3-l2-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je vais à la gare ___ pied.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "au"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "À pied: пешком."
+    },
+    {
+      "id": "a1-m3-l2-q036",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Au feu, vous {1} à {2}.",
+      "text_ru": "У светофора поверните направо.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "tournez"
+        },
+        {
+          "id": "b",
+          "text": "droite"
+        },
+        {
+          "id": "c",
+          "text": "prenez"
+        },
+        {
+          "id": "d",
+          "text": "droit"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Tourner à droite."
+    },
+    {
+      "id": "a1-m3-l2-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Excusez-{1}, madame, je {2} la poste.",
+      "text_ru": "Извините, мадам, я ищу почту.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "moi"
+        },
+        {
+          "id": "b",
+          "text": "cherche"
+        },
+        {
+          "id": "c",
+          "text": "vous"
+        },
+        {
+          "id": "d",
+          "text": "cherchez"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Excusez-moi: извините меня."
+    },
+    {
+      "id": "a1-m3-l2-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le musée est {1} loin : vingt {2} à pied.",
+      "text_ru": "Музей очень далеко: двадцать минут пешком.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "très"
+        },
+        {
+          "id": "b",
+          "text": "minutes"
+        },
+        {
+          "id": "c",
+          "text": "tout"
+        },
+        {
+          "id": "d",
+          "text": "minute"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Très loin: очень далеко. Двадцать минут: minutes с -s."
+    },
+    {
+      "id": "a1-m3-l2-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините начало и конец.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Vous tournez",
+          "right": "à gauche"
+        },
+        {
+          "id": "p2",
+          "left": "Vous traversez",
+          "right": "la place"
+        },
+        {
+          "id": "p3",
+          "left": "Vous allez",
+          "right": "tout droit"
+        },
+        {
+          "id": "p4",
+          "left": "Vous prenez",
+          "right": "la première rue"
+        }
+      ],
+      "explanation_ru": "Каждый глагол дружит со своими словами."
+    },
+    {
+      "id": "a1-m3-l2-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Tout droit значит «направо».",
+      "answer": false,
+      "explanation_ru": "Tout droit прямо, à droite направо."
+    },
+    {
+      "id": "a1-m3-l2-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Musée мужского рода.",
+      "answer": true,
+      "explanation_ru": "Le musée, несмотря на -ée."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m3-l2-q011",
+      "a1-m3-l2-q012",
+      "a1-m3-l2-q013",
+      "a1-m3-l2-q014",
+      "a1-m3-l2-q015",
+      "a1-m3-l2-q016",
+      "a1-m3-l2-q017",
+      "a1-m3-l2-q018",
+      "a1-m3-l2-q019",
+      "a1-m3-l2-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m3-l2-q031",
+          "a1-m3-l2-q032",
+          "a1-m3-l2-q033",
+          "a1-m3-l2-q034",
+          "a1-m3-l2-q035"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m3-l2-q036",
+          "a1-m3-l2-q037",
+          "a1-m3-l2-q038"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m3-l2-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m3-l2-q040",
+          "a1-m3-l2-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

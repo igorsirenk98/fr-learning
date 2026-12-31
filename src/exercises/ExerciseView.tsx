@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from 'preact/hooks';
 import type { Exercise, MatchingExercise, Option, WordBankExercise } from '../content/types';
-import { fraction, type Response } from './score';
+import { fraction, gapRight, type Response } from './score';
 import { shuffle } from './shuffle';
 
 interface Props<E = Exercise> {
@@ -63,7 +63,7 @@ function WordBank({ exercise: e, response, onChange, revealed }: Props<WordBankE
     <p class="prompt fr" lang="fr">{e.text.split(/(\{\w+\})/).map(part => {
       const g = /^\{(\w+)\}$/.exec(part)?.[1];
       if (!g) return part;
-      const right = filled[g] === e.answer[g];
+      const right = gapRight(e, g, filled[g]);
       return <span key={g}>
         <button type="button" disabled={revealed} aria-label={filled[g] ? `Убрать слово ${word(filled[g])}` : `Пропуск ${g}`}
           class={`gap${filled[g] ? '' : ' blank'}${!revealed && current === g ? ' current' : ''}${revealed ? (right ? ' right' : ' wrong') : ''}`}

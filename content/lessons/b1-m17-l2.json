@@ -1,0 +1,2518 @@
+{
+  "schema_version": 1,
+  "id": "b1-m17-l2",
+  "title_ru": "Закон был принят",
+  "title_fr": "La loi a été adoptée",
+  "intro": {
+    "sentences": [
+      {
+        "id": "b1-m17-l2-s01",
+        "translation_ru": "В ночь на среду из музея украли знаменитую картину.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "célèbre",
+            "lemma_ids": [
+              "célèbre-adj"
+            ],
+            "gloss_ru": "знаменитый"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "tableau",
+            "lemma_ids": [
+              "tableau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "картина"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "été",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "volé",
+            "lemma_ids": [
+              "voler-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "украден(а)"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "musée",
+            "lemma_ids": [
+              "musée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "музей"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "nuit",
+            "lemma_ids": [
+              "nuit-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ночь"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "mardi",
+            "lemma_ids": [
+              "mardi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вторник",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "passive",
+            "token_ids": [
+              "s01-t4",
+              "s01-t5",
+              "s01-t6"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "être-verb",
+              "voler-verb"
+            ],
+            "gloss_ru": "был(а) украден(а)"
+          }
+        ],
+        "note_ru": "Пассив: être + причастие. A été volé: être в passé composé + volé. По-русски чаще говорят «украли».",
+        "audio": "audio/dialogues/b1-m17-l2/s01.mp3"
+      },
+      {
+        "id": "b1-m17-l2-s02",
+        "translation_ru": "Окно было разбито, а сторож спал.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "fenêtre",
+            "lemma_ids": [
+              "fenêtre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "окно"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "avait",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "имела"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "été",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "была"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "cassée",
+            "lemma_ids": [
+              "casser-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "разбит(а)"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "gardien",
+            "lemma_ids": [
+              "gardien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "консьерж"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "dormait",
+            "lemma_ids": [
+              "dormir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "спал",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "passive",
+            "token_ids": [
+              "s02-t3",
+              "s02-t4",
+              "s02-t5"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "être-verb",
+              "casser-verb"
+            ],
+            "gloss_ru": "был(а) разбит(а)"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m17-l2/s02.mp3"
+      },
+      {
+        "id": "b1-m17-l2-s03",
+        "translation_ru": "Расследование поручили полиции Нанта.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "enquête",
+            "lemma_ids": [
+              "enquête-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "расследование"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "été",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "была"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "confiée",
+            "lemma_ids": [
+              "confier-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "поручен(а)"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "police",
+            "lemma_ids": [
+              "police-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "полиция"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "Nantes",
+            "lemma_ids": [],
+            "gloss_ru": "Нант",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "passive",
+            "token_ids": [
+              "s03-t3",
+              "s03-t4",
+              "s03-t5"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "être-verb",
+              "confier-verb"
+            ],
+            "gloss_ru": "был(а) поручен(а)"
+          }
+        ],
+        "note_ru": "Причастие согласуется с подлежащим: l'enquête… confiée.",
+        "audio": "audio/dialogues/b1-m17-l2/s03.mp3"
+      },
+      {
+        "id": "b1-m17-l2-s04",
+        "translation_ru": "Вора видели двое свидетелей у вокзала.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "voleur",
+            "lemma_ids": [
+              "voleur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вор"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "été",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "vu",
+            "lemma_ids": [
+              "voir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "увиден(а)"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "témoins",
+            "lemma_ids": [
+              "témoin-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "свидетели"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "près",
+            "lemma_ids": [
+              "près-adv"
+            ],
+            "gloss_ru": "близко"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "gare",
+            "lemma_ids": [
+              "gare-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вокзал",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t9",
+              "s04-t10"
+            ],
+            "lemma_ids": [
+              "près-adv",
+              "de-prep"
+            ],
+            "gloss_ru": "около"
+          },
+          {
+            "unit_id": "s04-u2",
+            "type": "passive",
+            "token_ids": [
+              "s04-t3",
+              "s04-t4",
+              "s04-t5"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "être-verb",
+              "voir-verb"
+            ],
+            "gloss_ru": "был(а) увиден(а)"
+          }
+        ],
+        "note_ru": "Par вводит того, кто действовал: par deux témoins.",
+        "audio": "audio/dialogues/b1-m17-l2/s04.mp3"
+      },
+      {
+        "id": "b1-m17-l2-s05",
+        "translation_ru": "В пятницу его арестовали в кафе.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Vendredi",
+            "lemma_ids": [
+              "vendredi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пятница",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "été",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "arrêté",
+            "lemma_ids": [
+              "arrêter-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "арестован(а)"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кафе",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "passive",
+            "token_ids": [
+              "s05-t4",
+              "s05-t5",
+              "s05-t6"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "être-verb",
+              "arrêter-verb"
+            ],
+            "gloss_ru": "был(а) арестован(а)"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m17-l2/s05.mp3"
+      },
+      {
+        "id": "b1-m17-l2-s06",
+        "translation_ru": "Картину нашли целой и невредимой… у него на кухне.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "tableau",
+            "lemma_ids": [
+              "tableau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "картина"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "été",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "retrouvé",
+            "lemma_ids": [
+              "retrouver-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "найден(а)"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "sain",
+            "lemma_ids": [
+              "sain-adj"
+            ],
+            "gloss_ru": "здоровый"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "sauf",
+            "lemma_ids": [
+              "sauf-adj"
+            ],
+            "gloss_ru": "невредимый",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "…",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "sa",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "cuisine",
+            "lemma_ids": [
+              "cuisine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кухня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "passive",
+            "token_ids": [
+              "s06-t3",
+              "s06-t4",
+              "s06-t5"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "être-verb",
+              "retrouver-verb"
+            ],
+            "gloss_ru": "был(а) найден(а)"
+          }
+        ],
+        "note_ru": "Sain et sauf: «цел и невредим».",
+        "audio": "audio/dialogues/b1-m17-l2/s06.mp3"
+      },
+      {
+        "id": "b1-m17-l2-s07",
+        "translation_ru": "«Она подходила к моим шторам», — объяснил он.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "allait",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "шёл"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "rideaux",
+            "lemma_ids": [
+              "rideau-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "шторы"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "»",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "a-t-il",
+            "lemma_ids": [
+              "avoir-verb",
+              "il-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "expliqué",
+            "lemma_ids": [
+              "expliquer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "объяснил",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s07-t10",
+              "s07-t11"
+            ],
+            "lemma_ids": [
+              "expliquer-verb"
+            ],
+            "gloss_ru": "объяснил"
+          }
+        ],
+        "note_ru": "После прямой речи глагол и подлежащее меняются местами: a-t-il expliqué. Буква t вставлена для звука.",
+        "audio": "audio/dialogues/b1-m17-l2/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "loi-noun",
+        "example_fr": "C'est la loi.",
+        "example_ru": "Таков закон.",
+        "example_audio": "audio/dialogues/b1-m17-l2/ex-loi-noun.mp3"
+      },
+      {
+        "lemma_id": "adopter-verb",
+        "example_fr": "Ils ont adopté une loi.",
+        "example_ru": "Они приняли закон.",
+        "example_audio": "audio/dialogues/b1-m17-l2/ex-adopter-verb.mp3"
+      },
+      {
+        "lemma_id": "gouvernement-noun",
+        "example_fr": "Le gouvernement a changé.",
+        "example_ru": "Правительство сменилось.",
+        "example_audio": "audio/dialogues/b1-m17-l2/ex-gouvernement-noun.mp3"
+      },
+      {
+        "lemma_id": "voleur-noun",
+        "example_fr": "Le voleur a été vu par deux témoins près de la gare.",
+        "example_ru": "Вора видели двое свидетелей у вокзала.",
+        "example_audio": "audio/dialogues/b1-m17-l2/ex-voleur-noun.mp3"
+      },
+      {
+        "lemma_id": "arrêter-verb",
+        "example_fr": "D'abord, arrête de boire du café le soir.",
+        "example_ru": "Во-первых, перестань пить кофе вечером.",
+        "example_audio": "audio/dialogues/b1-m17-l2/ex-arreter-verb.mp3"
+      },
+      {
+        "lemma_id": "tableau-noun",
+        "example_fr": "Les tableaux qu'il peint sont magnifiques.",
+        "example_ru": "Картины, которые он пишет, прекрасны.",
+        "example_audio": "audio/dialogues/b1-m17-l2/ex-tableau-noun.mp3"
+      },
+      {
+        "lemma_id": "peindre-verb",
+        "example_fr": "Non, ils ont été peints au dix-huitième.",
+        "example_ru": "Нет, их написали в восемнадцатом.",
+        "example_audio": "audio/dialogues/b1-m17-l2/ex-peindre-verb.mp3"
+      },
+      {
+        "lemma_id": "construire-verb",
+        "example_fr": "On construit un hôpital.",
+        "example_ru": "Строят больницу.",
+        "example_audio": "audio/dialogues/b1-m17-l2/ex-construire-verb.mp3"
+      },
+      {
+        "lemma_id": "détruire-verb",
+        "example_fr": "En effet, elle a été détruite par une tempête, puis reconstruite.",
+        "example_ru": "Действительно, её разрушила буря, а потом её восстановили.",
+        "example_audio": "audio/dialogues/b1-m17-l2/ex-detruire-verb.mp3"
+      },
+      {
+        "lemma_id": "élire-verb",
+        "example_fr": "Nous avons élu un maire.",
+        "example_ru": "Мы избрали мэра.",
+        "example_audio": "audio/dialogues/b1-m17-l2/ex-elire-verb.mp3"
+      },
+      {
+        "lemma_id": "siècle-noun",
+        "example_fr": "Ce château a été construit au seizième siècle.",
+        "example_ru": "Этот замок был построен в шестнадцатом веке.",
+        "example_audio": "audio/dialogues/b1-m17-l2/ex-siecle-noun.mp3"
+      },
+      {
+        "lemma_id": "témoin-noun",
+        "example_fr": "Le voleur a été vu par deux témoins près de la gare.",
+        "example_ru": "Вора видели двое свидетелей у вокзала.",
+        "example_audio": "audio/dialogues/b1-m17-l2/ex-temoin-noun.mp3"
+      },
+      {
+        "lemma_id": "enquête-noun",
+        "example_fr": "L'enquête a été confiée à la police de Nantes.",
+        "example_ru": "Расследование поручили полиции Нанта.",
+        "example_audio": "audio/dialogues/b1-m17-l2/ex-enquete-noun.mp3"
+      },
+      {
+        "lemma_id": "retrouver-verb",
+        "example_fr": "Enfin, j'ai retrouvé les clés… dans mon manteau !",
+        "example_ru": "Наконец я нашла ключи… в пальто!",
+        "example_audio": "audio/dialogues/b1-m17-l2/ex-retrouver-verb.mp3"
+      },
+      {
+        "lemma_id": "blesser-verb",
+        "example_fr": "Il s'est blessé à la main.",
+        "example_ru": "Он поранил руку.",
+        "example_audio": "audio/dialogues/b1-m17-l2/ex-blesser-verb.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "b1-m17-l2-g01",
+        "title_ru": "Пассив",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Être в нужном времени + причастие. Причастие согласуется."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "сейчас",
+                "La loi est adoptée.",
+                "закон принимается"
+              ],
+              [
+                "прошлое",
+                "La loi a été adoptée.",
+                "закон был принят"
+              ],
+              [
+                "фон",
+                "La porte était fermée.",
+                "дверь была закрыта"
+              ],
+              [
+                "будущее",
+                "La loi sera adoptée.",
+                "закон будет принят"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "По-русски «был принят закон», порядок слов свободный. По-французски подлежащее стоит первым: la loi a été adoptée."
+          }
+        ]
+      },
+      {
+        "id": "b1-m17-l2-g02",
+        "title_ru": "Кем? Чем?",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "par",
+                "действие",
+                "Il a été arrêté par la police."
+              ],
+              [
+                "de",
+                "чувство, состояние",
+                "Elle est aimée de tous."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b1-m17-l2-g03",
+        "title_ru": "Как обойтись без пассива",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "on",
+                "On a volé le tableau.",
+                "картину украли"
+              ],
+              [
+                "se",
+                "Ce livre se vend bien.",
+                "книга хорошо продаётся"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "В разговоре on встречается намного чаще пассива. Пассив оставляют для новостей и документов."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Кражу раскрыли",
+    "lines": [
+      {
+        "id": "b1-m17-l2-d01",
+        "translation_ru": "Этот замок был построен в шестнадцатом веке.",
+        "speaker": "Гид",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "château",
+            "lemma_ids": [
+              "château-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "замок"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "été",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "construit",
+            "lemma_ids": [
+              "construire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "построен(а)"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "seizième",
+            "lemma_ids": [
+              "seizième-num"
+            ],
+            "gloss_ru": "шестнадцатый"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "siècle",
+            "lemma_ids": [
+              "siècle-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "век",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "passive",
+            "token_ids": [
+              "d01-t3",
+              "d01-t4",
+              "d01-t5"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "être-verb",
+              "construire-verb"
+            ],
+            "gloss_ru": "был(а) построен(а)"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m17-l2/d01.mp3"
+      },
+      {
+        "id": "b1-m17-l2-d02",
+        "translation_ru": "Кем?",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l2/d02.mp3"
+      },
+      {
+        "id": "b1-m17-l2-d03",
+        "translation_ru": "Королём, который ни разу здесь не ночевал!",
+        "speaker": "Гид",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "roi",
+            "lemma_ids": [
+              "roi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "король"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "jamais",
+            "lemma_ids": [
+              "jamais-adv"
+            ],
+            "gloss_ru": "никогда"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "dormi",
+            "lemma_ids": [
+              "dormir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "спал"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t6",
+              "d03-t7"
+            ],
+            "lemma_ids": [
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m17-l2/d03.mp3"
+      },
+      {
+        "id": "b1-m17-l2-d04",
+        "translation_ru": "А эти картины той же эпохи?",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "ces",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "эти",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "tableaux",
+            "lemma_ids": [
+              "tableau-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "картины",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "ils",
+            "lemma_ids": [
+              "ils-pron"
+            ],
+            "gloss_ru": "они"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "même",
+            "lemma_ids": [
+              "même-adj"
+            ],
+            "gloss_ru": "тот же"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "époque",
+            "lemma_ids": [
+              "époque-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "эпоха"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l2/d04.mp3"
+      },
+      {
+        "id": "b1-m17-l2-d05",
+        "translation_ru": "Нет, их написали в восемнадцатом.",
+        "speaker": "Гид",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "ils",
+            "lemma_ids": [
+              "ils-pron"
+            ],
+            "gloss_ru": "они"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "ont",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "имеют"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "été",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "были"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "peints",
+            "lemma_ids": [
+              "peindre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "написаны"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "dix-huitième",
+            "lemma_ids": [
+              "dix-huitième-num"
+            ],
+            "gloss_ru": "восемнадцатый",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "passive",
+            "token_ids": [
+              "d05-t4",
+              "d05-t5",
+              "d05-t6"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "être-verb",
+              "peindre-verb"
+            ],
+            "gloss_ru": "были написаны"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m17-l2/d05.mp3"
+      },
+      {
+        "id": "b1-m17-l2-d06",
+        "translation_ru": "Эта часть кажется более новой.",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Cette",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "эта",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "partie",
+            "lemma_ids": [
+              "partie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "часть"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "semble",
+            "lemma_ids": [
+              "sembler-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "кажется"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "récente",
+            "lemma_ids": [
+              "récent-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "недавняя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l2/d06.mp3"
+      },
+      {
+        "id": "b1-m17-l2-d07",
+        "translation_ru": "Действительно, её разрушила буря, а потом её восстановили.",
+        "speaker": "Гид",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "effet",
+            "lemma_ids": [
+              "effet-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "действие",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "été",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "была"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "détruite",
+            "lemma_ids": [
+              "détruire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "разрушен(а)"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "tempête",
+            "lemma_ids": [
+              "tempête-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "буря",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": "puis",
+            "lemma_ids": [
+              "puis-adv"
+            ],
+            "gloss_ru": "затем"
+          },
+          {
+            "token_id": "d07-t13",
+            "surface": "reconstruite",
+            "lemma_ids": [
+              "reconstruire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "восстановлена",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t1",
+              "d07-t2"
+            ],
+            "lemma_ids": [
+              "en-prep",
+              "effet-noun"
+            ],
+            "gloss_ru": "действительно"
+          },
+          {
+            "unit_id": "d07-u2",
+            "type": "passive",
+            "token_ids": [
+              "d07-t5",
+              "d07-t6",
+              "d07-t7"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "être-verb",
+              "détruire-verb"
+            ],
+            "gloss_ru": "был(а) разрушен(а)"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m17-l2/d07.mp3"
+      },
+      {
+        "id": "b1-m17-l2-d08",
+        "translation_ru": "А кухню можно посмотреть?",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "peut",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "может"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "visiter",
+            "lemma_ids": [
+              "visiter-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "посещать (место)"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "cuisine",
+            "lemma_ids": [
+              "cuisine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кухня"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l2/d08.mp3"
+      },
+      {
+        "id": "b1-m17-l2-d09",
+        "translation_ru": "К сожалению, она закрыта. Её откроют в июне.",
+        "speaker": "Гид",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "Malheureusement",
+            "lemma_ids": [
+              "malheureusement-adv"
+            ],
+            "gloss_ru": "к сожалению",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "fermée",
+            "lemma_ids": [
+              "fermé-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "закрытая",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "sera",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "futur simple, il",
+            "gloss_ru": "будет"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "ouverte",
+            "lemma_ids": [
+              "ouvert-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "открытая"
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d09-t11",
+            "surface": "juin",
+            "lemma_ids": [
+              "juin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "июнь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l2/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "b1-m17-l2-q001",
+      "b1-m17-l2-q002",
+      "b1-m17-l2-q003",
+      "b1-m17-l2-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "b1-m17-l2-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "В каком веке построен замок?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В XVI"
+        },
+        {
+          "id": "b",
+          "text": "В XVIII"
+        },
+        {
+          "id": "c",
+          "text": "В XIII"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Au seizième siècle. »"
+    },
+    {
+      "id": "b1-m17-l2-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто его построил?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Король"
+        },
+        {
+          "id": "b",
+          "text": "Художник"
+        },
+        {
+          "id": "c",
+          "text": "Город"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Par un roi. »"
+    },
+    {
+      "id": "b1-m17-l2-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что разрушило часть замка?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Буря"
+        },
+        {
+          "id": "b",
+          "text": "Война"
+        },
+        {
+          "id": "c",
+          "text": "Пожар"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Détruite par une tempête. »"
+    },
+    {
+      "id": "b1-m17-l2-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Кухню сейчас можно посмотреть.",
+      "answer": false,
+      "explanation_ru": "« Elle est fermée. »"
+    },
+    {
+      "id": "b1-m17-l2-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La lettre a été ___ hier.",
+      "options": [
+        {
+          "id": "a",
+          "text": "écrite"
+        },
+        {
+          "id": "b",
+          "text": "écrit"
+        },
+        {
+          "id": "c",
+          "text": "écrire"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Согласование с la lettre."
+    },
+    {
+      "id": "b1-m17-l2-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il a été arrêté ___ la police.",
+      "options": [
+        {
+          "id": "a",
+          "text": "par"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "avec"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Кем: par."
+    },
+    {
+      "id": "b1-m17-l2-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Les voleurs ___ été arrêtés.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ont"
+        },
+        {
+          "id": "b",
+          "text": "sont"
+        },
+        {
+          "id": "c",
+          "text": "avons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Être в passé composé: ont été."
+    },
+    {
+      "id": "b1-m17-l2-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le pont ___ construit l'année prochaine.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sera"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "a été"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Будущее."
+    },
+    {
+      "id": "b1-m17-l2-q015",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините действительный залог с пассивом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "On vole le tableau.",
+          "right": "Le tableau est volé."
+        },
+        {
+          "id": "p2",
+          "left": "On a volé le tableau.",
+          "right": "Le tableau a été volé."
+        },
+        {
+          "id": "p3",
+          "left": "On volera le tableau.",
+          "right": "Le tableau sera volé."
+        },
+        {
+          "id": "p4",
+          "left": "On volait le tableau.",
+          "right": "Le tableau était volé."
+        }
+      ],
+      "explanation_ru": "Время показывает être."
+    },
+    {
+      "id": "b1-m17-l2-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la loi",
+          "right": "закон"
+        },
+        {
+          "id": "p2",
+          "left": "le témoin",
+          "right": "свидетель"
+        },
+        {
+          "id": "p3",
+          "left": "l'enquête",
+          "right": "расследование"
+        },
+        {
+          "id": "p4",
+          "left": "le siècle",
+          "right": "век"
+        },
+        {
+          "id": "p5",
+          "left": "détruire",
+          "right": "разрушать"
+        }
+      ],
+      "explanation_ru": "Témoin всегда мужского рода, даже о женщине."
+    },
+    {
+      "id": "b1-m17-l2-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "La maison a {1} détruite {2} un incendie.",
+      "text_ru": "Дом был уничтожен пожаром.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "été"
+        },
+        {
+          "id": "b",
+          "text": "par"
+        },
+        {
+          "id": "c",
+          "text": "était"
+        },
+        {
+          "id": "d",
+          "text": "de"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "A été détruite par."
+    },
+    {
+      "id": "b1-m17-l2-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как чаще скажут в разговоре «Мне подарили книгу»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "On m'a offert un livre."
+        },
+        {
+          "id": "b",
+          "text": "J'ai été offert un livre."
+        },
+        {
+          "id": "c",
+          "text": "Un livre m'offre."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "On вместо пассива."
+    },
+    {
+      "id": "b1-m17-l2-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle est {1} {2} tous ses élèves.",
+      "text_ru": "Её любят все её ученики.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "aimée"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "aimé"
+        },
+        {
+          "id": "d",
+          "text": "par que"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Чувство: de."
+    },
+    {
+      "id": "b1-m17-l2-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Картину нашли разбитой.",
+      "answer": false,
+      "explanation_ru": "« Sain et sauf. »"
+    },
+    {
+      "id": "b1-m17-l2-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le président est ___ pour cinq ans.",
+      "options": [
+        {
+          "id": "a",
+          "text": "élu"
+        },
+        {
+          "id": "b",
+          "text": "élit"
+        },
+        {
+          "id": "c",
+          "text": "élire"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Élire: élu."
+    },
+    {
+      "id": "b1-m17-l2-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ces photos ont été ___ par ma sœur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prises"
+        },
+        {
+          "id": "b",
+          "text": "pris"
+        },
+        {
+          "id": "c",
+          "text": "prise"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Женский род, множественное."
+    },
+    {
+      "id": "b1-m17-l2-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La décision ___ prise demain.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sera"
+        },
+        {
+          "id": "b",
+          "text": "a été"
+        },
+        {
+          "id": "c",
+          "text": "était"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Demain: будущее."
+    },
+    {
+      "id": "b1-m17-l2-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Personne n'a été ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "blessé"
+        },
+        {
+          "id": "b",
+          "text": "blesser"
+        },
+        {
+          "id": "c",
+          "text": "blessée par"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Personne: мужской род."
+    },
+    {
+      "id": "b1-m17-l2-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le vin rouge se ___ avec du fromage.",
+      "options": [
+        {
+          "id": "a",
+          "text": "boit"
+        },
+        {
+          "id": "b",
+          "text": "boive"
+        },
+        {
+          "id": "c",
+          "text": "est bu à"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Se + глагол: «пьют»."
+    },
+    {
+      "id": "b1-m17-l2-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Les portes ___ fermées quand je suis arrivé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "étaient"
+        },
+        {
+          "id": "b",
+          "text": "ont été"
+        },
+        {
+          "id": "c",
+          "text": "seront"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Состояние в прошлом."
+    },
+    {
+      "id": "b1-m17-l2-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Cette église a été {1} au douzième {2}.",
+      "text_ru": "Эта церковь была построена в двенадцатом веке.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "construite"
+        },
+        {
+          "id": "b",
+          "text": "siècle"
+        },
+        {
+          "id": "c",
+          "text": "construit"
+        },
+        {
+          "id": "d",
+          "text": "année"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Église женского рода."
+    },
+    {
+      "id": "b1-m17-l2-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Les lois sont {1} par le {2}.",
+      "text_ru": "Законы принимает парламент.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "votées"
+        },
+        {
+          "id": "b",
+          "text": "Parlement"
+        },
+        {
+          "id": "c",
+          "text": "voté"
+        },
+        {
+          "id": "d",
+          "text": "roi"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Votées: согласование."
+    },
+    {
+      "id": "b1-m17-l2-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} a volé mon vélo : il a {2} retrouvé hier.",
+      "text_ru": "У меня украли велосипед: вчера его нашли.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "On"
+        },
+        {
+          "id": "b",
+          "text": "été"
+        },
+        {
+          "id": "c",
+          "text": "Il"
+        },
+        {
+          "id": "d",
+          "text": "était"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "On и пассив рядом."
+    },
+    {
+      "id": "b1-m17-l2-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините подлежащее и причастие.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le tableau",
+          "right": "a été volé"
+        },
+        {
+          "id": "p2",
+          "left": "la clé",
+          "right": "a été volée"
+        },
+        {
+          "id": "p3",
+          "left": "les bijoux",
+          "right": "ont été volés"
+        },
+        {
+          "id": "p4",
+          "left": "les voitures",
+          "right": "ont été volées"
+        }
+      ],
+      "explanation_ru": "Род и число видны на письме."
+    },
+    {
+      "id": "b1-m17-l2-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В пассиве причастие согласуется с подлежащим.",
+      "answer": true,
+      "explanation_ru": "La loi a été adoptée."
+    },
+    {
+      "id": "b1-m17-l2-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В разговоре пассив встречается чаще, чем on.",
+      "answer": false,
+      "explanation_ru": "Наоборот."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "b1-m17-l2-q011",
+      "b1-m17-l2-q012",
+      "b1-m17-l2-q013",
+      "b1-m17-l2-q014",
+      "b1-m17-l2-q015",
+      "b1-m17-l2-q016",
+      "b1-m17-l2-q017",
+      "b1-m17-l2-q018",
+      "b1-m17-l2-q019",
+      "b1-m17-l2-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "b1-m17-l2-q031",
+          "b1-m17-l2-q032",
+          "b1-m17-l2-q033",
+          "b1-m17-l2-q034",
+          "b1-m17-l2-q035",
+          "b1-m17-l2-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "b1-m17-l2-q037",
+          "b1-m17-l2-q038",
+          "b1-m17-l2-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "b1-m17-l2-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "b1-m17-l2-q041",
+          "b1-m17-l2-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

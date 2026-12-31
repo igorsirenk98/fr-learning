@@ -1,7 +1,13 @@
-import type { Exercise } from '../content/types';
+import type { Exercise, WordBankExercise } from '../content/types';
 
 /** Ответ ученика: вариант, true/false или соответствие «пропуск → слово», «левая часть → правая». */
 export type Response = string | boolean | Record<string, string>;
+
+/** Сравнивает сами слова: в банке бывает два одинаковых, и подходит любое. */
+export function gapRight(e: WordBankExercise, gap: string, id: string | undefined): boolean {
+  const text = (x: string | undefined) => e.bank.find(o => o.id === x)?.text;
+  return id !== undefined && text(id) === text(e.answer[gap]);
+}
 
 /** Доля правильного от 0 до 1. В заданиях с несколькими частями засчитывается каждая часть. */
 export function fraction(e: Exercise, r: Response | undefined): number {
@@ -11,8 +17,8 @@ export function fraction(e: Exercise, r: Response | undefined): number {
     case 'true_false':
       return r === e.answer ? 1 : 0;
     case 'word_bank': {
-      const gaps = Object.entries(e.answer);
-      return gaps.filter(([g, id]) => (r as Record<string, string>)[g] === id).length / gaps.length;
+      const gaps = Object.keys(e.answer);
+      return gaps.filter(g => gapRight(e, g, (r as Record<string, string>)[g])).length / gaps.length;
     }
     case 'matching':
       return e.pairs.filter(p => (r as Record<string, string>)[p.id] === p.id).length / e.pairs.length;

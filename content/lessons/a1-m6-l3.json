@@ -1,0 +1,2591 @@
+{
+  "schema_version": 1,
+  "id": "a1-m6-l3",
+  "title_ru": "Что вы делали вчера?",
+  "title_fr": "Qu'est-ce que tu as fait hier ?",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m6-l3-s01",
+        "translation_ru": "Вчера я работала до шести.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Hier",
+            "lemma_ids": [
+              "hier-adv"
+            ],
+            "gloss_ru": "вчера",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "travaillé",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "работала"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "jusqu'",
+            "lemma_ids": [
+              "jusque-prep"
+            ],
+            "gloss_ru": "до",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "six",
+            "lemma_ids": [
+              "six-num"
+            ],
+            "gloss_ru": "шесть"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s01-t4",
+              "s01-t5"
+            ],
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "gloss_ru": "работала"
+          }
+        ],
+        "note_ru": "Прошедшее время из двух частей: avoir + причастие. J'ai travaillé: и «работала», и «поработала».",
+        "audio": "audio/dialogues/a1-m6-l3/s01.mp3"
+      },
+      {
+        "id": "a1-m6-l3-s02",
+        "translation_ru": "Потом я двадцать минут ждала автобус.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Après",
+            "lemma_ids": [
+              "après-prep"
+            ],
+            "gloss_ru": "после",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "attendu",
+            "lemma_ids": [
+              "attendre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "ждала"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "bus",
+            "lemma_ids": [
+              "bus-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "автобус"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "vingt",
+            "lemma_ids": [
+              "vingt-num"
+            ],
+            "gloss_ru": "двадцать"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "minutes",
+            "lemma_ids": [
+              "minute-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "минуты",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s02-t4",
+              "s02-t5"
+            ],
+            "lemma_ids": [
+              "attendre-verb"
+            ],
+            "gloss_ru": "ждала"
+          }
+        ],
+        "note_ru": "Attendre без предлога: attendre le bus.",
+        "audio": "audio/dialogues/a1-m6-l3/s02.mp3"
+      },
+      {
+        "id": "a1-m6-l3-s03",
+        "translation_ru": "Дома я искала ключи, но не нашла их!",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "maison",
+            "lemma_ids": [
+              "maison-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дом",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "cherché",
+            "lemma_ids": [
+              "chercher-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "искала"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "clés",
+            "lemma_ids": [
+              "clé-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ключи",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s03-t15",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s03-t16",
+            "surface": "trouvé",
+            "lemma_ids": [
+              "trouver-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "нашла"
+          },
+          {
+            "token_id": "s03-t17",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s03-t18",
+            "surface": "clés",
+            "lemma_ids": [
+              "clé-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ключи"
+          },
+          {
+            "token_id": "s03-t19",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t1",
+              "s03-t2",
+              "s03-t3"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "le-det",
+              "maison-noun"
+            ],
+            "gloss_ru": "дома"
+          },
+          {
+            "unit_id": "s03-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s03-t6",
+              "s03-t7"
+            ],
+            "lemma_ids": [
+              "chercher-verb"
+            ],
+            "gloss_ru": "искала"
+          },
+          {
+            "unit_id": "s03-u3",
+            "type": "compound_tense",
+            "token_ids": [
+              "s03-t13",
+              "s03-t14",
+              "s03-t15",
+              "s03-t16"
+            ],
+            "lemma_ids": [
+              "trouver-verb"
+            ],
+            "gloss_ru": "не нашла"
+          }
+        ],
+        "note_ru": "В отрицании ne и pas обнимают avoir: je n'ai pas trouvé.",
+        "audio": "audio/dialogues/a1-m6-l3/s03.mp3"
+      },
+      {
+        "id": "a1-m6-l3-s04",
+        "translation_ru": "Я позвонила мужу, и он закончил работу раньше.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "téléphoné",
+            "lemma_ids": [
+              "téléphoner-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "позвонила"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "fini",
+            "lemma_ids": [
+              "finir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "закончил"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "travail",
+            "lemma_ids": [
+              "travail-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "работа"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": "tôt",
+            "lemma_ids": [
+              "tôt-adv"
+            ],
+            "gloss_ru": "рано",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s04-t2",
+              "s04-t3"
+            ],
+            "lemma_ids": [
+              "téléphoner-verb"
+            ],
+            "gloss_ru": "позвонила"
+          },
+          {
+            "unit_id": "s04-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s04-t9",
+              "s04-t10"
+            ],
+            "lemma_ids": [
+              "finir-verb"
+            ],
+            "gloss_ru": "закончил"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l3/s04.mp3"
+      },
+      {
+        "id": "a1-m6-l3-s05",
+        "translation_ru": "Мы поели в ресторане и долго разговаривали.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "avons",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "имеем"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "mangé",
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "съели"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "restaurant",
+            "lemma_ids": [
+              "restaurant-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ресторан"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "avons",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "имеем"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "parlé",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "говорили"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "longtemps",
+            "lemma_ids": [
+              "longtemps-adv"
+            ],
+            "gloss_ru": "долго",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s05-t2",
+              "s05-t3"
+            ],
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "gloss_ru": "съели"
+          },
+          {
+            "unit_id": "s05-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s05-t8",
+              "s05-t9"
+            ],
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "gloss_ru": "говорили"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l3/s05.mp3"
+      },
+      {
+        "id": "a1-m6-l3-s06",
+        "translation_ru": "Дети ночевали у бабушки.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "ont",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "имеют"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "dormi",
+            "lemma_ids": [
+              "dormir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "спали"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "chez",
+            "lemma_ids": [
+              "chez-prep"
+            ],
+            "gloss_ru": "у, к"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "leur",
+            "lemma_ids": [
+              "leur-det"
+            ],
+            "gloss_ru": "их"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "grand-mère",
+            "lemma_ids": [
+              "grand-mère-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бабушка",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s06-t3",
+              "s06-t4"
+            ],
+            "lemma_ids": [
+              "dormir-verb"
+            ],
+            "gloss_ru": "спали"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l3/s06.mp3"
+      },
+      {
+        "id": "a1-m6-l3-s07",
+        "translation_ru": "Наконец я нашла ключи… в пальто!",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Enfin",
+            "lemma_ids": [
+              "enfin-adv"
+            ],
+            "gloss_ru": "наконец",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "retrouvé",
+            "lemma_ids": [
+              "retrouver-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "нашла"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "clés",
+            "lemma_ids": [
+              "clé-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ключи",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "…",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "manteau",
+            "lemma_ids": [
+              "manteau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пальто"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s07-t4",
+              "s07-t5"
+            ],
+            "lemma_ids": [
+              "retrouver-verb"
+            ],
+            "gloss_ru": "нашла"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l3/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "hier-adv",
+        "example_fr": "Hier, j'ai travaillé jusqu'à six heures.",
+        "example_ru": "Вчера я работала до шести.",
+        "example_audio": "audio/dialogues/a1-m6-l3/ex-hier-adv.mp3"
+      },
+      {
+        "lemma_id": "dernier-adj",
+        "example_fr": "C'est le dernier jour.",
+        "example_ru": "Это последний день.",
+        "example_audio": "audio/dialogues/a1-m6-l3/ex-dernier-adj.mp3"
+      },
+      {
+        "lemma_id": "rencontrer-verb",
+        "example_fr": "J'ai rencontré Marc à Lyon.",
+        "example_ru": "Я познакомился с Марком в Лионе.",
+        "example_audio": "audio/dialogues/a1-m6-l3/ex-rencontrer-verb.mp3"
+      },
+      {
+        "lemma_id": "visiter-verb",
+        "example_fr": "Nous visitons le musée.",
+        "example_ru": "Мы осматриваем музей.",
+        "example_audio": "audio/dialogues/a1-m6-l3/ex-visiter-verb.mp3"
+      },
+      {
+        "lemma_id": "oublier-verb",
+        "example_fr": "J'ai oublié mon sac.",
+        "example_ru": "Я забыл сумку.",
+        "example_audio": "audio/dialogues/a1-m6-l3/ex-oublier-verb.mp3"
+      },
+      {
+        "lemma_id": "clé-noun",
+        "example_fr": "Enfin, j'ai retrouvé les clés… dans mon manteau !",
+        "example_ru": "Наконец я нашла ключи… в пальто!",
+        "example_audio": "audio/dialogues/a1-m6-l3/ex-cle-noun.mp3"
+      },
+      {
+        "lemma_id": "perdre-verb",
+        "example_fr": "J'ai perdu mon téléphone et j'ai attendu le train une heure.",
+        "example_ru": "Я потеряла телефон и час ждала поезд.",
+        "example_audio": "audio/dialogues/a1-m6-l3/ex-perdre-verb.mp3"
+      },
+      {
+        "lemma_id": "trouver-verb",
+        "example_fr": "Oui, mais je n'ai pas trouvé mon téléphone.",
+        "example_ru": "Да, но телефон я не нашла.",
+        "example_audio": "audio/dialogues/a1-m6-l3/ex-trouver-verb.mp3"
+      },
+      {
+        "lemma_id": "attendre-verb",
+        "example_fr": "Après, j'ai attendu le bus vingt minutes.",
+        "example_ru": "Потом я двадцать минут ждала автобус.",
+        "example_audio": "audio/dialogues/a1-m6-l3/ex-attendre-verb.mp3"
+      },
+      {
+        "lemma_id": "rater-verb",
+        "example_fr": "Olena, vous avez raté la réunion !",
+        "example_ru": "Олена, вы пропустили собрание!",
+        "example_audio": "audio/dialogues/a1-m6-l3/ex-rater-verb.mp3"
+      },
+      {
+        "lemma_id": "appeler-verb",
+        "example_fr": "J'ai appelé ma mère.",
+        "example_ru": "Я позвонил маме.",
+        "example_audio": "audio/dialogues/a1-m6-l3/ex-appeler-verb.mp3"
+      },
+      {
+        "lemma_id": "expliquer-verb",
+        "example_fr": "Marc va vous expliquer le projet.",
+        "example_ru": "Марк объяснит вам проект.",
+        "example_audio": "audio/dialogues/a1-m6-l3/ex-expliquer-verb.mp3"
+      },
+      {
+        "lemma_id": "fatigué-adj",
+        "example_fr": "Je suis fatigué.",
+        "example_ru": "Я устал.",
+        "example_audio": "audio/dialogues/a1-m6-l3/ex-fatigue-adj.mp3"
+      },
+      {
+        "lemma_id": "enfin-adv",
+        "example_fr": "Enfin, j'ai retrouvé les clés… dans mon manteau !",
+        "example_ru": "Наконец я нашла ключи… в пальто!",
+        "example_audio": "audio/dialogues/a1-m6-l3/ex-enfin-adv.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m6-l3-g01",
+        "title_ru": "Passé composé: что произошло",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Avoir в настоящем времени + причастие прошедшего времени."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "j'ai",
+                "travaillé",
+                "я (по)работал(а)"
+              ],
+              [
+                "tu as",
+                "travaillé",
+                "ты"
+              ],
+              [
+                "il / elle a",
+                "travaillé",
+                "он / она"
+              ],
+              [
+                "nous avons",
+                "travaillé",
+                "мы"
+              ],
+              [
+                "vous avez",
+                "travaillé",
+                "вы"
+              ],
+              [
+                "ils / elles ont",
+                "travaillé",
+                "они"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Причастие с avoir не меняется: il a travaillé, elle a travaillé."
+          }
+        ]
+      },
+      {
+        "id": "a1-m6-l3-g02",
+        "title_ru": "Как образовать причастие",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "-er",
+                "-é",
+                "parler, parlé"
+              ],
+              [
+                "-ir",
+                "-i",
+                "finir, fini"
+              ],
+              [
+                "-re",
+                "-u",
+                "attendre, attendu"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m6-l3-g03",
+        "title_ru": "Отрицание",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je n'ai pas dormi.",
+                "ru": "Я не спал."
+              },
+              {
+                "fr": "Nous n'avons pas fini.",
+                "ru": "Мы не закончили."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Без avoir нельзя: «я работал» это j'ai travaillé, а не je travaillé."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Понедельник на работе",
+    "lines": [
+      {
+        "id": "a1-m6-l3-d01",
+        "translation_ru": "Олена, вы пропустили собрание!",
+        "speaker": "Начальник",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Olena",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "avez",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "raté",
+            "lemma_ids": [
+              "rater-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "пропустили"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "réunion",
+            "lemma_ids": [
+              "réunion-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собрание"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d01-t4",
+              "d01-t5"
+            ],
+            "lemma_ids": [
+              "rater-verb"
+            ],
+            "gloss_ru": "пропустили"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l3/d01.mp3"
+      },
+      {
+        "id": "a1-m6-l3-d02",
+        "translation_ru": "Извините. Я потеряла телефон и час ждала поезд.",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "désolée",
+            "lemma_ids": [
+              "désolé-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "сожалеющая",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "perdu",
+            "lemma_ids": [
+              "perdre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "потеряла"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "téléphone",
+            "lemma_ids": [
+              "téléphone-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "телефон"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": "attendu",
+            "lemma_ids": [
+              "attendre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "ждала"
+          },
+          {
+            "token_id": "d02-t14",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t15",
+            "surface": "train",
+            "lemma_ids": [
+              "train-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "поезд"
+          },
+          {
+            "token_id": "d02-t16",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d02-t17",
+            "surface": "heure",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "час",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t18",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d02-t6",
+              "d02-t7"
+            ],
+            "lemma_ids": [
+              "perdre-verb"
+            ],
+            "gloss_ru": "потеряла"
+          },
+          {
+            "unit_id": "d02-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d02-t12",
+              "d02-t13"
+            ],
+            "lemma_ids": [
+              "attendre-verb"
+            ],
+            "gloss_ru": "ждала"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l3/d02.mp3"
+      },
+      {
+        "id": "a1-m6-l3-d03",
+        "translation_ru": "Вы искали в сумке?",
+        "speaker": "Начальник",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "avez",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "cherché",
+            "lemma_ids": [
+              "chercher-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "искали"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "sac",
+            "lemma_ids": [
+              "sac-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сумка"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d03-t2",
+              "d03-t3"
+            ],
+            "lemma_ids": [
+              "chercher-verb"
+            ],
+            "gloss_ru": "искали"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l3/d03.mp3"
+      },
+      {
+        "id": "a1-m6-l3-d04",
+        "translation_ru": "Да, но телефон я не нашла.",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "trouvé",
+            "lemma_ids": [
+              "trouver-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "нашла"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "téléphone",
+            "lemma_ids": [
+              "téléphone-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "телефон",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d04-t5",
+              "d04-t6",
+              "d04-t7",
+              "d04-t8"
+            ],
+            "lemma_ids": [
+              "trouver-verb"
+            ],
+            "gloss_ru": "не нашла"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l3/d04.mp3"
+      },
+      {
+        "id": "a1-m6-l3-d05",
+        "translation_ru": "А вы хорошо спали?",
+        "speaker": "Начальник",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "avez",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "dormi",
+            "lemma_ids": [
+              "dormir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "спали"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d05-t3",
+              "d05-t5"
+            ],
+            "lemma_ids": [
+              "dormir-verb"
+            ],
+            "gloss_ru": "спали"
+          }
+        ],
+        "note_ru": "Bien, mal, beaucoup, déjà встают между avoir и причастием.",
+        "audio": "audio/dialogues/a1-m6-l3/d05.mp3"
+      },
+      {
+        "id": "a1-m6-l3-d06",
+        "translation_ru": "Нет, плохо. У меня болел сын.",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "mal",
+            "lemma_ids": [
+              "mal-adv"
+            ],
+            "gloss_ru": "плохо"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "dormi",
+            "lemma_ids": [
+              "dormir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "спала",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "fils",
+            "lemma_ids": [
+              "fils-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сын"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "été",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "malade",
+            "lemma_ids": [
+              "malade-adj"
+            ],
+            "gloss_ru": "больной",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t4",
+              "d06-t5"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "mal-adv"
+            ],
+            "gloss_ru": "болит"
+          },
+          {
+            "unit_id": "d06-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d06-t10",
+              "d06-t11"
+            ],
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "был"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l3/d06.mp3"
+      },
+      {
+        "id": "a1-m6-l3-d07",
+        "translation_ru": "Понятно. Марк объяснит вам проект.",
+        "speaker": "Начальник",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "D'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "accord",
+            "lemma_ids": [
+              "accord-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "согласие",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "Marc",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "expliquer",
+            "lemma_ids": [
+              "expliquer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "объяснять"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "projet",
+            "lemma_ids": [
+              "projet-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "план",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t1",
+              "d07-t2"
+            ],
+            "lemma_ids": [
+              "de-prep",
+              "accord-noun"
+            ],
+            "gloss_ru": "хорошо, согласен"
+          },
+          {
+            "unit_id": "d07-u2",
+            "type": "near_future",
+            "token_ids": [
+              "d07-t5",
+              "d07-t7"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "expliquer-verb"
+            ],
+            "gloss_ru": "объяснит"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l3/d07.mp3"
+      },
+      {
+        "id": "a1-m6-l3-d08",
+        "translation_ru": "Спасибо. А, вот мой телефон!",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "Ah",
+            "lemma_ids": [
+              "ah-intj"
+            ],
+            "gloss_ru": "а",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "voilà",
+            "lemma_ids": [
+              "voilà-prep"
+            ],
+            "gloss_ru": "вот"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "téléphone",
+            "lemma_ids": [
+              "téléphone-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "телефон"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m6-l3/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m6-l3-q001",
+      "a1-m6-l3-q002",
+      "a1-m6-l3-q003",
+      "a1-m6-l3-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m6-l3-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что пропустила Олена?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Собрание"
+        },
+        {
+          "id": "b",
+          "text": "Поезд"
+        },
+        {
+          "id": "c",
+          "text": "Урок"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Vous avez raté la réunion ! »"
+    },
+    {
+      "id": "a1-m6-l3-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько она ждала поезд?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Час"
+        },
+        {
+          "id": "b",
+          "text": "Двадцать минут"
+        },
+        {
+          "id": "c",
+          "text": "Два часа"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'ai attendu le train une heure. »"
+    },
+    {
+      "id": "a1-m6-l3-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Почему она плохо спала?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Болел сын"
+        },
+        {
+          "id": "b",
+          "text": "Было шумно"
+        },
+        {
+          "id": "c",
+          "text": "Она работала"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Mon fils a été malade. »"
+    },
+    {
+      "id": "a1-m6-l3-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В конце она находит телефон.",
+      "answer": true,
+      "explanation_ru": "« Ah, voilà mon téléphone ! »"
+    },
+    {
+      "id": "a1-m6-l3-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Hier, j'___ travaillé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ai"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "suis"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Je → j'ai."
+    },
+    {
+      "id": "a1-m6-l3-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Причастие от finir:",
+      "options": [
+        {
+          "id": "a",
+          "text": "fini"
+        },
+        {
+          "id": "b",
+          "text": "finé"
+        },
+        {
+          "id": "c",
+          "text": "finu"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "-ir → -i."
+    },
+    {
+      "id": "a1-m6-l3-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Причастие от attendre:",
+      "options": [
+        {
+          "id": "a",
+          "text": "attendu"
+        },
+        {
+          "id": "b",
+          "text": "attendé"
+        },
+        {
+          "id": "c",
+          "text": "attendi"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "-re → -u."
+    },
+    {
+      "id": "a1-m6-l3-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где правильное отрицание?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je n'ai pas mangé."
+        },
+        {
+          "id": "b",
+          "text": "Je n'ai mangé pas."
+        },
+        {
+          "id": "c",
+          "text": "Je ne pas ai mangé."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ne и pas вокруг avoir."
+    },
+    {
+      "id": "a1-m6-l3-q015",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Nous {1} {2} au restaurant.",
+      "text_ru": "Мы поели в ресторане.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "avons"
+        },
+        {
+          "id": "b",
+          "text": "mangé"
+        },
+        {
+          "id": "c",
+          "text": "ont"
+        },
+        {
+          "id": "d",
+          "text": "manger"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Avons + mangé."
+    },
+    {
+      "id": "a1-m6-l3-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините глагол с причастием.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "parler",
+          "right": "parlé"
+        },
+        {
+          "id": "p2",
+          "left": "dormir",
+          "right": "dormi"
+        },
+        {
+          "id": "p3",
+          "left": "perdre",
+          "right": "perdu"
+        },
+        {
+          "id": "p4",
+          "left": "oublier",
+          "right": "oublié"
+        },
+        {
+          "id": "p5",
+          "left": "choisir",
+          "right": "choisi"
+        }
+      ],
+      "explanation_ru": "Окончания -é, -i, -u."
+    },
+    {
+      "id": "a1-m6-l3-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle a ___ ses clés.",
+      "options": [
+        {
+          "id": "a",
+          "text": "perdu"
+        },
+        {
+          "id": "b",
+          "text": "perdue"
+        },
+        {
+          "id": "c",
+          "text": "perdre"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С avoir причастие здесь не меняется."
+    },
+    {
+      "id": "a1-m6-l3-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ils {1} pas {2} le bus.",
+      "text_ru": "Они не ждали автобус.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "n'ont"
+        },
+        {
+          "id": "b",
+          "text": "attendu"
+        },
+        {
+          "id": "c",
+          "text": "ne sont"
+        },
+        {
+          "id": "d",
+          "text": "attendre"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "N'ont pas attendu."
+    },
+    {
+      "id": "a1-m6-l3-q019",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai ___ dormi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bien"
+        },
+        {
+          "id": "b",
+          "text": "bon"
+        },
+        {
+          "id": "c",
+          "text": "bonne"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Наречие bien между avoir и причастием."
+    },
+    {
+      "id": "a1-m6-l3-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Рассказчица нашла ключи в пальто.",
+      "answer": true,
+      "explanation_ru": "« Dans mon manteau ! »"
+    },
+    {
+      "id": "a1-m6-l3-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu ___ téléphoné à ta mère ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "as"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "es"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tu as."
+    },
+    {
+      "id": "a1-m6-l3-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous avez ___ le gâteau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "fini"
+        },
+        {
+          "id": "b",
+          "text": "finir"
+        },
+        {
+          "id": "c",
+          "text": "finissez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Причастие: fini."
+    },
+    {
+      "id": "a1-m6-l3-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils ___ raté le train.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ont"
+        },
+        {
+          "id": "b",
+          "text": "sont"
+        },
+        {
+          "id": "c",
+          "text": "avons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils ont raté."
+    },
+    {
+      "id": "a1-m6-l3-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je n'ai pas ___ le film.",
+      "options": [
+        {
+          "id": "a",
+          "text": "regardé"
+        },
+        {
+          "id": "b",
+          "text": "regarder"
+        },
+        {
+          "id": "c",
+          "text": "regarde"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "-er → -é."
+    },
+    {
+      "id": "a1-m6-l3-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Я забыл»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "J'ai oublié."
+        },
+        {
+          "id": "b",
+          "text": "Je oublié."
+        },
+        {
+          "id": "c",
+          "text": "Je suis oublié."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Avoir + причастие."
+    },
+    {
+      "id": "a1-m6-l3-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous avons ___ parlé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "beaucoup"
+        },
+        {
+          "id": "b",
+          "text": "très"
+        },
+        {
+          "id": "c",
+          "text": "bon"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Beaucoup между частями."
+    },
+    {
+      "id": "a1-m6-l3-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle {1} {2} ses parents hier.",
+      "text_ru": "Вчера она пригласила родителей.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "invité"
+        },
+        {
+          "id": "c",
+          "text": "ont"
+        },
+        {
+          "id": "d",
+          "text": "inviter"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "A invité."
+    },
+    {
+      "id": "a1-m6-l3-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} pas {2} cette nuit.",
+      "text_ru": "Я не спал этой ночью.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "n'ai"
+        },
+        {
+          "id": "b",
+          "text": "dormi"
+        },
+        {
+          "id": "c",
+          "text": "ne suis"
+        },
+        {
+          "id": "d",
+          "text": "dormir"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Je n'ai pas dormi."
+    },
+    {
+      "id": "a1-m6-l3-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "La semaine {1}, nous avons {2} un musée.",
+      "text_ru": "На прошлой неделе мы были в музее.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "dernière"
+        },
+        {
+          "id": "b",
+          "text": "visité"
+        },
+        {
+          "id": "c",
+          "text": "prochaine"
+        },
+        {
+          "id": "d",
+          "text": "visiter"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "La semaine dernière: прошлая."
+    },
+    {
+      "id": "a1-m6-l3-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "hier",
+          "right": "j'ai mangé"
+        },
+        {
+          "id": "p2",
+          "left": "aujourd'hui",
+          "right": "je mange"
+        },
+        {
+          "id": "p3",
+          "left": "demain",
+          "right": "je vais manger"
+        }
+      ],
+      "explanation_ru": "Три времени, которых хватает для разговора."
+    },
+    {
+      "id": "a1-m6-l3-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Il a mangé и elle a mangé: причастие одинаковое.",
+      "answer": true,
+      "explanation_ru": "С avoir оно не согласуется с подлежащим."
+    },
+    {
+      "id": "a1-m6-l3-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Je travaillé hier правильная фраза.",
+      "answer": false,
+      "explanation_ru": "Нужен avoir: j'ai travaillé."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m6-l3-q011",
+      "a1-m6-l3-q012",
+      "a1-m6-l3-q013",
+      "a1-m6-l3-q014",
+      "a1-m6-l3-q015",
+      "a1-m6-l3-q016",
+      "a1-m6-l3-q017",
+      "a1-m6-l3-q018",
+      "a1-m6-l3-q019",
+      "a1-m6-l3-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m6-l3-q031",
+          "a1-m6-l3-q032",
+          "a1-m6-l3-q033",
+          "a1-m6-l3-q034",
+          "a1-m6-l3-q035",
+          "a1-m6-l3-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m6-l3-q037",
+          "a1-m6-l3-q038",
+          "a1-m6-l3-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m6-l3-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m6-l3-q041",
+          "a1-m6-l3-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

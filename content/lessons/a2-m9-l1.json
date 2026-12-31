@@ -1,0 +1,2557 @@
+{
+  "schema_version": 1,
+  "id": "a2-m9-l1",
+  "title_ru": "У врача",
+  "title_fr": "Chez le médecin",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m9-l1-s01",
+        "translation_ru": "Со вчерашнего дня я плохо себя чувствую.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "hier",
+            "lemma_ids": [
+              "hier-adv"
+            ],
+            "gloss_ru": "вчера",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "sens",
+            "lemma_ids": [
+              "sentir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "чувствую"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "negation",
+            "token_ids": [
+              "s01-t5",
+              "s01-t7",
+              "s01-t8"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "sentir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не чувствую"
+          }
+        ],
+        "note_ru": "Se sentir bien, mal: «чувствовать себя хорошо, плохо». Depuis + настоящее время: ещё продолжается.",
+        "audio": "audio/dialogues/a2-m9-l1/s01.mp3"
+      },
+      {
+        "id": "a2-m9-l1-s02",
+        "translation_ru": "У меня болят голова и горло, и небольшая температура.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "mal",
+            "lemma_ids": [
+              "mal-adv"
+            ],
+            "gloss_ru": "плохо"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "tête",
+            "lemma_ids": [
+              "tête-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "голова"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "gorge",
+            "lemma_ids": [
+              "gorge-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "горло",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t14",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s02-t15",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t16",
+            "surface": "peu",
+            "lemma_ids": [
+              "peu-adv"
+            ],
+            "gloss_ru": "мало"
+          },
+          {
+            "token_id": "s02-t17",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t18",
+            "surface": "fièvre",
+            "lemma_ids": [
+              "fièvre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "температура",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t19",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t15",
+              "s02-t16"
+            ],
+            "lemma_ids": [
+              "un-det",
+              "peu-adv"
+            ],
+            "gloss_ru": "немного"
+          },
+          {
+            "unit_id": "s02-u2",
+            "type": "expression",
+            "token_ids": [
+              "s02-t2",
+              "s02-t3"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "mal-adv"
+            ],
+            "gloss_ru": "болит"
+          }
+        ],
+        "note_ru": "«У меня болит голова» по-французски «я имею боль в голове»: j'ai mal à la tête.",
+        "audio": "audio/dialogues/a2-m9-l1/s02.mp3"
+      },
+      {
+        "id": "a2-m9-l1-s03",
+        "translation_ru": "Ночью я сильно кашляю, и у меня болит спина.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "nuit",
+            "lemma_ids": [
+              "nuit-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ночь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "tousse",
+            "lemma_ids": [
+              "tousser-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "кашляю"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "mal",
+            "lemma_ids": [
+              "mal-adv"
+            ],
+            "gloss_ru": "плохо"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "dos",
+            "lemma_ids": [
+              "dos-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "спина",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t9",
+              "s03-t10"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "mal-adv"
+            ],
+            "gloss_ru": "болит"
+          }
+        ],
+        "note_ru": "À + le = au: au dos, au ventre. À + les = aux: aux dents, aux yeux.",
+        "audio": "audio/dialogues/a2-m9-l1/s03.mp3"
+      },
+      {
+        "id": "a2-m9-l1-s04",
+        "translation_ru": "Сегодня утром я позвонила врачу, чтобы записаться.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "téléphoné",
+            "lemma_ids": [
+              "téléphoner-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "позвонила"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "médecin",
+            "lemma_ids": [
+              "médecin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "врач"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "prendre",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "брать"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "rendez-vous",
+            "lemma_ids": [
+              "rendez-vous-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "встреча",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s04-t5",
+              "s04-t6"
+            ],
+            "lemma_ids": [
+              "téléphoner-verb"
+            ],
+            "gloss_ru": "позвонила"
+          }
+        ],
+        "note_ru": "Prendre rendez-vous: «записаться на приём».",
+        "audio": "audio/dialogues/a2-m9-l1/s04.mp3"
+      },
+      {
+        "id": "a2-m9-l1-s05",
+        "translation_ru": "Он осмотрел меня и сказал, что это сильная простуда.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "examinée",
+            "lemma_ids": [
+              "examiner-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "осмотрел"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "dit",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "сказал"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "gros",
+            "lemma_ids": [
+              "gros-adj"
+            ],
+            "gloss_ru": "толстый"
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "rhume",
+            "lemma_ids": [
+              "rhume-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "насморк",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s05-t3",
+              "s05-t4"
+            ],
+            "lemma_ids": [
+              "examiner-verb"
+            ],
+            "gloss_ru": "осмотрела"
+          },
+          {
+            "unit_id": "s05-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s05-t7",
+              "s05-t8"
+            ],
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "gloss_ru": "сказал"
+          }
+        ],
+        "note_ru": "Gros rhume, буквально «толстый насморк»: сильная простуда.",
+        "audio": "audio/dialogues/a2-m9-l1/s05.mp3"
+      },
+      {
+        "id": "a2-m9-l1-s06",
+        "translation_ru": "Он выписал мне рецепт и два дня отдыха.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "donné",
+            "lemma_ids": [
+              "donner-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "дал"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "ordonnance",
+            "lemma_ids": [
+              "ordonnance-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рецепт"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "jours",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дни"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "repos",
+            "lemma_ids": [
+              "repos-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "отдых",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s06-t3",
+              "s06-t4"
+            ],
+            "lemma_ids": [
+              "donner-verb"
+            ],
+            "gloss_ru": "дал"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l1/s06.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "tête-noun",
+        "example_fr": "J'ai mal à la tête et à la gorge, et j'ai un peu de fièvre.",
+        "example_ru": "У меня болят голова и горло, и небольшая температура.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-tete-noun.mp3"
+      },
+      {
+        "lemma_id": "dos-noun",
+        "example_fr": "La nuit, je tousse beaucoup et j'ai mal au dos.",
+        "example_ru": "Ночью я сильно кашляю, и у меня болит спина.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-dos-noun.mp3"
+      },
+      {
+        "lemma_id": "ventre-noun",
+        "example_fr": "J'ai mal au ventre.",
+        "example_ru": "У меня болит живот.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-ventre-noun.mp3"
+      },
+      {
+        "lemma_id": "gorge-noun",
+        "example_fr": "J'ai mal à la tête et à la gorge, et j'ai un peu de fièvre.",
+        "example_ru": "У меня болят голова и горло, и небольшая температура.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-gorge-noun.mp3"
+      },
+      {
+        "lemma_id": "bras-noun",
+        "example_fr": "Il est blessé au bras.",
+        "example_ru": "Он ранен в руку.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-bras-noun.mp3"
+      },
+      {
+        "lemma_id": "jambe-noun",
+        "example_fr": "Vous pouvez plier la jambe ?",
+        "example_ru": "Можете согнуть ногу?",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-jambe-noun.mp3"
+      },
+      {
+        "lemma_id": "pied-noun",
+        "example_fr": "Ce n'est pas loin : dix minutes à pied.",
+        "example_ru": "Это недалеко: десять минут пешком.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-pied-noun.mp3"
+      },
+      {
+        "lemma_id": "main-noun",
+        "example_fr": "Il avait une bougie dans la main et un chaton dans son manteau.",
+        "example_ru": "В руке он держал свечу, а под пальто котёнка.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-main-noun.mp3"
+      },
+      {
+        "lemma_id": "œil-noun",
+        "example_fr": "Elle a de beaux yeux !",
+        "example_ru": "У неё красивые глаза!",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-oeil-noun.mp3"
+      },
+      {
+        "lemma_id": "oreille-noun",
+        "example_fr": "J'ai mal à l'oreille.",
+        "example_ru": "У меня болит ухо.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-oreille-noun.mp3"
+      },
+      {
+        "lemma_id": "genou-noun",
+        "example_fr": "J'ai très mal au genou.",
+        "example_ru": "У меня очень болит колено.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-genou-noun.mp3"
+      },
+      {
+        "lemma_id": "dent-noun",
+        "example_fr": "Les enfants se lavent et se brossent les dents.",
+        "example_ru": "Дети умываются и чистят зубы.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-dent-noun.mp3"
+      },
+      {
+        "lemma_id": "douleur-noun",
+        "example_fr": "C'est une petite douleur.",
+        "example_ru": "Это небольшая боль.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-douleur-noun.mp3"
+      },
+      {
+        "lemma_id": "fièvre-noun",
+        "example_fr": "Vous n'avez pas de fièvre ?",
+        "example_ru": "Температуры нет?",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-fievre-noun.mp3"
+      },
+      {
+        "lemma_id": "rhume-noun",
+        "example_fr": "Il m'a examinée et il a dit que c'était un gros rhume.",
+        "example_ru": "Он осмотрел меня и сказал, что это сильная простуда.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-rhume-noun.mp3"
+      },
+      {
+        "lemma_id": "tousser-verb",
+        "example_fr": "La nuit, je tousse beaucoup et j'ai mal au dos.",
+        "example_ru": "Ночью я сильно кашляю, и у меня болит спина.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-tousser-verb.mp3"
+      },
+      {
+        "lemma_id": "malade-adj",
+        "example_fr": "Mon fils a été malade.",
+        "example_ru": "У меня болел сын.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-malade-adj.mp3"
+      },
+      {
+        "lemma_id": "ordonnance-noun",
+        "example_fr": "Voici une ordonnance.",
+        "example_ru": "Вот рецепт.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-ordonnance-noun.mp3"
+      },
+      {
+        "lemma_id": "soigner-verb",
+        "example_fr": "Le médecin soigne les malades.",
+        "example_ru": "Врач лечит больных.",
+        "example_audio": "audio/dialogues/a2-m9-l1/ex-soigner-verb.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m9-l1-g01",
+        "title_ru": "Avoir mal à",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "à + la",
+                "j'ai mal à la tête",
+                "болит голова"
+              ],
+              [
+                "à + le",
+                "j'ai mal au ventre",
+                "болит живот"
+              ],
+              [
+                "à + l'",
+                "j'ai mal à l'oreille",
+                "болит ухо"
+              ],
+              [
+                "à + les",
+                "j'ai mal aux dents",
+                "болят зубы"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Говорят la tête, а не ma tête: и так ясно, чья голова болит."
+          }
+        ]
+      },
+      {
+        "id": "a2-m9-l1-g02",
+        "title_ru": "Другие жалобы",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "J'ai de la fièvre.",
+                "ru": "У меня температура."
+              },
+              {
+                "fr": "Je suis enrhumé.",
+                "ru": "Я простужен."
+              },
+              {
+                "fr": "Je me sens mal.",
+                "ru": "Мне нехорошо."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m9-l1-g03",
+        "title_ru": "Depuis: с какого времени",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "depuis hier",
+                "со вчерашнего дня",
+                "момент начала"
+              ],
+              [
+                "depuis trois jours",
+                "уже три дня",
+                "сколько длится"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Глагол в настоящем: j'ai mal depuis trois jours."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Что у вас болит?",
+    "lines": [
+      {
+        "id": "a2-m9-l1-d01",
+        "translation_ru": "Здравствуйте, мадам. Что случилось?",
+        "speaker": "Врач",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "Qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t5",
+              "d01-t6",
+              "d01-t7"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron",
+              "qui-pron"
+            ],
+            "gloss_ru": "что"
+          },
+          {
+            "unit_id": "d01-u2",
+            "type": "negation",
+            "token_ids": [
+              "d01-t8",
+              "d01-t9",
+              "d01-t10"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "aller-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не идёт"
+          }
+        ],
+        "note_ru": "Qu'est-ce qui ne va pas ? буквально «Что не в порядке?», обычный вопрос врача.",
+        "audio": "audio/dialogues/a2-m9-l1/d01.mp3"
+      },
+      {
+        "id": "a2-m9-l1-d02",
+        "translation_ru": "Здравствуйте, доктор. У меня очень болит колено.",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "docteur",
+            "lemma_ids": [
+              "docteur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "доктор",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "mal",
+            "lemma_ids": [
+              "mal-adv"
+            ],
+            "gloss_ru": "плохо"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "genou",
+            "lemma_ids": [
+              "genou-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "колено",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t6",
+              "d02-t7",
+              "d02-t8"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "très-adv",
+              "mal-adv"
+            ],
+            "gloss_ru": "болит"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l1/d02.mp3"
+      },
+      {
+        "id": "a2-m9-l1-d03",
+        "translation_ru": "Давно?",
+        "speaker": "Врач",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "quand",
+            "lemma_ids": [
+              "quand-adv"
+            ],
+            "gloss_ru": "когда"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l1/d03.mp3"
+      },
+      {
+        "id": "a2-m9-l1-d04",
+        "translation_ru": "Три дня. Я упала на лестнице.",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "jours",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дни",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "tombée",
+            "lemma_ids": [
+              "tomber-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "упала"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "escalier",
+            "lemma_ids": [
+              "escalier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лестница",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d04-t6",
+              "d04-t7"
+            ],
+            "lemma_ids": [
+              "tomber-verb"
+            ],
+            "gloss_ru": "упала"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l1/d04.mp3"
+      },
+      {
+        "id": "a2-m9-l1-d05",
+        "translation_ru": "Можете согнуть ногу?",
+        "speaker": "Врач",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "pouvez",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "можете"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "plier",
+            "lemma_ids": [],
+            "gloss_ru": "согнуть"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "jambe",
+            "lemma_ids": [
+              "jambe-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "нога"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l1/d05.mp3"
+      },
+      {
+        "id": "a2-m9-l1-d06",
+        "translation_ru": "Да, но больно!",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "делает"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "mal",
+            "lemma_ids": [
+              "mal-adv"
+            ],
+            "gloss_ru": "плохо"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t4",
+              "d06-t5"
+            ],
+            "lemma_ids": [
+              "ça-pron",
+              "faire-verb"
+            ],
+            "gloss_ru": "это будет"
+          }
+        ],
+        "note_ru": "Ça fait mal: «это больно». J'ai mal: «мне больно».",
+        "audio": "audio/dialogues/a2-m9-l1/d06.mp3"
+      },
+      {
+        "id": "a2-m9-l1-d07",
+        "translation_ru": "Ничего серьёзного. Температуры нет?",
+        "speaker": "Врач",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "grave",
+            "lemma_ids": [
+              "grave-adj"
+            ],
+            "gloss_ru": "серьёзный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "avez",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": "fièvre",
+            "lemma_ids": [
+              "fièvre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "температура"
+          },
+          {
+            "token_id": "d07-t13",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t1",
+              "d07-t2",
+              "d07-t3",
+              "d07-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "ne-particle",
+              "être-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "это не"
+          },
+          {
+            "unit_id": "d07-u2",
+            "type": "negation",
+            "token_ids": [
+              "d07-t8",
+              "d07-t9",
+              "d07-t10"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "avoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не имеете"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l1/d07.mp3"
+      },
+      {
+        "id": "a2-m9-l1-d08",
+        "translation_ru": "Нет, но я плохо сплю.",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "dors",
+            "lemma_ids": [
+              "dormir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "сплю"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "mal",
+            "lemma_ids": [
+              "mal-adv"
+            ],
+            "gloss_ru": "плохо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l1/d08.mp3"
+      },
+      {
+        "id": "a2-m9-l1-d09",
+        "translation_ru": "Вот рецепт. Побольше покоя и приходите через неделю.",
+        "speaker": "Врач",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "Voici",
+            "lemma_ids": [
+              "voici-prep"
+            ],
+            "gloss_ru": "вот"
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": "ordonnance",
+            "lemma_ids": [
+              "ordonnance-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рецепт",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "Restez",
+            "lemma_ids": [
+              "rester-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "оставайтесь"
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "calme",
+            "lemma_ids": [
+              "calme-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "покой"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "revenez",
+            "lemma_ids": [],
+            "gloss_ru": "приходите снова"
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d09-t11",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d09-t12",
+            "surface": "semaine",
+            "lemma_ids": [
+              "semaine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "неделя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l1/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m9-l1-q001",
+      "a2-m9-l1-q002",
+      "a2-m9-l1-q003",
+      "a2-m9-l1-q004",
+      "a2-m9-l1-q005"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m9-l1-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что болит у Галины?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Колено"
+        },
+        {
+          "id": "b",
+          "text": "Спина"
+        },
+        {
+          "id": "c",
+          "text": "Голова"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'ai très mal au genou. »"
+    },
+    {
+      "id": "a2-m9-l1-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько дней болит?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Depuis trois jours. »"
+    },
+    {
+      "id": "a2-m9-l1-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что случилось?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Упала на лестнице"
+        },
+        {
+          "id": "b",
+          "text": "Долго ходила"
+        },
+        {
+          "id": "c",
+          "text": "Простудилась"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je suis tombée dans l'escalier. »"
+    },
+    {
+      "id": "a2-m9-l1-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "У неё температура.",
+      "answer": false,
+      "explanation_ru": "Врач спрашивает, она отвечает: « Non. »"
+    },
+    {
+      "id": "a2-m9-l1-q005",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Когда прийти снова?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Через неделю"
+        },
+        {
+          "id": "b",
+          "text": "Через три дня"
+        },
+        {
+          "id": "c",
+          "text": "Завтра"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Dans une semaine. »"
+    },
+    {
+      "id": "a2-m9-l1-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai mal ___ tête.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à la"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "ma"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tête женского рода."
+    },
+    {
+      "id": "a2-m9-l1-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il a mal ___ dos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "au"
+        },
+        {
+          "id": "b",
+          "text": "à la"
+        },
+        {
+          "id": "c",
+          "text": "du"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Dos мужского рода."
+    },
+    {
+      "id": "a2-m9-l1-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle a mal ___ dents.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aux"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "les"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Множественное: aux."
+    },
+    {
+      "id": "a2-m9-l1-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai mal ___ oreille.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à l'"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "à la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед гласной à l'."
+    },
+    {
+      "id": "a2-m9-l1-q015",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la gorge",
+          "right": "горло"
+        },
+        {
+          "id": "p2",
+          "left": "le ventre",
+          "right": "живот"
+        },
+        {
+          "id": "p3",
+          "left": "la jambe",
+          "right": "нога"
+        },
+        {
+          "id": "p4",
+          "left": "le bras",
+          "right": "рука"
+        },
+        {
+          "id": "p5",
+          "left": "le genou",
+          "right": "колено"
+        },
+        {
+          "id": "p6",
+          "left": "l'œil",
+          "right": "глаз"
+        }
+      ],
+      "explanation_ru": "Bras вся рука, main кисть."
+    },
+    {
+      "id": "a2-m9-l1-q016",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je suis malade ___ lundi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "depuis"
+        },
+        {
+          "id": "b",
+          "text": "pendant"
+        },
+        {
+          "id": "c",
+          "text": "dans"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С какого времени: depuis."
+    },
+    {
+      "id": "a2-m9-l1-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'ai de la {1} et je {2} beaucoup.",
+      "text_ru": "У меня температура, и я сильно кашляю.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "fièvre"
+        },
+        {
+          "id": "b",
+          "text": "tousse"
+        },
+        {
+          "id": "c",
+          "text": "rhume"
+        },
+        {
+          "id": "d",
+          "text": "tousses"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Avoir de la fièvre."
+    },
+    {
+      "id": "a2-m9-l1-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je voudrais {1} rendez-{2} avec le docteur Petit.",
+      "text_ru": "Я хотел бы записаться к доктору Пети.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "prendre"
+        },
+        {
+          "id": "b",
+          "text": "vous"
+        },
+        {
+          "id": "c",
+          "text": "faire"
+        },
+        {
+          "id": "d",
+          "text": "nous"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Prendre rendez-vous."
+    },
+    {
+      "id": "a2-m9-l1-q019",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Это больно»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ça fait mal."
+        },
+        {
+          "id": "b",
+          "text": "C'est mal."
+        },
+        {
+          "id": "c",
+          "text": "Ça a mal."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "C'est mal значит «это плохо» (нехорошо поступать)."
+    },
+    {
+      "id": "a2-m9-l1-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Врач дал рассказчице рецепт.",
+      "answer": true,
+      "explanation_ru": "« Une ordonnance. »"
+    },
+    {
+      "id": "a2-m9-l1-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu as mal ___ ventre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "au"
+        },
+        {
+          "id": "b",
+          "text": "à la"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ventre мужского рода."
+    },
+    {
+      "id": "a2-m9-l1-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ mal aux pieds.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avons"
+        },
+        {
+          "id": "b",
+          "text": "sommes"
+        },
+        {
+          "id": "c",
+          "text": "faisons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Avoir mal."
+    },
+    {
+      "id": "a2-m9-l1-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Множественное число от œil:",
+      "options": [
+        {
+          "id": "a",
+          "text": "yeux"
+        },
+        {
+          "id": "b",
+          "text": "œils"
+        },
+        {
+          "id": "c",
+          "text": "œux"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Un œil, des yeux."
+    },
+    {
+      "id": "a2-m9-l1-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что врач выписывает для аптеки?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une ordonnance"
+        },
+        {
+          "id": "b",
+          "text": "un rendez-vous"
+        },
+        {
+          "id": "c",
+          "text": "un rhume"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ordonnance: рецепт. Recette: рецепт блюда."
+    },
+    {
+      "id": "a2-m9-l1-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il est malade depuis deux ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "jours"
+        },
+        {
+          "id": "b",
+          "text": "jour"
+        },
+        {
+          "id": "c",
+          "text": "journée"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Два дня: deux jours."
+    },
+    {
+      "id": "a2-m9-l1-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ne me ___ pas bien.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sens"
+        },
+        {
+          "id": "b",
+          "text": "suis"
+        },
+        {
+          "id": "c",
+          "text": "sais"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Se sentir bien."
+    },
+    {
+      "id": "a2-m9-l1-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il a mal {1} gorge et {2} yeux.",
+      "text_ru": "У него болят горло и глаза.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "à la"
+        },
+        {
+          "id": "b",
+          "text": "aux"
+        },
+        {
+          "id": "c",
+          "text": "au"
+        },
+        {
+          "id": "d",
+          "text": "les"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Gorge ж. р., yeux мн. ч."
+    },
+    {
+      "id": "a2-m9-l1-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le {1} a {2} mon genou.",
+      "text_ru": "Врач осмотрел моё колено.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "médecin"
+        },
+        {
+          "id": "b",
+          "text": "examiné"
+        },
+        {
+          "id": "c",
+          "text": "dentiste"
+        },
+        {
+          "id": "d",
+          "text": "examinée"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Examiner: осматривать."
+    },
+    {
+      "id": "a2-m9-l1-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} mal au dos {2} une semaine.",
+      "text_ru": "У меня неделю болит спина.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ai"
+        },
+        {
+          "id": "b",
+          "text": "depuis"
+        },
+        {
+          "id": "c",
+          "text": "suis"
+        },
+        {
+          "id": "d",
+          "text": "pendant"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ещё болит: depuis."
+    },
+    {
+      "id": "a2-m9-l1-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините жалобу с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "J'ai mal au cœur.",
+          "right": "Меня тошнит."
+        },
+        {
+          "id": "p2",
+          "left": "Je suis enrhumé.",
+          "right": "Я простужен."
+        },
+        {
+          "id": "p3",
+          "left": "J'ai de la fièvre.",
+          "right": "У меня температура."
+        },
+        {
+          "id": "p4",
+          "left": "Ça fait mal.",
+          "right": "Больно."
+        }
+      ],
+      "explanation_ru": "Осторожно: mal au cœur не про сердце, а про тошноту."
+    },
+    {
+      "id": "a2-m9-l1-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "J'ai mal à ma tête лучше, чем j'ai mal à la tête.",
+      "answer": false,
+      "explanation_ru": "С частями тела артикль."
+    },
+    {
+      "id": "a2-m9-l1-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Rhume это простуда с насморком.",
+      "answer": true,
+      "explanation_ru": "Un gros rhume: сильная."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m9-l1-q011",
+      "a2-m9-l1-q012",
+      "a2-m9-l1-q013",
+      "a2-m9-l1-q014",
+      "a2-m9-l1-q015",
+      "a2-m9-l1-q016",
+      "a2-m9-l1-q017",
+      "a2-m9-l1-q018",
+      "a2-m9-l1-q019",
+      "a2-m9-l1-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m9-l1-q031",
+          "a2-m9-l1-q032",
+          "a2-m9-l1-q033",
+          "a2-m9-l1-q034",
+          "a2-m9-l1-q035",
+          "a2-m9-l1-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m9-l1-q037",
+          "a2-m9-l1-q038",
+          "a2-m9-l1-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a2-m9-l1-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m9-l1-q041",
+          "a2-m9-l1-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

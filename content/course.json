@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "levels": [
     {
       "id": "a1",
@@ -8,40 +8,189 @@
         {
           "id": "a1-m1",
           "title_ru": "Знакомство",
-          "topic_ru": "être, avoir, отрицание",
-          "lesson_ids": [
-            "a1-m1-l1"
+          "topic_ru": "être, avoir, отрицание, числа",
+          "lessons": [
+            {
+              "id": "a1-m1-l1",
+              "title_ru": "Знакомство",
+              "topic_ru": "être, avoir, отрицание ne … pas"
+            },
+            {
+              "id": "a1-m1-l2",
+              "title_ru": "Кто это?",
+              "topic_ru": "un, une, des; c'est и il est; профессии"
+            },
+            {
+              "id": "a1-m1-l3",
+              "title_ru": "Откуда вы?",
+              "topic_ru": "глаголы на -er, venir, страны и национальности"
+            },
+            {
+              "id": "a1-m1-l4",
+              "title_ru": "Числа и анкета",
+              "topic_ru": "числа до 69, quel, mon и votre"
+            }
           ]
         },
         {
           "id": "a1-m2",
           "title_ru": "Семья",
           "topic_ru": "род и число, вопросы",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "a1-m2-l1",
+              "title_ru": "Моя семья",
+              "topic_ru": "mon, ton, son и их формы"
+            },
+            {
+              "id": "a1-m2-l2",
+              "title_ru": "Какой он?",
+              "topic_ru": "внешность и характер, согласование прилагательных"
+            },
+            {
+              "id": "a1-m2-l3",
+              "title_ru": "Вопросы без страха",
+              "topic_ru": "est-ce que, интонация, инверсия"
+            },
+            {
+              "id": "a1-m2-l4",
+              "title_ru": "Возраст и даты",
+              "topic_ru": "дни, месяцы, день рождения"
+            },
+            {
+              "id": "a1-m2-l5",
+              "title_ru": "Дом и питомцы",
+              "topic_ru": "il y a, множественное число на -x"
+            }
+          ]
         },
         {
           "id": "a1-m3",
           "title_ru": "Город",
           "topic_ru": "aller, слитные артикли",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "a1-m3-l1",
+              "title_ru": "Куда вы идёте?",
+              "topic_ru": "aller, au, à la, à l', aux"
+            },
+            {
+              "id": "a1-m3-l2",
+              "title_ru": "Как пройти?",
+              "topic_ru": "направления, à droite, tout droit"
+            },
+            {
+              "id": "a1-m3-l3",
+              "title_ru": "Что есть рядом?",
+              "topic_ru": "il y a, предлоги места"
+            },
+            {
+              "id": "a1-m3-l4",
+              "title_ru": "Транспорт",
+              "topic_ru": "prendre, en bus, à pied"
+            },
+            {
+              "id": "a1-m3-l5",
+              "title_ru": "Ce, cette, ces",
+              "topic_ru": "указательные слова, выбор места"
+            }
+          ]
         },
         {
           "id": "a1-m4",
           "title_ru": "Еда",
           "topic_ru": "партитивные артикли, цены",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "a1-m4-l1",
+              "title_ru": "Завтрак",
+              "topic_ru": "du, de la, de l', глагол manger"
+            },
+            {
+              "id": "a1-m4-l2",
+              "title_ru": "В магазине",
+              "topic_ru": "количество: un kilo de, beaucoup de"
+            },
+            {
+              "id": "a1-m4-l3",
+              "title_ru": "В кафе",
+              "topic_ru": "je voudrais, заказ и счёт"
+            },
+            {
+              "id": "a1-m4-l4",
+              "title_ru": "Сколько стоит?",
+              "topic_ru": "числа 70–100, combien, цены"
+            },
+            {
+              "id": "a1-m4-l5",
+              "title_ru": "Нравится и не нравится",
+              "topic_ru": "aimer, préférer, отрицание с de"
+            }
+          ]
         },
         {
           "id": "a1-m5",
           "title_ru": "Распорядок и спорт",
           "topic_ru": "возвратные глаголы",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "a1-m5-l1",
+              "title_ru": "Который час?",
+              "topic_ru": "время, части дня"
+            },
+            {
+              "id": "a1-m5-l2",
+              "title_ru": "Моё утро",
+              "topic_ru": "se lever, se laver и другие возвратные глаголы"
+            },
+            {
+              "id": "a1-m5-l3",
+              "title_ru": "Спорт и увлечения",
+              "topic_ru": "faire de, jouer à"
+            },
+            {
+              "id": "a1-m5-l4",
+              "title_ru": "Как часто?",
+              "topic_ru": "toujours, souvent, jamais"
+            },
+            {
+              "id": "a1-m5-l5",
+              "title_ru": "Погода и времена года",
+              "topic_ru": "il fait, il pleut"
+            }
+          ]
         },
         {
           "id": "a1-m6",
           "title_ru": "Планы",
           "topic_ru": "futur proche, passé composé с avoir",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "a1-m6-l1",
+              "title_ru": "Что вы будете делать?",
+              "topic_ru": "futur proche: aller + инфинитив"
+            },
+            {
+              "id": "a1-m6-l2",
+              "title_ru": "Приглашение",
+              "topic_ru": "vouloir, pouvoir, согласие и отказ"
+            },
+            {
+              "id": "a1-m6-l3",
+              "title_ru": "Что вы делали вчера?",
+              "topic_ru": "passé composé с avoir"
+            },
+            {
+              "id": "a1-m6-l4",
+              "title_ru": "Необычные причастия",
+              "topic_ru": "fait, vu, pris, eu"
+            },
+            {
+              "id": "a1-m6-l5",
+              "title_ru": "Итог уровня A1",
+              "topic_ru": "повторение и большой тест"
+            }
+          ]
         }
       ]
     },
@@ -53,37 +202,173 @@
           "id": "a2-m7",
           "title_ru": "Поездки",
           "topic_ru": "passé composé с être",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "a2-m7-l1",
+              "title_ru": "На вокзале",
+              "topic_ru": "билеты, partir, arriver"
+            },
+            {
+              "id": "a2-m7-l2",
+              "title_ru": "Я поехал в Лион",
+              "topic_ru": "passé composé с être, согласование"
+            },
+            {
+              "id": "a2-m7-l3",
+              "title_ru": "В гостинице",
+              "topic_ru": "бронирование, жалобы и просьбы"
+            },
+            {
+              "id": "a2-m7-l4",
+              "title_ru": "Рассказ о поездке",
+              "topic_ru": "d'abord, ensuite, enfin"
+            }
+          ]
         },
         {
           "id": "a2-m8",
           "title_ru": "Детство",
           "topic_ru": "imparfait",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "a2-m8-l1",
+              "title_ru": "Когда я был маленьким",
+              "topic_ru": "образование imparfait"
+            },
+            {
+              "id": "a2-m8-l2",
+              "title_ru": "Раньше и сейчас",
+              "topic_ru": "avant, maintenant, ne … plus"
+            },
+            {
+              "id": "a2-m8-l3",
+              "title_ru": "Вдруг всё изменилось",
+              "topic_ru": "imparfait и passé composé вместе"
+            },
+            {
+              "id": "a2-m8-l4",
+              "title_ru": "Школьные годы",
+              "topic_ru": "воспоминания, se souvenir de"
+            }
+          ]
         },
         {
           "id": "a2-m9",
           "title_ru": "Здоровье",
           "topic_ru": "повелительное наклонение",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "a2-m9-l1",
+              "title_ru": "У врача",
+              "topic_ru": "avoir mal à, части тела"
+            },
+            {
+              "id": "a2-m9-l2",
+              "title_ru": "Советы",
+              "topic_ru": "повелительное наклонение"
+            },
+            {
+              "id": "a2-m9-l3",
+              "title_ru": "Il faut, devoir",
+              "topic_ru": "необходимость и запреты"
+            },
+            {
+              "id": "a2-m9-l4",
+              "title_ru": "В аптеке",
+              "topic_ru": "как принимать лекарства, наречия на -ment"
+            }
+          ]
         },
         {
           "id": "a2-m10",
           "title_ru": "Жильё",
           "topic_ru": "qui, que, où, COD и COI",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "a2-m10-l1",
+              "title_ru": "Ищу квартиру",
+              "topic_ru": "объявления, комнаты, сравнения"
+            },
+            {
+              "id": "a2-m10-l2",
+              "title_ru": "Человек, который…",
+              "topic_ru": "qui, que, où"
+            },
+            {
+              "id": "a2-m10-l3",
+              "title_ru": "Я его вижу",
+              "topic_ru": "le, la, les вместо существительного"
+            },
+            {
+              "id": "a2-m10-l4",
+              "title_ru": "Я ему звоню",
+              "topic_ru": "lui, leur, порядок слов"
+            },
+            {
+              "id": "a2-m10-l5",
+              "title_ru": "Переезд",
+              "topic_ru": "мебель, сравнительная степень"
+            }
+          ]
         },
         {
           "id": "a2-m11",
           "title_ru": "Работа",
           "topic_ru": "futur simple, модальные глаголы",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "a2-m11-l1",
+              "title_ru": "Мой рабочий день",
+              "topic_ru": "обязанности, depuis и pendant"
+            },
+            {
+              "id": "a2-m11-l2",
+              "title_ru": "Завтра я смогу",
+              "topic_ru": "futur simple"
+            },
+            {
+              "id": "a2-m11-l3",
+              "title_ru": "Если будет время",
+              "topic_ru": "si + настоящее + futur simple"
+            },
+            {
+              "id": "a2-m11-l4",
+              "title_ru": "Собеседование",
+              "topic_ru": "опыт, сильные стороны"
+            }
+          ]
         },
         {
           "id": "a2-m12",
           "title_ru": "Просьбы",
           "topic_ru": "вежливый conditionnel, y, en",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "a2-m12-l1",
+              "title_ru": "Не могли бы вы…",
+              "topic_ru": "вежливый conditionnel"
+            },
+            {
+              "id": "a2-m12-l2",
+              "title_ru": "Я туда еду",
+              "topic_ru": "местоимение y"
+            },
+            {
+              "id": "a2-m12-l3",
+              "title_ru": "Мне нужно два",
+              "topic_ru": "местоимение en"
+            },
+            {
+              "id": "a2-m12-l4",
+              "title_ru": "Письма и звонки",
+              "topic_ru": "формулы вежливости"
+            },
+            {
+              "id": "a2-m12-l5",
+              "title_ru": "Итог уровня A2",
+              "topic_ru": "повторение и большой тест"
+            }
+          ]
         }
       ]
     },
@@ -95,37 +380,163 @@
           "id": "b1-m13",
           "title_ru": "Мнения",
           "topic_ru": "gérondif",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "b1-m13-l1",
+              "title_ru": "По-моему",
+              "topic_ru": "croire, penser, trouver que"
+            },
+            {
+              "id": "b1-m13-l2",
+              "title_ru": "За и против",
+              "topic_ru": "cependant, en revanche, donc"
+            },
+            {
+              "id": "b1-m13-l3",
+              "title_ru": "Слушая музыку",
+              "topic_ru": "gérondif"
+            },
+            {
+              "id": "b1-m13-l4",
+              "title_ru": "Спор без ссоры",
+              "topic_ru": "согласие, возражение, уступка"
+            }
+          ]
         },
         {
           "id": "b1-m14",
           "title_ru": "Истории",
           "topic_ru": "plus-que-parfait, косвенная речь",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "b1-m14-l1",
+              "title_ru": "До того, как это случилось",
+              "topic_ru": "plus-que-parfait"
+            },
+            {
+              "id": "b1-m14-l2",
+              "title_ru": "Он сказал, что…",
+              "topic_ru": "косвенная речь в настоящем"
+            },
+            {
+              "id": "b1-m14-l3",
+              "title_ru": "Она спросила, где…",
+              "topic_ru": "косвенная речь в прошедшем"
+            },
+            {
+              "id": "b1-m14-l4",
+              "title_ru": "Моя история",
+              "topic_ru": "связный рассказ, слова времени"
+            }
+          ]
         },
         {
           "id": "b1-m15",
           "title_ru": "Общество",
           "topic_ru": "subjonctif",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "b1-m15-l1",
+              "title_ru": "Нужно, чтобы…",
+              "topic_ru": "il faut que + subjonctif"
+            },
+            {
+              "id": "b1-m15-l2",
+              "title_ru": "Чувства и желания",
+              "topic_ru": "vouloir que, être content que"
+            },
+            {
+              "id": "b1-m15-l3",
+              "title_ru": "Экология",
+              "topic_ru": "pour que, bien que"
+            },
+            {
+              "id": "b1-m15-l4",
+              "title_ru": "Город для всех",
+              "topic_ru": "предложения и проблемы, выбор наклонения"
+            }
+          ]
         },
         {
           "id": "b1-m16",
           "title_ru": "Гипотезы",
           "topic_ru": "si, conditionnel présent",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "b1-m16-l1",
+              "title_ru": "Если бы я был богат",
+              "topic_ru": "si + imparfait + conditionnel"
+            },
+            {
+              "id": "b1-m16-l2",
+              "title_ru": "На вашем месте",
+              "topic_ru": "советы с conditionnel"
+            },
+            {
+              "id": "b1-m16-l3",
+              "title_ru": "Мечты и планы",
+              "topic_ru": "espérer, souhaiter, rêver de"
+            },
+            {
+              "id": "b1-m16-l4",
+              "title_ru": "Жаль, что так вышло",
+              "topic_ru": "сожаления, conditionnel passé для узнавания"
+            }
+          ]
         },
         {
           "id": "b1-m17",
           "title_ru": "Новости",
           "topic_ru": "пассив",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "b1-m17-l1",
+              "title_ru": "Заголовки",
+              "topic_ru": "существительные вместо глаголов"
+            },
+            {
+              "id": "b1-m17-l2",
+              "title_ru": "Закон был принят",
+              "topic_ru": "пассив"
+            },
+            {
+              "id": "b1-m17-l3",
+              "title_ru": "Говорят, что…",
+              "topic_ru": "on, непроверенные сведения"
+            },
+            {
+              "id": "b1-m17-l4",
+              "title_ru": "Причины и следствия",
+              "topic_ru": "grâce à, à cause de, c'est pourquoi"
+            }
+          ]
         },
         {
           "id": "b1-m18",
           "title_ru": "Регистры речи",
           "topic_ru": "разговорный и официальный стиль",
-          "lesson_ids": []
+          "lessons": [
+            {
+              "id": "b1-m18-l1",
+              "title_ru": "Как говорят на улице",
+              "topic_ru": "разговорные сокращения, on вместо nous"
+            },
+            {
+              "id": "b1-m18-l2",
+              "title_ru": "Официальное письмо",
+              "topic_ru": "структура и устойчивые фразы"
+            },
+            {
+              "id": "b1-m18-l3",
+              "title_ru": "Фильмы и книги",
+              "topic_ru": "отзыв, dont и lequel"
+            },
+            {
+              "id": "b1-m18-l4",
+              "title_ru": "Итог уровня B1",
+              "topic_ru": "повторение и большой тест"
+            }
+          ]
         }
       ]
     }

@@ -1,0 +1,2222 @@
+{
+  "schema_version": 1,
+  "id": "a1-m3-l1",
+  "title_ru": "Куда вы идёте?",
+  "title_fr": "Où vas-tu ?",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m3-l1-s01",
+        "translation_ru": "Утром я иду в офис, а мой муж в больницу: он врач.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "bureau",
+            "lemma_ids": [
+              "bureau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "офис"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": "hôpital",
+            "lemma_ids": [
+              "hôpital-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "больница"
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t16",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t17",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t18",
+            "surface": "médecin",
+            "lemma_ids": [
+              "médecin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "врач",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t19",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Утром: просто le matin, без предлога.",
+        "audio": "audio/dialogues/a1-m3-l1/s01.mp3"
+      },
+      {
+        "id": "a1-m3-l1-s02",
+        "translation_ru": "Наши дети идут в школу.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Nos",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наши",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "vont",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "идут"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "école",
+            "lemma_ids": [
+              "école-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "школа",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Перед гласной и немым h: à l'école, à l'hôpital.",
+        "audio": "audio/dialogues/a1-m3-l1/s02.mp3"
+      },
+      {
+        "id": "a1-m3-l1-s03",
+        "translation_ru": "По средам дочь ходит в библиотеку, а сын в парк.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "mercredi",
+            "lemma_ids": [
+              "mercredi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "среда",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дочь"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "bibliothèque",
+            "lemma_ids": [
+              "bibliothèque-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "библиотека"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "fils",
+            "lemma_ids": [
+              "fils-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сын"
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s03-t15",
+            "surface": "parc",
+            "lemma_ids": [
+              "parc-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "парк",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "À + le = au. À + la не сливается.",
+        "audio": "audio/dialogues/a1-m3-l1/s03.mp3"
+      },
+      {
+        "id": "a1-m3-l1-s04",
+        "translation_ru": "По субботам мы ходим на рынок в центре.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "samedi",
+            "lemma_ids": [
+              "samedi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суббота",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "allons",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "идём"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "marché",
+            "lemma_ids": [
+              "marché-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рынок",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "centre",
+            "lemma_ids": [
+              "centre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "центр",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l1/s04.mp3"
+      },
+      {
+        "id": "a1-m3-l1-s05",
+        "translation_ru": "Вечером мы ходим в кино с друзьями.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "allons",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "идём"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "cinéma",
+            "lemma_ids": [
+              "cinéma-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кино"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "amis",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "друзья",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l1/s05.mp3"
+      },
+      {
+        "id": "a1-m3-l1-s06",
+        "translation_ru": "В августе все ездят на пляж!",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "août",
+            "lemma_ids": [
+              "août-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "август",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "monde",
+            "lemma_ids": [
+              "monde-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мир"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "plage",
+            "lemma_ids": [
+              "plage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пляж"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t4",
+              "s06-t5",
+              "s06-t6"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "le-det",
+              "monde-noun"
+            ],
+            "gloss_ru": "все"
+          }
+        ],
+        "note_ru": "После tout le monde глагол стоит в единственном числе: tout le monde va.",
+        "audio": "audio/dialogues/a1-m3-l1/s06.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "aller-verb",
+        "example_fr": "Je vais à la gare.",
+        "example_ru": "Я иду на вокзал.",
+        "example_audio": "audio/dialogues/a1-m3-l1/ex-aller-verb.mp3"
+      },
+      {
+        "lemma_id": "gare-noun",
+        "example_fr": "Je vais à la gare.",
+        "example_ru": "Иду на вокзал.",
+        "example_audio": "audio/dialogues/a1-m3-l1/ex-gare-noun.mp3"
+      },
+      {
+        "lemma_id": "école-noun",
+        "example_fr": "Et demain, tu vas à l'école ?",
+        "example_ru": "А завтра ты идёшь в школу?",
+        "example_audio": "audio/dialogues/a1-m3-l1/ex-ecole-noun.mp3"
+      },
+      {
+        "lemma_id": "hôpital-noun",
+        "example_fr": "Le matin, je vais au bureau et mon mari va à l'hôpital : il est médecin.",
+        "example_ru": "Утром я иду в офис, а мой муж в больницу: он врач.",
+        "example_audio": "audio/dialogues/a1-m3-l1/ex-hopital-noun.mp3"
+      },
+      {
+        "lemma_id": "marché-noun",
+        "example_fr": "Le samedi, nous allons au marché, dans le centre.",
+        "example_ru": "По субботам мы ходим на рынок в центре.",
+        "example_audio": "audio/dialogues/a1-m3-l1/ex-marche-noun.mp3"
+      },
+      {
+        "lemma_id": "bibliothèque-noun",
+        "example_fr": "Le mercredi, ma fille va à la bibliothèque et mon fils va au parc.",
+        "example_ru": "По средам дочь ходит в библиотеку, а сын в парк.",
+        "example_audio": "audio/dialogues/a1-m3-l1/ex-bibliotheque-noun.mp3"
+      },
+      {
+        "lemma_id": "cinéma-noun",
+        "example_fr": "Non, nous allons au cinéma.",
+        "example_ru": "Нет, мы идём в кино.",
+        "example_audio": "audio/dialogues/a1-m3-l1/ex-cinema-noun.mp3"
+      },
+      {
+        "lemma_id": "parc-noun",
+        "example_fr": "Le mercredi, ma fille va à la bibliothèque et mon fils va au parc.",
+        "example_ru": "По средам дочь ходит в библиотеку, а сын в парк.",
+        "example_audio": "audio/dialogues/a1-m3-l1/ex-parc-noun.mp3"
+      },
+      {
+        "lemma_id": "toilettes-noun",
+        "example_fr": "Où sont les toilettes ?",
+        "example_ru": "Где туалет?",
+        "example_audio": "audio/dialogues/a1-m3-l1/ex-toilettes-noun.mp3"
+      },
+      {
+        "lemma_id": "plage-noun",
+        "example_fr": "En août, tout le monde va à la plage !",
+        "example_ru": "В августе все ездят на пляж!",
+        "example_audio": "audio/dialogues/a1-m3-l1/ex-plage-noun.mp3"
+      },
+      {
+        "lemma_id": "bureau-noun",
+        "example_fr": "Le matin, je vais au bureau et mon mari va à l'hôpital : il est médecin.",
+        "example_ru": "Утром я иду в офис, а мой муж в больницу: он врач.",
+        "example_audio": "audio/dialogues/a1-m3-l1/ex-bureau-noun.mp3"
+      },
+      {
+        "lemma_id": "matin-noun",
+        "example_fr": "Le matin, je vais au bureau et mon mari va à l'hôpital : il est médecin.",
+        "example_ru": "Утром я иду в офис, а мой муж в больницу: он врач.",
+        "example_audio": "audio/dialogues/a1-m3-l1/ex-matin-noun.mp3"
+      },
+      {
+        "lemma_id": "soir-noun",
+        "example_fr": "Et ce soir, vous allez au restaurant ?",
+        "example_ru": "А вечером идёте в ресторан?",
+        "example_audio": "audio/dialogues/a1-m3-l1/ex-soir-noun.mp3"
+      },
+      {
+        "lemma_id": "centre-noun",
+        "example_fr": "Le samedi, nous allons au marché, dans le centre.",
+        "example_ru": "По субботам мы ходим на рынок в центре.",
+        "example_audio": "audio/dialogues/a1-m3-l1/ex-centre-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m3-l1-g01",
+        "title_ru": "Глагол aller",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je",
+                "vais",
+                "я иду, еду"
+              ],
+              [
+                "tu",
+                "vas",
+                "ты"
+              ],
+              [
+                "il / elle",
+                "va",
+                "он / она"
+              ],
+              [
+                "nous",
+                "allons",
+                "мы"
+              ],
+              [
+                "vous",
+                "allez",
+                "вы"
+              ],
+              [
+                "ils / elles",
+                "vont",
+                "они"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Тот же глагол в вопросе «как дела»: Comment allez-vous ? Ça va ?"
+          }
+        ]
+      },
+      {
+        "id": "a1-m3-l1-g02",
+        "title_ru": "Куда: à с артиклем",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "à + le",
+                "au",
+                "au marché"
+              ],
+              [
+                "à + la",
+                "à la",
+                "à la gare"
+              ],
+              [
+                "à + l'",
+                "à l'",
+                "à l'école"
+              ],
+              [
+                "à + les",
+                "aux",
+                "aux toilettes"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Сливаются только le и les. La и l' остаются как есть."
+          }
+        ]
+      },
+      {
+        "id": "a1-m3-l1-g03",
+        "title_ru": "К человеку: chez",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je vais chez mon amie.",
+                "ru": "Я иду к подруге."
+              },
+              {
+                "fr": "Il va chez le médecin.",
+                "ru": "Он идёт к врачу."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Встреча на улице",
+    "lines": [
+      {
+        "id": "a1-m3-l1-d01",
+        "translation_ru": "Привет, Марк! Куда идёшь?",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Salut",
+            "lemma_ids": [
+              "salut-intj"
+            ],
+            "gloss_ru": "привет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Marc",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "vas",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "идёшь"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l1/d01.mp3"
+      },
+      {
+        "id": "a1-m3-l1-d02",
+        "translation_ru": "Привет! Иду на вокзал. Мой брат приезжает из Ниццы.",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Salut",
+            "lemma_ids": [
+              "salut-intj"
+            ],
+            "gloss_ru": "привет"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "gare",
+            "lemma_ids": [
+              "gare-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вокзал",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "frère",
+            "lemma_ids": [
+              "frère-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "брат"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "arrive",
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "приезжает"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": "Nice",
+            "lemma_ids": [],
+            "gloss_ru": "Ницца",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l1/d02.mp3"
+      },
+      {
+        "id": "a1-m3-l1-d03",
+        "translation_ru": "А вечером идёте в ресторан?",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "allez",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "идёте"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "restaurant",
+            "lemma_ids": [
+              "restaurant-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ресторан"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Ce soir: сегодня вечером.",
+        "audio": "audio/dialogues/a1-m3-l1/d03.mp3"
+      },
+      {
+        "id": "a1-m3-l1-d04",
+        "translation_ru": "Нет, мы идём в кино. Пойдёшь с нами?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "allons",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "идём"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "cinéma",
+            "lemma_ids": [
+              "cinéma-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кино",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "viens",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "идёшь"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "нас, нами"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l1/d04.mp3"
+      },
+      {
+        "id": "a1-m3-l1-d05",
+        "translation_ru": "Ой нет, вечером я иду к врачу.",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Ah",
+            "lemma_ids": [
+              "ah-intj"
+            ],
+            "gloss_ru": "а"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "chez",
+            "lemma_ids": [
+              "chez-prep"
+            ],
+            "gloss_ru": "у, к"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "médecin",
+            "lemma_ids": [
+              "médecin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "врач",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "К человеку: chez. Chez le médecin, но à l'hôpital.",
+        "audio": "audio/dialogues/a1-m3-l1/d05.mp3"
+      },
+      {
+        "id": "a1-m3-l1-d06",
+        "translation_ru": "А завтра ты идёшь в школу?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "demain",
+            "lemma_ids": [
+              "demain-adv"
+            ],
+            "gloss_ru": "завтра",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "vas",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "идёшь"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "école",
+            "lemma_ids": [
+              "école-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "школа"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l1/d06.mp3"
+      },
+      {
+        "id": "a1-m3-l1-d07",
+        "translation_ru": "Да, иду на занятия по французскому.",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "aux",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и les всегда сливаются в aux."
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "cours",
+            "lemma_ids": [
+              "cours-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "занятия"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "français",
+            "lemma_ids": [
+              "français-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "французский язык",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "À + les = aux.",
+        "audio": "audio/dialogues/a1-m3-l1/d07.mp3"
+      },
+      {
+        "id": "a1-m3-l1-d08",
+        "translation_ru": "Ладно, хорошего дня!",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Bon",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "gloss_ru": "хороший",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "journée",
+            "lemma_ids": [
+              "journée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l1/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m3-l1-q001",
+      "a1-m3-l1-q002",
+      "a1-m3-l1-q003",
+      "a1-m3-l1-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m3-l1-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Куда идёт Марк?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На вокзал"
+        },
+        {
+          "id": "b",
+          "text": "На рынок"
+        },
+        {
+          "id": "c",
+          "text": "В больницу"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je vais à la gare. »"
+    },
+    {
+      "id": "a1-m3-l1-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто приезжает из Ниццы?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Брат Марка"
+        },
+        {
+          "id": "b",
+          "text": "Друг Олены"
+        },
+        {
+          "id": "c",
+          "text": "Врач"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Mon frère arrive de Nice. »"
+    },
+    {
+      "id": "a1-m3-l1-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что Марк делает вечером?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Идёт в кино"
+        },
+        {
+          "id": "b",
+          "text": "Идёт в ресторан"
+        },
+        {
+          "id": "c",
+          "text": "Идёт к врачу"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Nous allons au cinéma. »"
+    },
+    {
+      "id": "a1-m3-l1-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Олена вечером идёт к врачу.",
+      "answer": true,
+      "explanation_ru": "« Je vais chez le médecin. »"
+    },
+    {
+      "id": "a1-m3-l1-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините местоимение с формой.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "je",
+          "right": "vais"
+        },
+        {
+          "id": "p2",
+          "left": "tu",
+          "right": "vas"
+        },
+        {
+          "id": "p3",
+          "left": "nous",
+          "right": "allons"
+        },
+        {
+          "id": "p4",
+          "left": "vous",
+          "right": "allez"
+        },
+        {
+          "id": "p5",
+          "left": "ils",
+          "right": "vont"
+        }
+      ],
+      "explanation_ru": "Три формы похожи на être и avoir: vont, sont, ont."
+    },
+    {
+      "id": "a1-m3-l1-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je vais ___ marché.",
+      "options": [
+        {
+          "id": "a",
+          "text": "au"
+        },
+        {
+          "id": "b",
+          "text": "à la"
+        },
+        {
+          "id": "c",
+          "text": "à l'"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Marché мужского рода: à + le = au."
+    },
+    {
+      "id": "a1-m3-l1-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils vont ___ école.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à l'"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "à la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "École начинается с гласной."
+    },
+    {
+      "id": "a1-m3-l1-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous allons ___ gare.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à la"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "aux"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Gare женского рода."
+    },
+    {
+      "id": "a1-m3-l1-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle va ___ sa sœur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "chez"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "au"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "К человеку: chez."
+    },
+    {
+      "id": "a1-m3-l1-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Tu {1} où ? — Je {2} au bureau.",
+      "text_ru": "Ты куда идёшь? — Я иду в офис.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "vas"
+        },
+        {
+          "id": "b",
+          "text": "vais"
+        },
+        {
+          "id": "c",
+          "text": "va"
+        },
+        {
+          "id": "d",
+          "text": "allez"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Tu vas, je vais."
+    },
+    {
+      "id": "a1-m3-l1-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la gare",
+          "right": "вокзал"
+        },
+        {
+          "id": "p2",
+          "left": "l'école",
+          "right": "школа"
+        },
+        {
+          "id": "p3",
+          "left": "le marché",
+          "right": "рынок"
+        },
+        {
+          "id": "p4",
+          "left": "la plage",
+          "right": "пляж"
+        },
+        {
+          "id": "p5",
+          "left": "l'hôpital",
+          "right": "больница"
+        }
+      ],
+      "explanation_ru": "Знак ˆ часто стоит на месте старой s: hôpital, «госпиталь»."
+    },
+    {
+      "id": "a1-m3-l1-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tout le monde ___ à la plage.",
+      "options": [
+        {
+          "id": "a",
+          "text": "va"
+        },
+        {
+          "id": "b",
+          "text": "vont"
+        },
+        {
+          "id": "c",
+          "text": "allons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tout le monde: единственное число."
+    },
+    {
+      "id": "a1-m3-l1-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le {1}, je vais {2} parc.",
+      "text_ru": "Утром я хожу в парк.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "matin"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "soir"
+        },
+        {
+          "id": "d",
+          "text": "à la"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Время суток с артиклем le, без предлога."
+    },
+    {
+      "id": "a1-m3-l1-q020",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить «Где туалет?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Où sont les toilettes ?"
+        },
+        {
+          "id": "b",
+          "text": "Où est la toilette ?"
+        },
+        {
+          "id": "c",
+          "text": "Où vont les toilettes ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Toilettes всегда во множественном числе."
+    },
+    {
+      "id": "a1-m3-l1-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous ___ au cinéma ce soir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "allez"
+        },
+        {
+          "id": "b",
+          "text": "allons"
+        },
+        {
+          "id": "c",
+          "text": "vont"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vous allez."
+    },
+    {
+      "id": "a1-m3-l1-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mes parents ___ à Lviv.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vont"
+        },
+        {
+          "id": "b",
+          "text": "va"
+        },
+        {
+          "id": "c",
+          "text": "vas"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Их двое: vont."
+    },
+    {
+      "id": "a1-m3-l1-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je vais ___ toilettes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aux"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "à la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "À + les = aux."
+    },
+    {
+      "id": "a1-m3-l1-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il va ___ médecin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "chez le"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "à le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "К человеку: chez le médecin."
+    },
+    {
+      "id": "a1-m3-l1-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous allons ___ bibliothèque.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à la"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "à l'"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Bibliothèque женского рода."
+    },
+    {
+      "id": "a1-m3-l1-q036",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ma fille {1} à {2} école.",
+      "text_ru": "Моя дочь ходит в школу.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "va"
+        },
+        {
+          "id": "b",
+          "text": "l'"
+        },
+        {
+          "id": "c",
+          "text": "vas"
+        },
+        {
+          "id": "d",
+          "text": "la"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Elle va à l'école."
+    },
+    {
+      "id": "a1-m3-l1-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le samedi, je {1} {2} marché avec mon mari.",
+      "text_ru": "По субботам я хожу на рынок с мужем.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "vais"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "va"
+        },
+        {
+          "id": "d",
+          "text": "à la"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Je vais au marché."
+    },
+    {
+      "id": "a1-m3-l1-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ils {1} au bureau et nous {2} à la plage !",
+      "text_ru": "Они идут в офис, а мы на пляж!",
+      "bank": [
+        {
+          "id": "a",
+          "text": "vont"
+        },
+        {
+          "id": "b",
+          "text": "allons"
+        },
+        {
+          "id": "c",
+          "text": "va"
+        },
+        {
+          "id": "d",
+          "text": "allez"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ils vont, nous allons."
+    },
+    {
+      "id": "a1-m3-l1-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "au",
+          "right": "marché"
+        },
+        {
+          "id": "p2",
+          "left": "à la",
+          "right": "gare"
+        },
+        {
+          "id": "p3",
+          "left": "à l'",
+          "right": "hôpital"
+        },
+        {
+          "id": "p4",
+          "left": "aux",
+          "right": "toilettes"
+        }
+      ],
+      "explanation_ru": "Предлог сливается только с le и les."
+    },
+    {
+      "id": "a1-m3-l1-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "À + la сливается в «au».",
+      "answer": false,
+      "explanation_ru": "Au получается из à + le."
+    },
+    {
+      "id": "a1-m3-l1-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Ce soir значит «сегодня вечером».",
+      "answer": true,
+      "explanation_ru": "А «по вечерам» будет le soir."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m3-l1-q011",
+      "a1-m3-l1-q012",
+      "a1-m3-l1-q013",
+      "a1-m3-l1-q014",
+      "a1-m3-l1-q015",
+      "a1-m3-l1-q016",
+      "a1-m3-l1-q017",
+      "a1-m3-l1-q018",
+      "a1-m3-l1-q019",
+      "a1-m3-l1-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m3-l1-q031",
+          "a1-m3-l1-q032",
+          "a1-m3-l1-q033",
+          "a1-m3-l1-q034",
+          "a1-m3-l1-q035"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m3-l1-q036",
+          "a1-m3-l1-q037",
+          "a1-m3-l1-q038"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m3-l1-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m3-l1-q040",
+          "a1-m3-l1-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

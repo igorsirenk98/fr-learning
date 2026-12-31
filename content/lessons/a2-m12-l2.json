@@ -1,0 +1,2331 @@
+{
+  "schema_version": 1,
+  "id": "a2-m12-l2",
+  "title_ru": "Я туда еду",
+  "title_fr": "J'y vais !",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m12-l2-s01",
+        "translation_ru": "Знаешь районный клуб? Я хожу туда каждую среду.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "connais",
+            "lemma_ids": [
+              "connaître-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "знаешь"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "association",
+            "lemma_ids": [
+              "association-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "объединение"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "quartier",
+            "lemma_ids": [
+              "quartier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "район"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "tous",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "все",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "mercredis",
+            "lemma_ids": [
+              "mercredi-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "среды",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Y заменяет место: «туда, там». Стоит перед глаголом: j'y vais.",
+        "audio": "audio/dialogues/a2-m12-l2/s01.mp3"
+      },
+      {
+        "id": "a2-m12-l2-s02",
+        "translation_ru": "Там занимаются живописью, танцами и кулинарией.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "делает"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(частичный артикль)"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "peinture",
+            "lemma_ids": [
+              "peinture-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "живопись",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(частичный артикль)"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "danse",
+            "lemma_ids": [
+              "danse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "танец"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(частичный артикль)"
+          },
+          {
+            "token_id": "s02-t14",
+            "surface": "cuisine",
+            "lemma_ids": [
+              "cuisine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кухня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l2/s02.mp3"
+      },
+      {
+        "id": "a2-m12-l2-s03",
+        "translation_ru": "Поначалу я никого там не знал.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "début",
+            "lemma_ids": [
+              "début-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "начало",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "connaissais",
+            "lemma_ids": [
+              "connaître-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "знал"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "personne",
+            "lemma_ids": [
+              "personne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "человек",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "negation",
+            "token_ids": [
+              "s03-t5",
+              "s03-t7",
+              "s03-t8"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "connaître-verb",
+              "personne-noun"
+            ],
+            "gloss_ru": "никого не знал"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l2/s03.mp3"
+      },
+      {
+        "id": "a2-m12-l2-s04",
+        "translation_ru": "Теперь у меня там много друзей.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Maintenant",
+            "lemma_ids": [
+              "maintenant-adv"
+            ],
+            "gloss_ru": "сейчас",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "amis",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "друзья",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t6",
+              "s04-t7"
+            ],
+            "lemma_ids": [
+              "beaucoup-adv",
+              "de-prep"
+            ],
+            "gloss_ru": "много"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l2/s04.mp3"
+      },
+      {
+        "id": "a2-m12-l2-s05",
+        "translation_ru": "Французский? К нему быстро привыкаешь, когда говоришь каждый день.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "français",
+            "lemma_ids": [
+              "français-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "французский язык"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "habitue",
+            "lemma_ids": [
+              "s-habituer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "привыкает"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "vite",
+            "lemma_ids": [
+              "vite-adv"
+            ],
+            "gloss_ru": "быстро",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "quand",
+            "lemma_ids": [
+              "quand-adv"
+            ],
+            "gloss_ru": "когда"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "parle",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "говорит"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "tous",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "все",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": "jours",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дни",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t13",
+              "s05-t14",
+              "s05-t15"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "le-det",
+              "jour-noun"
+            ],
+            "gloss_ru": "каждый день"
+          },
+          {
+            "unit_id": "s05-u2",
+            "type": "reflexive",
+            "token_ids": [
+              "s05-t5",
+              "s05-t7"
+            ],
+            "lemma_ids": [
+              "s-habituer-verb"
+            ],
+            "gloss_ru": "привыкает"
+          }
+        ],
+        "note_ru": "Y заменяет и «à + вещь»: s'habituer au français, s'y habituer.",
+        "audio": "audio/dialogues/a2-m12-l2/s05.mp3"
+      },
+      {
+        "id": "a2-m12-l2-s06",
+        "translation_ru": "Моя жена волонтёр: она работает там по субботам.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "femme",
+            "lemma_ids": [
+              "femme-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "женщина"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "bénévole",
+            "lemma_ids": [
+              "bénévole-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "волонтёр"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "travaille",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "работает"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "samedi",
+            "lemma_ids": [
+              "samedi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суббота",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l2/s06.mp3"
+      },
+      {
+        "id": "a2-m12-l2-s07",
+        "translation_ru": "Приходите, вход бесплатный!",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Venez",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "приезжайте",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "entrée",
+            "lemma_ids": [
+              "entrée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "закуска"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "gratuite",
+            "lemma_ids": [
+              "gratuit-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "бесплатная"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l2/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "y-pron",
+        "example_fr": "Il y a une carte.",
+        "example_ru": "Есть карточка.",
+        "example_audio": "audio/dialogues/a2-m12-l2/ex-y-pron.mp3"
+      },
+      {
+        "lemma_id": "bibliothèque-noun",
+        "example_fr": "Le mercredi, ma fille va à la bibliothèque et mon fils va au parc.",
+        "example_ru": "По средам дочь ходит в библиотеку, а сын в парк.",
+        "example_audio": "audio/dialogues/a2-m12-l2/ex-bibliotheque-noun.mp3"
+      },
+      {
+        "lemma_id": "piscine-noun",
+        "example_fr": "Le week-end, ils font des randonnées ou ils nagent à la piscine.",
+        "example_ru": "По выходным они ходят в походы или плавают в бассейне.",
+        "example_audio": "audio/dialogues/a2-m12-l2/ex-piscine-noun.mp3"
+      },
+      {
+        "lemma_id": "gymnase-noun",
+        "example_fr": "Le cours de yoga est au gymnase.",
+        "example_ru": "Занятие йогой проходит в спортзале.",
+        "example_audio": "audio/dialogues/a2-m12-l2/ex-gymnase-noun.mp3"
+      },
+      {
+        "lemma_id": "exposition-noun",
+        "example_fr": "Tu vas à l'exposition ce soir ?",
+        "example_ru": "Пойдёшь сегодня вечером на выставку?",
+        "example_audio": "audio/dialogues/a2-m12-l2/ex-exposition-noun.mp3"
+      },
+      {
+        "lemma_id": "théâtre-noun",
+        "example_fr": "Et mon projet de théâtre, tu y as pensé ?",
+        "example_ru": "А мой театральный проект, ты о нём подумал?",
+        "example_audio": "audio/dialogues/a2-m12-l2/ex-theatre-noun.mp3"
+      },
+      {
+        "lemma_id": "spectacle-noun",
+        "example_fr": "Le spectacle commence à huit heures.",
+        "example_ru": "Спектакль начинается в восемь.",
+        "example_audio": "audio/dialogues/a2-m12-l2/ex-spectacle-noun.mp3"
+      },
+      {
+        "lemma_id": "bal-noun",
+        "example_fr": "Il y a un bal sur la place.",
+        "example_ru": "На площади танцы.",
+        "example_audio": "audio/dialogues/a2-m12-l2/ex-bal-noun.mp3"
+      },
+      {
+        "lemma_id": "association-noun",
+        "example_fr": "Tu connais l'association du quartier ?",
+        "example_ru": "Знаешь районный клуб?",
+        "example_audio": "audio/dialogues/a2-m12-l2/ex-association-noun.mp3"
+      },
+      {
+        "lemma_id": "bénévole-noun",
+        "example_fr": "Ma femme est bénévole : elle y travaille le samedi.",
+        "example_ru": "Моя жена волонтёр: она работает там по субботам.",
+        "example_audio": "audio/dialogues/a2-m12-l2/ex-benevole-noun.mp3"
+      },
+      {
+        "lemma_id": "participer-verb",
+        "example_fr": "Je veux participer !",
+        "example_ru": "Хочу участвовать!",
+        "example_audio": "audio/dialogues/a2-m12-l2/ex-participer-verb.mp3"
+      },
+      {
+        "lemma_id": "s-inscrire-verb",
+        "example_fr": "Je m'inscris à un cours.",
+        "example_ru": "Я записываюсь на курс.",
+        "example_audio": "audio/dialogues/a2-m12-l2/ex-s-inscrire-verb.mp3"
+      },
+      {
+        "lemma_id": "penser-verb",
+        "example_fr": "Et mon projet de théâtre, tu y as pensé ?",
+        "example_ru": "А мой театральный проект, ты о нём подумал?",
+        "example_audio": "audio/dialogues/a2-m12-l2/ex-penser-verb.mp3"
+      },
+      {
+        "lemma_id": "s-habituer-verb",
+        "example_fr": "On s'habitue à tout.",
+        "example_ru": "Ко всему привыкаешь.",
+        "example_audio": "audio/dialogues/a2-m12-l2/ex-s-habituer-verb.mp3"
+      },
+      {
+        "lemma_id": "réussir-verb",
+        "example_fr": "Elle a réussi son examen.",
+        "example_ru": "Она сдала экзамен.",
+        "example_audio": "audio/dialogues/a2-m12-l2/ex-reussir-verb.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m12-l2-g01",
+        "title_ru": "Y: место",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "Je vais à la piscine.",
+                "J'y vais.",
+                "Я иду туда."
+              ],
+              [
+                "Il habite en France.",
+                "Il y habite.",
+                "Он там живёт."
+              ],
+              [
+                "Le chat est sous le lit.",
+                "Il y est.",
+                "Он там."
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Во французском нельзя сказать просто «je vais»: место нужно назвать или поставить y. J'y vais."
+          }
+        ]
+      },
+      {
+        "id": "a2-m12-l2-g02",
+        "title_ru": "Y: à + вещь",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "Je pense à mon travail.",
+                "J'y pense.",
+                "Я об этом думаю."
+              ],
+              [
+                "Tu participes au projet ?",
+                "Tu y participes ?",
+                "Ты в нём участвуешь?"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "О людях иначе: je pense à mon ami, je pense à lui."
+          }
+        ]
+      },
+      {
+        "id": "a2-m12-l2-g03",
+        "title_ru": "Где стоит y",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "отрицание",
+                "Je n'y vais pas.",
+                "Я туда не иду."
+              ],
+              [
+                "прошедшее",
+                "J'y suis allé.",
+                "Я туда ходил."
+              ],
+              [
+                "инфинитив",
+                "Je vais y aller.",
+                "Я туда пойду."
+              ],
+              [
+                "приказ",
+                "Vas-y ! Allons-y !",
+                "Давай! Пойдём!"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Va, но vas-y: -s возвращается ради удобства произношения."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Поедем туда вместе?",
+    "lines": [
+      {
+        "id": "a2-m12-l2-d01",
+        "translation_ru": "Пойдёшь сегодня вечером на выставку?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "vas",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "идёшь"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "exposition",
+            "lemma_ids": [
+              "exposition-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "выставка"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l2/d01.mp3"
+      },
+      {
+        "id": "a2-m12-l2-d02",
+        "translation_ru": "Да, иду с Марком. Пойдём туда вместе?",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "Marc",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "ensemble",
+            "lemma_ids": [
+              "ensemble-adv"
+            ],
+            "gloss_ru": "вместе"
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "On y va ! значит и «Пошли!», и «Поехали!».",
+        "audio": "audio/dialogues/a2-m12-l2/d02.mp3"
+      },
+      {
+        "id": "a2-m12-l2-d03",
+        "translation_ru": "С удовольствием! Ты там уже был?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Volontiers",
+            "lemma_ids": [
+              "volontiers-adv"
+            ],
+            "gloss_ru": "с удовольствием"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "es",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "déjà",
+            "lemma_ids": [
+              "déjà-adv"
+            ],
+            "gloss_ru": "уже"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "allé",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "съездил"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d03-t5",
+              "d03-t7"
+            ],
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "gloss_ru": "съездил"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l2/d03.mp3"
+      },
+      {
+        "id": "a2-m12-l2-d04",
+        "translation_ru": "Нет, но сестра ходила в воскресенье.",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "sœur",
+            "lemma_ids": [
+              "sœur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сестра"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "allée",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "съездила"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "dimanche",
+            "lemma_ids": [
+              "dimanche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "воскресенье",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d04-t7",
+              "d04-t8"
+            ],
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "gloss_ru": "съездила"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l2/d04.mp3"
+      },
+      {
+        "id": "a2-m12-l2-d05",
+        "translation_ru": "Как мы туда поедем?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "comment",
+            "lemma_ids": [
+              "comment-adv"
+            ],
+            "gloss_ru": "как"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l2/d05.mp3"
+      },
+      {
+        "id": "a2-m12-l2-d06",
+        "translation_ru": "На трамвае. Будем там через десять минут.",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "tram",
+            "lemma_ids": [
+              "tram-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "трамвай",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "sera",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "futur simple, il",
+            "gloss_ru": "будет"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "minutes",
+            "lemma_ids": [
+              "minute-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "минуты",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l2/d06.mp3"
+      },
+      {
+        "id": "a2-m12-l2-d07",
+        "translation_ru": "А мой театральный проект, ты о нём подумал?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "projet",
+            "lemma_ids": [
+              "projet-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "план"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "théâtre",
+            "lemma_ids": [
+              "théâtre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "театр",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "as",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "имеешь"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "pensé",
+            "lemma_ids": [
+              "penser-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "думал"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d07-t9",
+              "d07-t10"
+            ],
+            "lemma_ids": [
+              "penser-verb"
+            ],
+            "gloss_ru": "думал"
+          }
+        ],
+        "note_ru": "Penser à: tu y penses «ты об этом думаешь».",
+        "audio": "audio/dialogues/a2-m12-l2/d07.mp3"
+      },
+      {
+        "id": "a2-m12-l2-d08",
+        "translation_ru": "Да, часто о нём думаю. Хочу участвовать!",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "pense",
+            "lemma_ids": [
+              "penser-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "думаю"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "souvent",
+            "lemma_ids": [
+              "souvent-adv"
+            ],
+            "gloss_ru": "часто",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "veux",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "хочу"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "participer",
+            "lemma_ids": [
+              "participer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "участвовать"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l2/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m12-l2-q001",
+      "a2-m12-l2-q002",
+      "a2-m12-l2-q003",
+      "a2-m12-l2-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m12-l2-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Куда они идут вечером?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На выставку"
+        },
+        {
+          "id": "b",
+          "text": "В театр"
+        },
+        {
+          "id": "c",
+          "text": "В бассейн"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« À l'exposition. »"
+    },
+    {
+      "id": "a2-m12-l2-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто там уже был?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сестра Поля"
+        },
+        {
+          "id": "b",
+          "text": "Марк"
+        },
+        {
+          "id": "c",
+          "text": "Нина"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Ma sœur y est allée dimanche. »"
+    },
+    {
+      "id": "a2-m12-l2-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "На чём они поедут?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На трамвае"
+        },
+        {
+          "id": "b",
+          "text": "На метро"
+        },
+        {
+          "id": "c",
+          "text": "На машине"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« En tram. »"
+    },
+    {
+      "id": "a2-m12-l2-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Поль не хочет участвовать в проекте.",
+      "answer": false,
+      "explanation_ru": "« Je veux participer ! »"
+    },
+    {
+      "id": "a2-m12-l2-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu vas à la poste ? — Oui, j'___ vais.",
+      "options": [
+        {
+          "id": "a",
+          "text": "y"
+        },
+        {
+          "id": "b",
+          "text": "la"
+        },
+        {
+          "id": "c",
+          "text": "en"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Место: y."
+    },
+    {
+      "id": "a2-m12-l2-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где правильное отрицание?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je n'y vais pas."
+        },
+        {
+          "id": "b",
+          "text": "Je n'y pas vais."
+        },
+        {
+          "id": "c",
+          "text": "J'y ne vais pas."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ne + y + глагол + pas."
+    },
+    {
+      "id": "a2-m12-l2-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils habitent à Lyon ? — Oui, ils ___ habitent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "y"
+        },
+        {
+          "id": "b",
+          "text": "le"
+        },
+        {
+          "id": "c",
+          "text": "leur"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Там: y."
+    },
+    {
+      "id": "a2-m12-l2-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je vais ___ demain.",
+      "options": [
+        {
+          "id": "a",
+          "text": "y aller"
+        },
+        {
+          "id": "b",
+          "text": "aller y"
+        },
+        {
+          "id": "c",
+          "text": "y vais"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Y перед инфинитивом."
+    },
+    {
+      "id": "a2-m12-l2-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Пойдём!»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Allons-y !"
+        },
+        {
+          "id": "b",
+          "text": "Allons là !"
+        },
+        {
+          "id": "c",
+          "text": "Y allons !"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Allons-y !"
+    },
+    {
+      "id": "a2-m12-l2-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините вопрос с ответом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Tu vas au marché ?",
+          "right": "Oui, j'y vais."
+        },
+        {
+          "id": "p2",
+          "left": "Tu es allé au marché ?",
+          "right": "Oui, j'y suis allé."
+        },
+        {
+          "id": "p3",
+          "left": "Tu vas aller au marché ?",
+          "right": "Oui, je vais y aller."
+        },
+        {
+          "id": "p4",
+          "left": "Tu allais au marché ?",
+          "right": "Oui, j'y allais."
+        }
+      ],
+      "explanation_ru": "Y всегда рядом со своим глаголом."
+    },
+    {
+      "id": "a2-m12-l2-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Mon examen ? J'{1} {2} tout le temps !",
+      "text_ru": "Мой экзамен? Я всё время о нём думаю!",
+      "bank": [
+        {
+          "id": "a",
+          "text": "y"
+        },
+        {
+          "id": "b",
+          "text": "pense"
+        },
+        {
+          "id": "c",
+          "text": "en"
+        },
+        {
+          "id": "d",
+          "text": "penser"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Penser à."
+    },
+    {
+      "id": "a2-m12-l2-q018",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la bibliothèque",
+          "right": "библиотека"
+        },
+        {
+          "id": "p2",
+          "left": "l'exposition",
+          "right": "выставка"
+        },
+        {
+          "id": "p3",
+          "left": "le spectacle",
+          "right": "спектакль"
+        },
+        {
+          "id": "p4",
+          "left": "le bénévole",
+          "right": "волонтёр"
+        },
+        {
+          "id": "p5",
+          "left": "s'inscrire",
+          "right": "записаться"
+        }
+      ],
+      "explanation_ru": "Librairie: книжный магазин."
+    },
+    {
+      "id": "a2-m12-l2-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je me suis {1} au cours et j'{2} vais le lundi.",
+      "text_ru": "Я записался на курс и хожу туда по понедельникам.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "inscrit"
+        },
+        {
+          "id": "b",
+          "text": "y"
+        },
+        {
+          "id": "c",
+          "text": "inscrire"
+        },
+        {
+          "id": "d",
+          "text": "la"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "S'inscrire à."
+    },
+    {
+      "id": "a2-m12-l2-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Вход в районный клуб платный.",
+      "answer": false,
+      "explanation_ru": "« L'entrée est gratuite ! »"
+    },
+    {
+      "id": "a2-m12-l2-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le musée ? Nous ___ sommes allés hier.",
+      "options": [
+        {
+          "id": "a",
+          "text": "y"
+        },
+        {
+          "id": "b",
+          "text": "l'"
+        },
+        {
+          "id": "c",
+          "text": "en"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Y перед être."
+    },
+    {
+      "id": "a2-m12-l2-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "On ___ va ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "On y va ?"
+    },
+    {
+      "id": "a2-m12-l2-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Мужчине: «Давай, начинай!»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vas-y !"
+        },
+        {
+          "id": "b",
+          "text": "Va-y !"
+        },
+        {
+          "id": "c",
+          "text": "Y va !"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vas-y с -s."
+    },
+    {
+      "id": "a2-m12-l2-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je pense à ma mère : je pense ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à elle"
+        },
+        {
+          "id": "b",
+          "text": "y"
+        },
+        {
+          "id": "c",
+          "text": "en"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "О человеке: à elle."
+    },
+    {
+      "id": "a2-m12-l2-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il participe au projet ? — Non, il n'___ participe pas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "y"
+        },
+        {
+          "id": "b",
+          "text": "le"
+        },
+        {
+          "id": "c",
+          "text": "en"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Participer à."
+    },
+    {
+      "id": "a2-m12-l2-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Où: книжный магазин?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une librairie"
+        },
+        {
+          "id": "b",
+          "text": "une bibliothèque"
+        },
+        {
+          "id": "c",
+          "text": "un théâtre"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Librairie: магазин."
+    },
+    {
+      "id": "a2-m12-l2-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le froid ? On {1} y {2}.",
+      "text_ru": "Холод? К нему привыкаешь.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "s'"
+        },
+        {
+          "id": "b",
+          "text": "habitue"
+        },
+        {
+          "id": "c",
+          "text": "se"
+        },
+        {
+          "id": "d",
+          "text": "habituer"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "S'habituer à."
+    },
+    {
+      "id": "a2-m12-l2-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle {1} est {2} hier.",
+      "text_ru": "Она ходила туда вчера.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "y"
+        },
+        {
+          "id": "b",
+          "text": "allée"
+        },
+        {
+          "id": "c",
+          "text": "en"
+        },
+        {
+          "id": "d",
+          "text": "allé"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Y est allée."
+    },
+    {
+      "id": "a2-m12-l2-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je ne {1} pas {2} rester longtemps.",
+      "text_ru": "Я не хочу оставаться там долго.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "veux"
+        },
+        {
+          "id": "b",
+          "text": "y"
+        },
+        {
+          "id": "c",
+          "text": "vais"
+        },
+        {
+          "id": "d",
+          "text": "le"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Y перед инфинитивом rester."
+    },
+    {
+      "id": "a2-m12-l2-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините фразу с заменой.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Je vais chez Paul.",
+          "right": "J'y vais."
+        },
+        {
+          "id": "p2",
+          "left": "Je pense à Paul.",
+          "right": "Je pense à lui."
+        },
+        {
+          "id": "p3",
+          "left": "Je vois Paul.",
+          "right": "Je le vois."
+        },
+        {
+          "id": "p4",
+          "left": "Je parle à Paul.",
+          "right": "Je lui parle."
+        }
+      ],
+      "explanation_ru": "Четыре разные замены."
+    },
+    {
+      "id": "a2-m12-l2-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Je vais. может быть полным ответом на вопрос «Ты идёшь туда?».",
+      "answer": false,
+      "explanation_ru": "Нужно j'y vais."
+    },
+    {
+      "id": "a2-m12-l2-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Y заменяет «à + вещь».",
+      "answer": true,
+      "explanation_ru": "J'y pense, j'y participe."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m12-l2-q011",
+      "a2-m12-l2-q012",
+      "a2-m12-l2-q013",
+      "a2-m12-l2-q014",
+      "a2-m12-l2-q015",
+      "a2-m12-l2-q016",
+      "a2-m12-l2-q017",
+      "a2-m12-l2-q018",
+      "a2-m12-l2-q019",
+      "a2-m12-l2-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m12-l2-q031",
+          "a2-m12-l2-q032",
+          "a2-m12-l2-q033",
+          "a2-m12-l2-q034",
+          "a2-m12-l2-q035",
+          "a2-m12-l2-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m12-l2-q037",
+          "a2-m12-l2-q038",
+          "a2-m12-l2-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a2-m12-l2-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m12-l2-q041",
+          "a2-m12-l2-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

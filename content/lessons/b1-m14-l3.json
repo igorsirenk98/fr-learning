@@ -1,0 +1,2736 @@
+{
+  "schema_version": 1,
+  "id": "b1-m14-l3",
+  "title_ru": "Она спросила, где…",
+  "title_fr": "Elle a demandé où…",
+  "intro": {
+    "sentences": [
+      {
+        "id": "b1-m14-l3-s01",
+        "translation_ru": "Вчера писательница Оксана Марченко встретилась с читателями в книжном магазине.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Hier",
+            "lemma_ids": [
+              "hier-adv"
+            ],
+            "gloss_ru": "вчера",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "écrivaine",
+            "lemma_ids": [
+              "écrivain-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "писатель"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "Oksana",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "Marchenko",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "rencontré",
+            "lemma_ids": [
+              "rencontrer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "встретил"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "ses",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "lecteurs",
+            "lemma_ids": [
+              "lecteur-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "читатели"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "librairie",
+            "lemma_ids": [
+              "librairie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "книжный магазин",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s01-t7",
+              "s01-t8"
+            ],
+            "lemma_ids": [
+              "rencontrer-verb"
+            ],
+            "gloss_ru": "встретил"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l3/s01.mp3"
+      },
+      {
+        "id": "b1-m14-l3-s02",
+        "translation_ru": "Журналист спросил её, где она находит идеи.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "journaliste",
+            "lemma_ids": [
+              "journaliste-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "журналист"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "demandé",
+            "lemma_ids": [
+              "demander-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "спросил"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "trouvait",
+            "lemma_ids": [
+              "trouver-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "нашла"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "ses",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "idées",
+            "lemma_ids": [
+              "idée-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "идеи",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s02-t4",
+              "s02-t5"
+            ],
+            "lemma_ids": [
+              "demander-verb"
+            ],
+            "gloss_ru": "спросил"
+          }
+        ],
+        "note_ru": "Главный глагол в прошлом, поэтому настоящее сдвигается: trouvez-vous → trouvait. По-русски сдвига нет: «где находит».",
+        "audio": "audio/dialogues/b1-m14-l3/s02.mp3"
+      },
+      {
+        "id": "b1-m14-l3-s03",
+        "translation_ru": "Она ответила, что слушает людей в автобусе.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "répondu",
+            "lemma_ids": [
+              "répondre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "ответила"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "écoutait",
+            "lemma_ids": [
+              "écouter-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "слушала"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "gens",
+            "lemma_ids": [
+              "gens-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "люди"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "bus",
+            "lemma_ids": [
+              "bus-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "автобус",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s03-t2",
+              "s03-t3"
+            ],
+            "lemma_ids": [
+              "répondre-verb"
+            ],
+            "gloss_ru": "ответила"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l3/s03.mp3"
+      },
+      {
+        "id": "b1-m14-l3-s04",
+        "translation_ru": "Она объяснила, что написала первый роман за полгода.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "expliqué",
+            "lemma_ids": [
+              "expliquer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "объяснила"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "avait",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "имела"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "écrit",
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "написала"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "premier",
+            "lemma_ids": [
+              "premier-adj"
+            ],
+            "gloss_ru": "первый"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "roman",
+            "lemma_ids": [
+              "roman-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "роман"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "six",
+            "lemma_ids": [
+              "six-num"
+            ],
+            "gloss_ru": "шесть"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "mois",
+            "lemma_ids": [
+              "mois-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месяц",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s04-t2",
+              "s04-t3"
+            ],
+            "lemma_ids": [
+              "expliquer-verb"
+            ],
+            "gloss_ru": "объяснила"
+          },
+          {
+            "unit_id": "s04-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s04-t6",
+              "s04-t7"
+            ],
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "gloss_ru": "написала"
+          }
+        ],
+        "note_ru": "J'ai écrit → elle avait écrit: passé composé становится plus-que-parfait.",
+        "audio": "audio/dialogues/b1-m14-l3/s04.mp3"
+      },
+      {
+        "id": "b1-m14-l3-s05",
+        "translation_ru": "Маленькая девочка захотела узнать, существует ли собака из книги на самом деле.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "petite",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "маленькая"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "девочка, девушка"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "voulu",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "хотела"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "savoir",
+            "lemma_ids": [
+              "savoir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "знать"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "si",
+            "lemma_ids": [
+              "si-conj"
+            ],
+            "gloss_ru": "если"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "chien",
+            "lemma_ids": [
+              "chien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собака"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "livre",
+            "lemma_ids": [
+              "livre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "книга"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "existait",
+            "lemma_ids": [
+              "exister-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "существовал"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "vraiment",
+            "lemma_ids": [
+              "vraiment-adv"
+            ],
+            "gloss_ru": "действительно",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s05-t4",
+              "s05-t5"
+            ],
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "gloss_ru": "хотела"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l3/s05.mp3"
+      },
+      {
+        "id": "b1-m14-l3-s06",
+        "translation_ru": "Писательница призналась, что это её собака!",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "auteure",
+            "lemma_ids": [
+              "auteur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "автор"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "avoué",
+            "lemma_ids": [
+              "avouer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "призналась"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "sien",
+            "lemma_ids": [
+              "sien-pron"
+            ],
+            "gloss_ru": "свой"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s06-t3",
+              "s06-t4"
+            ],
+            "lemma_ids": [
+              "avouer-verb"
+            ],
+            "gloss_ru": "признался"
+          }
+        ],
+        "note_ru": "Le sien, la sienne: «свой, её собственный», без существительного.",
+        "audio": "audio/dialogues/b1-m14-l3/s06.mp3"
+      },
+      {
+        "id": "b1-m14-l3-s07",
+        "translation_ru": "И наконец, она пообещала, что следующая книга выйдет в мае.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Enfin",
+            "lemma_ids": [
+              "enfin-adv"
+            ],
+            "gloss_ru": "наконец",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "promis",
+            "lemma_ids": [
+              "promettre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "пообещала"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "prochain",
+            "lemma_ids": [
+              "prochain-adj"
+            ],
+            "gloss_ru": "следующий"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "livre",
+            "lemma_ids": [
+              "livre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "книга"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "sortirait",
+            "lemma_ids": [
+              "sortir-verb"
+            ],
+            "form_ru": "conditionnel, il",
+            "gloss_ru": "выйдет"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "mai",
+            "lemma_ids": [
+              "mai-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "май",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s07-t4",
+              "s07-t5"
+            ],
+            "lemma_ids": [
+              "promettre-verb"
+            ],
+            "gloss_ru": "пообещала"
+          }
+        ],
+        "note_ru": "Будущее «sortira» превращается в sortirait: будущее, увиденное из прошлого.",
+        "audio": "audio/dialogues/b1-m14-l3/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "interview-noun",
+        "example_fr": "Elle a donné une interview.",
+        "example_ru": "Она дала интервью.",
+        "example_audio": "audio/dialogues/b1-m14-l3/ex-interview-noun.mp3"
+      },
+      {
+        "lemma_id": "journaliste-noun",
+        "example_fr": "Elle est journaliste.",
+        "example_ru": "Она журналистка.",
+        "example_audio": "audio/dialogues/b1-m14-l3/ex-journaliste-noun.mp3"
+      },
+      {
+        "lemma_id": "public-noun",
+        "example_fr": "Le public a beaucoup ri.",
+        "example_ru": "Публика много смеялась.",
+        "example_audio": "audio/dialogues/b1-m14-l3/ex-public-noun.mp3"
+      },
+      {
+        "lemma_id": "auteur-noun",
+        "example_fr": "L'auteure a avoué que c'était le sien !",
+        "example_ru": "Писательница призналась, что это её собака!",
+        "example_audio": "audio/dialogues/b1-m14-l3/ex-auteur-noun.mp3"
+      },
+      {
+        "lemma_id": "roman-noun",
+        "example_fr": "Elle a expliqué qu'elle avait écrit son premier roman en six mois.",
+        "example_ru": "Она объяснила, что написала первый роман за полгода.",
+        "example_audio": "audio/dialogues/b1-m14-l3/ex-roman-noun.mp3"
+      },
+      {
+        "lemma_id": "personnage-noun",
+        "example_fr": "Quel est ton personnage préféré ?",
+        "example_ru": "Кто твой любимый персонаж?",
+        "example_audio": "audio/dialogues/b1-m14-l3/ex-personnage-noun.mp3"
+      },
+      {
+        "lemma_id": "s-inspirer-verb",
+        "example_fr": "Il s'inspire de sa vie.",
+        "example_ru": "Он черпает вдохновение из своей жизни.",
+        "example_audio": "audio/dialogues/b1-m14-l3/ex-s-inspirer-verb.mp3"
+      },
+      {
+        "lemma_id": "avouer-verb",
+        "example_fr": "L'auteure a avoué que c'était le sien !",
+        "example_ru": "Писательница призналась, что это её собака!",
+        "example_audio": "audio/dialogues/b1-m14-l3/ex-avouer-verb.mp3"
+      },
+      {
+        "lemma_id": "préciser-verb",
+        "example_fr": "Pouvez-vous préciser l'heure ?",
+        "example_ru": "Можете уточнить время?",
+        "example_audio": "audio/dialogues/b1-m14-l3/ex-preciser-verb.mp3"
+      },
+      {
+        "lemma_id": "plaisanter-verb",
+        "example_fr": "Par toi… Mais non, je plaisante !",
+        "example_ru": "С тебя… Да нет, шучу!",
+        "example_audio": "audio/dialogues/b1-m14-l3/ex-plaisanter-verb.mp3"
+      },
+      {
+        "lemma_id": "salle-noun",
+        "example_fr": "Le cours est dans la salle douze.",
+        "example_ru": "Занятие в аудитории двенадцать.",
+        "example_audio": "audio/dialogues/b1-m14-l3/ex-salle-noun.mp3"
+      },
+      {
+        "lemma_id": "lecteur-noun",
+        "example_fr": "Hier, l'écrivaine Oksana Marchenko a rencontré ses lecteurs à la librairie.",
+        "example_ru": "Вчера писательница Оксана Марченко встретилась с читателями в книжном магазине.",
+        "example_audio": "audio/dialogues/b1-m14-l3/ex-lecteur-noun.mp3"
+      },
+      {
+        "lemma_id": "succès-noun",
+        "example_fr": "Ce film a eu du succès.",
+        "example_ru": "Этот фильм имел успех.",
+        "example_audio": "audio/dialogues/b1-m14-l3/ex-succes-noun.mp3"
+      },
+      {
+        "lemma_id": "lendemain-noun",
+        "example_fr": "Je lui ai rendu la robe le lendemain et elle en a parlé à ses amies.",
+        "example_ru": "На следующий день я вернула ей платье, и она рассказала об этом подругам.",
+        "example_audio": "audio/dialogues/b1-m14-l3/ex-lendemain-noun.mp3"
+      },
+      {
+        "lemma_id": "curieux-adj",
+        "example_fr": "J'étais timide, mais très curieux.",
+        "example_ru": "Я был застенчивый, но очень любопытный.",
+        "example_audio": "audio/dialogues/b1-m14-l3/ex-curieux-adj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "b1-m14-l3-g01",
+        "title_ru": "Согласование времён",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Главный глагол в прошлом: он сказал, она спросила. Тогда время внутри сдвигается."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "« Je suis malade. »",
+                "Il a dit qu'il était malade.",
+                "настоящее → imparfait"
+              ],
+              [
+                "« J'ai fini. »",
+                "Il a dit qu'il avait fini.",
+                "passé composé → plus-que-parfait"
+              ],
+              [
+                "« Je viendrai. »",
+                "Il a dit qu'il viendrait.",
+                "futur → conditionnel"
+              ],
+              [
+                "« J'habitais ici. »",
+                "Il a dit qu'il habitait là.",
+                "imparfait не меняется"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "По-русски ничего не сдвигается: «сказал, что болен». Поэтому qu'il est malade частая ошибка."
+          }
+        ]
+      },
+      {
+        "id": "b1-m14-l3-g02",
+        "title_ru": "Слова времени тоже сдвигаются",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "aujourd'hui",
+                "ru": "ce jour-là"
+              },
+              {
+                "fr": "hier",
+                "ru": "la veille"
+              },
+              {
+                "fr": "demain",
+                "ru": "le lendemain"
+              },
+              {
+                "fr": "ici",
+                "ru": "là, là-bas"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b1-m14-l3-g03",
+        "title_ru": "Приказ",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "« Partez ! » Il nous a dit de partir.",
+                "ru": "«Уходите!» Он сказал нам уйти."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Инфинитив не меняется ни при каком времени."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "О чём спросил директор",
+    "lines": [
+      {
+        "id": "b1-m14-l3-d01",
+        "translation_ru": "Ну, Данило, как прошло собеседование?",
+        "speaker": "Клер",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Danylo",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "comment",
+            "lemma_ids": [
+              "comment-adv"
+            ],
+            "gloss_ru": "как"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "passé",
+            "lemma_ids": [
+              "se-passer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "произошёл"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "ton",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твой"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "entretien",
+            "lemma_ids": [
+              "entretien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собеседование"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d01-t6",
+              "d01-t7",
+              "d01-t8"
+            ],
+            "lemma_ids": [
+              "se-passer-verb"
+            ],
+            "gloss_ru": "произошёл"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l3/d01.mp3"
+      },
+      {
+        "id": "b1-m14-l3-d02",
+        "translation_ru": "Хорошо! Директор спросил, говорю ли я по-английски.",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "directeur",
+            "lemma_ids": [
+              "directeur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "директор"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "demandé",
+            "lemma_ids": [
+              "demander-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "спросил"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "si",
+            "lemma_ids": [
+              "si-conj"
+            ],
+            "gloss_ru": "если"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "parlais",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "говорил"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "anglais",
+            "lemma_ids": [
+              "anglais-adj"
+            ],
+            "gloss_ru": "английский",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d02-t6",
+              "d02-t7"
+            ],
+            "lemma_ids": [
+              "demander-verb"
+            ],
+            "gloss_ru": "спросил"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l3/d02.mp3"
+      },
+      {
+        "id": "b1-m14-l3-d03",
+        "translation_ru": "И что ты ответил?",
+        "speaker": "Клер",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "as",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "имеешь"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "répondu",
+            "lemma_ids": [
+              "répondre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "ответил"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t2",
+              "d03-t3",
+              "d03-t4"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "что"
+          },
+          {
+            "unit_id": "d03-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d03-t6",
+              "d03-t7"
+            ],
+            "lemma_ids": [
+              "répondre-verb"
+            ],
+            "gloss_ru": "ответил"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l3/d03.mp3"
+      },
+      {
+        "id": "b1-m14-l3-d04",
+        "translation_ru": "Я сказал, что понимаю, но устно чувствую себя неуверенно.",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "dit",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "сказал"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "le",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "comprenais",
+            "lemma_ids": [
+              "comprendre-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "понимал",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "étais",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d04-t15",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d04-t16",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t17",
+            "surface": "aise",
+            "lemma_ids": [
+              "aise-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "удобство"
+          },
+          {
+            "token_id": "d04-t18",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d04-t19",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t20",
+            "surface": "oral",
+            "lemma_ids": [
+              "oral-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "устная речь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t21",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d04-t2",
+              "d04-t3"
+            ],
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "gloss_ru": "сказал"
+          },
+          {
+            "unit_id": "d04-u2",
+            "type": "negation",
+            "token_ids": [
+              "d04-t12",
+              "d04-t13",
+              "d04-t14"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "être-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не был"
+          }
+        ],
+        "note_ru": "Être à l'aise: «чувствовать себя уверенно, свободно».",
+        "audio": "audio/dialogues/b1-m14-l3/d04.mp3"
+      },
+      {
+        "id": "b1-m14-l3-d05",
+        "translation_ru": "Он спросил, почему ты ушёл с прежней работы?",
+        "speaker": "Клер",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "t'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "тебе, тебя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "demandé",
+            "lemma_ids": [
+              "demander-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "спросил"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "pourquoi",
+            "lemma_ids": [
+              "pourquoi-adv"
+            ],
+            "gloss_ru": "почему"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "avais",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, tu",
+            "gloss_ru": "имел"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "quitté",
+            "lemma_ids": [
+              "quitter-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "покинул"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "ton",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твой"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "ancien",
+            "lemma_ids": [
+              "ancien-adj"
+            ],
+            "gloss_ru": "бывший"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "travail",
+            "lemma_ids": [
+              "travail-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "работа"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d05-t3",
+              "d05-t4"
+            ],
+            "lemma_ids": [
+              "demander-verb"
+            ],
+            "gloss_ru": "спросил"
+          },
+          {
+            "unit_id": "d05-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d05-t7",
+              "d05-t8"
+            ],
+            "lemma_ids": [
+              "quitter-verb"
+            ],
+            "gloss_ru": "покинул"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l3/d05.mp3"
+      },
+      {
+        "id": "b1-m14-l3-d06",
+        "translation_ru": "Да. Я ответил, что компания закрылась.",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "répondu",
+            "lemma_ids": [
+              "répondre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "ответил"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "entreprise",
+            "lemma_ids": [
+              "entreprise-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "предприятие"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "avait",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "имела"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "fermé",
+            "lemma_ids": [
+              "fermé-adj"
+            ],
+            "gloss_ru": "закрытый",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d06-t4",
+              "d06-t5"
+            ],
+            "lemma_ids": [
+              "répondre-verb"
+            ],
+            "gloss_ru": "ответил"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l3/d06.mp3"
+      },
+      {
+        "id": "b1-m14-l3-d07",
+        "translation_ru": "А в конце?",
+        "speaker": "Клер",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "fin",
+            "lemma_ids": [
+              "fin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "конец"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t2",
+              "d07-t3",
+              "d07-t4"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "le-det",
+              "fin-noun"
+            ],
+            "gloss_ru": "в конце"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l3/d07.mp3"
+      },
+      {
+        "id": "b1-m14-l3-d08",
+        "translation_ru": "Он сказал, что позвонит на следующий день. И позвонил!",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "dit",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "сказал"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "appellerait",
+            "lemma_ids": [
+              "appeler-verb"
+            ],
+            "form_ru": "conditionnel, il",
+            "gloss_ru": "позвонит"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "lendemain",
+            "lemma_ids": [
+              "lendemain-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "следующий день",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d08-t14",
+            "surface": "appelé",
+            "lemma_ids": [
+              "appeler-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "позвонил"
+          },
+          {
+            "token_id": "d08-t15",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d08-t2",
+              "d08-t3"
+            ],
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "gloss_ru": "сказал"
+          },
+          {
+            "unit_id": "d08-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d08-t13",
+              "d08-t14"
+            ],
+            "lemma_ids": [
+              "appeler-verb"
+            ],
+            "gloss_ru": "позвонил"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l3/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "b1-m14-l3-q001",
+      "b1-m14-l3-q002",
+      "b1-m14-l3-q003",
+      "b1-m14-l3-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "b1-m14-l3-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "О каком языке спросил директор?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Об английском"
+        },
+        {
+          "id": "b",
+          "text": "О французском"
+        },
+        {
+          "id": "c",
+          "text": "О немецком"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Si je parlais anglais. »"
+    },
+    {
+      "id": "b1-m14-l3-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Почему Данило ушёл с прежней работы?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Компания закрылась"
+        },
+        {
+          "id": "b",
+          "text": "Мало платили"
+        },
+        {
+          "id": "c",
+          "text": "Переехал"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« L'entreprise avait fermé. »"
+    },
+    {
+      "id": "b1-m14-l3-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Когда обещали позвонить?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На следующий день"
+        },
+        {
+          "id": "b",
+          "text": "Через неделю"
+        },
+        {
+          "id": "c",
+          "text": "Вечером"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Le lendemain. »"
+    },
+    {
+      "id": "b1-m14-l3-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Директор сдержал слово.",
+      "answer": true,
+      "explanation_ru": "« Et il a appelé ! »"
+    },
+    {
+      "id": "b1-m14-l3-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Je suis prêt. »",
+      "prompt_fr": "Il a dit qu'il ___ prêt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "était"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "sera"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Настоящее → imparfait."
+    },
+    {
+      "id": "b1-m14-l3-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« J'ai mangé. »",
+      "prompt_fr": "Elle a dit qu'elle ___ mangé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avait"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "aura"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Passé composé → plus-que-parfait."
+    },
+    {
+      "id": "b1-m14-l3-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Je viendrai. »",
+      "prompt_fr": "Il a dit qu'il ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "viendrait"
+        },
+        {
+          "id": "b",
+          "text": "viendra"
+        },
+        {
+          "id": "c",
+          "text": "vient"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Futur → conditionnel."
+    },
+    {
+      "id": "b1-m14-l3-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Tu travailles ? »",
+      "prompt_fr": "Elle m'a demandé si je ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "travaillais"
+        },
+        {
+          "id": "b",
+          "text": "travaille"
+        },
+        {
+          "id": "c",
+          "text": "travaillerai"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Настоящее → imparfait."
+    },
+    {
+      "id": "b1-m14-l3-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Attends ! »",
+      "prompt_fr": "Il m'a dit ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "d'attendre"
+        },
+        {
+          "id": "b",
+          "text": "que j'attends"
+        },
+        {
+          "id": "c",
+          "text": "attendre"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Приказ: de + инфинитив."
+    },
+    {
+      "id": "b1-m14-l3-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова времени.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "aujourd'hui",
+          "right": "ce jour-là"
+        },
+        {
+          "id": "p2",
+          "left": "hier",
+          "right": "la veille"
+        },
+        {
+          "id": "p3",
+          "left": "demain",
+          "right": "le lendemain"
+        },
+        {
+          "id": "p4",
+          "left": "ici",
+          "right": "là-bas"
+        }
+      ],
+      "explanation_ru": "Отсчёт от прошлого."
+    },
+    {
+      "id": "b1-m14-l3-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините прямую и косвенную речь.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "« Il pleut. »",
+          "right": "Il a dit qu'il pleuvait."
+        },
+        {
+          "id": "p2",
+          "left": "« Il a plu. »",
+          "right": "Il a dit qu'il avait plu."
+        },
+        {
+          "id": "p3",
+          "left": "« Il pleuvra. »",
+          "right": "Il a dit qu'il pleuvrait."
+        }
+      ],
+      "explanation_ru": "Три сдвига."
+    },
+    {
+      "id": "b1-m14-l3-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle a {1} qu'elle {2} fatiguée.",
+      "text_ru": "Она призналась, что устала.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "avoué"
+        },
+        {
+          "id": "b",
+          "text": "était"
+        },
+        {
+          "id": "c",
+          "text": "avouer"
+        },
+        {
+          "id": "d",
+          "text": "est"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Настоящее → imparfait."
+    },
+    {
+      "id": "b1-m14-l3-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il m'a demandé où j'{1} et ce que je {2}.",
+      "text_ru": "Он спросил, где я живу и что делаю.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "habitais"
+        },
+        {
+          "id": "b",
+          "text": "faisais"
+        },
+        {
+          "id": "c",
+          "text": "habite"
+        },
+        {
+          "id": "d",
+          "text": "fais"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Оба глагола сдвигаются."
+    },
+    {
+      "id": "b1-m14-l3-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Собака из романа выдуманная.",
+      "answer": false,
+      "explanation_ru": "« C'était le sien ! »"
+    },
+    {
+      "id": "b1-m14-l3-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Nous partirons lundi. »",
+      "prompt_fr": "Ils ont dit qu'ils ___ lundi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "partiraient"
+        },
+        {
+          "id": "b",
+          "text": "partiront"
+        },
+        {
+          "id": "c",
+          "text": "partaient déjà"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Futur → conditionnel."
+    },
+    {
+      "id": "b1-m14-l3-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Avez-vous des enfants ? »",
+      "prompt_fr": "Il m'a demandé si j'___ des enfants.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avais"
+        },
+        {
+          "id": "b",
+          "text": "ai"
+        },
+        {
+          "id": "c",
+          "text": "aurais eu"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Imparfait."
+    },
+    {
+      "id": "b1-m14-l3-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Qu'est-ce que vous cherchez ? »",
+      "prompt_fr": "Il m'a demandé ___ je cherchais.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ce que"
+        },
+        {
+          "id": "b",
+          "text": "qu'est-ce que"
+        },
+        {
+          "id": "c",
+          "text": "si"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ce que."
+    },
+    {
+      "id": "b1-m14-l3-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« J'habitais à Kyiv. »",
+      "prompt_fr": "Elle a dit qu'elle ___ à Kyiv.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habitait"
+        },
+        {
+          "id": "b",
+          "text": "habite"
+        },
+        {
+          "id": "c",
+          "text": "habitera"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Imparfait не меняется."
+    },
+    {
+      "id": "b1-m14-l3-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Ne partez pas ! »",
+      "prompt_fr": "Elle nous a dit de ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ne pas partir"
+        },
+        {
+          "id": "b",
+          "text": "ne partez pas"
+        },
+        {
+          "id": "c",
+          "text": "pas partir"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ne pas + инфинитив."
+    },
+    {
+      "id": "b1-m14-l3-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Il dit qu'il ___ malade. (главный глагол в настоящем)",
+      "options": [
+        {
+          "id": "a",
+          "text": "est"
+        },
+        {
+          "id": "b",
+          "text": "était"
+        },
+        {
+          "id": "c",
+          "text": "serait"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Сдвига нет, если il dit."
+    },
+    {
+      "id": "b1-m14-l3-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} ai dit que je {2} le lendemain.",
+      "text_ru": "Я сказал им, что приеду на следующий день.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "leur"
+        },
+        {
+          "id": "b",
+          "text": "viendrais"
+        },
+        {
+          "id": "c",
+          "text": "les"
+        },
+        {
+          "id": "d",
+          "text": "viendrai"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Conditionnel после прошлого."
+    },
+    {
+      "id": "b1-m14-l3-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le journaliste a {1} si le livre avait eu du {2}.",
+      "text_ru": "Журналист спросил, имела ли книга успех.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "demandé"
+        },
+        {
+          "id": "b",
+          "text": "succès"
+        },
+        {
+          "id": "c",
+          "text": "dit"
+        },
+        {
+          "id": "d",
+          "text": "suivant"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Avoir du succès."
+    },
+    {
+      "id": "b1-m14-l3-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle a répondu qu'elle ne {1} pas et qu'elle n'avait rien {2}.",
+      "text_ru": "Она ответила, что не знает и ничего не видела.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "savait"
+        },
+        {
+          "id": "b",
+          "text": "vu"
+        },
+        {
+          "id": "c",
+          "text": "sait"
+        },
+        {
+          "id": "d",
+          "text": "voir"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Два разных сдвига."
+    },
+    {
+      "id": "b1-m14-l3-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова автора с временем.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "était",
+          "right": "было настоящее"
+        },
+        {
+          "id": "p2",
+          "left": "avait fait",
+          "right": "было passé composé"
+        },
+        {
+          "id": "p3",
+          "left": "ferait",
+          "right": "было будущее"
+        },
+        {
+          "id": "p4",
+          "left": "de faire",
+          "right": "был приказ"
+        }
+      ],
+      "explanation_ru": "Можно восстановить прямую речь."
+    },
+    {
+      "id": "b1-m14-l3-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После il dit que время не меняется.",
+      "answer": true,
+      "explanation_ru": "Сдвиг только после прошедшего."
+    },
+    {
+      "id": "b1-m14-l3-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "По-русски время в косвенной речи сдвигается так же.",
+      "answer": false,
+      "explanation_ru": "«Сказал, что болен»: настоящее остаётся."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "b1-m14-l3-q011",
+      "b1-m14-l3-q012",
+      "b1-m14-l3-q013",
+      "b1-m14-l3-q014",
+      "b1-m14-l3-q015",
+      "b1-m14-l3-q016",
+      "b1-m14-l3-q017",
+      "b1-m14-l3-q018",
+      "b1-m14-l3-q019",
+      "b1-m14-l3-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "b1-m14-l3-q031",
+          "b1-m14-l3-q032",
+          "b1-m14-l3-q033",
+          "b1-m14-l3-q034",
+          "b1-m14-l3-q035",
+          "b1-m14-l3-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "b1-m14-l3-q037",
+          "b1-m14-l3-q038",
+          "b1-m14-l3-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "b1-m14-l3-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "b1-m14-l3-q041",
+          "b1-m14-l3-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

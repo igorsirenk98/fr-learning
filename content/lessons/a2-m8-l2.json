@@ -1,0 +1,2457 @@
+{
+  "schema_version": 1,
+  "id": "a2-m8-l2",
+  "title_ru": "Раньше и сейчас",
+  "title_fr": "Avant et maintenant",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m8-l2-s01",
+        "translation_ru": "Когда-то наш район был совсем другим.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Autrefois",
+            "lemma_ids": [
+              "autrefois-adv"
+            ],
+            "gloss_ru": "когда-то",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "notre",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наш"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "quartier",
+            "lemma_ids": [
+              "quartier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "район"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "différent",
+            "lemma_ids": [
+              "différent-adj"
+            ],
+            "gloss_ru": "другой",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l2/s01.mp3"
+      },
+      {
+        "id": "a2-m8-l2-s02",
+        "translation_ru": "Тут были завод и поля, но не было кинотеатра.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "avait",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "имел"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "usine",
+            "lemma_ids": [
+              "usine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "завод"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "champs",
+            "lemma_ids": [
+              "champ-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "поля",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "cinéma",
+            "lemma_ids": [
+              "cinéma-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кино",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t1",
+              "s02-t2",
+              "s02-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "было, имелось"
+          }
+        ],
+        "note_ru": "Il y a в imparfait: il y avait. Одно и то же для «был», «была», «были».",
+        "audio": "audio/dialogues/a2-m8-l2/s02.mp3"
+      },
+      {
+        "id": "a2-m8-l2-s03",
+        "translation_ru": "Дети играли на улице, потому что машин было мало.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "jouaient",
+            "lemma_ids": [
+              "jouer-verb"
+            ],
+            "form_ru": "imparfait, ils",
+            "gloss_ru": "играли"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "rue",
+            "lemma_ids": [
+              "rue-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "улица",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "parce",
+            "lemma_ids": [
+              "parce-adv"
+            ],
+            "gloss_ru": "потому (в parce que)"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": "avait",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "имел"
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s03-t15",
+            "surface": "beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много"
+          },
+          {
+            "token_id": "s03-t16",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s03-t17",
+            "surface": "voitures",
+            "lemma_ids": [
+              "voiture-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "машины",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t18",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t15",
+              "s03-t16"
+            ],
+            "lemma_ids": [
+              "beaucoup-adv",
+              "de-prep"
+            ],
+            "gloss_ru": "много"
+          },
+          {
+            "unit_id": "s03-u2",
+            "type": "expression",
+            "token_ids": [
+              "s03-t8",
+              "s03-t9"
+            ],
+            "lemma_ids": [
+              "parce-adv",
+              "que-pron"
+            ],
+            "gloss_ru": "потому что"
+          },
+          {
+            "unit_id": "s03-u3",
+            "type": "negation",
+            "token_ids": [
+              "s03-t11",
+              "s03-t13",
+              "s03-t14"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "avoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не имел"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l2/s03.mp3"
+      },
+      {
+        "id": "a2-m8-l2-s04",
+        "translation_ru": "Теперь завода больше нет.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Maintenant",
+            "lemma_ids": [
+              "maintenant-adv"
+            ],
+            "gloss_ru": "сейчас",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "usine",
+            "lemma_ids": [
+              "usine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "завод"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "existe",
+            "lemma_ids": [
+              "exister-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "существует"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "больше",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "negation",
+            "token_ids": [
+              "s04-t5",
+              "s04-t6",
+              "s04-t7"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "exister-verb",
+              "plus-adv"
+            ],
+            "gloss_ru": "больше не существует"
+          }
+        ],
+        "note_ru": "Ne … plus: было, но прекратилось.",
+        "audio": "audio/dialogues/a2-m8-l2/s04.mp3"
+      },
+      {
+        "id": "a2-m8-l2-s05",
+        "translation_ru": "Построили современные дома и трамвайную линию.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "construit",
+            "lemma_ids": [
+              "construire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "построил"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "immeubles",
+            "lemma_ids": [
+              "immeuble-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "многоквартирные дом"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "modernes",
+            "lemma_ids": [
+              "moderne-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "современные"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "ligne",
+            "lemma_ids": [
+              "ligne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "линия"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "tramway",
+            "lemma_ids": [
+              "tramway-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "трамвай",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s05-t2",
+              "s05-t3"
+            ],
+            "lemma_ids": [
+              "construire-verb"
+            ],
+            "gloss_ru": "построил"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l2/s05.mp3"
+      },
+      {
+        "id": "a2-m8-l2-s06",
+        "translation_ru": "Жизнь легче, но люди общаются меньше, чем раньше.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "vie",
+            "lemma_ids": [
+              "vie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "жизнь"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "facile",
+            "lemma_ids": [
+              "facile-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "лёгкая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "gens",
+            "lemma_ids": [
+              "gens-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "люди"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "se",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "parlent",
+            "lemma_ids": [
+              "se-parler-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "разговаривают друг с другом"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "moins",
+            "lemma_ids": [
+              "moins-adv"
+            ],
+            "gloss_ru": "меньше"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": "avant",
+            "lemma_ids": [
+              "avant-adv"
+            ],
+            "gloss_ru": "до",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s06-t10",
+              "s06-t11"
+            ],
+            "lemma_ids": [
+              "se-parler-verb"
+            ],
+            "gloss_ru": "разговаривают друг с другом"
+          }
+        ],
+        "note_ru": "Сравнение: plus … que «более, чем», moins … que «менее, чем».",
+        "audio": "audio/dialogues/a2-m8-l2/s06.mp3"
+      },
+      {
+        "id": "a2-m8-l2-s07",
+        "translation_ru": "Район стал шумнее, и загрязнения больше.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "quartier",
+            "lemma_ids": [
+              "quartier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "район"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "bruyant",
+            "lemma_ids": [
+              "bruyant-adj"
+            ],
+            "gloss_ru": "шумный"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "больше"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "pollution",
+            "lemma_ids": [
+              "pollution-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "загрязнение",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t7",
+              "s07-t8",
+              "s07-t9"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Перед существительным нужно de: plus de pollution, moins de voitures.",
+        "audio": "audio/dialogues/a2-m8-l2/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "avant-adv",
+        "example_fr": "On prend un café avant ?",
+        "example_ru": "Выпьем кофе до этого?",
+        "example_audio": "audio/dialogues/a2-m8-l2/ex-avant-adv.mp3"
+      },
+      {
+        "lemma_id": "aujourd-hui-adv",
+        "example_fr": "Aujourd'hui, je travaille.",
+        "example_ru": "Сегодня я работаю.",
+        "example_audio": "audio/dialogues/a2-m8-l2/ex-aujourd-hui-adv.mp3"
+      },
+      {
+        "lemma_id": "changer-verb",
+        "example_fr": "Est-ce que je change de ligne ?",
+        "example_ru": "Нужно ли пересаживаться?",
+        "example_audio": "audio/dialogues/a2-m8-l2/ex-changer-verb.mp3"
+      },
+      {
+        "lemma_id": "quartier-noun",
+        "example_fr": "Alors, ton nouveau quartier est bien ?",
+        "example_ru": "Ну как, хороший у тебя новый район?",
+        "example_audio": "audio/dialogues/a2-m8-l2/ex-quartier-noun.mp3"
+      },
+      {
+        "lemma_id": "usine-noun",
+        "example_fr": "Maintenant, l'usine n'existe plus.",
+        "example_ru": "Теперь завода больше нет.",
+        "example_audio": "audio/dialogues/a2-m8-l2/ex-usine-noun.mp3"
+      },
+      {
+        "lemma_id": "immeuble-noun",
+        "example_fr": "Oui, en face de mon immeuble.",
+        "example_ru": "Да, напротив моего дома.",
+        "example_audio": "audio/dialogues/a2-m8-l2/ex-immeuble-noun.mp3"
+      },
+      {
+        "lemma_id": "construire-verb",
+        "example_fr": "On construit un hôpital.",
+        "example_ru": "Строят больницу.",
+        "example_audio": "audio/dialogues/a2-m8-l2/ex-construire-verb.mp3"
+      },
+      {
+        "lemma_id": "moderne-adj",
+        "example_fr": "On a construit des immeubles modernes et une ligne de tramway.",
+        "example_ru": "Построили современные дома и трамвайную линию.",
+        "example_audio": "audio/dialogues/a2-m8-l2/ex-moderne-adj.mp3"
+      },
+      {
+        "lemma_id": "bruyant-adj",
+        "example_fr": "Cette terrasse est jolie, mais trop bruyante.",
+        "example_ru": "Терраса красивая, но слишком шумная.",
+        "example_audio": "audio/dialogues/a2-m8-l2/ex-bruyant-adj.mp3"
+      },
+      {
+        "lemma_id": "pollution-noun",
+        "example_fr": "Le quartier est plus bruyant et il y a plus de pollution.",
+        "example_ru": "Район стал шумнее, и загрязнения больше.",
+        "example_audio": "audio/dialogues/a2-m8-l2/ex-pollution-noun.mp3"
+      },
+      {
+        "lemma_id": "circulation-noun",
+        "example_fr": "Il y a beaucoup de circulation.",
+        "example_ru": "Много машин.",
+        "example_audio": "audio/dialogues/a2-m8-l2/ex-circulation-noun.mp3"
+      },
+      {
+        "lemma_id": "autrefois-adv",
+        "example_fr": "Autrefois, notre quartier était très différent.",
+        "example_ru": "Когда-то наш район был совсем другим.",
+        "example_audio": "audio/dialogues/a2-m8-l2/ex-autrefois-adv.mp3"
+      },
+      {
+        "lemma_id": "ordinateur-noun",
+        "example_fr": "Mon ordinateur ne marche pas.",
+        "example_ru": "Мой компьютер не работает.",
+        "example_audio": "audio/dialogues/a2-m8-l2/ex-ordinateur-noun.mp3"
+      },
+      {
+        "lemma_id": "lettre-noun",
+        "example_fr": "Et tu as lu ma lettre ?",
+        "example_ru": "А письмо моё прочитала?",
+        "example_audio": "audio/dialogues/a2-m8-l2/ex-lettre-noun.mp3"
+      },
+      {
+        "lemma_id": "meilleur-adj",
+        "example_fr": "La vie était meilleure avant ?",
+        "example_ru": "Раньше жизнь была лучше?",
+        "example_audio": "audio/dialogues/a2-m8-l2/ex-meilleur-adj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m8-l2-g01",
+        "title_ru": "Тогда и теперь",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "раньше",
+                "avant, autrefois",
+                "imparfait: j'habitais"
+              ],
+              [
+                "сейчас",
+                "maintenant, aujourd'hui",
+                "настоящее: j'habite"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m8-l2-g02",
+        "title_ru": "Encore и ne … plus",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Il fume encore.",
+                "ru": "Он всё ещё курит."
+              },
+              {
+                "fr": "Il ne fume plus.",
+                "ru": "Он больше не курит."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Это пара противоположностей. Ne … pas encore значит «ещё не»: il n'est pas encore là."
+          }
+        ]
+      },
+      {
+        "id": "a2-m8-l2-g03",
+        "title_ru": "Сравнить",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "больше",
+                "plus grand que",
+                "больше, чем"
+              ],
+              [
+                "меньше",
+                "moins cher que",
+                "дешевле, чем"
+              ],
+              [
+                "так же",
+                "aussi calme que",
+                "такой же спокойный, как"
+              ],
+              [
+                "лучше",
+                "meilleur que",
+                "от bon"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Bon → meilleur, а не «plus bon». Bien → mieux: je parle mieux."
+          }
+        ]
+      },
+      {
+        "id": "a2-m8-l2-g04",
+        "title_ru": "Сравнить количество",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Il y a plus de voitures et moins d'arbres.",
+                "ru": "Машин больше, а деревьев меньше."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Как изменился наш район",
+    "lines": [
+      {
+        "id": "a2-m8-l2-d01",
+        "translation_ru": "Месье Пети, вы давно здесь живёте?",
+        "speaker": "Журналистка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Monsieur",
+            "lemma_ids": [
+              "monsieur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месье"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "Petit",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "gloss_ru": "маленький",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "habitez",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "живёте"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "ici",
+            "lemma_ids": [
+              "ici-adv"
+            ],
+            "gloss_ru": "здесь"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "longtemps",
+            "lemma_ids": [
+              "longtemps-adv"
+            ],
+            "gloss_ru": "долго"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Depuis + настоящее время: действие продолжается. По-русски тоже: «живу с…».",
+        "audio": "audio/dialogues/a2-m8-l2/d01.mp3"
+      },
+      {
+        "id": "a2-m8-l2-d02",
+        "translation_ru": "Пятьдесят лет. Раньше я знал всех соседей.",
+        "speaker": "Месье Пети",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "cinquante",
+            "lemma_ids": [
+              "cinquante-num"
+            ],
+            "gloss_ru": "пятьдесят"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "Avant",
+            "lemma_ids": [
+              "avant-adv"
+            ],
+            "gloss_ru": "до",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "connaissais",
+            "lemma_ids": [
+              "connaître-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "знал"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "tous",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "все",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "voisins",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "соседи",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l2/d02.mp3"
+      },
+      {
+        "id": "a2-m8-l2-d03",
+        "translation_ru": "А теперь?",
+        "speaker": "Журналистка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "maintenant",
+            "lemma_ids": [
+              "maintenant-adv"
+            ],
+            "gloss_ru": "сейчас"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l2/d03.mp3"
+      },
+      {
+        "id": "a2-m8-l2-d04",
+        "translation_ru": "Теперь я никого больше не знаю в доме.",
+        "speaker": "Месье Пети",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Maintenant",
+            "lemma_ids": [
+              "maintenant-adv"
+            ],
+            "gloss_ru": "сейчас",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "connais",
+            "lemma_ids": [
+              "connaître-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "знаю"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "больше"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "personne",
+            "lemma_ids": [
+              "personne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "человек"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "immeuble",
+            "lemma_ids": [
+              "immeuble-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "многоквартирный дом",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "negation",
+            "token_ids": [
+              "d04-t4",
+              "d04-t5",
+              "d04-t6"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "connaître-verb",
+              "plus-adv"
+            ],
+            "gloss_ru": "больше не знаю"
+          }
+        ],
+        "note_ru": "Plus и personne уживаются вместе, pas к ним не добавляют.",
+        "audio": "audio/dialogues/a2-m8-l2/d04.mp3"
+      },
+      {
+        "id": "a2-m8-l2-d05",
+        "translation_ru": "Раньше жизнь была лучше?",
+        "speaker": "Журналистка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "vie",
+            "lemma_ids": [
+              "vie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "жизнь"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "была"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "meilleure",
+            "lemma_ids": [
+              "meilleur-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "лучшая"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "avant",
+            "lemma_ids": [
+              "avant-adv"
+            ],
+            "gloss_ru": "до"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l2/d05.mp3"
+      },
+      {
+        "id": "a2-m8-l2-d06",
+        "translation_ru": "Спокойнее, но труднее. У нас не было телефона.",
+        "speaker": "Месье Пети",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "была"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "calme",
+            "lemma_ids": [
+              "calme-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "спокойная",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "difficile",
+            "lemma_ids": [
+              "difficile-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "трудная",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "avions",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, nous",
+            "gloss_ru": "имели"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d06-t15",
+            "surface": "téléphone",
+            "lemma_ids": [
+              "téléphone-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "телефон",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "negation",
+            "token_ids": [
+              "d06-t11",
+              "d06-t12",
+              "d06-t13"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "avoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не имели"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l2/d06.mp3"
+      },
+      {
+        "id": "a2-m8-l2-d07",
+        "translation_ru": "Вы писали письма?",
+        "speaker": "Журналистка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "écriviez",
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "form_ru": "imparfait, vous",
+            "gloss_ru": "писали"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "lettres",
+            "lemma_ids": [
+              "lettre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "письма"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l2/d07.mp3"
+      },
+      {
+        "id": "a2-m8-l2-d08",
+        "translation_ru": "Да, и до сих пор пишу! Но внуки предпочитают сообщения.",
+        "speaker": "Месье Пети",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "écris",
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "пишу"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "encore",
+            "lemma_ids": [
+              "encore-adv"
+            ],
+            "gloss_ru": "ещё"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "Mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "petits-enfants",
+            "lemma_ids": [
+              "petit-enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "внуки"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "préfèrent",
+            "lemma_ids": [
+              "préférer-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "предпочитают"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": "messages",
+            "lemma_ids": [
+              "message-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "сообщения",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l2/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m8-l2-q001",
+      "a2-m8-l2-q002",
+      "a2-m8-l2-q003",
+      "a2-m8-l2-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m8-l2-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько лет месье Пети живёт здесь?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "40"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Depuis cinquante ans. »"
+    },
+    {
+      "id": "a2-m8-l2-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько соседей он знает теперь?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Никого"
+        },
+        {
+          "id": "b",
+          "text": "Всех"
+        },
+        {
+          "id": "c",
+          "text": "Двух"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je ne connais plus personne. »"
+    },
+    {
+      "id": "a2-m8-l2-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какой была жизнь раньше?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Спокойнее, но труднее"
+        },
+        {
+          "id": "b",
+          "text": "Легче и веселее"
+        },
+        {
+          "id": "c",
+          "text": "Шумнее"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Plus calme, mais plus difficile. »"
+    },
+    {
+      "id": "a2-m8-l2-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Месье Пети больше не пишет писем.",
+      "answer": false,
+      "explanation_ru": "« J'écris encore ! »"
+    },
+    {
+      "id": "a2-m8-l2-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Avant, il y ___ une usine.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avait"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "était"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Il y avait."
+    },
+    {
+      "id": "a2-m8-l2-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Maintenant, je ne fume ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "plus"
+        },
+        {
+          "id": "b",
+          "text": "encore"
+        },
+        {
+          "id": "c",
+          "text": "jamais pas"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Больше не: ne … plus."
+    },
+    {
+      "id": "a2-m8-l2-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Paris est ___ grand que Lyon.",
+      "options": [
+        {
+          "id": "a",
+          "text": "plus"
+        },
+        {
+          "id": "b",
+          "text": "moins"
+        },
+        {
+          "id": "c",
+          "text": "aussi de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Plus … que."
+    },
+    {
+      "id": "a2-m8-l2-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ce café est ___ que l'autre. (лучше)",
+      "options": [
+        {
+          "id": "a",
+          "text": "meilleur"
+        },
+        {
+          "id": "b",
+          "text": "plus bon"
+        },
+        {
+          "id": "c",
+          "text": "mieux"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Bon → meilleur."
+    },
+    {
+      "id": "a2-m8-l2-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il y a plus ___ voitures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "des"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед существительным: plus de."
+    },
+    {
+      "id": "a2-m8-l2-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "l'usine",
+          "right": "завод"
+        },
+        {
+          "id": "p2",
+          "left": "l'immeuble",
+          "right": "дом"
+        },
+        {
+          "id": "p3",
+          "left": "la circulation",
+          "right": "движение"
+        },
+        {
+          "id": "p4",
+          "left": "autrefois",
+          "right": "когда-то"
+        },
+        {
+          "id": "p5",
+          "left": "bruyant",
+          "right": "шумный"
+        }
+      ],
+      "explanation_ru": "Circulation: поток машин."
+    },
+    {
+      "id": "a2-m8-l2-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Avant, j'{1} à Kyiv ; maintenant, j'{2} à Nantes.",
+      "text_ru": "Раньше я жил в Киеве, теперь живу в Нанте.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "habitais"
+        },
+        {
+          "id": "b",
+          "text": "habite"
+        },
+        {
+          "id": "c",
+          "text": "habiter"
+        },
+        {
+          "id": "d",
+          "text": "ai habite"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Тогда imparfait, теперь настоящее."
+    },
+    {
+      "id": "a2-m8-l2-q018",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините фразу с противоположной.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Il travaille encore.",
+          "right": "Il ne travaille plus."
+        },
+        {
+          "id": "p2",
+          "left": "Il est plus grand.",
+          "right": "Il est moins grand."
+        },
+        {
+          "id": "p3",
+          "left": "Avant",
+          "right": "Maintenant"
+        },
+        {
+          "id": "p4",
+          "left": "bruyant",
+          "right": "calme"
+        }
+      ],
+      "explanation_ru": "Encore и plus: пара."
+    },
+    {
+      "id": "a2-m8-l2-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ici, la vie est {1} chère {2} à Paris.",
+      "text_ru": "Здесь жизнь дешевле, чем в Париже.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "moins"
+        },
+        {
+          "id": "b",
+          "text": "qu'"
+        },
+        {
+          "id": "c",
+          "text": "plus"
+        },
+        {
+          "id": "d",
+          "text": "de"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Moins … que. Перед гласной qu'."
+    },
+    {
+      "id": "a2-m8-l2-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Сейчас в районе есть трамвай.",
+      "answer": true,
+      "explanation_ru": "« Une ligne de tramway. »"
+    },
+    {
+      "id": "a2-m8-l2-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mon fils est ___ grand que moi. (такой же)",
+      "options": [
+        {
+          "id": "a",
+          "text": "aussi"
+        },
+        {
+          "id": "b",
+          "text": "autant"
+        },
+        {
+          "id": "c",
+          "text": "plus"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Aussi + прилагательное."
+    },
+    {
+      "id": "a2-m8-l2-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle parle ___ français que moi. (лучше)",
+      "options": [
+        {
+          "id": "a",
+          "text": "mieux"
+        },
+        {
+          "id": "b",
+          "text": "meilleure"
+        },
+        {
+          "id": "c",
+          "text": "bien"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Bien → mieux: при глаголе."
+    },
+    {
+      "id": "a2-m8-l2-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous n'avions pas ___ téléphone.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "un"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Отрицание: de."
+    },
+    {
+      "id": "a2-m8-l2-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu habites ___ à Lyon ? — Oui, toujours.",
+      "options": [
+        {
+          "id": "a",
+          "text": "encore"
+        },
+        {
+          "id": "b",
+          "text": "plus"
+        },
+        {
+          "id": "c",
+          "text": "jamais"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Всё ещё: encore."
+    },
+    {
+      "id": "a2-m8-l2-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il y a moins ___ arbres.",
+      "options": [
+        {
+          "id": "a",
+          "text": "d'"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед гласной d'."
+    },
+    {
+      "id": "a2-m8-l2-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils n'habitent ___ ici, ils ont déménagé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "plus"
+        },
+        {
+          "id": "b",
+          "text": "encore"
+        },
+        {
+          "id": "c",
+          "text": "pas plus"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Больше не."
+    },
+    {
+      "id": "a2-m8-l2-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Avant, les gens {1} des lettres, ils n'{2} pas de portable.",
+      "text_ru": "Раньше люди писали письма, у них не было мобильных.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "écrivaient"
+        },
+        {
+          "id": "b",
+          "text": "avaient"
+        },
+        {
+          "id": "c",
+          "text": "écrivait"
+        },
+        {
+          "id": "d",
+          "text": "étaient"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ils: -aient."
+    },
+    {
+      "id": "a2-m8-l2-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Cette maison est {1} que l'autre, mais {2} chère.",
+      "text_ru": "Этот дом лучше другого, но дороже.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "meilleure"
+        },
+        {
+          "id": "b",
+          "text": "plus"
+        },
+        {
+          "id": "c",
+          "text": "mieux"
+        },
+        {
+          "id": "d",
+          "text": "moins"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Maison женского рода: meilleure."
+    },
+    {
+      "id": "a2-m8-l2-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le quartier est {1} calme et il y a {2} de bruit.",
+      "text_ru": "Район менее спокойный, и шума больше.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "moins"
+        },
+        {
+          "id": "b",
+          "text": "plus"
+        },
+        {
+          "id": "c",
+          "text": "aussi"
+        },
+        {
+          "id": "d",
+          "text": "que"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Moins calme, plus de bruit."
+    },
+    {
+      "id": "a2-m8-l2-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "bon",
+          "right": "meilleur"
+        },
+        {
+          "id": "p2",
+          "left": "bien",
+          "right": "mieux"
+        },
+        {
+          "id": "p3",
+          "left": "grand",
+          "right": "plus grand"
+        },
+        {
+          "id": "p4",
+          "left": "beaucoup",
+          "right": "plus"
+        }
+      ],
+      "explanation_ru": "Сравнительная степень."
+    },
+    {
+      "id": "a2-m8-l2-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Plus bon правильная форма.",
+      "answer": false,
+      "explanation_ru": "Meilleur."
+    },
+    {
+      "id": "a2-m8-l2-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После plus перед существительным нужно de.",
+      "answer": true,
+      "explanation_ru": "Plus de temps, plus d'argent."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m8-l2-q011",
+      "a2-m8-l2-q012",
+      "a2-m8-l2-q013",
+      "a2-m8-l2-q014",
+      "a2-m8-l2-q015",
+      "a2-m8-l2-q016",
+      "a2-m8-l2-q017",
+      "a2-m8-l2-q018",
+      "a2-m8-l2-q019",
+      "a2-m8-l2-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m8-l2-q031",
+          "a2-m8-l2-q032",
+          "a2-m8-l2-q033",
+          "a2-m8-l2-q034",
+          "a2-m8-l2-q035",
+          "a2-m8-l2-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m8-l2-q037",
+          "a2-m8-l2-q038",
+          "a2-m8-l2-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a2-m8-l2-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m8-l2-q041",
+          "a2-m8-l2-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

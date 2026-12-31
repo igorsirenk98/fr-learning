@@ -1,0 +1,2500 @@
+{
+  "schema_version": 1,
+  "id": "a2-m11-l1",
+  "title_ru": "Мой рабочий день",
+  "title_fr": "Ma journée de travail",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m11-l1-s01",
+        "translation_ru": "Я работаю в небольшой компании уже три года.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "travaille",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "работаю"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "petite",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "маленькая"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "entreprise",
+            "lemma_ids": [
+              "entreprise-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "предприятие"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Depuis + настоящее: работаю до сих пор. По-русски «уже три года».",
+        "audio": "audio/dialogues/a2-m11-l1/s01.mp3"
+      },
+      {
+        "id": "a2-m11-l1-s02",
+        "translation_ru": "До этого я пять лет была продавцом.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Avant",
+            "lemma_ids": [
+              "avant-adv"
+            ],
+            "gloss_ru": "до",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "été",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "была"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "vendeuse",
+            "lemma_ids": [
+              "vendeuse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "продавщица"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "pendant",
+            "lemma_ids": [
+              "pendant-prep"
+            ],
+            "gloss_ru": "в течение"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "cinq",
+            "lemma_ids": [
+              "cinq-num"
+            ],
+            "gloss_ru": "пять"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s02-t4",
+              "s02-t5"
+            ],
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "была"
+          }
+        ],
+        "note_ru": "Pendant + прошедшее: период закончился.",
+        "audio": "audio/dialogues/a2-m11-l1/s02.mp3"
+      },
+      {
+        "id": "a2-m11-l1-s03",
+        "translation_ru": "Я занимаюсь клиентами и организую совещания.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "occupe",
+            "lemma_ids": [
+              "s-occuper-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "занимаюсь"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "clients",
+            "lemma_ids": [
+              "client-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "покупатели"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "organise",
+            "lemma_ids": [
+              "organiser-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "устраиваю"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "réunions",
+            "lemma_ids": [
+              "réunion-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "собрания",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s03-t2",
+              "s03-t3"
+            ],
+            "lemma_ids": [
+              "s-occuper-verb"
+            ],
+            "gloss_ru": "занимаюсь"
+          }
+        ],
+        "note_ru": "S'occuper de: заниматься чем-то, заботиться о ком-то.",
+        "audio": "audio/dialogues/a2-m11-l1/s03.mp3"
+      },
+      {
+        "id": "a2-m11-l1-s04",
+        "translation_ru": "Утром я отвечаю на письма и готовлю документы.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "réponds",
+            "lemma_ids": [
+              "répondre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "отвечаю"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "aux",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и les всегда сливаются в aux."
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "courriels",
+            "lemma_ids": [
+              "courriel-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "электронные письмо"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "prépare",
+            "lemma_ids": [
+              "préparer-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "готовлю"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "dossiers",
+            "lemma_ids": [
+              "dossier-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "папки",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Répondre à: répondre aux courriels «на письма».",
+        "audio": "audio/dialogues/a2-m11-l1/s04.mp3"
+      },
+      {
+        "id": "a2-m11-l1-s05",
+        "translation_ru": "В полдень у нас перерыв на час.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "midi",
+            "lemma_ids": [
+              "midi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "полдень",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "faisons",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "делаем"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "pause",
+            "lemma_ids": [
+              "pause-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "перерыв"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "heure",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "час",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l1/s05.mp3"
+      },
+      {
+        "id": "a2-m11-l1-s06",
+        "translation_ru": "Два дня в неделю я работаю из дома.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "jours",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дни"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "semaine",
+            "lemma_ids": [
+              "semaine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "неделя",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "télétravail",
+            "lemma_ids": [
+              "télétravail-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "удалённая работа",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l1/s06.mp3"
+      },
+      {
+        "id": "a2-m11-l1-s07",
+        "translation_ru": "Зарплата у меня не огромная, но атмосфера очень хорошая.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "salaire",
+            "lemma_ids": [
+              "salaire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "зарплата"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "является"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "énorme",
+            "lemma_ids": [
+              "énorme-adj"
+            ],
+            "gloss_ru": "огромный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "ambiance",
+            "lemma_ids": [
+              "ambiance-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "атмосфера"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "negation",
+            "token_ids": [
+              "s07-t3",
+              "s07-t4",
+              "s07-t5"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "être-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не является"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l1/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "entreprise-noun",
+        "example_fr": "Je travaille dans une petite entreprise depuis trois ans.",
+        "example_ru": "Я работаю в небольшой компании уже три года.",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-entreprise-noun.mp3"
+      },
+      {
+        "lemma_id": "bureau-noun",
+        "example_fr": "Le matin, je vais au bureau et mon mari va à l'hôpital : il est médecin.",
+        "example_ru": "Утром я иду в офис, а мой муж в больницу: он врач.",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-bureau-noun.mp3"
+      },
+      {
+        "lemma_id": "collègue-noun",
+        "example_fr": "C'est une collègue.",
+        "example_ru": "Это коллега.",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-collegue-noun.mp3"
+      },
+      {
+        "lemma_id": "chef-noun",
+        "example_fr": "Mon chef est sympathique.",
+        "example_ru": "Мой начальник приятный человек.",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-chef-noun.mp3"
+      },
+      {
+        "lemma_id": "employé-noun",
+        "example_fr": "L'entreprise a vingt employés.",
+        "example_ru": "В компании двадцать сотрудников.",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-employe-noun.mp3"
+      },
+      {
+        "lemma_id": "réunion-noun",
+        "example_fr": "Olena, vous avez raté la réunion !",
+        "example_ru": "Олена, вы пропустили собрание!",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-reunion-noun.mp3"
+      },
+      {
+        "lemma_id": "tâche-noun",
+        "example_fr": "C'est la tâche la plus importante !",
+        "example_ru": "Это самая важная задача!",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-tache-noun.mp3"
+      },
+      {
+        "lemma_id": "dossier-noun",
+        "example_fr": "Tu leur envoies les dossiers.",
+        "example_ru": "Будешь отправлять им документы.",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-dossier-noun.mp3"
+      },
+      {
+        "lemma_id": "courriel-noun",
+        "example_fr": "J'ai reçu ton courriel.",
+        "example_ru": "Я получил твоё письмо.",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-courriel-noun.mp3"
+      },
+      {
+        "lemma_id": "client-noun",
+        "example_fr": "Le client paie par carte.",
+        "example_ru": "Покупатель платит картой.",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-client-noun.mp3"
+      },
+      {
+        "lemma_id": "pause-noun",
+        "example_fr": "À midi, nous faisons une pause d'une heure.",
+        "example_ru": "В полдень у нас перерыв на час.",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-pause-noun.mp3"
+      },
+      {
+        "lemma_id": "salaire-noun",
+        "example_fr": "Mon salaire n'est pas énorme, mais l'ambiance est très bonne.",
+        "example_ru": "Зарплата у меня не огромная, но атмосфера очень хорошая.",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-salaire-noun.mp3"
+      },
+      {
+        "lemma_id": "congé-noun",
+        "example_fr": "Elle est en congé.",
+        "example_ru": "Она в отпуске.",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-conge-noun.mp3"
+      },
+      {
+        "lemma_id": "s-occuper-verb",
+        "example_fr": "De quoi est-ce que je m'occupe ?",
+        "example_ru": "Чем я буду заниматься?",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-s-occuper-verb.mp3"
+      },
+      {
+        "lemma_id": "envoyer-verb",
+        "example_fr": "Je lui ai déjà envoyé un colis.",
+        "example_ru": "Я уже отправила ей посылку.",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-envoyer-verb.mp3"
+      },
+      {
+        "lemma_id": "organiser-verb",
+        "example_fr": "Le jour où nous sommes arrivés, il a organisé une petite fête.",
+        "example_ru": "В день, когда мы приехали, он устроил небольшой праздник.",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-organiser-verb.mp3"
+      },
+      {
+        "lemma_id": "responsable-adj",
+        "example_fr": "Je suis responsable de l'équipe.",
+        "example_ru": "Я руковожу командой.",
+        "example_audio": "audio/dialogues/a2-m11-l1/ex-responsable-adj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m11-l1-g01",
+        "title_ru": "Depuis или pendant",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "depuis",
+                "началось и продолжается",
+                "Je travaille ici depuis deux ans."
+              ],
+              [
+                "pendant",
+                "началось и закончилось",
+                "J'ai travaillé là-bas pendant deux ans."
+              ],
+              [
+                "il y a",
+                "когда случилось",
+                "J'ai commencé il y a deux ans."
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "С depuis настоящее время. «Я работал» здесь будет ошибкой, если вы всё ещё там."
+          }
+        ]
+      },
+      {
+        "id": "a2-m11-l1-g02",
+        "title_ru": "Depuis que + фраза",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Depuis que je travaille ici, je suis content.",
+                "ru": "С тех пор как я здесь работаю, я доволен."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m11-l1-g03",
+        "title_ru": "Глаголы с предлогом",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "s'occuper de",
+                "заниматься",
+                "Je m'occupe des enfants."
+              ],
+              [
+                "répondre à",
+                "отвечать на",
+                "Je réponds aux questions."
+              ],
+              [
+                "être responsable de",
+                "отвечать за",
+                "Il est responsable du projet."
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Travailler comme или travailler en tant que: «работать кем». Я работаю врачом: je suis médecin."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Новичок в офисе",
+    "lines": [
+      {
+        "id": "a2-m11-l1-d01",
+        "translation_ru": "Добро пожаловать, Данило! Ты сегодня первый день?",
+        "speaker": "Клер",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bienvenue",
+            "lemma_ids": [
+              "bienvenue-intj"
+            ],
+            "gloss_ru": "добро пожаловать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Danylo",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "commences",
+            "lemma_ids": [
+              "commencer-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "начинаешь"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "aujourd'hui",
+            "lemma_ids": [
+              "aujourd-hui-adv"
+            ],
+            "gloss_ru": "сегодня"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l1/d01.mp3"
+      },
+      {
+        "id": "a2-m11-l1-d02",
+        "translation_ru": "Да, первый. А ты давно здесь работаешь?",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "premier",
+            "lemma_ids": [
+              "premier-adj"
+            ],
+            "gloss_ru": "первый"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "jour",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "toi",
+            "lemma_ids": [
+              "toi-pron"
+            ],
+            "gloss_ru": "ты, тебя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": "travailles",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "работаешь"
+          },
+          {
+            "token_id": "d02-t14",
+            "surface": "ici",
+            "lemma_ids": [
+              "ici-adv"
+            ],
+            "gloss_ru": "здесь"
+          },
+          {
+            "token_id": "d02-t15",
+            "surface": "depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d02-t16",
+            "surface": "longtemps",
+            "lemma_ids": [
+              "longtemps-adv"
+            ],
+            "gloss_ru": "долго"
+          },
+          {
+            "token_id": "d02-t17",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t3",
+              "d02-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l1/d02.mp3"
+      },
+      {
+        "id": "a2-m11-l1-d03",
+        "translation_ru": "Шесть лет. Я руковожу командой.",
+        "speaker": "Клер",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "six",
+            "lemma_ids": [
+              "six-num"
+            ],
+            "gloss_ru": "шесть"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "responsable",
+            "lemma_ids": [
+              "responsable-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "ответственная"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "équipe",
+            "lemma_ids": [
+              "équipe-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "команда",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Être responsable de: «отвечать за».",
+        "audio": "audio/dialogues/a2-m11-l1/d03.mp3"
+      },
+      {
+        "id": "a2-m11-l1-d04",
+        "translation_ru": "Чем я буду заниматься?",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "De",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "quoi",
+            "lemma_ids": [
+              "quoi-pron"
+            ],
+            "gloss_ru": "что"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "occupe",
+            "lemma_ids": [
+              "s-occuper-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "занимаюсь"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t3",
+              "d04-t4"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          },
+          {
+            "unit_id": "d04-u2",
+            "type": "reflexive",
+            "token_ids": [
+              "d04-t6",
+              "d04-t7"
+            ],
+            "lemma_ids": [
+              "s-occuper-verb"
+            ],
+            "gloss_ru": "занимаюсь"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l1/d04.mp3"
+      },
+      {
+        "id": "a2-m11-l1-d05",
+        "translation_ru": "Украинскими клиентами. Будешь отправлять им документы.",
+        "speaker": "Клер",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "clients",
+            "lemma_ids": [
+              "client-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "покупатели"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "ukrainiens",
+            "lemma_ids": [
+              "ukrainien-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "украинские",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "leur",
+            "lemma_ids": [
+              "leur-pron"
+            ],
+            "gloss_ru": "им"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "envoies",
+            "lemma_ids": [
+              "envoyer-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "отправляешь"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "dossiers",
+            "lemma_ids": [
+              "dossier-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "папки",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l1/d05.mp3"
+      },
+      {
+        "id": "a2-m11-l1-d06",
+        "translation_ru": "Сегодня утром есть совещание?",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "réunion",
+            "lemma_ids": [
+              "réunion-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собрание"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t1",
+              "d06-t2",
+              "d06-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l1/d06.mp3"
+      },
+      {
+        "id": "a2-m11-l1-d07",
+        "translation_ru": "Да, в десять. Длится час, иногда два…",
+        "speaker": "Клер",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "dure",
+            "lemma_ids": [
+              "durer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "длится"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "pendant",
+            "lemma_ids": [
+              "pendant-prep"
+            ],
+            "gloss_ru": "в течение"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "heure",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "час",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t13",
+            "surface": "parfois",
+            "lemma_ids": [
+              "parfois-adv"
+            ],
+            "gloss_ru": "иногда"
+          },
+          {
+            "token_id": "d07-t14",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t15",
+            "surface": "…",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l1/d07.mp3"
+      },
+      {
+        "id": "a2-m11-l1-d08",
+        "translation_ru": "А перерыв на кофе?",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "pause",
+            "lemma_ids": [
+              "pause-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "перерыв"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кофе"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l1/d08.mp3"
+      },
+      {
+        "id": "a2-m11-l1-d09",
+        "translation_ru": "Автомат вон там. Это самая важная задача!",
+        "speaker": "Клер",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "machine",
+            "lemma_ids": [
+              "machine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "машина"
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "là",
+            "lemma_ids": [
+              "là-adv"
+            ],
+            "gloss_ru": "там",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "tâche",
+            "lemma_ids": [
+              "tâche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "задача"
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": "la",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "её"
+          },
+          {
+            "token_id": "d09-t11",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "d09-t12",
+            "surface": "importante",
+            "lemma_ids": [
+              "important-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "важная"
+          },
+          {
+            "token_id": "d09-t13",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d09-u1",
+            "type": "expression",
+            "token_ids": [
+              "d09-t6",
+              "d09-t7"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l1/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m11-l1-q001",
+      "a2-m11-l1-q002",
+      "a2-m11-l1-q003",
+      "a2-m11-l1-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m11-l1-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько лет Клер работает в компании?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Depuis six ans. »"
+    },
+    {
+      "id": "a2-m11-l1-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Чем будет заниматься Данило?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Украинскими клиентами"
+        },
+        {
+          "id": "b",
+          "text": "Совещаниями"
+        },
+        {
+          "id": "c",
+          "text": "Принтером"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Des clients ukrainiens. »"
+    },
+    {
+      "id": "a2-m11-l1-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Во сколько совещание?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В 10"
+        },
+        {
+          "id": "b",
+          "text": "В 9"
+        },
+        {
+          "id": "c",
+          "text": "В 11"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« À dix heures. »"
+    },
+    {
+      "id": "a2-m11-l1-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Данило работает здесь давно.",
+      "answer": false,
+      "explanation_ru": "« C'est mon premier jour. »"
+    },
+    {
+      "id": "a2-m11-l1-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je travaille ici ___ 2020.",
+      "options": [
+        {
+          "id": "a",
+          "text": "depuis"
+        },
+        {
+          "id": "b",
+          "text": "pendant"
+        },
+        {
+          "id": "c",
+          "text": "il y a"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Продолжается: depuis."
+    },
+    {
+      "id": "a2-m11-l1-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai habité à Kyiv ___ dix ans, puis je suis parti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pendant"
+        },
+        {
+          "id": "b",
+          "text": "depuis"
+        },
+        {
+          "id": "c",
+          "text": "dans"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Закончилось: pendant."
+    },
+    {
+      "id": "a2-m11-l1-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il a commencé ___ un mois. (месяц назад)",
+      "options": [
+        {
+          "id": "a",
+          "text": "il y a"
+        },
+        {
+          "id": "b",
+          "text": "depuis"
+        },
+        {
+          "id": "c",
+          "text": "pendant"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Il y a: … назад."
+    },
+    {
+      "id": "a2-m11-l1-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle s'occupe ___ clients.",
+      "options": [
+        {
+          "id": "a",
+          "text": "des"
+        },
+        {
+          "id": "b",
+          "text": "les"
+        },
+        {
+          "id": "c",
+          "text": "aux"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "S'occuper de + les = des."
+    },
+    {
+      "id": "a2-m11-l1-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je réponds ___ courriels.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aux"
+        },
+        {
+          "id": "b",
+          "text": "les"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Répondre à + les = aux."
+    },
+    {
+      "id": "a2-m11-l1-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la réunion",
+          "right": "совещание"
+        },
+        {
+          "id": "p2",
+          "left": "le salaire",
+          "right": "зарплата"
+        },
+        {
+          "id": "p3",
+          "left": "le congé",
+          "right": "отпуск"
+        },
+        {
+          "id": "p4",
+          "left": "la tâche",
+          "right": "задача"
+        },
+        {
+          "id": "p5",
+          "left": "l'entreprise",
+          "right": "компания"
+        }
+      ],
+      "explanation_ru": "Tâche с ^, а tache без ^ значит «пятно»."
+    },
+    {
+      "id": "a2-m11-l1-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} professeur {2} vingt ans.",
+      "text_ru": "Я уже двадцать лет учитель.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "suis"
+        },
+        {
+          "id": "b",
+          "text": "depuis"
+        },
+        {
+          "id": "c",
+          "text": "ai été"
+        },
+        {
+          "id": "d",
+          "text": "pendant"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Настоящее + depuis."
+    },
+    {
+      "id": "a2-m11-l1-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il {1} travaillé {2} deux mois, puis il est parti.",
+      "text_ru": "Он проработал два месяца и ушёл.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "pendant"
+        },
+        {
+          "id": "c",
+          "text": "est"
+        },
+        {
+          "id": "d",
+          "text": "depuis"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Закончилось."
+    },
+    {
+      "id": "a2-m11-l1-q019",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините вопрос с ответом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Depuis quand ?",
+          "right": "Depuis lundi."
+        },
+        {
+          "id": "p2",
+          "left": "Pendant combien de temps ?",
+          "right": "Pendant une heure."
+        },
+        {
+          "id": "p3",
+          "left": "Il y a combien de temps ?",
+          "right": "Il y a un an."
+        },
+        {
+          "id": "p4",
+          "left": "Dans combien de temps ?",
+          "right": "Dans deux jours."
+        }
+      ],
+      "explanation_ru": "Четыре вопроса о времени."
+    },
+    {
+      "id": "a2-m11-l1-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Рассказчица работает из дома два дня в неделю.",
+      "answer": true,
+      "explanation_ru": "« En télétravail. »"
+    },
+    {
+      "id": "a2-m11-l1-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ ensemble depuis cinq ans.",
+      "options": [
+        {
+          "id": "a",
+          "text": "travaillons"
+        },
+        {
+          "id": "b",
+          "text": "avons travaillé"
+        },
+        {
+          "id": "c",
+          "text": "travaillions"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Depuis + настоящее."
+    },
+    {
+      "id": "a2-m11-l1-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La réunion a duré ___ deux heures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pendant"
+        },
+        {
+          "id": "b",
+          "text": "depuis"
+        },
+        {
+          "id": "c",
+          "text": "il y a"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Закончилась."
+    },
+    {
+      "id": "a2-m11-l1-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Qui est responsable ___ projet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "du"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Responsable de + le = du."
+    },
+    {
+      "id": "a2-m11-l1-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle est en ___ cette semaine. (в отпуске)",
+      "options": [
+        {
+          "id": "a",
+          "text": "congé"
+        },
+        {
+          "id": "b",
+          "text": "pause"
+        },
+        {
+          "id": "c",
+          "text": "réunion"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "En congé: в отпуске."
+    },
+    {
+      "id": "a2-m11-l1-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'attends une réponse ___ lundi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "depuis"
+        },
+        {
+          "id": "b",
+          "text": "pendant"
+        },
+        {
+          "id": "c",
+          "text": "il y a"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Всё ещё жду."
+    },
+    {
+      "id": "a2-m11-l1-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Электронное письмо:",
+      "options": [
+        {
+          "id": "a",
+          "text": "un courriel"
+        },
+        {
+          "id": "b",
+          "text": "une lettre"
+        },
+        {
+          "id": "c",
+          "text": "un colis"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ещё говорят un mail, un e-mail."
+    },
+    {
+      "id": "a2-m11-l1-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Tu t'{1} {2} quoi dans l'entreprise ?",
+      "text_ru": "Чем ты занимаешься в компании?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "occupes"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "occupe"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "S'occuper de."
+    },
+    {
+      "id": "a2-m11-l1-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le chef a {1} une réunion et il a {2} les documents.",
+      "text_ru": "Начальник организовал совещание и отправил документы.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "organisé"
+        },
+        {
+          "id": "b",
+          "text": "envoyé"
+        },
+        {
+          "id": "c",
+          "text": "organiser"
+        },
+        {
+          "id": "d",
+          "text": "envoie"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Причастия на -é."
+    },
+    {
+      "id": "a2-m11-l1-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je suis en {1}, je travaille à la {2}.",
+      "text_ru": "Я на удалёнке, работаю дома.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "télétravail"
+        },
+        {
+          "id": "b",
+          "text": "maison"
+        },
+        {
+          "id": "c",
+          "text": "congé"
+        },
+        {
+          "id": "d",
+          "text": "bureau"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Télétravail."
+    },
+    {
+      "id": "a2-m11-l1-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "répondre",
+          "right": "à un client"
+        },
+        {
+          "id": "p2",
+          "left": "s'occuper",
+          "right": "d'un client"
+        },
+        {
+          "id": "p3",
+          "left": "appeler",
+          "right": "un client"
+        },
+        {
+          "id": "p4",
+          "left": "être responsable",
+          "right": "d'une équipe"
+        }
+      ],
+      "explanation_ru": "Глагол диктует предлог."
+    },
+    {
+      "id": "a2-m11-l1-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Depuis отвечает на вопрос «когда это закончилось?».",
+      "answer": false,
+      "explanation_ru": "Наоборот, оно говорит, когда началось."
+    },
+    {
+      "id": "a2-m11-l1-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Il y a un mois значит «месяц назад».",
+      "answer": true,
+      "explanation_ru": "С прошедшим временем."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m11-l1-q011",
+      "a2-m11-l1-q012",
+      "a2-m11-l1-q013",
+      "a2-m11-l1-q014",
+      "a2-m11-l1-q015",
+      "a2-m11-l1-q016",
+      "a2-m11-l1-q017",
+      "a2-m11-l1-q018",
+      "a2-m11-l1-q019",
+      "a2-m11-l1-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m11-l1-q031",
+          "a2-m11-l1-q032",
+          "a2-m11-l1-q033",
+          "a2-m11-l1-q034",
+          "a2-m11-l1-q035",
+          "a2-m11-l1-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m11-l1-q037",
+          "a2-m11-l1-q038",
+          "a2-m11-l1-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a2-m11-l1-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m11-l1-q041",
+          "a2-m11-l1-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

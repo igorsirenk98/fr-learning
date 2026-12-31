@@ -96,11 +96,28 @@ form .primary { justify-self: start; }
 .modules, .steps, .vocabulary { background: var(--surface); border-radius: 18px; padding: 0 1rem; }
 .modules > :first-child, .steps > :first-child, .vocabulary > :first-child { border-top: 0; }
 .modules:has(+ *) { margin-bottom: .5rem; }
-.module { display: flex; gap: 1rem; padding: .9rem 0; border-top: 1px solid var(--line); align-items: baseline; }
-.module > div { flex: 1; }
-.module .button { margin-top: .6rem; }
+.modules > li { border-top: 1px solid var(--line); }
+.module { background: none; border-radius: 0; padding: 0; margin: 0 -1rem; }
+.module summary { display: flex; gap: .8rem; align-items: baseline; padding: .9rem 1rem; list-style: none; }
+.module summary::-webkit-details-marker { display: none; }
+.module summary::after { content: ''; flex: none; align-self: center; width: .5rem; height: .5rem; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.module[open] summary::after { transform: rotate(-135deg); }
+.about { flex: 1; min-width: 0; } .about > * { display: block; }
+.about .muted { font-size: .95rem; font-weight: 400; } .about .small { font-size: .85rem; }
 .number { width: 1.6rem; font-weight: 700; color: var(--link); font-variant-numeric: tabular-nums; }
-.soon h3, .soon .number { color: var(--muted); font-weight: 500; }
+.soon summary b, .soon .number, .soon .status { color: var(--muted); font-weight: 500; }
+.module .lessons { margin: 0; }
+.lesson { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .7rem 1rem .7rem 3.4rem; color: inherit; text-decoration: none; }
+.lesson b { font-weight: 500; } a.lesson b { font-weight: 600; }
+.lessons .next { background: var(--wall); color: var(--wall-text); }
+.modules > li:last-child .lessons { padding-bottom: .8rem; }
+
+.mark { color: var(--wall-text); background: var(--wall); border-radius: 50%; display: inline-grid; place-content: center; width: 1.15rem; height: 1.15rem; margin-left: .3rem; font-size: .7rem; font-weight: 700; line-height: 1; vertical-align: super; }
+.notes { font-size: .92rem; border-left: 4px solid var(--wall); padding: .2rem 0 .2rem 1rem; }
+.notes h3 { font-size: 1rem; }
+.notes ol { list-style: decimal; padding-left: 1.2rem; display: grid; gap: .4rem; margin-top: .4rem; }
+.note { font-size: .92rem; background: var(--tint); border-radius: 12px; padding: .7rem .9rem; }
+.word-note { margin: .15rem 0; }
 .steps { overflow: hidden; }
 .steps li { border-top: 1px solid var(--line); }
 .steps a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem .2rem; color: inherit; text-decoration: none; }
@@ -148,8 +165,17 @@ form .primary { justify-self: start; }
 details { background: var(--surface); border-radius: 18px; padding: .8rem 1rem; }
 details > * + * { margin-top: .8rem; }
 summary { cursor: pointer; font-weight: 600; font-size: 1.1rem; }
-table { border-collapse: collapse; }
-td, th { text-align: left; padding: .35rem 1.4rem .35rem 0; border-bottom: 1px solid var(--line); }
+table { border-collapse: collapse; max-width: 100%; }
+td, th { text-align: left; padding: .35rem 1.4rem .35rem 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+td:last-child, th:last-child { padding-right: 0; }
+/* Узкий экран: в широкой таблице первый столбец становится подписью над двумя другими. */
+@media (max-width: 480px) {
+  table { display: block; overflow-x: auto; }
+  .stack tbody { display: block; }
+  .stack tr { display: grid; grid-template-columns: 1fr 1fr; padding: .45rem 0; border-bottom: 1px solid var(--line); }
+  .stack tr > td { border: 0; padding-block: .1rem; }
+  .stack tr > :first-child { grid-column: 1 / -1; font-size: .9rem; }
+}
 .examples li { display: grid; padding: .3rem 0 .3rem .8rem; border-left: 3px solid var(--line); }
 
 .exercise { background: var(--surface); border-radius: 18px; padding: 1.1rem; }

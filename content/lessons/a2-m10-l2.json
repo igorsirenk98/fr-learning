@@ -1,0 +1,2597 @@
+{
+  "schema_version": 1,
+  "id": "a2-m10-l2",
+  "title_ru": "Человек, который…",
+  "title_fr": "L'homme qui…",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m10-l2-s01",
+        "translation_ru": "Вот дом, где мы живём.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Voici",
+            "lemma_ids": [
+              "voici-prep"
+            ],
+            "gloss_ru": "вот"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "immeuble",
+            "lemma_ids": [
+              "immeuble-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "многоквартирный дом"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "habitons",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "живём",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Où связывает фразы о месте: «где, в котором». Accent grave на ù только у этого слова.",
+        "audio": "audio/dialogues/a2-m10-l2/s01.mp3"
+      },
+      {
+        "id": "a2-m10-l2-s02",
+        "translation_ru": "Женщина, которая живёт на первом этаже, консьержка.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "dame",
+            "lemma_ids": [
+              "dame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дама"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "habite",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "живёт"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "rez-de-chaussée",
+            "lemma_ids": [
+              "rez-de-chaussée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "первый этаж"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "gardienne",
+            "lemma_ids": [
+              "gardien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "консьерж",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Qui подлежащее: после него сразу глагол.",
+        "audio": "audio/dialogues/a2-m10-l2/s02.mp3"
+      },
+      {
+        "id": "a2-m10-l2-s03",
+        "translation_ru": "Это она хранит ключи и разносит почту.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "garde",
+            "lemma_ids": [
+              "garder-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "хранит"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "clés",
+            "lemma_ids": [
+              "clé-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ключи"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "distribue",
+            "lemma_ids": [
+              "distribuer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "разносит"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "courrier",
+            "lemma_ids": [
+              "courrier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "почта",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t1",
+              "s03-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "C'est … qui: выделяем, кто именно.",
+        "audio": "audio/dialogues/a2-m10-l2/s03.mp3"
+      },
+      {
+        "id": "a2-m10-l2-s04",
+        "translation_ru": "Соседа, которого я знаю лучше всех, зовут Богдан.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "voisin",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сосед"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "connais",
+            "lemma_ids": [
+              "connaître-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "знаю"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "mieux",
+            "lemma_ids": [
+              "mieux-adv"
+            ],
+            "gloss_ru": "лучше"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "зовут"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "Bohdan",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s04-t8",
+              "s04-t9"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут"
+          }
+        ],
+        "note_ru": "Que дополнение: после него новое подлежащее, je.",
+        "audio": "audio/dialogues/a2-m10-l2/s04.mp3"
+      },
+      {
+        "id": "a2-m10-l2-s05",
+        "translation_ru": "Это художник, который работает по ночам.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "peintre",
+            "lemma_ids": [
+              "peintre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "художник"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "travaille",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "работает"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "nuit",
+            "lemma_ids": [
+              "nuit-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ночь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t1",
+              "s05-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l2/s05.mp3"
+      },
+      {
+        "id": "a2-m10-l2-s06",
+        "translation_ru": "Картины, которые он пишет, прекрасны.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "tableaux",
+            "lemma_ids": [
+              "tableau-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "картины"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "peint",
+            "lemma_ids": [],
+            "gloss_ru": "пишет"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "magnifiques",
+            "lemma_ids": [
+              "magnifique-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "великолепные",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Que перед гласной qu', а qui никогда не сокращается.",
+        "audio": "audio/dialogues/a2-m10-l2/s06.mp3"
+      },
+      {
+        "id": "a2-m10-l2-s07",
+        "translation_ru": "В день, когда мы приехали, он устроил небольшой праздник.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "jour",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "sommes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "arrivés",
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "приехали",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "organisé",
+            "lemma_ids": [
+              "organiser-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "устроил"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "petite",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "маленькая"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "fête",
+            "lemma_ids": [
+              "fête-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "праздник",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s07-t5",
+              "s07-t6"
+            ],
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "gloss_ru": "приехали"
+          },
+          {
+            "unit_id": "s07-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s07-t9",
+              "s07-t10"
+            ],
+            "lemma_ids": [
+              "organiser-verb"
+            ],
+            "gloss_ru": "устроил"
+          }
+        ],
+        "note_ru": "Où говорят и о времени: le jour où «день, когда».",
+        "audio": "audio/dialogues/a2-m10-l2/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "voisin-noun",
+        "example_fr": "Mon voisin est espagnol.",
+        "example_ru": "Мой сосед испанец.",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-voisin-noun.mp3"
+      },
+      {
+        "lemma_id": "gardien-noun",
+        "example_fr": "La dame qui habite au rez-de-chaussée est la gardienne.",
+        "example_ru": "Женщина, которая живёт на первом этаже, консьержка.",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-gardien-noun.mp3"
+      },
+      {
+        "lemma_id": "personne-noun",
+        "example_fr": "« Une table pour deux personnes, s'il vous plaît.",
+        "example_ru": "«Столик на двоих, пожалуйста».",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-personne-noun.mp3"
+      },
+      {
+        "lemma_id": "endroit-noun",
+        "example_fr": "Et cet endroit est calme.",
+        "example_ru": "И место тихое.",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-endroit-noun.mp3"
+      },
+      {
+        "lemma_id": "objet-noun",
+        "example_fr": "C'est un objet ancien.",
+        "example_ru": "Это старинный предмет.",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-objet-noun.mp3"
+      },
+      {
+        "lemma_id": "outil-noun",
+        "example_fr": "Les outils que vous cherchez sont peut-être dans la cave.",
+        "example_ru": "Инструменты, которые вы ищете, наверное, в подвале.",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-outil-noun.mp3"
+      },
+      {
+        "lemma_id": "clé-noun",
+        "example_fr": "Enfin, j'ai retrouvé les clés… dans mon manteau !",
+        "example_ru": "Наконец я нашла ключи… в пальто!",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-cle-noun.mp3"
+      },
+      {
+        "lemma_id": "cave-noun",
+        "example_fr": "Et où est la personne qui a la clé de la cave ?",
+        "example_ru": "А где человек, у которого ключ от подвала?",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-cave-noun.mp3"
+      },
+      {
+        "lemma_id": "toit-noun",
+        "example_fr": "Le chat est sur le toit.",
+        "example_ru": "Кот на крыше.",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-toit-noun.mp3"
+      },
+      {
+        "lemma_id": "porte-noun",
+        "example_fr": "Pendant que je cherchais, quelqu'un a frappé à la porte.",
+        "example_ru": "Пока я искала, кто-то постучал в дверь.",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-porte-noun.mp3"
+      },
+      {
+        "lemma_id": "sonnette-noun",
+        "example_fr": "La sonnette ne marche pas.",
+        "example_ru": "Звонок не работает.",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-sonnette-noun.mp3"
+      },
+      {
+        "lemma_id": "boîte-aux-lettres-noun",
+        "example_fr": "La boîte aux lettres est dans l'entrée.",
+        "example_ru": "Почтовый ящик у входа.",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-boite-aux-lettres-noun.mp3"
+      },
+      {
+        "lemma_id": "aider-verb",
+        "example_fr": "Heureusement, des gens très gentils ont aidé tout le monde.",
+        "example_ru": "К счастью, очень добрые люди всем помогли.",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-aider-verb.mp3"
+      },
+      {
+        "lemma_id": "se-servir-verb",
+        "example_fr": "Je me sers de cet outil.",
+        "example_ru": "Я пользуюсь этим инструментом.",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-se-servir-verb.mp3"
+      },
+      {
+        "lemma_id": "prêter-verb",
+        "example_fr": "Tu peux me prêter ton vélo ?",
+        "example_ru": "Можешь одолжить мне велосипед?",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-preter-verb.mp3"
+      },
+      {
+        "lemma_id": "qui-pron",
+        "example_fr": "Qui est-ce ?",
+        "example_ru": "Кто это?",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-qui-pron.mp3"
+      },
+      {
+        "lemma_id": "où-adv",
+        "example_fr": "Vous habitez où ?",
+        "example_ru": "Где вы живёте?",
+        "example_audio": "audio/dialogues/a2-m10-l2/ex-ou-adv.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m10-l2-g01",
+        "title_ru": "Qui или que",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Оба переводятся «который». Смотрите, что идёт дальше."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "qui",
+                "дальше глагол",
+                "l'homme qui parle"
+              ],
+              [
+                "que",
+                "дальше подлежащее и глагол",
+                "l'homme que je connais"
+              ],
+              [
+                "où",
+                "место или время",
+                "la ville où j'habite"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Qui бывает и о вещах: le bus qui arrive. Que бывает и о людях: la femme que j'aime. Одушевлённость не важна."
+          }
+        ]
+      },
+      {
+        "id": "a2-m10-l2-g02",
+        "title_ru": "Проверка по-русски",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "который (сделал)",
+                "qui",
+                "l'ami qui m'aide"
+              ],
+              [
+                "которого, которую",
+                "que",
+                "l'ami que j'aide"
+              ],
+              [
+                "где, в котором, когда",
+                "où",
+                "le jour où je suis né"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m10-l2-g03",
+        "title_ru": "Que исчезать не может",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "По-русски перед «который» стоит запятая, по-французски её обычно нет."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Le livre que tu lis est à moi.",
+                "ru": "Книга, которую ты читаешь, моя."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Знакомство с соседями",
+    "lines": [
+      {
+        "id": "a2-m10-l2-d01",
+        "translation_ru": "Здравствуйте! Я новый сосед, живу на третьем этаже.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "nouveau",
+            "lemma_ids": [
+              "nouveau-adj"
+            ],
+            "gloss_ru": "новый"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "voisin",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сосед"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "habite",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "живёт"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "deuxième",
+            "lemma_ids": [
+              "deuxième-adj"
+            ],
+            "gloss_ru": "второй",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l2/d01.mp3"
+      },
+      {
+        "id": "a2-m10-l2-d02",
+        "translation_ru": "А, это вас я слышала вчера вечером!",
+        "speaker": "Мадам Дюваль",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Ah",
+            "lemma_ids": [
+              "ah-intj"
+            ],
+            "gloss_ru": "а",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "entendu",
+            "lemma_ids": [
+              "entendre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "услышала"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "hier",
+            "lemma_ids": [
+              "hier-adv"
+            ],
+            "gloss_ru": "вчера"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t3",
+              "d02-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          },
+          {
+            "unit_id": "d02-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d02-t8",
+              "d02-t9"
+            ],
+            "lemma_ids": [
+              "entendre-verb"
+            ],
+            "gloss_ru": "услышала"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l2/d02.mp3"
+      },
+      {
+        "id": "a2-m10-l2-d03",
+        "translation_ru": "Да, я чинил стол. Извините за шум.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "réparais",
+            "lemma_ids": [
+              "réparer-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "чинил"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "table",
+            "lemma_ids": [
+              "table-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "стол",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "désolé",
+            "lemma_ids": [
+              "désolé-adj"
+            ],
+            "gloss_ru": "сожалеющий"
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d03-t12",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t13",
+            "surface": "bruit",
+            "lemma_ids": [
+              "bruit-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "шум",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l2/d03.mp3"
+      },
+      {
+        "id": "a2-m10-l2-d04",
+        "translation_ru": "Ничего страшного. Инструменты, которые вы ищете, наверное, в подвале.",
+        "speaker": "Мадам Дюваль",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "является"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "rien",
+            "lemma_ids": [
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "outils",
+            "lemma_ids": [
+              "outil-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "инструменты"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "cherchez",
+            "lemma_ids": [
+              "chercher-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "ищете"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "peut-être",
+            "lemma_ids": [
+              "peut-être-adv"
+            ],
+            "gloss_ru": "может быть"
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t15",
+            "surface": "cave",
+            "lemma_ids": [
+              "cave-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "подвал",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t12"
+            ],
+            "lemma_ids": [
+              "peut-être-adv"
+            ],
+            "gloss_ru": "может быть"
+          },
+          {
+            "unit_id": "d04-u2",
+            "type": "negation",
+            "token_ids": [
+              "d04-t2",
+              "d04-t3",
+              "d04-t4"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "être-verb",
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего не является"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l2/d04.mp3"
+      },
+      {
+        "id": "a2-m10-l2-d05",
+        "translation_ru": "А где человек, у которого ключ от подвала?",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "personne",
+            "lemma_ids": [
+              "personne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "человек"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "clé",
+            "lemma_ids": [
+              "clé-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ключ"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "cave",
+            "lemma_ids": [
+              "cave-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "подвал"
+          },
+          {
+            "token_id": "d05-t13",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l2/d05.mp3"
+      },
+      {
+        "id": "a2-m10-l2-d06",
+        "translation_ru": "Это я! Пойдёмте, покажу вам место, где держат велосипеды.",
+        "speaker": "Мадам Дюваль",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "Venez",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "приезжайте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "montre",
+            "lemma_ids": [
+              "montrer-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "показываю"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "endroit",
+            "lemma_ids": [
+              "endroit-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "место"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": "garde",
+            "lemma_ids": [
+              "garder-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "хранит"
+          },
+          {
+            "token_id": "d06-t15",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t16",
+            "surface": "vélos",
+            "lemma_ids": [
+              "vélo-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "велосипеды",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t1",
+              "d06-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l2/d06.mp3"
+      },
+      {
+        "id": "a2-m10-l2-d07",
+        "translation_ru": "А собака перед дверью?",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "chien",
+            "lemma_ids": [
+              "chien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собака"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "devant",
+            "lemma_ids": [
+              "devant-prep"
+            ],
+            "gloss_ru": "перед"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "porte",
+            "lemma_ids": [
+              "porte-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дверь"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l2/d07.mp3"
+      },
+      {
+        "id": "a2-m10-l2-d08",
+        "translation_ru": "Это Милу, собака, которую все здесь любят.",
+        "speaker": "Мадам Дюваль",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "Milou",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "chien",
+            "lemma_ids": [
+              "chien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собака"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "monde",
+            "lemma_ids": [
+              "monde-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мир"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "aime",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "любит"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "ici",
+            "lemma_ids": [
+              "ici-adv"
+            ],
+            "gloss_ru": "здесь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t8",
+              "d08-t9",
+              "d08-t10"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "le-det",
+              "monde-noun"
+            ],
+            "gloss_ru": "все"
+          },
+          {
+            "unit_id": "d08-u2",
+            "type": "expression",
+            "token_ids": [
+              "d08-t1",
+              "d08-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l2/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m10-l2-q001",
+      "a2-m10-l2-q002",
+      "a2-m10-l2-q003",
+      "a2-m10-l2-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m10-l2-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "На каком этаже живёт Тарас? (по-нашему)",
+      "options": [
+        {
+          "id": "a",
+          "text": "На третьем"
+        },
+        {
+          "id": "b",
+          "text": "На втором"
+        },
+        {
+          "id": "c",
+          "text": "На первом"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Au deuxième » = наш третий."
+    },
+    {
+      "id": "a2-m10-l2-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Почему был шум?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Он чинил стол"
+        },
+        {
+          "id": "b",
+          "text": "Была вечеринка"
+        },
+        {
+          "id": "c",
+          "text": "Лаяла собака"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je réparais une table. »"
+    },
+    {
+      "id": "a2-m10-l2-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "У кого ключ от подвала?",
+      "options": [
+        {
+          "id": "a",
+          "text": "У мадам Дюваль"
+        },
+        {
+          "id": "b",
+          "text": "У Тараса"
+        },
+        {
+          "id": "c",
+          "text": "У консьержа"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« C'est moi ! »"
+    },
+    {
+      "id": "a2-m10-l2-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Милу это собака, которую все любят.",
+      "answer": true,
+      "explanation_ru": "« Le chien que tout le monde aime. »"
+    },
+    {
+      "id": "a2-m10-l2-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La femme ___ parle est ma voisine.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qui"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Дальше глагол: qui."
+    },
+    {
+      "id": "a2-m10-l2-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le film ___ je regarde est long.",
+      "options": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Дальше je: que."
+    },
+    {
+      "id": "a2-m10-l2-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La ville ___ je suis né est belle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "où"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "qui"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Место: où."
+    },
+    {
+      "id": "a2-m10-l2-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Les gens ___ habitent ici sont gentils.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qui"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Qui + глагол."
+    },
+    {
+      "id": "a2-m10-l2-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le livre ___ elle lit est drôle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qu'"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед гласной qu'."
+    },
+    {
+      "id": "a2-m10-l2-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините начало и конец.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "C'est l'ami qui",
+          "right": "m'a aidé."
+        },
+        {
+          "id": "p2",
+          "left": "C'est l'ami que",
+          "right": "j'ai aidé."
+        },
+        {
+          "id": "p3",
+          "left": "C'est l'endroit où",
+          "right": "on mange bien."
+        },
+        {
+          "id": "p4",
+          "left": "C'est le jour où",
+          "right": "tout a changé."
+        }
+      ],
+      "explanation_ru": "Что стоит после: глагол или подлежащее?"
+    },
+    {
+      "id": "a2-m10-l2-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "C'est la clé {1} j'ai perdue et {2} ouvre la cave.",
+      "text_ru": "Это ключ, который я потерял и который открывает подвал.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        },
+        {
+          "id": "d",
+          "text": "quoi"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Que j'ai, qui ouvre."
+    },
+    {
+      "id": "a2-m10-l2-q018",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la cave",
+          "right": "подвал"
+        },
+        {
+          "id": "p2",
+          "left": "le toit",
+          "right": "крыша"
+        },
+        {
+          "id": "p3",
+          "left": "le gardien",
+          "right": "консьерж"
+        },
+        {
+          "id": "p4",
+          "left": "l'outil",
+          "right": "инструмент"
+        },
+        {
+          "id": "p5",
+          "left": "l'endroit",
+          "right": "место"
+        }
+      ],
+      "explanation_ru": "Endroit: место вообще, place: место для сидения или площадь."
+    },
+    {
+      "id": "a2-m10-l2-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Voici le café {1} nous prenons le café et le garçon{официант} {2} nous sert.",
+      "text_ru": "Вот кафе, где мы пьём кофе, и официант, который нас обслуживает.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "où"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        },
+        {
+          "id": "d",
+          "text": "quand"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Место: où. Дальше глагол: qui."
+    },
+    {
+      "id": "a2-m10-l2-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Qui сокращается перед гласной.",
+      "answer": false,
+      "explanation_ru": "Сокращается только que: qu'il, но qui a."
+    },
+    {
+      "id": "a2-m10-l2-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est moi ___ ai la clé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qui"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "C'est moi qui ai…"
+    },
+    {
+      "id": "a2-m10-l2-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "L'appartement ___ nous louons est clair.",
+      "options": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Дальше nous: que."
+    },
+    {
+      "id": "a2-m10-l2-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "L'année ___ je suis arrivé en France…",
+      "options": [
+        {
+          "id": "a",
+          "text": "où"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "qui"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Время: où."
+    },
+    {
+      "id": "a2-m10-l2-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le voisin ___ a un chien est sympathique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qui"
+        },
+        {
+          "id": "b",
+          "text": "qu'"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Qui + глагол."
+    },
+    {
+      "id": "a2-m10-l2-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Les tableaux ___ il peint sont beaux.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qu'"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Que + il."
+    },
+    {
+      "id": "a2-m10-l2-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La rue ___ il y a des arbres…",
+      "options": [
+        {
+          "id": "a",
+          "text": "où"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Место: где."
+    },
+    {
+      "id": "a2-m10-l2-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "L'homme {1} j'ai rencontré est un peintre {2} travaille ici.",
+      "text_ru": "Человек, с которым я познакомился, художник, он здесь работает.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        },
+        {
+          "id": "d",
+          "text": "quoi"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Que j'ai, qui travaille."
+    },
+    {
+      "id": "a2-m10-l2-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Montre-moi l'{1} {2} tu gardes ton vélo.",
+      "text_ru": "Покажи мне место, где ты держишь велосипед.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "endroit"
+        },
+        {
+          "id": "b",
+          "text": "où"
+        },
+        {
+          "id": "c",
+          "text": "objet"
+        },
+        {
+          "id": "d",
+          "text": "que"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Endroit où."
+    },
+    {
+      "id": "a2-m10-l2-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je cherche quelqu'un {1} peut me {2} un outil.",
+      "text_ru": "Я ищу кого-нибудь, кто может одолжить мне инструмент.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "qui"
+        },
+        {
+          "id": "b",
+          "text": "prêter"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        },
+        {
+          "id": "d",
+          "text": "prête"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Prêter: одолжить кому-то."
+    },
+    {
+      "id": "a2-m10-l2-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините вопрос с ответом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Quel homme ?",
+          "right": "Celui qui parle."
+        },
+        {
+          "id": "p2",
+          "left": "Quel livre ?",
+          "right": "Celui que je lis."
+        },
+        {
+          "id": "p3",
+          "left": "Quelle ville ?",
+          "right": "Celle où j'habite."
+        },
+        {
+          "id": "p4",
+          "left": "Quel jour ?",
+          "right": "Celui où il est venu."
+        }
+      ],
+      "explanation_ru": "Celui, celle: «тот, та». Встретится ещё не раз."
+    },
+    {
+      "id": "a2-m10-l2-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Que относится только к вещам.",
+      "answer": false,
+      "explanation_ru": "La femme que j'aime."
+    },
+    {
+      "id": "a2-m10-l2-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Le jour où значит «день, когда».",
+      "answer": true,
+      "explanation_ru": "Où бывает и о времени."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m10-l2-q011",
+      "a2-m10-l2-q012",
+      "a2-m10-l2-q013",
+      "a2-m10-l2-q014",
+      "a2-m10-l2-q015",
+      "a2-m10-l2-q016",
+      "a2-m10-l2-q017",
+      "a2-m10-l2-q018",
+      "a2-m10-l2-q019",
+      "a2-m10-l2-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m10-l2-q031",
+          "a2-m10-l2-q032",
+          "a2-m10-l2-q033",
+          "a2-m10-l2-q034",
+          "a2-m10-l2-q035",
+          "a2-m10-l2-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l2-q037",
+          "a2-m10-l2-q038",
+          "a2-m10-l2-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l2-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l2-q041",
+          "a2-m10-l2-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

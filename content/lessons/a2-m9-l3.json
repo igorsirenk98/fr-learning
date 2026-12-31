@@ -1,0 +1,2587 @@
+{
+  "schema_version": 1,
+  "id": "a2-m9-l3",
+  "title_ru": "Il faut, devoir",
+  "title_fr": "Il faut, il ne faut pas",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m9-l3-s01",
+        "translation_ru": "В больнице есть правила, и их нужно соблюдать.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "hôpital",
+            "lemma_ids": [
+              "hôpital-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "больница",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "règles",
+            "lemma_ids": [
+              "règle-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "правила"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "les",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "их"
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": "respecter",
+            "lemma_ids": [
+              "respecter-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "соблюдать",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t11",
+              "s01-t12"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          },
+          {
+            "unit_id": "s01-u2",
+            "type": "expression",
+            "token_ids": [
+              "s01-t5",
+              "s01-t6",
+              "s01-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Il faut + инфинитив: «нужно». Кому нужно, ясно из ситуации.",
+        "audio": "audio/dialogues/a2-m9-l3/s01.mp3"
+      },
+      {
+        "id": "a2-m9-l3-s02",
+        "translation_ru": "В коридорах нельзя шуметь.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "faire",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "делать"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "bruit",
+            "lemma_ids": [
+              "bruit-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "шум"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "couloirs",
+            "lemma_ids": [
+              "couloir-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "проходы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t1",
+              "s02-t2",
+              "s02-t3",
+              "s02-t4"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "ne-particle",
+              "falloir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "нельзя, не нужно"
+          }
+        ],
+        "note_ru": "Il ne faut pas значит «нельзя», а не «не нужно».",
+        "audio": "audio/dialogues/a2-m9-l3/s02.mp3"
+      },
+      {
+        "id": "a2-m9-l3-s03",
+        "translation_ru": "Курить запрещено, даже перед дверью.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "interdit",
+            "lemma_ids": [
+              "interdit-adj"
+            ],
+            "gloss_ru": "запрещённый"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "fumer",
+            "lemma_ids": [
+              "fumer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "курить",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "même",
+            "lemma_ids": [
+              "même-adj"
+            ],
+            "gloss_ru": "даже"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "devant",
+            "lemma_ids": [
+              "devant-prep"
+            ],
+            "gloss_ru": "перед"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "porte",
+            "lemma_ids": [
+              "porte-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дверь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Il est interdit de + инфинитив. На табличках пишут коротко: Interdit de fumer.",
+        "audio": "audio/dialogues/a2-m9-l3/s03.mp3"
+      },
+      {
+        "id": "a2-m9-l3-s04",
+        "translation_ru": "В некоторых палатах нужно выключать телефон.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "doit",
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "должен"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "éteindre",
+            "lemma_ids": [
+              "éteindre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "выключать"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "téléphone",
+            "lemma_ids": [
+              "téléphone-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "телефон"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "certaines",
+            "lemma_ids": [
+              "certain-adj"
+            ],
+            "form_ru": "женский род, множественное число",
+            "gloss_ru": "некоторые"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "chambres",
+            "lemma_ids": [
+              "chambre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "спальни",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l3/s04.mp3"
+      },
+      {
+        "id": "a2-m9-l3-s05",
+        "translation_ru": "Посещения возможны с четырнадцати до двадцати часов.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "visites",
+            "lemma_ids": [
+              "visite-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "посещения"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "possibles",
+            "lemma_ids": [
+              "possible-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "возможные"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "quatorze",
+            "lemma_ids": [
+              "quatorze-num"
+            ],
+            "gloss_ru": "четырнадцать"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "vingt",
+            "lemma_ids": [
+              "vingt-num"
+            ],
+            "gloss_ru": "двадцать"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l3/s05.mp3"
+      },
+      {
+        "id": "a2-m9-l3-s06",
+        "translation_ru": "Маска больше не обязательна.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "port",
+            "lemma_ids": [],
+            "gloss_ru": "ношение"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "masque",
+            "lemma_ids": [
+              "masque-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "маска"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "является"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "obligatoire",
+            "lemma_ids": [
+              "obligatoire-adj"
+            ],
+            "gloss_ru": "обязательный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "negation",
+            "token_ids": [
+              "s06-t5",
+              "s06-t6",
+              "s06-t7"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "être-verb",
+              "plus-adv"
+            ],
+            "gloss_ru": "больше не является"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l3/s06.mp3"
+      },
+      {
+        "id": "a2-m9-l3-s07",
+        "translation_ru": "В экстренном случае нужно звонить по номеру 15.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "cas",
+            "lemma_ids": [
+              "cas-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "случай"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "urgence",
+            "lemma_ids": [
+              "urgence-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "срочный случай",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "appeler",
+            "lemma_ids": [
+              "appeler-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "звать"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "quinze",
+            "lemma_ids": [
+              "quinze-num"
+            ],
+            "gloss_ru": "пятнадцать",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t6",
+              "s07-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "note_ru": "Скорая во Франции: 15 или общий европейский номер 112.",
+        "audio": "audio/dialogues/a2-m9-l3/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "falloir-verb",
+        "example_fr": "Il faut boire de l'eau.",
+        "example_ru": "Нужно пить воду.",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-falloir-verb.mp3"
+      },
+      {
+        "lemma_id": "devoir-verb",
+        "example_fr": "On doit apporter quelque chose ?",
+        "example_ru": "Нам что-нибудь принести?",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-devoir-verb.mp3"
+      },
+      {
+        "lemma_id": "interdit-adj",
+        "example_fr": "Il est interdit de fumer, même devant la porte.",
+        "example_ru": "Курить запрещено, даже перед дверью.",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-interdit-adj.mp3"
+      },
+      {
+        "lemma_id": "obligatoire-adj",
+        "example_fr": "Le port du masque n'est plus obligatoire.",
+        "example_ru": "Маска больше не обязательна.",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-obligatoire-adj.mp3"
+      },
+      {
+        "lemma_id": "permettre-verb",
+        "example_fr": "C'est permis ?",
+        "example_ru": "Это разрешено?",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-permettre-verb.mp3"
+      },
+      {
+        "lemma_id": "règle-noun",
+        "example_fr": "À l'hôpital, il y a des règles et il faut les respecter.",
+        "example_ru": "В больнице есть правила, и их нужно соблюдать.",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-regle-noun.mp3"
+      },
+      {
+        "lemma_id": "danger-noun",
+        "example_fr": "Attention, danger !",
+        "example_ru": "Осторожно, опасность!",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-danger-noun.mp3"
+      },
+      {
+        "lemma_id": "dangereux-adj",
+        "example_fr": "C'est dangereux.",
+        "example_ru": "Это опасно.",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-dangereux-adj.mp3"
+      },
+      {
+        "lemma_id": "prudent-adj",
+        "example_fr": "Sois prudent sur la route.",
+        "example_ru": "Будь осторожен на дороге.",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-prudent-adj.mp3"
+      },
+      {
+        "lemma_id": "accident-noun",
+        "example_fr": "Bonjour, il y a eu un accident !",
+        "example_ru": "Здравствуйте, произошла авария!",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-accident-noun.mp3"
+      },
+      {
+        "lemma_id": "urgence-noun",
+        "example_fr": "Quelle est l'urgence ?",
+        "example_ru": "Что случилось?",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-urgence-noun.mp3"
+      },
+      {
+        "lemma_id": "hôpital-noun",
+        "example_fr": "Le matin, je vais au bureau et mon mari va à l'hôpital : il est médecin.",
+        "example_ru": "Утром я иду в офис, а мой муж в больницу: он врач.",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-hopital-noun.mp3"
+      },
+      {
+        "lemma_id": "ambulance-noun",
+        "example_fr": "L'ambulance arrive.",
+        "example_ru": "Скорая уже едет.",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-ambulance-noun.mp3"
+      },
+      {
+        "lemma_id": "blessé-adj",
+        "example_fr": "Un homme est blessé à la jambe.",
+        "example_ru": "Мужчина ранен в ногу.",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-blesse-adj.mp3"
+      },
+      {
+        "lemma_id": "visite-noun",
+        "example_fr": "Les visites sont possibles de quatorze heures à vingt heures.",
+        "example_ru": "Посещения возможны с четырнадцати до двадцати часов.",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-visite-noun.mp3"
+      },
+      {
+        "lemma_id": "silence-noun",
+        "example_fr": "Silence, s'il vous plaît !",
+        "example_ru": "Тишина, пожалуйста!",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-silence-noun.mp3"
+      },
+      {
+        "lemma_id": "nécessaire-adj",
+        "example_fr": "Ce n'est pas nécessaire.",
+        "example_ru": "Это необязательно.",
+        "example_audio": "audio/dialogues/a2-m9-l3/ex-necessaire-adj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m9-l3-g01",
+        "title_ru": "Нужно и нельзя",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "нужно",
+                "il faut + инф.",
+                "Il faut attendre."
+              ],
+              [
+                "нельзя",
+                "il ne faut pas + инф.",
+                "Il ne faut pas fumer."
+              ],
+              [
+                "необязательно",
+                "ne pas avoir besoin de",
+                "Vous n'avez pas besoin de payer."
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Il ne faut pas это запрет. «Не нужно платить»: ce n'est pas nécessaire de payer."
+          }
+        ]
+      },
+      {
+        "id": "a2-m9-l3-g02",
+        "title_ru": "Il faut и devoir",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "правило для всех",
+                "il faut",
+                "Il faut dormir."
+              ],
+              [
+                "конкретный человек",
+                "devoir",
+                "Tu dois dormir."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m9-l3-g03",
+        "title_ru": "Язык табличек",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Défense d'entrer",
+                "ru": "вход воспрещён"
+              },
+              {
+                "fr": "Interdit de stationner",
+                "ru": "стоянка запрещена"
+              },
+              {
+                "fr": "Baignade interdite",
+                "ru": "купание запрещено"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m9-l3-g04",
+        "title_ru": "Il faut + существительное",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Il faut une ordonnance.",
+                "ru": "Нужен рецепт."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "В бассейне и в больнице",
+    "lines": [
+      {
+        "id": "a2-m9-l3-d01",
+        "translation_ru": "Скорая, здравствуйте. Что случилось?",
+        "speaker": "Оператор",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "quinze",
+            "lemma_ids": [
+              "quinze-num"
+            ],
+            "gloss_ru": "пятнадцать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "Quelle",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какая",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "urgence",
+            "lemma_ids": [
+              "urgence-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "срочный случай"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l3/d01.mp3"
+      },
+      {
+        "id": "a2-m9-l3-d02",
+        "translation_ru": "Здравствуйте, произошла авария! Мужчина ранен в ногу.",
+        "speaker": "Богдан",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "eu",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "имел"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "accident",
+            "lemma_ids": [
+              "accident-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "авария"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "Un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "homme",
+            "lemma_ids": [
+              "homme-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мужчина"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": "blessé",
+            "lemma_ids": [
+              "blessé-adj"
+            ],
+            "gloss_ru": "раненый"
+          },
+          {
+            "token_id": "d02-t14",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d02-t15",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t16",
+            "surface": "jambe",
+            "lemma_ids": [
+              "jambe-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "нога",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t3",
+              "d02-t4",
+              "d02-t5"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Il y a в passé composé: il y a eu «произошло».",
+        "audio": "audio/dialogues/a2-m9-l3/d02.mp3"
+      },
+      {
+        "id": "a2-m9-l3-d03",
+        "translation_ru": "Где вы?",
+        "speaker": "Оператор",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "êtes-vous",
+            "lemma_ids": [
+              "être-verb",
+              "vous-pron"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l3/d03.mp3"
+      },
+      {
+        "id": "a2-m9-l3-d04",
+        "translation_ru": "Перед вокзалом в Лилле. Мне передвинуть раненого?",
+        "speaker": "Богдан",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Devant",
+            "lemma_ids": [
+              "devant-prep"
+            ],
+            "gloss_ru": "перед"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "gare",
+            "lemma_ids": [
+              "gare-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вокзал"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "Lille",
+            "lemma_ids": [],
+            "gloss_ru": "Лилль",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "Est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "dois",
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "должен"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "bouger",
+            "lemma_ids": [
+              "bouger-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "двигать"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "blessé",
+            "lemma_ids": [
+              "blessé-adj"
+            ],
+            "gloss_ru": "раненый"
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t7",
+              "d04-t8"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l3/d04.mp3"
+      },
+      {
+        "id": "a2-m9-l3-d05",
+        "translation_ru": "Нет! Его нельзя двигать. Это опасно.",
+        "speaker": "Оператор",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "bouger",
+            "lemma_ids": [
+              "bouger-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "двигаться",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "dangereux",
+            "lemma_ids": [
+              "dangereux-adj"
+            ],
+            "gloss_ru": "опасный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t3",
+              "d05-t4",
+              "d05-t5",
+              "d05-t6"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "ne-particle",
+              "falloir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "нельзя, не нужно"
+          },
+          {
+            "unit_id": "d05-u2",
+            "type": "expression",
+            "token_ids": [
+              "d05-t10",
+              "d05-t11"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l3/d05.mp3"
+      },
+      {
+        "id": "a2-m9-l3-d06",
+        "translation_ru": "Что мне делать?",
+        "speaker": "Богдан",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "dois",
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "должен"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "faire",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "делать"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t1",
+              "d06-t2",
+              "d06-t3"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "что"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l3/d06.mp3"
+      },
+      {
+        "id": "a2-m9-l3-d07",
+        "translation_ru": "Нужно оставаться с ним и спокойно разговаривать. Скорая уже едет.",
+        "speaker": "Оператор",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "rester",
+            "lemma_ids": [
+              "rester-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "оставаться"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ним"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "parler",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "говорить"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "calmement",
+            "lemma_ids": [
+              "calmement-adv"
+            ],
+            "gloss_ru": "спокойно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "ambulance",
+            "lemma_ids": [
+              "ambulance-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "скорая помощь"
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": "arrive",
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "приезжает",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t1",
+              "d07-t2"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l3/d07.mp3"
+      },
+      {
+        "id": "a2-m9-l3-d08",
+        "translation_ru": "Долго ждать?",
+        "speaker": "Богдан",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "attendre",
+            "lemma_ids": [
+              "attendre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "ждать"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "longtemps",
+            "lemma_ids": [
+              "longtemps-adv"
+            ],
+            "gloss_ru": "долго"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t1",
+              "d08-t2"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l3/d08.mp3"
+      },
+      {
+        "id": "a2-m9-l3-d09",
+        "translation_ru": "Пять минут. Перезванивать не нужно.",
+        "speaker": "Оператор",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "Cinq",
+            "lemma_ids": [
+              "cinq-num"
+            ],
+            "gloss_ru": "пять"
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "minutes",
+            "lemma_ids": [
+              "minute-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "минуты",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "avez",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете"
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "besoin",
+            "lemma_ids": [
+              "besoin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "нужда"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": "rappeler",
+            "lemma_ids": [
+              "rappeler-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "перезванивать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d09-u1",
+            "type": "expression",
+            "token_ids": [
+              "d09-t5",
+              "d09-t6",
+              "d09-t7",
+              "d09-t8"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "avoir-verb",
+              "pas-particle",
+              "besoin-noun"
+            ],
+            "gloss_ru": "не нужно"
+          }
+        ],
+        "note_ru": "«Не нужно, необязательно»: ne pas avoir besoin de. Не путайте с il ne faut pas «нельзя».",
+        "audio": "audio/dialogues/a2-m9-l3/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m9-l3-q001",
+      "a2-m9-l3-q002",
+      "a2-m9-l3-q003",
+      "a2-m9-l3-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m9-l3-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что случилось?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Авария, ранен мужчина"
+        },
+        {
+          "id": "b",
+          "text": "Пожар"
+        },
+        {
+          "id": "c",
+          "text": "Мужчина потерялся"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Il y a eu un accident ! »"
+    },
+    {
+      "id": "a2-m9-l3-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где Богдан?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Перед вокзалом"
+        },
+        {
+          "id": "b",
+          "text": "В больнице"
+        },
+        {
+          "id": "c",
+          "text": "У метро"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Devant la gare de Lille. »"
+    },
+    {
+      "id": "a2-m9-l3-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Чего нельзя делать?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Двигать раненого"
+        },
+        {
+          "id": "b",
+          "text": "Разговаривать с ним"
+        },
+        {
+          "id": "c",
+          "text": "Ждать"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Il ne faut pas le bouger. »"
+    },
+    {
+      "id": "a2-m9-l3-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Через сколько приедет скорая?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 минут"
+        },
+        {
+          "id": "b",
+          "text": "15 минут"
+        },
+        {
+          "id": "c",
+          "text": "Час"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Cinq minutes. »"
+    },
+    {
+      "id": "a2-m9-l3-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il ___ boire beaucoup d'eau.",
+      "options": [
+        {
+          "id": "a",
+          "text": "faut"
+        },
+        {
+          "id": "b",
+          "text": "fait"
+        },
+        {
+          "id": "c",
+          "text": "doit"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Il faut + инфинитив."
+    },
+    {
+      "id": "a2-m9-l3-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il ne faut pas ___ ici.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fumer"
+        },
+        {
+          "id": "b",
+          "text": "fumez"
+        },
+        {
+          "id": "c",
+          "text": "fume"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Инфинитив."
+    },
+    {
+      "id": "a2-m9-l3-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous ___ prendre ce médicament.",
+      "options": [
+        {
+          "id": "a",
+          "text": "devez"
+        },
+        {
+          "id": "b",
+          "text": "faut"
+        },
+        {
+          "id": "c",
+          "text": "devoir"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vous devez."
+    },
+    {
+      "id": "a2-m9-l3-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Il ne faut pas entrer значит:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Входить нельзя"
+        },
+        {
+          "id": "b",
+          "text": "Входить необязательно"
+        },
+        {
+          "id": "c",
+          "text": "Входите"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Это запрет."
+    },
+    {
+      "id": "a2-m9-l3-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Табличка « Interdit de fumer »:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Курить запрещено"
+        },
+        {
+          "id": "b",
+          "text": "Можно курить"
+        },
+        {
+          "id": "c",
+          "text": "Осторожно, огонь"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Interdit de + инфинитив."
+    },
+    {
+      "id": "a2-m9-l3-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "obligatoire",
+          "right": "обязательный"
+        },
+        {
+          "id": "p2",
+          "left": "interdit",
+          "right": "запрещённый"
+        },
+        {
+          "id": "p3",
+          "left": "dangereux",
+          "right": "опасный"
+        },
+        {
+          "id": "p4",
+          "left": "prudent",
+          "right": "осторожный"
+        },
+        {
+          "id": "p5",
+          "left": "blessé",
+          "right": "раненый"
+        }
+      ],
+      "explanation_ru": "Пять слов с табличек и из новостей."
+    },
+    {
+      "id": "a2-m9-l3-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il est {1} de {2} dans les couloirs.",
+      "text_ru": "В коридорах запрещено бегать.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "interdit"
+        },
+        {
+          "id": "b",
+          "text": "courir"
+        },
+        {
+          "id": "c",
+          "text": "interdite"
+        },
+        {
+          "id": "d",
+          "text": "court"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Il est interdit de + инфинитив."
+    },
+    {
+      "id": "a2-m9-l3-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Пациенту необязательно платить. Как это сказать?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vous n'avez pas besoin de payer."
+        },
+        {
+          "id": "b",
+          "text": "Il ne faut pas payer."
+        },
+        {
+          "id": "c",
+          "text": "Il est interdit de payer."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Необязательно ≠ нельзя."
+    },
+    {
+      "id": "a2-m9-l3-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Pour aller à la piscine, il {1} un bonnet et on ne {2} pas courir.",
+      "text_ru": "Для бассейна нужна шапочка, и бегать нельзя.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "faut"
+        },
+        {
+          "id": "b",
+          "text": "doit"
+        },
+        {
+          "id": "c",
+          "text": "fait"
+        },
+        {
+          "id": "d",
+          "text": "faut pas"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Il faut + существительное."
+    },
+    {
+      "id": "a2-m9-l3-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В больнице можно курить перед дверью.",
+      "answer": false,
+      "explanation_ru": "« Interdit de fumer, même devant la porte. »"
+    },
+    {
+      "id": "a2-m9-l3-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu ___ être prudent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dois"
+        },
+        {
+          "id": "b",
+          "text": "faut"
+        },
+        {
+          "id": "c",
+          "text": "devez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tu dois."
+    },
+    {
+      "id": "a2-m9-l3-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Номер скорой во Франции:",
+      "options": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "15 скорая, 17 полиция, 18 пожарные, 112 общий."
+    },
+    {
+      "id": "a2-m9-l3-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut ___ ordonnance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "une"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "un"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ordonnance женского рода."
+    },
+    {
+      "id": "a2-m9-l3-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est interdit ___ entrer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "d'"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "—"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Interdit de."
+    },
+    {
+      "id": "a2-m9-l3-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il y a ___ un accident. (произошёл)",
+      "options": [
+        {
+          "id": "a",
+          "text": "eu"
+        },
+        {
+          "id": "b",
+          "text": "été"
+        },
+        {
+          "id": "c",
+          "text": "avait"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Il y a eu."
+    },
+    {
+      "id": "a2-m9-l3-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ attendre le médecin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "devons"
+        },
+        {
+          "id": "b",
+          "text": "doivent"
+        },
+        {
+          "id": "c",
+          "text": "devez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous devons."
+    },
+    {
+      "id": "a2-m9-l3-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il ne {1} pas faire de {2}.",
+      "text_ru": "Нельзя шуметь.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "faut"
+        },
+        {
+          "id": "b",
+          "text": "bruit"
+        },
+        {
+          "id": "c",
+          "text": "fait"
+        },
+        {
+          "id": "d",
+          "text": "silence"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Faire du bruit."
+    },
+    {
+      "id": "a2-m9-l3-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Appelez une {1} : il est {2} !",
+      "text_ru": "Вызовите скорую: он ранен!",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ambulance"
+        },
+        {
+          "id": "b",
+          "text": "blessé"
+        },
+        {
+          "id": "c",
+          "text": "ordonnance"
+        },
+        {
+          "id": "d",
+          "text": "interdit"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ambulance: машина скорой помощи."
+    },
+    {
+      "id": "a2-m9-l3-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le masque est {1}, c'est la {2}.",
+      "text_ru": "Маска обязательна, таково правило.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "obligatoire"
+        },
+        {
+          "id": "b",
+          "text": "règle"
+        },
+        {
+          "id": "c",
+          "text": "interdit"
+        },
+        {
+          "id": "d",
+          "text": "danger"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Règle: правило."
+    },
+    {
+      "id": "a2-m9-l3-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините фразу с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Il faut partir.",
+          "right": "Надо уходить."
+        },
+        {
+          "id": "p2",
+          "left": "Il ne faut pas partir.",
+          "right": "Нельзя уходить."
+        },
+        {
+          "id": "p3",
+          "left": "Tu dois partir.",
+          "right": "Ты должен уйти."
+        },
+        {
+          "id": "p4",
+          "left": "Tu n'as pas besoin de partir.",
+          "right": "Тебе необязательно уходить."
+        }
+      ],
+      "explanation_ru": "Четыре разных смысла."
+    },
+    {
+      "id": "a2-m9-l3-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Falloir спрягается только с il.",
+      "answer": true,
+      "explanation_ru": "Il faut, il fallait, il faudra."
+    },
+    {
+      "id": "a2-m9-l3-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Il ne faut pas payer значит «платить необязательно».",
+      "answer": false,
+      "explanation_ru": "Это «нельзя платить»."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m9-l3-q011",
+      "a2-m9-l3-q012",
+      "a2-m9-l3-q013",
+      "a2-m9-l3-q014",
+      "a2-m9-l3-q015",
+      "a2-m9-l3-q016",
+      "a2-m9-l3-q017",
+      "a2-m9-l3-q018",
+      "a2-m9-l3-q019",
+      "a2-m9-l3-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m9-l3-q031",
+          "a2-m9-l3-q032",
+          "a2-m9-l3-q033",
+          "a2-m9-l3-q034",
+          "a2-m9-l3-q035",
+          "a2-m9-l3-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m9-l3-q037",
+          "a2-m9-l3-q038",
+          "a2-m9-l3-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a2-m9-l3-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m9-l3-q041",
+          "a2-m9-l3-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

@@ -18,6 +18,17 @@ export default defineConfig({
         { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
       ],
     },
-    workbox: { globPatterns: ['**/*.{js,css,html,woff2,png,mp3}'], cleanupOutdatedCaches: true },
+    workbox: {
+      globPatterns: ['**/*.{js,css,html,woff2,png}'],
+      cleanupOutdatedCaches: true,
+      // Тексты всех уроков лежат в одном файле; без этого он не попал бы в кэш.
+      maximumFileSizeToCacheInBytes: 12 * 1024 * 1024,
+      // Озвучка сохраняется по урокам (src/offline.ts): вся сразу заняла бы десятки мегабайт.
+      runtimeCaching: [{
+        urlPattern: ({ url }) => url.pathname.endsWith('.mp3'),
+        handler: 'StaleWhileRevalidate',
+        options: { cacheName: 'audio', cacheableResponse: { statuses: [200] } },
+      }],
+    },
   })],
 });

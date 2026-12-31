@@ -1,0 +1,2552 @@
+{
+  "schema_version": 1,
+  "id": "a2-m10-l5",
+  "title_ru": "Переезд",
+  "title_fr": "Le déménagement",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m10-l5-s01",
+        "translation_ru": "В субботу мы переехали. Друзья нам помогли.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Samedi",
+            "lemma_ids": [
+              "samedi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суббота",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "avons",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "имеем"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "déménagé",
+            "lemma_ids": [
+              "déménager-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "переехали",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "Nos",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наши",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "amis",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "друзья"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "ont",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "имеют"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "aidés",
+            "lemma_ids": [
+              "aider-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "помогли",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s01-t4",
+              "s01-t5"
+            ],
+            "lemma_ids": [
+              "déménager-verb"
+            ],
+            "gloss_ru": "переехали"
+          },
+          {
+            "unit_id": "s01-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s01-t10",
+              "s01-t11"
+            ],
+            "lemma_ids": [
+              "aider-verb"
+            ],
+            "gloss_ru": "помогли"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l5/s01.mp3"
+      },
+      {
+        "id": "a2-m10-l5-s02",
+        "translation_ru": "Коробок было столько же, сколько книг в библиотеке!",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "avait",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "имел"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "autant",
+            "lemma_ids": [
+              "autant-adv"
+            ],
+            "gloss_ru": "столько же"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "cartons",
+            "lemma_ids": [
+              "carton-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "коробки"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "livres",
+            "lemma_ids": [
+              "livre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "книги"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "bibliothèque",
+            "lemma_ids": [
+              "bibliothèque-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "библиотека"
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t1",
+              "s02-t2",
+              "s02-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "было, имелось"
+          }
+        ],
+        "note_ru": "Autant de … que: «столько же … сколько». Перед существительным autant, перед прилагательным aussi.",
+        "audio": "audio/dialogues/a2-m10-l5/s02.mp3"
+      },
+      {
+        "id": "a2-m10-l5-s03",
+        "translation_ru": "Диван был тяжелее стиральной машины.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "canapé",
+            "lemma_ids": [
+              "canapé-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "диван"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "lourd",
+            "lemma_ids": [
+              "lourd-adj"
+            ],
+            "gloss_ru": "тяжёлый"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "machine",
+            "lemma_ids": [
+              "machine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "машина"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "laver",
+            "lemma_ids": [
+              "laver-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "мыть",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l5/s03.mp3"
+      },
+      {
+        "id": "a2-m10-l5-s04",
+        "translation_ru": "Тарас, он самый сильный, носил мебель.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Taras",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "fort",
+            "lemma_ids": [
+              "fort-adj"
+            ],
+            "gloss_ru": "сильный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "portait",
+            "lemma_ids": [
+              "porter-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "носил"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "meubles",
+            "lemma_ids": [
+              "meuble-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "предметы мебели",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l5/s04.mp3"
+      },
+      {
+        "id": "a2-m10-l5-s05",
+        "translation_ru": "А я расставляла посуду на кухне.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "mettais",
+            "lemma_ids": [
+              "mettre-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "надевал"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "vaisselle",
+            "lemma_ids": [
+              "vaisselle-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "посуда"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "cuisine",
+            "lemma_ids": [
+              "cuisine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кухня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l5/s05.mp3"
+      },
+      {
+        "id": "a2-m10-l5-s06",
+        "translation_ru": "Кто-то разбил зеркало, но никто не знает кто!",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Quelqu'un",
+            "lemma_ids": [
+              "quelqu-un-pron"
+            ],
+            "gloss_ru": "кто-то"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "cassé",
+            "lemma_ids": [
+              "casser-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "разбил"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "miroir",
+            "lemma_ids": [
+              "miroir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "зеркало",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "personne",
+            "lemma_ids": [
+              "personne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "человек"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "sait",
+            "lemma_ids": [
+              "savoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "знает"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s06-t2",
+              "s06-t3"
+            ],
+            "lemma_ids": [
+              "casser-verb"
+            ],
+            "gloss_ru": "разбил"
+          }
+        ],
+        "note_ru": "Personne ne…: «никто не». Стоит в начале, а ne остаётся.",
+        "audio": "audio/dialogues/a2-m10-l5/s06.mp3"
+      },
+      {
+        "id": "a2-m10-l5-s07",
+        "translation_ru": "Вечером мы ели пиццу на коробках: она была лучшая в моей жизни.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "avons",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "имеем"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "mangé",
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "съели"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "pizza",
+            "lemma_ids": [
+              "pizza-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пицца"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "cartons",
+            "lemma_ids": [
+              "carton-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "коробки"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "s07-t15",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t16",
+            "surface": "meilleure",
+            "lemma_ids": [
+              "meilleur-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "лучшая"
+          },
+          {
+            "token_id": "s07-t17",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s07-t18",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s07-t19",
+            "surface": "vie",
+            "lemma_ids": [
+              "vie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "жизнь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t20",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s07-t5",
+              "s07-t6"
+            ],
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "gloss_ru": "съели"
+          }
+        ],
+        "note_ru": "Le meilleur, la meilleure: «самый лучший».",
+        "audio": "audio/dialogues/a2-m10-l5/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "déménagement-noun",
+        "example_fr": "Le déménagement est samedi.",
+        "example_ru": "Переезд в субботу.",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-demenagement-noun.mp3"
+      },
+      {
+        "lemma_id": "meuble-noun",
+        "example_fr": "Taras, qui est le plus fort, portait les meubles.",
+        "example_ru": "Тарас, он самый сильный, носил мебель.",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-meuble-noun.mp3"
+      },
+      {
+        "lemma_id": "canapé-noun",
+        "example_fr": "On met le canapé où ?",
+        "example_ru": "Диван куда ставим?",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-canape-noun.mp3"
+      },
+      {
+        "lemma_id": "fauteuil-noun",
+        "example_fr": "Et le fauteuil ?",
+        "example_ru": "А кресло?",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-fauteuil-noun.mp3"
+      },
+      {
+        "lemma_id": "tapis-noun",
+        "example_fr": "Le chat dort sur le tapis.",
+        "example_ru": "Кот спит на ковре.",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-tapis-noun.mp3"
+      },
+      {
+        "lemma_id": "rideau-noun",
+        "example_fr": "Les rideaux sont jaunes.",
+        "example_ru": "Шторы жёлтые.",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-rideau-noun.mp3"
+      },
+      {
+        "lemma_id": "lampe-noun",
+        "example_fr": "Mettez-le dans le coin, entre la fenêtre et la lampe.",
+        "example_ru": "Поставьте его в угол, между окном и лампой.",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-lampe-noun.mp3"
+      },
+      {
+        "lemma_id": "machine-à-laver-noun",
+        "example_fr": "La machine à laver est dans la cuisine.",
+        "example_ru": "Стиральная машина на кухне.",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-machine-a-laver-noun.mp3"
+      },
+      {
+        "lemma_id": "frigo-noun",
+        "example_fr": "Il le met dans le frigo !",
+        "example_ru": "Он кладёт его в холодильник!",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-frigo-noun.mp3"
+      },
+      {
+        "lemma_id": "four-noun",
+        "example_fr": "Le gâteau est dans le four.",
+        "example_ru": "Торт в духовке.",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-four-noun.mp3"
+      },
+      {
+        "lemma_id": "carton-noun",
+        "example_fr": "Ce carton est très lourd !",
+        "example_ru": "Эта коробка очень тяжёлая!",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-carton-noun.mp3"
+      },
+      {
+        "lemma_id": "lourd-adj",
+        "example_fr": "Ce carton est très lourd !",
+        "example_ru": "Эта коробка очень тяжёлая!",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-lourd-adj.mp3"
+      },
+      {
+        "lemma_id": "léger-adj",
+        "example_fr": "Faites attention, celui-là est plus léger, mais c'est la vaisselle.",
+        "example_ru": "Осторожно, вон та легче, но там посуда.",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-leger-adj.mp3"
+      },
+      {
+        "lemma_id": "porter-verb",
+        "example_fr": "Elle est brune et elle porte des lunettes.",
+        "example_ru": "Она темноволосая и носит очки.",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-porter-verb.mp3"
+      },
+      {
+        "lemma_id": "installer-verb",
+        "example_fr": "On va installer la machine à laver.",
+        "example_ru": "Мы установим стиральную машину.",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-installer-verb.mp3"
+      },
+      {
+        "lemma_id": "casser-verb",
+        "example_fr": "Quelqu'un a cassé un miroir, mais personne ne sait qui !",
+        "example_ru": "Кто-то разбил зеркало, но никто не знает кто!",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-casser-verb.mp3"
+      },
+      {
+        "lemma_id": "vide-adj",
+        "example_fr": "Le frigo est vide.",
+        "example_ru": "Холодильник пустой.",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-vide-adj.mp3"
+      },
+      {
+        "lemma_id": "plein-adj",
+        "example_fr": "La valise est pleine.",
+        "example_ru": "Чемодан полный.",
+        "example_audio": "audio/dialogues/a2-m10-l5/ex-plein-adj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m10-l5-g01",
+        "title_ru": "Сравнение: всё вместе",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "прилагательное",
+                "plus, moins, aussi … que",
+                "plus lourd que"
+              ],
+              [
+                "существительное",
+                "plus de, moins de, autant de … que",
+                "autant de livres que"
+              ],
+              [
+                "глагол",
+                "plus, moins, autant que",
+                "Il travaille autant que moi."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m10-l5-g02",
+        "title_ru": "Самый",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "le plus grand",
+                "ru": "самый большой"
+              },
+              {
+                "fr": "la moins chère",
+                "ru": "самая дешёвая"
+              },
+              {
+                "fr": "le meilleur, la meilleure",
+                "ru": "самый лучший, лучшая"
+              },
+              {
+                "fr": "le mieux",
+                "ru": "лучше всего"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "После превосходной степени «в, из»: de. La plus belle ville du monde."
+          }
+        ]
+      },
+      {
+        "id": "a2-m10-l5-g03",
+        "title_ru": "Куда поставить",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "contre le mur",
+                "ru": "к стене"
+              },
+              {
+                "fr": "dans le coin",
+                "ru": "в угол"
+              },
+              {
+                "fr": "entre la table et la porte",
+                "ru": "между столом и дверью"
+              },
+              {
+                "fr": "au-dessus du canapé",
+                "ru": "над диваном"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "День переезда",
+    "lines": [
+      {
+        "id": "a2-m10-l5-d01",
+        "translation_ru": "Здравствуйте, мадам! Диван куда ставим?",
+        "speaker": "Грузчик",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "met",
+            "lemma_ids": [
+              "mettre-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "надевает"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "canapé",
+            "lemma_ids": [
+              "canapé-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "диван"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l5/d01.mp3"
+      },
+      {
+        "id": "a2-m10-l5-d02",
+        "translation_ru": "В гостиную, к стене, пожалуйста.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "salon",
+            "lemma_ids": [
+              "salon-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "гостиная",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "contre",
+            "lemma_ids": [
+              "contre-prep"
+            ],
+            "gloss_ru": "против"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "mur",
+            "lemma_ids": [
+              "mur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "стена",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t9",
+              "d02-t10",
+              "d02-t11",
+              "d02-t12"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "vous-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l5/d02.mp3"
+      },
+      {
+        "id": "a2-m10-l5-d03",
+        "translation_ru": "А кресло?",
+        "speaker": "Грузчик",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "fauteuil",
+            "lemma_ids": [
+              "fauteuil-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кресло"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l5/d03.mp3"
+      },
+      {
+        "id": "a2-m10-l5-d04",
+        "translation_ru": "Поставьте его в угол, между окном и лампой.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Mettez-le",
+            "lemma_ids": [
+              "mettre-verb",
+              "le-pron"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "надевайте",
+            "note_ru": "Повелительная форма: местоимение стоит после глагола, через дефис."
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "coin",
+            "lemma_ids": [
+              "coin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "угол",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "entre",
+            "lemma_ids": [
+              "entre-prep"
+            ],
+            "gloss_ru": "между"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "fenêtre",
+            "lemma_ids": [
+              "fenêtre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "окно"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "lampe",
+            "lemma_ids": [
+              "lampe-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лампа",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l5/d04.mp3"
+      },
+      {
+        "id": "a2-m10-l5-d05",
+        "translation_ru": "Эта коробка очень тяжёлая! Что внутри?",
+        "speaker": "Грузчик",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "carton",
+            "lemma_ids": [
+              "carton-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "коробка"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "lourd",
+            "lemma_ids": [
+              "lourd-adj"
+            ],
+            "gloss_ru": "тяжёлый"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "Qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d05-t13",
+            "surface": "dedans",
+            "lemma_ids": [],
+            "gloss_ru": "внутри"
+          },
+          {
+            "token_id": "d05-t14",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t7",
+              "d05-t8",
+              "d05-t9"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "что"
+          },
+          {
+            "unit_id": "d05-u2",
+            "type": "expression",
+            "token_ids": [
+              "d05-t10",
+              "d05-t11",
+              "d05-t12"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l5/d05.mp3"
+      },
+      {
+        "id": "a2-m10-l5-d06",
+        "translation_ru": "Книги. Осторожно, вон та легче, но там посуда.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "livres",
+            "lemma_ids": [
+              "livre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "книги",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "Faites",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "делайте"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "attention",
+            "lemma_ids": [
+              "Attention-intj"
+            ],
+            "gloss_ru": "внимание",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "celui-là",
+            "lemma_ids": [
+              "celui-là-pron"
+            ],
+            "gloss_ru": "вон тот"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "léger",
+            "lemma_ids": [
+              "léger-adj"
+            ],
+            "gloss_ru": "лёгкий (по весу)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t15",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t16",
+            "surface": "vaisselle",
+            "lemma_ids": [
+              "vaisselle-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "посуда",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t13",
+              "d06-t14"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "Celui-là «вон тот», celle-là «вон та»: чтобы не повторять существительное.",
+        "audio": "audio/dialogues/a2-m10-l5/d06.mp3"
+      },
+      {
+        "id": "a2-m10-l5-d07",
+        "translation_ru": "Ваша прежняя квартира была меньше?",
+        "speaker": "Грузчик",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "ancien",
+            "lemma_ids": [
+              "ancien-adj"
+            ],
+            "gloss_ru": "бывший"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "appartement",
+            "lemma_ids": [
+              "appartement-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "квартира"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "petit",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "gloss_ru": "маленький"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l5/d07.mp3"
+      },
+      {
+        "id": "a2-m10-l5-d08",
+        "translation_ru": "Да, но там было меньше лестниц!",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "avait",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "имел"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "moins",
+            "lemma_ids": [
+              "moins-adv"
+            ],
+            "gloss_ru": "меньше"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "escaliers",
+            "lemma_ids": [
+              "escalier-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "лестницы"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t4",
+              "d08-t5",
+              "d08-t6"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "было, имелось"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l5/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m10-l5-q001",
+      "a2-m10-l5-q002",
+      "a2-m10-l5-q003",
+      "a2-m10-l5-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m10-l5-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Куда поставили диван?",
+      "options": [
+        {
+          "id": "a",
+          "text": "К стене в гостиной"
+        },
+        {
+          "id": "b",
+          "text": "В спальню"
+        },
+        {
+          "id": "c",
+          "text": "К окну"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Dans le salon, contre le mur. »"
+    },
+    {
+      "id": "a2-m10-l5-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где будет кресло?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В углу"
+        },
+        {
+          "id": "b",
+          "text": "У двери"
+        },
+        {
+          "id": "c",
+          "text": "На кухне"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Mettez-le dans le coin. »"
+    },
+    {
+      "id": "a2-m10-l5-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что в тяжёлой коробке?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Книги"
+        },
+        {
+          "id": "b",
+          "text": "Посуда"
+        },
+        {
+          "id": "c",
+          "text": "Лампы"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Des livres. »"
+    },
+    {
+      "id": "a2-m10-l5-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Прежняя квартира была больше.",
+      "answer": false,
+      "explanation_ru": "Она была меньше: « plus petit ? — Oui »."
+    },
+    {
+      "id": "a2-m10-l5-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le canapé",
+          "right": "диван"
+        },
+        {
+          "id": "p2",
+          "left": "le fauteuil",
+          "right": "кресло"
+        },
+        {
+          "id": "p3",
+          "left": "le tapis",
+          "right": "ковёр"
+        },
+        {
+          "id": "p4",
+          "left": "le rideau",
+          "right": "штора"
+        },
+        {
+          "id": "p5",
+          "left": "le four",
+          "right": "духовка"
+        }
+      ],
+      "explanation_ru": "Все мужского рода."
+    },
+    {
+      "id": "a2-m10-l5-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il y a ___ chaises que de tables. (столько же)",
+      "options": [
+        {
+          "id": "a",
+          "text": "autant de"
+        },
+        {
+          "id": "b",
+          "text": "aussi de"
+        },
+        {
+          "id": "c",
+          "text": "autant"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед существительным: autant de."
+    },
+    {
+      "id": "a2-m10-l5-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ce carton est ___ lourd que l'autre. (такой же)",
+      "options": [
+        {
+          "id": "a",
+          "text": "aussi"
+        },
+        {
+          "id": "b",
+          "text": "autant"
+        },
+        {
+          "id": "c",
+          "text": "autant de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед прилагательным: aussi."
+    },
+    {
+      "id": "a2-m10-l5-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est la ___ pizza de la ville.",
+      "options": [
+        {
+          "id": "a",
+          "text": "meilleure"
+        },
+        {
+          "id": "b",
+          "text": "plus bonne"
+        },
+        {
+          "id": "c",
+          "text": "mieux"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Bon → le meilleur."
+    },
+    {
+      "id": "a2-m10-l5-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Taras travaille ___ que moi. (столько же)",
+      "options": [
+        {
+          "id": "a",
+          "text": "autant"
+        },
+        {
+          "id": "b",
+          "text": "aussi"
+        },
+        {
+          "id": "c",
+          "text": "autant de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После глагола: autant."
+    },
+    {
+      "id": "a2-m10-l5-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините противоположности.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "lourd",
+          "right": "léger"
+        },
+        {
+          "id": "p2",
+          "left": "plein",
+          "right": "vide"
+        },
+        {
+          "id": "p3",
+          "left": "ancien",
+          "right": "nouveau"
+        },
+        {
+          "id": "p4",
+          "left": "plus",
+          "right": "moins"
+        }
+      ],
+      "explanation_ru": "Léger: лёгкий по весу, facile: нетрудный."
+    },
+    {
+      "id": "a2-m10-l5-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est la plus belle ville ___ monde.",
+      "options": [
+        {
+          "id": "a",
+          "text": "du"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "dans le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После превосходной степени de."
+    },
+    {
+      "id": "a2-m10-l5-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1}-le dans le {2}, s'il vous plaît.",
+      "text_ru": "Поставьте его в угол, пожалуйста.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Mettez"
+        },
+        {
+          "id": "b",
+          "text": "coin"
+        },
+        {
+          "id": "c",
+          "text": "Mets"
+        },
+        {
+          "id": "d",
+          "text": "mur"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Форма vous."
+    },
+    {
+      "id": "a2-m10-l5-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} ne {2} qui a cassé le miroir.",
+      "text_ru": "Никто не знает, кто разбил зеркало.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Personne"
+        },
+        {
+          "id": "b",
+          "text": "sait"
+        },
+        {
+          "id": "c",
+          "text": "Rien"
+        },
+        {
+          "id": "d",
+          "text": "savent"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Personne ne + глагол в единственном числе."
+    },
+    {
+      "id": "a2-m10-l5-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Вечером друзья ели пиццу.",
+      "answer": true,
+      "explanation_ru": "« Une pizza sur les cartons. »"
+    },
+    {
+      "id": "a2-m10-l5-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mon frère est ___ fort que moi. (сильнее)",
+      "options": [
+        {
+          "id": "a",
+          "text": "plus"
+        },
+        {
+          "id": "b",
+          "text": "plus de"
+        },
+        {
+          "id": "c",
+          "text": "mieux"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Plus + прилагательное."
+    },
+    {
+      "id": "a2-m10-l5-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai ___ livres que toi. (меньше)",
+      "options": [
+        {
+          "id": "a",
+          "text": "moins de"
+        },
+        {
+          "id": "b",
+          "text": "moins"
+        },
+        {
+          "id": "c",
+          "text": "moins des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Moins de + существительное."
+    },
+    {
+      "id": "a2-m10-l5-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle chante ___ que moi. (лучше)",
+      "options": [
+        {
+          "id": "a",
+          "text": "mieux"
+        },
+        {
+          "id": "b",
+          "text": "meilleure"
+        },
+        {
+          "id": "c",
+          "text": "plus bien"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "При глаголе: mieux."
+    },
+    {
+      "id": "a2-m10-l5-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est le fauteuil ___ cher du magasin. (самый дорогой)",
+      "options": [
+        {
+          "id": "a",
+          "text": "le plus"
+        },
+        {
+          "id": "b",
+          "text": "plus le"
+        },
+        {
+          "id": "c",
+          "text": "plus"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Le plus cher."
+    },
+    {
+      "id": "a2-m10-l5-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je préfère cette lampe à ___. (вон той)",
+      "options": [
+        {
+          "id": "a",
+          "text": "celle-là"
+        },
+        {
+          "id": "b",
+          "text": "celui-là"
+        },
+        {
+          "id": "c",
+          "text": "ça"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Lampe женского рода."
+    },
+    {
+      "id": "a2-m10-l5-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le tableau est ___ du canapé. (над)",
+      "options": [
+        {
+          "id": "a",
+          "text": "au-dessus"
+        },
+        {
+          "id": "b",
+          "text": "au-dessous"
+        },
+        {
+          "id": "c",
+          "text": "à côté"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Au-dessus: над, au-dessous: под."
+    },
+    {
+      "id": "a2-m10-l5-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "La {1} à {2} ne marche plus.",
+      "text_ru": "Стиральная машина больше не работает.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "machine"
+        },
+        {
+          "id": "b",
+          "text": "laver"
+        },
+        {
+          "id": "c",
+          "text": "lampe"
+        },
+        {
+          "id": "d",
+          "text": "lavé"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Machine à laver."
+    },
+    {
+      "id": "a2-m10-l5-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le tapis est {1} la table et le {2}.",
+      "text_ru": "Ковёр между столом и диваном.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "entre"
+        },
+        {
+          "id": "b",
+          "text": "canapé"
+        },
+        {
+          "id": "c",
+          "text": "contre"
+        },
+        {
+          "id": "d",
+          "text": "rideau"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Entre … et …."
+    },
+    {
+      "id": "a2-m10-l5-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "C'est le {1} jour de ma {2} !",
+      "text_ru": "Это лучший день в моей жизни!",
+      "bank": [
+        {
+          "id": "a",
+          "text": "meilleur"
+        },
+        {
+          "id": "b",
+          "text": "vie"
+        },
+        {
+          "id": "c",
+          "text": "mieux"
+        },
+        {
+          "id": "d",
+          "text": "mois"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Le meilleur … de."
+    },
+    {
+      "id": "a2-m10-l5-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "plus de",
+          "right": "temps"
+        },
+        {
+          "id": "p2",
+          "left": "plus",
+          "right": "grand"
+        },
+        {
+          "id": "p3",
+          "left": "le meilleur",
+          "right": "film"
+        },
+        {
+          "id": "p4",
+          "left": "mieux",
+          "right": "chanter"
+        }
+      ],
+      "explanation_ru": "Что стоит после каждого слова?"
+    },
+    {
+      "id": "a2-m10-l5-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Aussi ставят перед существительным.",
+      "answer": false,
+      "explanation_ru": "Перед существительным autant de."
+    },
+    {
+      "id": "a2-m10-l5-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Plus bien правильная форма.",
+      "answer": false,
+      "explanation_ru": "Mieux."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m10-l5-q011",
+      "a2-m10-l5-q012",
+      "a2-m10-l5-q013",
+      "a2-m10-l5-q014",
+      "a2-m10-l5-q015",
+      "a2-m10-l5-q016",
+      "a2-m10-l5-q017",
+      "a2-m10-l5-q018",
+      "a2-m10-l5-q019",
+      "a2-m10-l5-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m10-l5-q031",
+          "a2-m10-l5-q032",
+          "a2-m10-l5-q033",
+          "a2-m10-l5-q034",
+          "a2-m10-l5-q035",
+          "a2-m10-l5-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l5-q037",
+          "a2-m10-l5-q038",
+          "a2-m10-l5-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l5-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l5-q041",
+          "a2-m10-l5-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

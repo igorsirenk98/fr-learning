@@ -1,0 +1,2570 @@
+{
+  "schema_version": 1,
+  "id": "b1-m16-l4",
+  "title_ru": "Жаль, что так вышло",
+  "title_fr": "J'aurais dû…",
+  "intro": {
+    "sentences": [
+      {
+        "id": "b1-m16-l4-s01",
+        "translation_ru": "Ну и вечер! Мы пропустили концерт.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Quelle",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какая",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "soirée",
+            "lemma_ids": [
+              "soirée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "avons",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "имеем"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "raté",
+            "lemma_ids": [
+              "rater-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "пропустили"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "concert",
+            "lemma_ids": [
+              "concert-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "концерт",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s01-t5",
+              "s01-t6"
+            ],
+            "lemma_ids": [
+              "rater-verb"
+            ],
+            "gloss_ru": "пропустили"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l4/s01.mp3"
+      },
+      {
+        "id": "b1-m16-l4-s02",
+        "translation_ru": "Нам следовало выехать раньше.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "aurions",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "conditionnel, nous",
+            "gloss_ru": "имели бы"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "dû",
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "должны были"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "partir",
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "уходить"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "tôt",
+            "lemma_ids": [
+              "tôt-adv"
+            ],
+            "gloss_ru": "рано",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s02-t2",
+              "s02-t3"
+            ],
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "gloss_ru": "должны были бы"
+          }
+        ],
+        "note_ru": "J'aurais dû + инфинитив: «мне следовало бы (но не сделал)». Самое частое выражение сожаления.",
+        "audio": "audio/dialogues/b1-m16-l4/s02.mp3"
+      },
+      {
+        "id": "b1-m16-l4-s03",
+        "translation_ru": "Если бы мы поехали на поезде, мы бы приехали вовремя.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Si",
+            "lemma_ids": [
+              "si-conj"
+            ],
+            "gloss_ru": "если"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "avions",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, nous",
+            "gloss_ru": "имели"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "pris",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "взяли"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "train",
+            "lemma_ids": [
+              "train-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "поезд",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "serions",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "conditionnel, nous",
+            "gloss_ru": "были бы"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "arrivés",
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "приехали"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "temps",
+            "lemma_ids": [
+              "temps-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "время",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t11",
+              "s03-t12"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "temps-noun"
+            ],
+            "gloss_ru": "вовремя"
+          },
+          {
+            "unit_id": "s03-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s03-t3",
+              "s03-t4"
+            ],
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "gloss_ru": "взяли"
+          },
+          {
+            "unit_id": "s03-u3",
+            "type": "compound_tense",
+            "token_ids": [
+              "s03-t9",
+              "s03-t10"
+            ],
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "gloss_ru": "приехали бы"
+          }
+        ],
+        "note_ru": "О прошлом, которое уже не изменить: si + plus-que-parfait, затем conditionnel passé.",
+        "audio": "audio/dialogues/b1-m16-l4/s03.mp3"
+      },
+      {
+        "id": "b1-m16-l4-s04",
+        "translation_ru": "Но муж захотел ехать на машине, а там была огромная пробка.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "voulu",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "хотел"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "prendre",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "брать"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "voiture",
+            "lemma_ids": [
+              "voiture-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "машина",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "avait",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "имел"
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s04-t15",
+            "surface": "énorme",
+            "lemma_ids": [
+              "énorme-adj"
+            ],
+            "gloss_ru": "огромный"
+          },
+          {
+            "token_id": "s04-t16",
+            "surface": "embouteillage",
+            "lemma_ids": [
+              "embouteillage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пробка (на дороге)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t11",
+              "s04-t12",
+              "s04-t13"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "было, имелось"
+          },
+          {
+            "unit_id": "s04-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s04-t4",
+              "s04-t5"
+            ],
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "gloss_ru": "хотел"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l4/s04.mp3"
+      },
+      {
+        "id": "b1-m16-l4-s05",
+        "translation_ru": "Я могла бы сказать ему «нет». К сожалению, я промолчала.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "aurais",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "имела бы"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "pu",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "смогла"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "dire",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "говорить"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "Malheureusement",
+            "lemma_ids": [
+              "malheureusement-adv"
+            ],
+            "gloss_ru": "к сожалению",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "rien",
+            "lemma_ids": [
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего"
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "dit",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "сказала",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s05-t2",
+              "s05-t3"
+            ],
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "gloss_ru": "смогла бы"
+          },
+          {
+            "unit_id": "s05-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s05-t11",
+              "s05-t12",
+              "s05-t13",
+              "s05-t14"
+            ],
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "gloss_ru": "ничего не сказала"
+          }
+        ],
+        "note_ru": "J'aurais pu: «я мог бы (но не сделал)».",
+        "audio": "audio/dialogues/b1-m16-l4/s05.mp3"
+      },
+      {
+        "id": "b1-m16-l4-s06",
+        "translation_ru": "В итоге мы ели картошку фри на автостраде и слушали певца по радио.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Finalement",
+            "lemma_ids": [
+              "finalement-adv"
+            ],
+            "gloss_ru": "в конце концов",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "avons",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "имеем"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "mangé",
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "съели"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "frites",
+            "lemma_ids": [
+              "frites-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "картошки фри"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "autoroute",
+            "lemma_ids": [
+              "autoroute-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "автострада"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "écoutant",
+            "lemma_ids": [
+              "écouter-verb"
+            ],
+            "form_ru": "gérondif (деепричастие)",
+            "gloss_ru": "слушая"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": "chanteur",
+            "lemma_ids": [
+              "chanteur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "певец"
+          },
+          {
+            "token_id": "s06-t15",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s06-t16",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t17",
+            "surface": "radio",
+            "lemma_ids": [
+              "radio-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "радио",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t18",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s06-t4",
+              "s06-t5"
+            ],
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "gloss_ru": "съели"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l4/s06.mp3"
+      },
+      {
+        "id": "b1-m16-l4-s07",
+        "translation_ru": "Если бы не эта пробка, мы бы столько не смеялись.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Sans",
+            "lemma_ids": [
+              "sans-prep"
+            ],
+            "gloss_ru": "без"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "cet",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "embouteillage",
+            "lemma_ids": [
+              "embouteillage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пробка (на дороге)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "aurions",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "conditionnel, nous",
+            "gloss_ru": "имели бы"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "autant",
+            "lemma_ids": [
+              "autant-adv"
+            ],
+            "gloss_ru": "столько же"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "ri",
+            "lemma_ids": [
+              "rire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "смеялись",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "negation",
+            "token_ids": [
+              "s07-t6",
+              "s07-t7",
+              "s07-t8"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "avoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не имели бы"
+          }
+        ],
+        "note_ru": "Sans + существительное заменяет всё условие: «если бы не».",
+        "audio": "audio/dialogues/b1-m16-l4/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "regret-noun",
+        "example_fr": "Je n'ai pas de regrets.",
+        "example_ru": "У меня нет сожалений.",
+        "example_audio": "audio/dialogues/b1-m16-l4/ex-regret-noun.mp3"
+      },
+      {
+        "lemma_id": "regretter-verb",
+        "example_fr": "Je ne regrette rien.",
+        "example_ru": "Я ни о чём не жалею.",
+        "example_audio": "audio/dialogues/b1-m16-l4/ex-regretter-verb.mp3"
+      },
+      {
+        "lemma_id": "dommage-intj",
+        "example_fr": "Elle refuse gentiment : « C'est dommage, je suis occupée samedi.",
+        "example_ru": "Она вежливо отказывается: «Жаль, в субботу я занята».",
+        "example_audio": "audio/dialogues/b1-m16-l4/ex-dommage-intj.mp3"
+      },
+      {
+        "lemma_id": "erreur-noun",
+        "example_fr": "Au début, c'est difficile, on fait beaucoup d'erreurs.",
+        "example_ru": "Вначале трудно, делаешь много ошибок.",
+        "example_audio": "audio/dialogues/b1-m16-l4/ex-erreur-noun.mp3"
+      },
+      {
+        "lemma_id": "malheureusement-adv",
+        "example_fr": "Malheureusement, le musée est fermé.",
+        "example_ru": "К сожалению, музей закрыт.",
+        "example_audio": "audio/dialogues/b1-m16-l4/ex-malheureusement-adv.mp3"
+      },
+      {
+        "lemma_id": "prévoir-verb",
+        "example_fr": "Il faut prévoir un parapluie.",
+        "example_ru": "Нужно заранее взять зонт.",
+        "example_audio": "audio/dialogues/b1-m16-l4/ex-prevoir-verb.mp3"
+      },
+      {
+        "lemma_id": "rater-verb",
+        "example_fr": "Olena, vous avez raté la réunion !",
+        "example_ru": "Олена, вы пропустили собрание!",
+        "example_audio": "audio/dialogues/b1-m16-l4/ex-rater-verb.mp3"
+      },
+      {
+        "lemma_id": "à-temps-adv",
+        "example_fr": "Nous sommes arrivés à temps.",
+        "example_ru": "Мы приехали вовремя.",
+        "example_audio": "audio/dialogues/b1-m16-l4/ex-a-temps-adv.mp3"
+      },
+      {
+        "lemma_id": "tant-pis-intj",
+        "example_fr": "Tant pis, on ira demain.",
+        "example_ru": "Ничего, сходим завтра.",
+        "example_audio": "audio/dialogues/b1-m16-l4/ex-tant-pis-intj.mp3"
+      },
+      {
+        "lemma_id": "tant-mieux-intj",
+        "example_fr": "Il va mieux ? Tant mieux !",
+        "example_ru": "Ему лучше? Вот и хорошо!",
+        "example_audio": "audio/dialogues/b1-m16-l4/ex-tant-mieux-intj.mp3"
+      },
+      {
+        "lemma_id": "conséquence-noun",
+        "example_fr": "Chaque choix a des conséquences.",
+        "example_ru": "У каждого выбора есть последствия.",
+        "example_audio": "audio/dialogues/b1-m16-l4/ex-consequence-noun.mp3"
+      },
+      {
+        "lemma_id": "éviter-verb",
+        "example_fr": "Buvez de l'eau et évitez l'alcool.",
+        "example_ru": "Пейте воду и избегайте алкоголя.",
+        "example_audio": "audio/dialogues/b1-m16-l4/ex-eviter-verb.mp3"
+      },
+      {
+        "lemma_id": "changer-verb",
+        "example_fr": "Est-ce que je change de ligne ?",
+        "example_ru": "Нужно ли пересаживаться?",
+        "example_audio": "audio/dialogues/b1-m16-l4/ex-changer-verb.mp3"
+      },
+      {
+        "lemma_id": "embouteillage-noun",
+        "example_fr": "Sans cet embouteillage, nous n'aurions pas autant ri.",
+        "example_ru": "Если бы не эта пробка, мы бы столько не смеялись.",
+        "example_audio": "audio/dialogues/b1-m16-l4/ex-embouteillage-noun.mp3"
+      },
+      {
+        "lemma_id": "panneau-noun",
+        "example_fr": "Sur le panneau, je cherche l'heure du départ et la voie.",
+        "example_ru": "На табло я ищу время отправления и путь.",
+        "example_audio": "audio/dialogues/b1-m16-l4/ex-panneau-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "b1-m16-l4-g01",
+        "title_ru": "Conditionnel passé: узнавайте и понимайте",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Avoir или être в conditionnel + причастие."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "j'aurais",
+                "mangé",
+                "я бы съел (тогда)"
+              ],
+              [
+                "je serais",
+                "parti",
+                "я бы уехал (тогда)"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b1-m16-l4-g02",
+        "title_ru": "Три фразы, которые стоит выучить",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "J'aurais dû…",
+                "ru": "мне следовало"
+              },
+              {
+                "fr": "J'aurais pu…",
+                "ru": "я мог бы"
+              },
+              {
+                "fr": "J'aurais voulu…",
+                "ru": "мне хотелось бы"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "По-русски «я бы купил» годится и для будущего, и для прошлого. По-французски это разные формы: j'achèterais (сейчас) и j'aurais acheté (тогда)."
+          }
+        ]
+      },
+      {
+        "id": "b1-m16-l4-g03",
+        "title_ru": "Три условия рядом",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "реально",
+                "Si j'ai le temps, je viendrai.",
+                "если будет время, приду"
+              ],
+              [
+                "мечта",
+                "Si j'avais le temps, je viendrais.",
+                "будь у меня время, пришёл бы"
+              ],
+              [
+                "упущено",
+                "Si j'avais eu le temps, je serais venu.",
+                "было бы у меня тогда время, пришёл бы"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b1-m16-l4-g04",
+        "title_ru": "Сожаление по-другому",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je regrette d'être parti.",
+                "ru": "Жалею, что уехал."
+              },
+              {
+                "fr": "Si seulement j'avais su !",
+                "ru": "Если бы я только знал!"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Опоздали на концерт",
+    "lines": [
+      {
+        "id": "b1-m16-l4-d01",
+        "translation_ru": "Ты вся мокрая!",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "es",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "toute",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "вся",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "mouillée",
+            "lemma_ids": [
+              "mouillé-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "мокрая"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m16-l4/d01.mp3"
+      },
+      {
+        "id": "b1-m16-l4-d02",
+        "translation_ru": "Надо было взять зонт.",
+        "speaker": "Леа",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "aurais",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "имела бы"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "dû",
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "должна была"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "prendre",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "брать"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "parapluie",
+            "lemma_ids": [
+              "parapluie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "зонт",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d02-t2",
+              "d02-t3"
+            ],
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "gloss_ru": "должна была бы"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l4/d02.mp3"
+      },
+      {
+        "id": "b1-m16-l4-d03",
+        "translation_ru": "Я же тебе говорил!",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "te",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "тебе, тебя"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его, её",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "avais",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "имел"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "dit",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "сказал"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d03-t4",
+              "d03-t5"
+            ],
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "gloss_ru": "сказал"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l4/d03.mp3"
+      },
+      {
+        "id": "b1-m16-l4-d04",
+        "translation_ru": "Знаю, знаю… Если бы я тебя послушала, я бы не замёрзла.",
+        "speaker": "Леа",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "sais",
+            "lemma_ids": [
+              "savoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "знаю",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "sais",
+            "lemma_ids": [
+              "savoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "знаю",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "…",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "Si",
+            "lemma_ids": [
+              "si-conj"
+            ],
+            "gloss_ru": "если"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "t'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "тебе, тебя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "avais",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "имела"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "écouté",
+            "lemma_ids": [
+              "écouter-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "слушала",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t15",
+            "surface": "aurais",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "имела бы"
+          },
+          {
+            "token_id": "d04-t16",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d04-t17",
+            "surface": "eu",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "имела"
+          },
+          {
+            "token_id": "d04-t18",
+            "surface": "froid",
+            "lemma_ids": [
+              "froid-adj"
+            ],
+            "gloss_ru": "холодно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t19",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t14",
+              "d04-t15",
+              "d04-t16",
+              "d04-t17",
+              "d04-t18"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "avoir-verb",
+              "pas-particle",
+              "froid-adj"
+            ],
+            "gloss_ru": "не холодно"
+          },
+          {
+            "unit_id": "d04-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d04-t10",
+              "d04-t11"
+            ],
+            "lemma_ids": [
+              "écouter-verb"
+            ],
+            "gloss_ru": "слушала"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l4/d04.mp3"
+      },
+      {
+        "id": "b1-m16-l4-d05",
+        "translation_ru": "А твоя встреча?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "ton",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твой"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "rendez-vous",
+            "lemma_ids": [
+              "rendez-vous-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "встреча"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m16-l4/d05.mp3"
+      },
+      {
+        "id": "b1-m16-l4-d06",
+        "translation_ru": "Пропустила. Надо было выйти у вокзала, а я читала.",
+        "speaker": "Леа",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Raté",
+            "lemma_ids": [
+              "rater-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "пропустила",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "aurais",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "имела бы"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "dû",
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "должна была"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "descendre",
+            "lemma_ids": [
+              "descendre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "выходить"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "gare",
+            "lemma_ids": [
+              "gare-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вокзал",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "lisais",
+            "lemma_ids": [
+              "lire-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "читала",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d06-t4",
+              "d06-t5"
+            ],
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "gloss_ru": "должна была бы"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l4/d06.mp3"
+      },
+      {
+        "id": "b1-m16-l4-d07",
+        "translation_ru": "Жаль. А книга-то хорошая?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "dommage",
+            "lemma_ids": [
+              "dommage-intj"
+            ],
+            "gloss_ru": "жаль",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "livre",
+            "lemma_ids": [
+              "livre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "книга",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t1",
+              "d07-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l4/d07.mp3"
+      },
+      {
+        "id": "b1-m16-l4-d08",
+        "translation_ru": "Отличная! В общем, я ни о чём не жалею.",
+        "speaker": "Леа",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Excellent",
+            "lemma_ids": [
+              "excellent-adj"
+            ],
+            "gloss_ru": "отличный"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "regrette",
+            "lemma_ids": [
+              "regretter-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "сожалею"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "rien",
+            "lemma_ids": [
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "finalement",
+            "lemma_ids": [
+              "finalement-adv"
+            ],
+            "gloss_ru": "в конце концов",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "negation",
+            "token_ids": [
+              "d08-t4",
+              "d08-t5",
+              "d08-t6"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "regretter-verb",
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего не сожалею"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l4/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "b1-m16-l4-q001",
+      "b1-m16-l4-q002",
+      "b1-m16-l4-q003",
+      "b1-m16-l4-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "b1-m16-l4-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что забыла Леа?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Зонт"
+        },
+        {
+          "id": "b",
+          "text": "Пальто"
+        },
+        {
+          "id": "c",
+          "text": "Книгу"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'aurais dû prendre mon parapluie. »"
+    },
+    {
+      "id": "b1-m16-l4-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Почему она проехала вокзал?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Читала"
+        },
+        {
+          "id": "b",
+          "text": "Спала"
+        },
+        {
+          "id": "c",
+          "text": "Разговаривала"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Mais je lisais. »"
+    },
+    {
+      "id": "b1-m16-l4-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какой была книга?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Отличной"
+        },
+        {
+          "id": "b",
+          "text": "Скучной"
+        },
+        {
+          "id": "c",
+          "text": "Длинной"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Excellent ! »"
+    },
+    {
+      "id": "b1-m16-l4-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Леа успела на встречу.",
+      "answer": false,
+      "explanation_ru": "« Raté. »"
+    },
+    {
+      "id": "b1-m16-l4-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'___ dû écouter.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aurais"
+        },
+        {
+          "id": "b",
+          "text": "avais été"
+        },
+        {
+          "id": "c",
+          "text": "serais"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "J'aurais dû."
+    },
+    {
+      "id": "b1-m16-l4-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "J'aurais dû partir значит:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Мне следовало уйти, но я не ушёл"
+        },
+        {
+          "id": "b",
+          "text": "Я должен уйти"
+        },
+        {
+          "id": "c",
+          "text": "Я ушёл"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Упущенная возможность."
+    },
+    {
+      "id": "b1-m16-l4-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Si j'avais su, je ___ venu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "serais"
+        },
+        {
+          "id": "b",
+          "text": "aurais"
+        },
+        {
+          "id": "c",
+          "text": "étais"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Venir с être."
+    },
+    {
+      "id": "b1-m16-l4-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu ___ pu m'appeler ! (мог бы)",
+      "options": [
+        {
+          "id": "a",
+          "text": "aurais"
+        },
+        {
+          "id": "b",
+          "text": "serais"
+        },
+        {
+          "id": "c",
+          "text": "avais été"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tu aurais pu."
+    },
+    {
+      "id": "b1-m16-l4-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Поезд ушёл, но вас это не расстроило:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tant pis !"
+        },
+        {
+          "id": "b",
+          "text": "Tant mieux !"
+        },
+        {
+          "id": "c",
+          "text": "Félicitations !"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tant pis: ну и ладно."
+    },
+    {
+      "id": "b1-m16-l4-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините условие и время.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Si je peux, je viendrai.",
+          "right": "реально"
+        },
+        {
+          "id": "p2",
+          "left": "Si je pouvais, je viendrais.",
+          "right": "мечта"
+        },
+        {
+          "id": "p3",
+          "left": "Si j'avais pu, je serais venu.",
+          "right": "упущено"
+        }
+      ],
+      "explanation_ru": "Чем дальше от реальности, тем «глубже» прошедшее."
+    },
+    {
+      "id": "b1-m16-l4-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "l'embouteillage",
+          "right": "пробка"
+        },
+        {
+          "id": "p2",
+          "left": "l'erreur",
+          "right": "ошибка"
+        },
+        {
+          "id": "p3",
+          "left": "éviter",
+          "right": "избежать"
+        },
+        {
+          "id": "p4",
+          "left": "prévoir",
+          "right": "предвидеть"
+        },
+        {
+          "id": "p5",
+          "left": "à temps",
+          "right": "вовремя"
+        }
+      ],
+      "explanation_ru": "Prévoir: pré- «заранее» + voir."
+    },
+    {
+      "id": "b1-m16-l4-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} cette erreur, nous {2} gagné.",
+      "text_ru": "Если бы не эта ошибка, мы бы выиграли.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Sans"
+        },
+        {
+          "id": "b",
+          "text": "aurions"
+        },
+        {
+          "id": "c",
+          "text": "Si"
+        },
+        {
+          "id": "d",
+          "text": "avons eu"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Sans + существительное."
+    },
+    {
+      "id": "b1-m16-l4-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} de ne pas avoir {2} plus tôt.",
+      "text_ru": "Жалею, что не начал раньше.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "regrette"
+        },
+        {
+          "id": "b",
+          "text": "commencé"
+        },
+        {
+          "id": "c",
+          "text": "regret"
+        },
+        {
+          "id": "d",
+          "text": "commencer"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Regretter de."
+    },
+    {
+      "id": "b1-m16-l4-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Муж рассказчицы хотел ехать на поезде.",
+      "answer": false,
+      "explanation_ru": "« Il a voulu prendre la voiture. »"
+    },
+    {
+      "id": "b1-m16-l4-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ dû réserver.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aurions"
+        },
+        {
+          "id": "b",
+          "text": "serions"
+        },
+        {
+          "id": "c",
+          "text": "avions été"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous aurions dû."
+    },
+    {
+      "id": "b1-m16-l4-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Si tu m'avais appelé, je t'___ aidé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aurais"
+        },
+        {
+          "id": "b",
+          "text": "avais"
+        },
+        {
+          "id": "c",
+          "text": "serais"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Conditionnel passé."
+    },
+    {
+      "id": "b1-m16-l4-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle ___ restée si tu avais insisté.",
+      "options": [
+        {
+          "id": "a",
+          "text": "serait"
+        },
+        {
+          "id": "b",
+          "text": "aurait"
+        },
+        {
+          "id": "c",
+          "text": "était"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Rester с être."
+    },
+    {
+      "id": "b1-m16-l4-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Si seulement j'___ su !",
+      "options": [
+        {
+          "id": "a",
+          "text": "avais"
+        },
+        {
+          "id": "b",
+          "text": "aurais"
+        },
+        {
+          "id": "c",
+          "text": "ai"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После si: plus-que-parfait."
+    },
+    {
+      "id": "b1-m16-l4-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Il est guéri ?",
+      "prompt_fr": "___ !",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tant mieux"
+        },
+        {
+          "id": "b",
+          "text": "Tant pis"
+        },
+        {
+          "id": "c",
+          "text": "Dommage"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Хорошая новость."
+    },
+    {
+      "id": "b1-m16-l4-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "О будущем или настоящем:",
+      "options": [
+        {
+          "id": "a",
+          "text": "j'achèterais"
+        },
+        {
+          "id": "b",
+          "text": "j'aurais acheté"
+        },
+        {
+          "id": "c",
+          "text": "j'avais acheté"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Conditionnel présent."
+    },
+    {
+      "id": "b1-m16-l4-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'{1} voulu être {2}.",
+      "text_ru": "Мне хотелось бы быть певцом.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "aurais"
+        },
+        {
+          "id": "b",
+          "text": "chanteur"
+        },
+        {
+          "id": "c",
+          "text": "avais"
+        },
+        {
+          "id": "d",
+          "text": "chanter"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "J'aurais voulu."
+    },
+    {
+      "id": "b1-m16-l4-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Si nous {1} pris l'autre route, nous {2} arrivés à temps.",
+      "text_ru": "Если бы мы поехали другой дорогой, мы приехали бы вовремя.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "avions"
+        },
+        {
+          "id": "b",
+          "text": "serions"
+        },
+        {
+          "id": "c",
+          "text": "aurions"
+        },
+        {
+          "id": "d",
+          "text": "étions"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "После si avions."
+    },
+    {
+      "id": "b1-m16-l4-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Tu {1} pu le {2} plus tôt !",
+      "text_ru": "Ты мог бы сказать об этом раньше!",
+      "bank": [
+        {
+          "id": "a",
+          "text": "aurais"
+        },
+        {
+          "id": "b",
+          "text": "dire"
+        },
+        {
+          "id": "c",
+          "text": "avais"
+        },
+        {
+          "id": "d",
+          "text": "dit"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Aurais pu + инфинитив."
+    },
+    {
+      "id": "b1-m16-l4-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините ситуацию и фразу.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Вы опоздали.",
+          "right": "J'aurais dû partir plus tôt."
+        },
+        {
+          "id": "p2",
+          "left": "Вы промолчали.",
+          "right": "J'aurais pu parler."
+        },
+        {
+          "id": "p3",
+          "left": "Вы не попали в отпуск.",
+          "right": "J'aurais voulu voyager."
+        },
+        {
+          "id": "p4",
+          "left": "Вы не знали.",
+          "right": "Si seulement j'avais su !"
+        }
+      ],
+      "explanation_ru": "Четыре готовых сожаления."
+    },
+    {
+      "id": "b1-m16-l4-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После si в этих фразах стоит conditionnel passé.",
+      "answer": false,
+      "explanation_ru": "После si plus-que-parfait."
+    },
+    {
+      "id": "b1-m16-l4-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "J'aurais dû говорит о том, чего не сделали.",
+      "answer": true,
+      "explanation_ru": "«Следовало бы»."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "b1-m16-l4-q011",
+      "b1-m16-l4-q012",
+      "b1-m16-l4-q013",
+      "b1-m16-l4-q014",
+      "b1-m16-l4-q015",
+      "b1-m16-l4-q016",
+      "b1-m16-l4-q017",
+      "b1-m16-l4-q018",
+      "b1-m16-l4-q019",
+      "b1-m16-l4-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "b1-m16-l4-q031",
+          "b1-m16-l4-q032",
+          "b1-m16-l4-q033",
+          "b1-m16-l4-q034",
+          "b1-m16-l4-q035",
+          "b1-m16-l4-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "b1-m16-l4-q037",
+          "b1-m16-l4-q038",
+          "b1-m16-l4-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "b1-m16-l4-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "b1-m16-l4-q041",
+          "b1-m16-l4-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

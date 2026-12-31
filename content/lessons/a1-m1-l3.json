@@ -1,0 +1,2453 @@
+{
+  "schema_version": 1,
+  "id": "a1-m1-l3",
+  "title_ru": "Откуда вы?",
+  "title_fr": "Vous venez d'où ?",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m1-l3-s01",
+        "translation_ru": "Меня зовут Андрий, я из Украины.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут",
+            "form_ru": "настоящее время, je, il"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "Andriy",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "viens",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "gloss_ru": "(родом) из, приехал",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "Ukraine",
+            "lemma_ids": [],
+            "gloss_ru": "Украины",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s01-t2",
+              "s01-t3"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут (меня)"
+          }
+        ],
+        "note_ru": "Venir de: «быть родом из». Перед гласной de сокращается до d': d'Ukraine.",
+        "audio": "audio/dialogues/a1-m1-l3/s01.mp3"
+      },
+      {
+        "id": "a1-m1-l3-s02",
+        "translation_ru": "Мой город называется Львов.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "ville",
+            "lemma_ids": [
+              "ville-noun"
+            ],
+            "gloss_ru": "город",
+            "number": "sg"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут",
+            "form_ru": "настоящее время, je, il"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "Lviv",
+            "lemma_ids": [],
+            "gloss_ru": "Львов",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s02-t3",
+              "s02-t4"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "называется"
+          }
+        ],
+        "note_ru": "Ville читается [vil]. Обычно ill звучит как «ий», но ville, mille и tranquille исключения.",
+        "audio": "audio/dialogues/a1-m1-l3/s02.mp3"
+      },
+      {
+        "id": "a1-m1-l3-s03",
+        "translation_ru": "Сейчас я живу во Франции, в Бордо.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Maintenant",
+            "lemma_ids": [
+              "maintenant-adv"
+            ],
+            "gloss_ru": "сейчас",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "habite",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "gloss_ru": "живу",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "во"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "France",
+            "lemma_ids": [],
+            "gloss_ru": "Франция",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "Bordeaux",
+            "lemma_ids": [],
+            "gloss_ru": "Бордо",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Страна женского рода с en, город с à: en France, à Bordeaux.",
+        "audio": "audio/dialogues/a1-m1-l3/s03.mp3"
+      },
+      {
+        "id": "a1-m1-l3-s04",
+        "translation_ru": "Я говорю по-украински, по-английски и немного по-французски.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "parle",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "gloss_ru": "говорю",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "ukrainien",
+            "lemma_ids": [
+              "ukrainien-noun"
+            ],
+            "gloss_ru": "по-украински",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "anglais",
+            "lemma_ids": [
+              "anglais-noun"
+            ],
+            "gloss_ru": "по-английски",
+            "number": "sg"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "один, какой-то",
+            "note_ru": "Неопределённый артикль мужского рода."
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "peu",
+            "lemma_ids": [
+              "peu-adv"
+            ],
+            "gloss_ru": "мало"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "français",
+            "lemma_ids": [
+              "français-noun"
+            ],
+            "gloss_ru": "по-французски",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t7",
+              "s04-t8"
+            ],
+            "lemma_ids": [
+              "un-det",
+              "peu-adv"
+            ],
+            "gloss_ru": "немного"
+          }
+        ],
+        "note_ru": "После parler язык стоит без артикля и с маленькой буквы.",
+        "audio": "audio/dialogues/a1-m1-l3/s04.mp3"
+      },
+      {
+        "id": "a1-m1-l3-s05",
+        "translation_ru": "Моя жена Оксана тоже украинка.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "femme",
+            "lemma_ids": [
+              "femme-noun"
+            ],
+            "gloss_ru": "жена",
+            "number": "sg"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "Oksana",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "ukrainienne",
+            "lemma_ids": [
+              "ukrainien-adj"
+            ],
+            "gloss_ru": "украинка",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "aussi",
+            "lemma_ids": [
+              "aussi-adv"
+            ],
+            "gloss_ru": "тоже",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Femme читается [fam], будто там написано «а».",
+        "audio": "audio/dialogues/a1-m1-l3/s05.mp3"
+      },
+      {
+        "id": "a1-m1-l3-s06",
+        "translation_ru": "У нас двое соседей: Кармен и Луис.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "avons",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "gloss_ru": "имеем",
+            "form_ru": "настоящее время, nous"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "двое"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "voisins",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "gloss_ru": "соседа",
+            "number": "pl"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "Carmen",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "Luis",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Nous avons звучит слитно, со звуком [z]: [nuzavɔ̃].",
+        "audio": "audio/dialogues/a1-m1-l3/s06.mp3"
+      },
+      {
+        "id": "a1-m1-l3-s07",
+        "translation_ru": "Кармен испанка, она из Мадрида.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Carmen",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "espagnole",
+            "lemma_ids": [
+              "espagnol-adj"
+            ],
+            "gloss_ru": "испанка",
+            "form_ru": "женский род",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "vient",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "gloss_ru": "(родом) из, приехал",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "Madrid",
+            "lemma_ids": [],
+            "gloss_ru": "Мадрид",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l3/s07.mp3"
+      },
+      {
+        "id": "a1-m1-l3-s08",
+        "translation_ru": "Луис мексиканец, он из Мексики.",
+        "tokens": [
+          {
+            "token_id": "s08-t1",
+            "surface": "Luis",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s08-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s08-t3",
+            "surface": "mexicain",
+            "lemma_ids": [
+              "mexicain-adj"
+            ],
+            "gloss_ru": "мексиканец",
+            "glue_next": true
+          },
+          {
+            "token_id": "s08-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s08-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s08-t6",
+            "surface": "vient",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "gloss_ru": "(родом) из, приехал",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s08-t7",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "из",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s08-t8",
+            "surface": "Mexique",
+            "lemma_ids": [],
+            "gloss_ru": "Мексика",
+            "glue_next": true
+          },
+          {
+            "token_id": "s08-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Мексика мужского рода: le Mexique. Поэтому de + le = du.",
+        "audio": "audio/dialogues/a1-m1-l3/s08.mp3"
+      },
+      {
+        "id": "a1-m1-l3-s09",
+        "translation_ru": "Мы работаем вместе и говорим по-французски!",
+        "tokens": [
+          {
+            "token_id": "s09-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s09-t2",
+            "surface": "travaillons",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "gloss_ru": "работаем",
+            "form_ru": "настоящее время, nous"
+          },
+          {
+            "token_id": "s09-t3",
+            "surface": "ensemble",
+            "lemma_ids": [
+              "ensemble-adv"
+            ],
+            "gloss_ru": "вместе"
+          },
+          {
+            "token_id": "s09-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s09-t5",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s09-t6",
+            "surface": "parlons",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "gloss_ru": "говорим",
+            "form_ru": "настоящее время, nous"
+          },
+          {
+            "token_id": "s09-t7",
+            "surface": "français",
+            "lemma_ids": [
+              "français-noun"
+            ],
+            "gloss_ru": "по-французски",
+            "number": "sg"
+          },
+          {
+            "token_id": "s09-t8",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "С nous глаголы на -er всегда оканчиваются на -ons.",
+        "audio": "audio/dialogues/a1-m1-l3/s09.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "venir-verb",
+        "example_fr": "Je viens de Kyiv.",
+        "example_ru": "Я из Киева.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-venir-verb.mp3"
+      },
+      {
+        "lemma_id": "ville-noun",
+        "example_fr": "Ma ville s'appelle Lviv.",
+        "example_ru": "Мой город называется Львов.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-ville-noun.mp3"
+      },
+      {
+        "lemma_id": "femme-noun",
+        "example_fr": "Ma femme est ukrainienne.",
+        "example_ru": "Моя жена украинка.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-femme-noun.mp3"
+      },
+      {
+        "lemma_id": "voisin-noun",
+        "example_fr": "Mon voisin est espagnol.",
+        "example_ru": "Мой сосед испанец.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-voisin-noun.mp3"
+      },
+      {
+        "lemma_id": "espagnol-adj",
+        "example_fr": "Carmen est espagnole.",
+        "example_ru": "Кармен испанка.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-espagnol-adj.mp3"
+      },
+      {
+        "lemma_id": "espagnol-noun",
+        "example_fr": "Je parle espagnol.",
+        "example_ru": "Я говорю по-испански.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-espagnol-noun.mp3"
+      },
+      {
+        "lemma_id": "allemand-adj",
+        "example_fr": "Mes amis sont allemands.",
+        "example_ru": "Мои друзья немцы.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-allemand-adj.mp3"
+      },
+      {
+        "lemma_id": "allemand-noun",
+        "example_fr": "Elle parle allemand.",
+        "example_ru": "Она говорит по-немецки.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-allemand-noun.mp3"
+      },
+      {
+        "lemma_id": "anglais-adj",
+        "example_fr": "Elle est anglaise.",
+        "example_ru": "Она англичанка.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-anglais-adj.mp3"
+      },
+      {
+        "lemma_id": "anglais-noun",
+        "example_fr": "Vous parlez anglais ?",
+        "example_ru": "Вы говорите по-английски?",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-anglais-noun.mp3"
+      },
+      {
+        "lemma_id": "mexicain-adj",
+        "example_fr": "Luis est mexicain.",
+        "example_ru": "Луис мексиканец.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-mexicain-adj.mp3"
+      },
+      {
+        "lemma_id": "où-adv",
+        "example_fr": "Vous habitez où ?",
+        "example_ru": "Где вы живёте?",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-ou-adv.mp3"
+      },
+      {
+        "lemma_id": "maintenant-adv",
+        "example_fr": "Maintenant, j'habite à Lyon.",
+        "example_ru": "Сейчас я живу в Лионе.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-maintenant-adv.mp3"
+      },
+      {
+        "lemma_id": "ensemble-adv",
+        "example_fr": "Nous travaillons ensemble.",
+        "example_ru": "Мы работаем вместе.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-ensemble-adv.mp3"
+      },
+      {
+        "lemma_id": "peu-adv",
+        "example_fr": "Je parle un peu français.",
+        "example_ru": "Я немного говорю по-французски.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-peu-adv.mp3"
+      },
+      {
+        "lemma_id": "très-adv",
+        "example_fr": "Le restaurant est très petit.",
+        "example_ru": "Ресторан очень маленький.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-tres-adv.mp3"
+      },
+      {
+        "lemma_id": "bien-adv",
+        "example_fr": "Vous parlez très bien !",
+        "example_ru": "Вы очень хорошо говорите!",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-bien-adv.mp3"
+      },
+      {
+        "lemma_id": "bienvenue-intj",
+        "example_fr": "Bienvenue en France !",
+        "example_ru": "Добро пожаловать во Францию!",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-bienvenue-intj.mp3"
+      },
+      {
+        "lemma_id": "en-prep",
+        "example_fr": "Ils habitent en Ukraine.",
+        "example_ru": "Они живут в Украине.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-en-prep.mp3"
+      },
+      {
+        "lemma_id": "avec-prep",
+        "example_fr": "J'habite avec ma sœur.",
+        "example_ru": "Я живу с сестрой.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-avec-prep.mp3"
+      },
+      {
+        "lemma_id": "deux-num",
+        "example_fr": "J'ai deux frères.",
+        "example_ru": "У меня два брата.",
+        "example_audio": "audio/dialogues/a1-m1-l3/ex-deux-num.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m1-l3-g01",
+        "title_ru": "Глаголы на -er",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Так спрягается большинство французских глаголов: parler, habiter, travailler. Уберите -er и добавьте окончание."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je",
+                "parle",
+                "-e"
+              ],
+              [
+                "tu",
+                "parles",
+                "-es"
+              ],
+              [
+                "il / elle",
+                "parle",
+                "-e"
+              ],
+              [
+                "nous",
+                "parlons",
+                "-ons"
+              ],
+              [
+                "vous",
+                "parlez",
+                "-ez"
+              ],
+              [
+                "ils / elles",
+                "parlent",
+                "-ent"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Четыре формы из шести звучат одинаково: parle, parles, parle, parlent. На слух лицо понимают по местоимению, поэтому его нельзя пропускать."
+          }
+        ]
+      },
+      {
+        "id": "a1-m1-l3-g02",
+        "title_ru": "Venir: откуда вы",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je",
+                "viens",
+                "я"
+              ],
+              [
+                "tu",
+                "viens",
+                "ты"
+              ],
+              [
+                "il / elle",
+                "vient",
+                "он / она"
+              ],
+              [
+                "nous",
+                "venons",
+                "мы"
+              ],
+              [
+                "vous",
+                "venez",
+                "вы"
+              ],
+              [
+                "ils / elles",
+                "viennent",
+                "они"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text_ru": "После venir ставят de. Перед гласной d', а вместе с артиклем le получается du."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je viens de Lyon.",
+                "ru": "Я из Лиона."
+              },
+              {
+                "fr": "Il vient d'Ukraine.",
+                "ru": "Он из Украины."
+              },
+              {
+                "fr": "Elle vient du Mexique.",
+                "ru": "Она из Мексики."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m1-l3-g03",
+        "title_ru": "Где: à, en, au",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "à",
+                "Paris, Lviv",
+                "города"
+              ],
+              [
+                "en",
+                "France, Ukraine",
+                "страны ж. р."
+              ],
+              [
+                "au",
+                "Mexique, Canada",
+                "страны м. р."
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Страны на -e обычно женского рода: la France, l'Allemagne. Le Mexique одно из немногих исключений."
+          }
+        ]
+      },
+      {
+        "id": "a1-m1-l3-g04",
+        "title_ru": "Национальности: четыре формы",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "м. р.",
+                "allemand",
+                "немец"
+              ],
+              [
+                "ж. р.",
+                "allemande",
+                "немка"
+              ],
+              [
+                "м. р., мн. ч.",
+                "allemands",
+                "немцы"
+              ],
+              [
+                "ж. р., мн. ч.",
+                "allemandes",
+                "немки"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text_ru": "Если слово уже кончается на -s, во множественном числе мужского рода ничего не добавляют: un ami français, des amis français."
+          },
+          {
+            "type": "note",
+            "text_ru": "У слов на -ien в женском роде удваивается n: ukrainien, ukrainienne. Меняется и звук: в конце слышно [n]."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Первый день в языковой школе",
+    "lines": [
+      {
+        "id": "a1-m1-l3-d01",
+        "translation_ru": "Здравствуйте! Вы испанец?",
+        "speaker": "Преподаватель",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, vous"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "espagnol",
+            "lemma_ids": [
+              "espagnol-adj"
+            ],
+            "gloss_ru": "испанец"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Vous êtes звучит слитно: [vuzɛt].",
+        "audio": "audio/dialogues/a1-m1-l3/d01.mp3"
+      },
+      {
+        "id": "a1-m1-l3-d02",
+        "translation_ru": "Нет, я мексиканец. Я из Мехико.",
+        "speaker": "Луис",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "(я) есть",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "mexicain",
+            "lemma_ids": [
+              "mexicain-adj"
+            ],
+            "gloss_ru": "мексиканец",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "viens",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "gloss_ru": "(родом) из, приехал",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "Mexico",
+            "lemma_ids": [],
+            "gloss_ru": "Мехико",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Mexico по-французски город, а страна называется le Mexique.",
+        "audio": "audio/dialogues/a1-m1-l3/d02.mp3"
+      },
+      {
+        "id": "a1-m1-l3-d03",
+        "translation_ru": "А где вы живёте?",
+        "speaker": "Преподаватель",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "а"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "habitez",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "gloss_ru": "живёте",
+            "form_ru": "настоящее время, vous"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "В разговоре вопросительное слово можно поставить в конец.",
+        "audio": "audio/dialogues/a1-m1-l3/d03.mp3"
+      },
+      {
+        "id": "a1-m1-l3-d04",
+        "translation_ru": "Я живу в Бордо с двумя друзьями-немцами.",
+        "speaker": "Луис",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "habite",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "gloss_ru": "живу",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "Bordeaux",
+            "lemma_ids": [],
+            "gloss_ru": "Бордо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "двумя"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "amis",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "gloss_ru": "друзьями",
+            "number": "pl"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "allemands",
+            "lemma_ids": [
+              "allemand-adj"
+            ],
+            "gloss_ru": "немецкие",
+            "form_ru": "множественное число",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Прилагательное национальности стоит после существительного и согласуется с ним: amis allemands.",
+        "audio": "audio/dialogues/a1-m1-l3/d04.mp3"
+      },
+      {
+        "id": "a1-m1-l3-d05",
+        "translation_ru": "Вы говорите по-немецки?",
+        "speaker": "Преподаватель",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "parlez",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "gloss_ru": "говорите",
+            "form_ru": "настоящее время, vous"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "allemand",
+            "lemma_ids": [
+              "allemand-noun"
+            ],
+            "gloss_ru": "по-немецки",
+            "number": "sg"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l3/d05.mp3"
+      },
+      {
+        "id": "a1-m1-l3-d06",
+        "translation_ru": "Нет, с друзьями я говорю по-английски и по-французски.",
+        "speaker": "Луис",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моими",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "amis",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "gloss_ru": "друзьями",
+            "number": "pl",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "parle",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "gloss_ru": "говорю",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "anglais",
+            "lemma_ids": [
+              "anglais-noun"
+            ],
+            "gloss_ru": "по-английски",
+            "number": "sg"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "français",
+            "lemma_ids": [
+              "français-noun"
+            ],
+            "gloss_ru": "по-французски",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l3/d06.mp3"
+      },
+      {
+        "id": "a1-m1-l3-d07",
+        "translation_ru": "Очень хорошо! Добро пожаловать во Францию!",
+        "speaker": "Преподаватель",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "Bienvenue",
+            "lemma_ids": [
+              "bienvenue-intj"
+            ],
+            "gloss_ru": "добро пожаловать"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "во"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "France",
+            "lemma_ids": [],
+            "gloss_ru": "Францию"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t1",
+              "d07-t2"
+            ],
+            "lemma_ids": [
+              "très-adv",
+              "bien-adv"
+            ],
+            "gloss_ru": "очень хорошо"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l3/d07.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m1-l3-q001",
+      "a1-m1-l3-q002",
+      "a1-m1-l3-q003",
+      "a1-m1-l3-q004",
+      "a1-m1-l3-q005"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m1-l3-q001",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Луис испанец.",
+      "answer": false,
+      "explanation_ru": "Он отвечает: « Non, je suis mexicain. »"
+    },
+    {
+      "id": "a1-m1-l3-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Из какого города Луис?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Из Мехико"
+        },
+        {
+          "id": "b",
+          "text": "Из Мадрида"
+        },
+        {
+          "id": "c",
+          "text": "Из Бордо"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je viens de Mexico. »"
+    },
+    {
+      "id": "a1-m1-l3-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "С кем живёт Луис?",
+      "options": [
+        {
+          "id": "a",
+          "text": "С двумя друзьями"
+        },
+        {
+          "id": "b",
+          "text": "С женой"
+        },
+        {
+          "id": "c",
+          "text": "Один"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'habite à Bordeaux, avec deux amis allemands. »"
+    },
+    {
+      "id": "a1-m1-l3-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "На каких языках Луис говорит с друзьями?",
+      "options": [
+        {
+          "id": "a",
+          "text": "По-английски и по-французски"
+        },
+        {
+          "id": "b",
+          "text": "По-немецки и по-испански"
+        },
+        {
+          "id": "c",
+          "text": "Только по-испански"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Avec mes amis, je parle anglais et français. »"
+    },
+    {
+      "id": "a1-m1-l3-q005",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Луис живёт в Бордо.",
+      "answer": true,
+      "explanation_ru": "« J'habite à Bordeaux. »"
+    },
+    {
+      "id": "a1-m1-l3-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "ukrainien",
+          "right": "украинец"
+        },
+        {
+          "id": "p2",
+          "left": "espagnol",
+          "right": "испанец"
+        },
+        {
+          "id": "p3",
+          "left": "allemand",
+          "right": "немец"
+        },
+        {
+          "id": "p4",
+          "left": "anglais",
+          "right": "англичанин"
+        },
+        {
+          "id": "p5",
+          "left": "mexicain",
+          "right": "мексиканец"
+        }
+      ],
+      "explanation_ru": "Те же слова называют и язык: parler allemand, parler anglais. Исключение mexicain: в Мексике говорят по-испански."
+    },
+    {
+      "id": "a1-m1-l3-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите предлог.",
+      "prompt_fr": "Je viens ___ Ukraine.",
+      "options": [
+        {
+          "id": "a",
+          "text": "d'"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "du"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Venir de, но перед гласной d': je viens d'Ukraine."
+    },
+    {
+      "id": "a1-m1-l3-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите предлог.",
+      "prompt_fr": "J'habite ___ France.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "au"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "France женского рода, поэтому en."
+    },
+    {
+      "id": "a1-m1-l3-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите предлог.",
+      "prompt_fr": "Nous habitons ___ Bordeaux.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "au"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед городом ставят à."
+    },
+    {
+      "id": "a1-m1-l3-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Oksana est ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ukrainienne"
+        },
+        {
+          "id": "b",
+          "text": "ukrainien"
+        },
+        {
+          "id": "c",
+          "text": "ukrainiens"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Оксана женщина: ukrainienne, с двумя n и -e."
+    },
+    {
+      "id": "a1-m1-l3-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Nous {1} français et vous {2} anglais.",
+      "text_ru": "Мы говорим по-французски, а вы по-английски.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "parlons"
+        },
+        {
+          "id": "b",
+          "text": "parlez"
+        },
+        {
+          "id": "c",
+          "text": "parlent"
+        },
+        {
+          "id": "d",
+          "text": "parle"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Nous: -ons. Vous: -ez."
+    },
+    {
+      "id": "a1-m1-l3-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините местоимение с формой глагола.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "je",
+          "right": "parle"
+        },
+        {
+          "id": "p2",
+          "left": "tu",
+          "right": "parles"
+        },
+        {
+          "id": "p3",
+          "left": "nous",
+          "right": "parlons"
+        },
+        {
+          "id": "p4",
+          "left": "vous",
+          "right": "parlez"
+        },
+        {
+          "id": "p5",
+          "left": "ils",
+          "right": "parlent"
+        }
+      ],
+      "explanation_ru": "Окончания глаголов на -er: -e, -es, -e, -ons, -ez, -ent."
+    },
+    {
+      "id": "a1-m1-l3-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите предлог.",
+      "prompt_fr": "Luis vient ___ Mexique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "du"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "d'"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Le Mexique мужского рода: de + le = du."
+    },
+    {
+      "id": "a1-m1-l3-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle {1} de Madrid. Elle est {2}.",
+      "text_ru": "Она из Мадрида. Она испанка.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "vient"
+        },
+        {
+          "id": "b",
+          "text": "espagnole"
+        },
+        {
+          "id": "c",
+          "text": "viens"
+        },
+        {
+          "id": "d",
+          "text": "espagnol"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Elle vient, на конце -t. О женщине: espagnole."
+    },
+    {
+      "id": "a1-m1-l3-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Андрий говорит только по-украински.",
+      "answer": false,
+      "explanation_ru": "В тексте: « Je parle ukrainien, anglais et un peu français. »"
+    },
+    {
+      "id": "a1-m1-l3-q021",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить «Где вы живёте?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vous habitez où ?"
+        },
+        {
+          "id": "b",
+          "text": "Vous venez d'où ?"
+        },
+        {
+          "id": "c",
+          "text": "Vous parlez où ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Où: где. D'où: откуда."
+    },
+    {
+      "id": "a1-m1-l3-q022",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Andriy et Oksana {1} {2} France.",
+      "text_ru": "Андрий и Оксана живут во Франции.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "habitent"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "habite"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Их двое, поэтому habitent. Перед France стоит en."
+    },
+    {
+      "id": "a1-m1-l3-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Tu ___ d'où ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "viens"
+        },
+        {
+          "id": "b",
+          "text": "vient"
+        },
+        {
+          "id": "c",
+          "text": "venez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С tu: tu viens, как и je viens."
+    },
+    {
+      "id": "a1-m1-l3-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Ils ___ ensemble.",
+      "options": [
+        {
+          "id": "a",
+          "text": "travaillent"
+        },
+        {
+          "id": "b",
+          "text": "travaille"
+        },
+        {
+          "id": "c",
+          "text": "travaillez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С ils окончание -ent."
+    },
+    {
+      "id": "a1-m1-l3-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите предлог.",
+      "prompt_fr": "Carmen habite ___ Madrid.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "au"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Мадрид это город, поэтому à."
+    },
+    {
+      "id": "a1-m1-l3-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Nous avons des voisines ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "allemandes"
+        },
+        {
+          "id": "b",
+          "text": "allemands"
+        },
+        {
+          "id": "c",
+          "text": "allemande"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Voisines: женский род, множественное число. Значит, -es."
+    },
+    {
+      "id": "a1-m1-l3-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Я из Парижа»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je viens de Paris."
+        },
+        {
+          "id": "b",
+          "text": "Je viens du Paris."
+        },
+        {
+          "id": "c",
+          "text": "Je viens à Paris."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед городами стоит простое de, без артикля."
+    },
+    {
+      "id": "a1-m1-l3-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Я говорю по-украински»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je parle ukrainien."
+        },
+        {
+          "id": "b",
+          "text": "Je parle ukrainienne."
+        },
+        {
+          "id": "c",
+          "text": "Je suis ukrainien."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Язык всегда в мужском роде, даже если говорит женщина."
+    },
+    {
+      "id": "a1-m1-l3-q037",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите предлог.",
+      "prompt_fr": "Mes amis habitent ___ Mexique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "au"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "à"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Le Mexique мужского рода: au Mexique."
+    },
+    {
+      "id": "a1-m1-l3-q038",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Vous ___ espagnol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "parlez"
+        },
+        {
+          "id": "b",
+          "text": "parlons"
+        },
+        {
+          "id": "c",
+          "text": "parles"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С vous окончание -ez."
+    },
+    {
+      "id": "a1-m1-l3-q041",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} d'Ukraine, mais j'habite {2} Lyon.",
+      "text_ru": "Я из Украины, но живу в Лионе.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "viens"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "vient"
+        },
+        {
+          "id": "d",
+          "text": "en"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Je viens. Перед городом à."
+    },
+    {
+      "id": "a1-m1-l3-q042",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle est {1} et il est {2}.",
+      "text_ru": "Она англичанка, а он немец.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "anglaise"
+        },
+        {
+          "id": "b",
+          "text": "allemand"
+        },
+        {
+          "id": "c",
+          "text": "anglais"
+        },
+        {
+          "id": "d",
+          "text": "allemande"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Женская форма с -e, мужская без неё."
+    },
+    {
+      "id": "a1-m1-l3-q043",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Mes voisins {1} de Madrid. Ils sont {2}.",
+      "text_ru": "Мои соседи из Мадрида. Они испанцы.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "viennent"
+        },
+        {
+          "id": "b",
+          "text": "espagnols"
+        },
+        {
+          "id": "c",
+          "text": "vient"
+        },
+        {
+          "id": "d",
+          "text": "espagnol"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ils viennent, с двумя n. Их несколько: espagnols."
+    },
+    {
+      "id": "a1-m1-l3-q044",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Nous {1} {2} Ukraine.",
+      "text_ru": "Мы живём в Украине.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "habitons"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "habitent"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Nous habitons. Ukraine женского рода: en Ukraine."
+    },
+    {
+      "id": "a1-m1-l3-q045",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Tu {1} anglais ? — Oui, {2} peu.",
+      "text_ru": "Ты говоришь по-английски? — Да, немного.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "parles"
+        },
+        {
+          "id": "b",
+          "text": "un"
+        },
+        {
+          "id": "c",
+          "text": "parle"
+        },
+        {
+          "id": "d",
+          "text": "une"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Tu parles. «Немного»: un peu."
+    },
+    {
+      "id": "a1-m1-l3-q046",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Maintenant, je {1} {2} ma femme.",
+      "text_ru": "Сейчас я работаю с женой.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "travaille"
+        },
+        {
+          "id": "b",
+          "text": "avec"
+        },
+        {
+          "id": "c",
+          "text": "travailles"
+        },
+        {
+          "id": "d",
+          "text": "et"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Je travaille. «Вместе с»: avec."
+    },
+    {
+      "id": "a1-m1-l3-q051",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините страну и национальность.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la France",
+          "right": "français"
+        },
+        {
+          "id": "p2",
+          "left": "l'Ukraine",
+          "right": "ukrainien"
+        },
+        {
+          "id": "p3",
+          "left": "l'Espagne",
+          "right": "espagnol"
+        },
+        {
+          "id": "p4",
+          "left": "l'Allemagne",
+          "right": "allemand"
+        },
+        {
+          "id": "p5",
+          "left": "le Mexique",
+          "right": "mexicain"
+        }
+      ],
+      "explanation_ru": "Страны пишут с большой буквы, прилагательные с маленькой."
+    },
+    {
+      "id": "a1-m1-l3-q052",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Закончите фразы.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "J'habite en",
+          "right": "France."
+        },
+        {
+          "id": "p2",
+          "left": "J'habite au",
+          "right": "Mexique."
+        },
+        {
+          "id": "p3",
+          "left": "J'habite à",
+          "right": "Lyon."
+        },
+        {
+          "id": "p4",
+          "left": "Je viens d'",
+          "right": "Ukraine."
+        }
+      ],
+      "explanation_ru": "En: страна женского рода. Au: мужского. À: город. D': перед гласной."
+    },
+    {
+      "id": "a1-m1-l3-q061",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Во фразе « Je parle français » слово français пишут с маленькой буквы.",
+      "answer": true,
+      "explanation_ru": "Названия языков пишут с маленькой буквы."
+    },
+    {
+      "id": "a1-m1-l3-q062",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Фраза « J'habite à France » правильная.",
+      "answer": false,
+      "explanation_ru": "Перед страной женского рода нужен en: j'habite en France."
+    },
+    {
+      "id": "a1-m1-l3-q063",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Формы parle, parles и parlent звучат одинаково.",
+      "answer": true,
+      "explanation_ru": "Окончания -e, -es, -ent не читаются. Отличаются только parlons и parlez."
+    },
+    {
+      "id": "a1-m1-l3-q064",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "D'où значит «откуда».",
+      "answer": true,
+      "explanation_ru": "D'où = de + où: vous venez d'où ?"
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m1-l3-q011",
+      "a1-m1-l3-q012",
+      "a1-m1-l3-q013",
+      "a1-m1-l3-q014",
+      "a1-m1-l3-q015",
+      "a1-m1-l3-q016",
+      "a1-m1-l3-q017",
+      "a1-m1-l3-q018",
+      "a1-m1-l3-q019",
+      "a1-m1-l3-q020",
+      "a1-m1-l3-q021",
+      "a1-m1-l3-q022"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m1-l3-q031",
+          "a1-m1-l3-q032",
+          "a1-m1-l3-q033",
+          "a1-m1-l3-q034",
+          "a1-m1-l3-q035",
+          "a1-m1-l3-q036",
+          "a1-m1-l3-q037",
+          "a1-m1-l3-q038"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l3-q041",
+          "a1-m1-l3-q042",
+          "a1-m1-l3-q043",
+          "a1-m1-l3-q044",
+          "a1-m1-l3-q045",
+          "a1-m1-l3-q046"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l3-q051",
+          "a1-m1-l3-q052"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l3-q061",
+          "a1-m1-l3-q062",
+          "a1-m1-l3-q063",
+          "a1-m1-l3-q064"
+        ],
+        "pick": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,2542 @@
+{
+  "schema_version": 1,
+  "id": "b1-m17-l4",
+  "title_ru": "Причины и следствия",
+  "title_fr": "Causes et conséquences",
+  "intro": {
+    "sentences": [
+      {
+        "id": "b1-m17-l4-s01",
+        "translation_ru": "Дождь шёл десять дней, поэтому река вышла из берегов.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "plu",
+            "lemma_ids": [
+              "pleuvoir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "шёл дождь"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "pendant",
+            "lemma_ids": [
+              "pendant-prep"
+            ],
+            "gloss_ru": "в течение"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "jours",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дни"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": ";",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "pourquoi",
+            "lemma_ids": [
+              "pourquoi-adv"
+            ],
+            "gloss_ru": "почему"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "rivière",
+            "lemma_ids": [
+              "rivière-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "река"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": "débordé",
+            "lemma_ids": [
+              "déborder-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "вышла из берегов",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t8",
+              "s01-t9",
+              "s01-t10"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb",
+              "pourquoi-adv"
+            ],
+            "gloss_ru": "поэтому"
+          },
+          {
+            "unit_id": "s01-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s01-t2",
+              "s01-t3"
+            ],
+            "lemma_ids": [
+              "pleuvoir-verb"
+            ],
+            "gloss_ru": "шёл дождь"
+          },
+          {
+            "unit_id": "s01-u3",
+            "type": "compound_tense",
+            "token_ids": [
+              "s01-t13",
+              "s01-t14"
+            ],
+            "lemma_ids": [
+              "déborder-verb"
+            ],
+            "gloss_ru": "вышла из берегов"
+          }
+        ],
+        "note_ru": "C'est pourquoi: «поэтому, вот почему». Стоит в начале второй части.",
+        "audio": "audio/dialogues/b1-m17-l4/s01.mp3"
+      },
+      {
+        "id": "b1-m17-l4-s02",
+        "translation_ru": "Из-за наводнения закрыты три школы.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "cause",
+            "lemma_ids": [
+              "cause-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "причина"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "inondation",
+            "lemma_ids": [
+              "inondation-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "наводнение",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "écoles",
+            "lemma_ids": [
+              "école-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "школы"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "fermées",
+            "lemma_ids": [
+              "fermé-adj"
+            ],
+            "form_ru": "женский род, множественное число",
+            "gloss_ru": "закрытые",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t1",
+              "s02-t2",
+              "s02-t3"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "cause-noun",
+              "de-prep"
+            ],
+            "gloss_ru": "из-за"
+          }
+        ],
+        "note_ru": "À cause de: плохая или нейтральная причина. À cause de + le = à cause du.",
+        "audio": "audio/dialogues/b1-m17-l4/s02.mp3"
+      },
+      {
+        "id": "b1-m17-l4-s03",
+        "translation_ru": "Ущерб значительный: разрушены два моста.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "dégâts",
+            "lemma_ids": [
+              "dégât-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ущербы"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "importants",
+            "lemma_ids": [
+              "important-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "важные"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "ponts",
+            "lemma_ids": [
+              "pont-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "мосты"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "ont",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "имеют"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "été",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "были"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "détruits",
+            "lemma_ids": [
+              "détruire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "разрушены",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "passive",
+            "token_ids": [
+              "s03-t8",
+              "s03-t9",
+              "s03-t10"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "être-verb",
+              "détruire-verb"
+            ],
+            "gloss_ru": "были разрушены"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m17-l4/s03.mp3"
+      },
+      {
+        "id": "b1-m17-l4-s04",
+        "translation_ru": "Благодаря волонтёрам никто не ночевал на улице.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Grâce",
+            "lemma_ids": [
+              "grâce-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "благодаря"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "aux",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и les всегда сливаются в aux."
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "bénévoles",
+            "lemma_ids": [
+              "bénévole-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "волонтёры",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "personne",
+            "lemma_ids": [
+              "personne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "человек"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "dormi",
+            "lemma_ids": [
+              "dormir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "спала"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "dehors",
+            "lemma_ids": [
+              "dehors-adv"
+            ],
+            "gloss_ru": "на улице",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s04-t6",
+              "s04-t7",
+              "s04-t8"
+            ],
+            "lemma_ids": [
+              "dormir-verb"
+            ],
+            "gloss_ru": "спал"
+          }
+        ],
+        "note_ru": "Grâce à: хорошая причина. Grâce à + les = grâce aux.",
+        "audio": "audio/dialogues/b1-m17-l4/s04.mp3"
+      },
+      {
+        "id": "b1-m17-l4-s05",
+        "translation_ru": "Так как не было электричества, жители готовили вместе на площади.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Comme",
+            "lemma_ids": [
+              "comme-conj"
+            ],
+            "gloss_ru": "как"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "avait",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "имел"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "больше"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "électricité",
+            "lemma_ids": [
+              "électricité-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "электричество",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "habitants",
+            "lemma_ids": [
+              "habitant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "жители"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "ont",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "имеют"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "cuisiné",
+            "lemma_ids": [
+              "cuisiner-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "приготовили"
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "ensemble",
+            "lemma_ids": [
+              "ensemble-adv"
+            ],
+            "gloss_ru": "вместе"
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "s05-t16",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t17",
+            "surface": "place",
+            "lemma_ids": [
+              "place-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "площадь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t18",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "negation",
+            "token_ids": [
+              "s05-t3",
+              "s05-t5",
+              "s05-t6"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "avoir-verb",
+              "plus-adv"
+            ],
+            "gloss_ru": "больше не имел"
+          },
+          {
+            "unit_id": "s05-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s05-t12",
+              "s05-t13"
+            ],
+            "lemma_ids": [
+              "cuisiner-verb"
+            ],
+            "gloss_ru": "приготовили"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m17-l4/s05.mp3"
+      },
+      {
+        "id": "b1-m17-l4-s06",
+        "translation_ru": "Поэтому мэрия решила сохранить эту традицию: районный обед раз в год.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "mairie",
+            "lemma_ids": [
+              "mairie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мэрия"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "donc",
+            "lemma_ids": [
+              "donc-conj"
+            ],
+            "gloss_ru": "значит, поэтому"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "décidé",
+            "lemma_ids": [
+              "décider-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "решила"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "garder",
+            "lemma_ids": [
+              "garder-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "хранить"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "cette",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "эта",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "tradition",
+            "lemma_ids": [
+              "tradition-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "традиция"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "repas",
+            "lemma_ids": [
+              "repas-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "приём пищи"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": "quartier",
+            "lemma_ids": [
+              "quartier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "район"
+          },
+          {
+            "token_id": "s06-t15",
+            "surface": "chaque",
+            "lemma_ids": [
+              "chaque-det"
+            ],
+            "gloss_ru": "каждый"
+          },
+          {
+            "token_id": "s06-t16",
+            "surface": "année",
+            "lemma_ids": [
+              "année-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "год",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l4/s06.mp3"
+      },
+      {
+        "id": "b1-m17-l4-s07",
+        "translation_ru": "Беда может и сближать людей.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "catastrophe",
+            "lemma_ids": [
+              "catastrophe-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "катастрофа"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "peut",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "может"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "aussi",
+            "lemma_ids": [
+              "aussi-adv"
+            ],
+            "gloss_ru": "тоже"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "créer",
+            "lemma_ids": [
+              "créer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "создавать"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "liens",
+            "lemma_ids": [
+              "lien-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "связи",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l4/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "cause-noun",
+        "example_fr": "À cause de la neige.",
+        "example_ru": "Из-за снега.",
+        "example_audio": "audio/dialogues/b1-m17-l4/ex-cause-noun.mp3"
+      },
+      {
+        "lemma_id": "conséquence-noun",
+        "example_fr": "Chaque choix a des conséquences.",
+        "example_ru": "У каждого выбора есть последствия.",
+        "example_audio": "audio/dialogues/b1-m17-l4/ex-consequence-noun.mp3"
+      },
+      {
+        "lemma_id": "résultat-noun",
+        "example_fr": "Quel est le résultat ?",
+        "example_ru": "Каков результат?",
+        "example_audio": "audio/dialogues/b1-m17-l4/ex-resultat-noun.mp3"
+      },
+      {
+        "lemma_id": "raison-noun",
+        "example_fr": "Tu as raison.",
+        "example_ru": "Ты прав.",
+        "example_audio": "audio/dialogues/b1-m17-l4/ex-raison-noun.mp3"
+      },
+      {
+        "lemma_id": "entraîner-verb",
+        "example_fr": "La crise a entraîné des problèmes.",
+        "example_ru": "Кризис повлёк за собой проблемы.",
+        "example_audio": "audio/dialogues/b1-m17-l4/ex-entrainer-verb.mp3"
+      },
+      {
+        "lemma_id": "provoquer-verb",
+        "example_fr": "La pluie a provoqué un accident.",
+        "example_ru": "Дождь вызвал аварию.",
+        "example_audio": "audio/dialogues/b1-m17-l4/ex-provoquer-verb.mp3"
+      },
+      {
+        "lemma_id": "permettre-verb",
+        "example_fr": "C'est permis ?",
+        "example_ru": "Это разрешено?",
+        "example_audio": "audio/dialogues/b1-m17-l4/ex-permettre-verb.mp3"
+      },
+      {
+        "lemma_id": "empêcher-verb",
+        "example_fr": "Le bruit m'empêche de dormir.",
+        "example_ru": "Шум мешает мне спать.",
+        "example_audio": "audio/dialogues/b1-m17-l4/ex-empecher-verb.mp3"
+      },
+      {
+        "lemma_id": "crise-noun",
+        "example_fr": "C'est une crise grave.",
+        "example_ru": "Это серьёзный кризис.",
+        "example_audio": "audio/dialogues/b1-m17-l4/ex-crise-noun.mp3"
+      },
+      {
+        "lemma_id": "inondation-noun",
+        "example_fr": "À cause de l'inondation, trois écoles sont fermées.",
+        "example_ru": "Из-за наводнения закрыты три школы.",
+        "example_audio": "audio/dialogues/b1-m17-l4/ex-inondation-noun.mp3"
+      },
+      {
+        "lemma_id": "sécheresse-noun",
+        "example_fr": "La sécheresse dure depuis mai.",
+        "example_ru": "Засуха длится с мая.",
+        "example_audio": "audio/dialogues/b1-m17-l4/ex-secheresse-noun.mp3"
+      },
+      {
+        "lemma_id": "dégât-noun",
+        "example_fr": "Les dégâts sont importants : deux ponts ont été détruits.",
+        "example_ru": "Ущерб значительный: разрушены два моста.",
+        "example_audio": "audio/dialogues/b1-m17-l4/ex-degat-noun.mp3"
+      },
+      {
+        "lemma_id": "solidarité-noun",
+        "example_fr": "Merci pour votre solidarité.",
+        "example_ru": "Спасибо за вашу солидарность.",
+        "example_audio": "audio/dialogues/b1-m17-l4/ex-solidarite-noun.mp3"
+      },
+      {
+        "lemma_id": "bénévole-noun",
+        "example_fr": "Ma femme est bénévole : elle y travaille le samedi.",
+        "example_ru": "Моя жена волонтёр: она работает там по субботам.",
+        "example_audio": "audio/dialogues/b1-m17-l4/ex-benevole-noun.mp3"
+      },
+      {
+        "lemma_id": "puisque-conj",
+        "example_fr": "Puisque tu es là, aide-moi.",
+        "example_ru": "Раз уж ты здесь, помоги мне.",
+        "example_audio": "audio/dialogues/b1-m17-l4/ex-puisque-conj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "b1-m17-l4-g01",
+        "title_ru": "Причина",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "parce que",
+                "потому что",
+                "ответ на pourquoi"
+              ],
+              [
+                "car",
+                "так как",
+                "только в середине, книжное"
+              ],
+              [
+                "comme",
+                "так как",
+                "только в начале"
+              ],
+              [
+                "puisque",
+                "раз, поскольку",
+                "причина уже известна"
+              ],
+              [
+                "à cause de",
+                "из-за",
+                "+ существительное, плохое"
+              ],
+              [
+                "grâce à",
+                "благодаря",
+                "+ существительное, хорошее"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "À cause de и parce que не путать: à cause de la pluie, но parce qu'il pleut. После à cause de нет глагола."
+          }
+        ]
+      },
+      {
+        "id": "b1-m17-l4-g02",
+        "title_ru": "Следствие",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "donc, alors",
+                "ru": "значит, поэтому"
+              },
+              {
+                "fr": "c'est pourquoi, c'est pour ça que",
+                "ru": "вот почему"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "si … que",
+                "так … что",
+                "Il est si fatigué qu'il dort debout."
+              ],
+              [
+                "tellement de … que",
+                "столько … что",
+                "Il y a tellement de bruit que je n'entends rien."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b1-m17-l4-g03",
+        "title_ru": "Глаголы",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "causer, provoquer, entraîner",
+                "ru": "вызывать"
+              },
+              {
+                "fr": "permettre de",
+                "ru": "позволять"
+              },
+              {
+                "fr": "empêcher de",
+                "ru": "мешать"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Почему закрыли школу?",
+    "lines": [
+      {
+        "id": "b1-m17-l4-d01",
+        "translation_ru": "Здравствуйте, завтра школа будет закрыта.",
+        "speaker": "Директор",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "école",
+            "lemma_ids": [
+              "école-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "школа"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "sera",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "futur simple, il",
+            "gloss_ru": "будет"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "fermée",
+            "lemma_ids": [
+              "fermé-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "закрытая"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "demain",
+            "lemma_ids": [
+              "demain-adv"
+            ],
+            "gloss_ru": "завтра",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l4/d01.mp3"
+      },
+      {
+        "id": "b1-m17-l4-d02",
+        "translation_ru": "По какой причине?",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "quelle",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какая",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "raison",
+            "lemma_ids": [
+              "raison-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "разум"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l4/d02.mp3"
+      },
+      {
+        "id": "b1-m17-l4-d03",
+        "translation_ru": "Из-за снега. Автобусы не могут ездить.",
+        "speaker": "Директор",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "cause",
+            "lemma_ids": [
+              "cause-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "причина"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "neige",
+            "lemma_ids": [
+              "neige-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "снег",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "bus",
+            "lemma_ids": [
+              "bus-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "автобусы"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "peuvent",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "могут"
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d03-t12",
+            "surface": "rouler",
+            "lemma_ids": [
+              "rouler-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "ездить",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t1",
+              "d03-t2",
+              "d03-t3"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "cause-noun",
+              "de-prep"
+            ],
+            "gloss_ru": "из-за"
+          },
+          {
+            "unit_id": "d03-u2",
+            "type": "negation",
+            "token_ids": [
+              "d03-t9",
+              "d03-t10",
+              "d03-t11"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "pouvoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не могут"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m17-l4/d03.mp3"
+      },
+      {
+        "id": "b1-m17-l4-d04",
+        "translation_ru": "А ученики, у которых экзамен?",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "élèves",
+            "lemma_ids": [
+              "élève-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ученики"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "ont",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "имеют"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "examen",
+            "lemma_ids": [
+              "examen-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "экзамен"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m17-l4/d04.mp3"
+      },
+      {
+        "id": "b1-m17-l4-d05",
+        "translation_ru": "Экзамен перенесён на понедельник.",
+        "speaker": "Директор",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "examen",
+            "lemma_ids": [
+              "examen-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "экзамен"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "reporté",
+            "lemma_ids": [
+              "reporter-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "перенесён(а)"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "lundi",
+            "lemma_ids": [
+              "lundi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "понедельник",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "passive",
+            "token_ids": [
+              "d05-t3",
+              "d05-t4"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "reporter-verb"
+            ],
+            "gloss_ru": "перенесён(а)"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m17-l4/d05.mp3"
+      },
+      {
+        "id": "b1-m17-l4-d06",
+        "translation_ru": "Раз школа закрыта, будут ли онлайн-занятия?",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Puisque",
+            "lemma_ids": [
+              "puisque-conj"
+            ],
+            "gloss_ru": "раз"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "école",
+            "lemma_ids": [
+              "école-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "школа"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "fermée",
+            "lemma_ids": [
+              "fermé-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "закрытая",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "a-t-il",
+            "lemma_ids": [
+              "avoir-verb",
+              "il-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "cours",
+            "lemma_ids": [
+              "cours-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "занятия"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "ligne",
+            "lemma_ids": [
+              "ligne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "линия"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t11",
+              "d06-t12"
+            ],
+            "lemma_ids": [
+              "en-prep",
+              "ligne-noun"
+            ],
+            "gloss_ru": "онлайн"
+          }
+        ],
+        "note_ru": "Puisque: причина, известная обоим, «раз уж». Parce que сообщает новую.",
+        "audio": "audio/dialogues/b1-m17-l4/d06.mp3"
+      },
+      {
+        "id": "b1-m17-l4-d07",
+        "translation_ru": "Да, благодаря нашему учителю информатики.",
+        "speaker": "Директор",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "grâce",
+            "lemma_ids": [
+              "grâce-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "благодаря"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "notre",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наш"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "professeur",
+            "lemma_ids": [
+              "professeur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "преподаватель"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "informatique",
+            "lemma_ids": [
+              "informatique-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "информатика",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t3",
+              "d07-t4"
+            ],
+            "lemma_ids": [
+              "grâce-noun",
+              "à-prep"
+            ],
+            "gloss_ru": "благодаря"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m17-l4/d07.mp3"
+      },
+      {
+        "id": "b1-m17-l4-d08",
+        "translation_ru": "Дети расстроятся: они уже готовили санки!",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "vont",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "идут"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "être",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "быть"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "déçus",
+            "lemma_ids": [
+              "déçu-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "разочарованные"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "ils",
+            "lemma_ids": [
+              "ils-pron"
+            ],
+            "gloss_ru": "они"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "préparaient",
+            "lemma_ids": [
+              "préparer-verb"
+            ],
+            "form_ru": "imparfait, ils",
+            "gloss_ru": "готовили"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "déjà",
+            "lemma_ids": [
+              "déjà-adv"
+            ],
+            "gloss_ru": "уже"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "luge",
+            "lemma_ids": [],
+            "gloss_ru": "санки"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "near_future",
+            "token_ids": [
+              "d08-t3",
+              "d08-t4"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "être-verb"
+            ],
+            "gloss_ru": "будут"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m17-l4/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "b1-m17-l4-q001",
+      "b1-m17-l4-q002",
+      "b1-m17-l4-q003",
+      "b1-m17-l4-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "b1-m17-l4-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Почему закрыта школа?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Из-за снега"
+        },
+        {
+          "id": "b",
+          "text": "Из-за забастовки"
+        },
+        {
+          "id": "c",
+          "text": "Из-за ремонта"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« À cause de la neige. »"
+    },
+    {
+      "id": "b1-m17-l4-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Когда будет экзамен?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В понедельник"
+        },
+        {
+          "id": "b",
+          "text": "Завтра"
+        },
+        {
+          "id": "c",
+          "text": "Через неделю"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Reporté à lundi. »"
+    },
+    {
+      "id": "b1-m17-l4-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Благодаря кому будут онлайн-занятия?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Учителю информатики"
+        },
+        {
+          "id": "b",
+          "text": "Мэру"
+        },
+        {
+          "id": "c",
+          "text": "Родителям"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Notre professeur d'informatique. »"
+    },
+    {
+      "id": "b1-m17-l4-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Дети Андрия обрадуются занятиям.",
+      "answer": false,
+      "explanation_ru": "« Mes enfants vont être déçus. »"
+    },
+    {
+      "id": "b1-m17-l4-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ la pluie, le match est annulé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "À cause de"
+        },
+        {
+          "id": "b",
+          "text": "Grâce à"
+        },
+        {
+          "id": "c",
+          "text": "Parce que"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Плохая причина + существительное."
+    },
+    {
+      "id": "b1-m17-l4-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ à toi, j'ai réussi !",
+      "options": [
+        {
+          "id": "a",
+          "text": "Grâce"
+        },
+        {
+          "id": "b",
+          "text": "À cause"
+        },
+        {
+          "id": "c",
+          "text": "Parce"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Хорошая причина."
+    },
+    {
+      "id": "b1-m17-l4-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il ne vient pas ___ il est malade.",
+      "options": [
+        {
+          "id": "a",
+          "text": "parce qu'"
+        },
+        {
+          "id": "b",
+          "text": "à cause d'"
+        },
+        {
+          "id": "c",
+          "text": "grâce à"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Дальше глагол."
+    },
+    {
+      "id": "b1-m17-l4-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ il neige, les bus ne roulent pas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comme"
+        },
+        {
+          "id": "b",
+          "text": "Car"
+        },
+        {
+          "id": "c",
+          "text": "Donc"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Причина в начале."
+    },
+    {
+      "id": "b1-m17-l4-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ tu le sais déjà, je ne répète pas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Puisque"
+        },
+        {
+          "id": "b",
+          "text": "Car"
+        },
+        {
+          "id": "c",
+          "text": "À cause de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Известная причина: «раз»."
+    },
+    {
+      "id": "b1-m17-l4-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la cause",
+          "right": "причина"
+        },
+        {
+          "id": "p2",
+          "left": "la conséquence",
+          "right": "последствие"
+        },
+        {
+          "id": "p3",
+          "left": "empêcher",
+          "right": "мешать"
+        },
+        {
+          "id": "p4",
+          "left": "provoquer",
+          "right": "вызывать"
+        },
+        {
+          "id": "p5",
+          "left": "le dégât",
+          "right": "ущерб"
+        }
+      ],
+      "explanation_ru": "Dégât почти всегда во множественном: les dégâts."
+    },
+    {
+      "id": "b1-m17-l4-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините связку и продолжение.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "à cause de",
+          "right": "la neige"
+        },
+        {
+          "id": "p2",
+          "left": "parce qu'",
+          "right": "il neige"
+        },
+        {
+          "id": "p3",
+          "left": "grâce au",
+          "right": "soleil"
+        },
+        {
+          "id": "p4",
+          "left": "c'est pourquoi",
+          "right": "je reste chez moi"
+        }
+      ],
+      "explanation_ru": "Существительное или целая фраза?"
+    },
+    {
+      "id": "b1-m17-l4-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il est {1} fatigué {2} il s'endort debout.",
+      "text_ru": "Он так устал, что засыпает стоя.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "si"
+        },
+        {
+          "id": "b",
+          "text": "qu'"
+        },
+        {
+          "id": "c",
+          "text": "tellement de"
+        },
+        {
+          "id": "d",
+          "text": "que de"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Si … que."
+    },
+    {
+      "id": "b1-m17-l4-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le bruit m'{1} {2} dormir.",
+      "text_ru": "Шум мешает мне спать.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "empêche"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "empêcher"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Empêcher de + инфинитив."
+    },
+    {
+      "id": "b1-m17-l4-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Благодаря волонтёрам у всех была крыша над головой.",
+      "answer": true,
+      "explanation_ru": "« Personne n'a dormi dehors. »"
+    },
+    {
+      "id": "b1-m17-l4-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il a eu un accident à cause ___ verglas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "du"
+        },
+        {
+          "id": "b",
+          "text": "de le"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "De + le = du."
+    },
+    {
+      "id": "b1-m17-l4-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Grâce ___ médecins, elle va mieux.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aux"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "À + les = aux."
+    },
+    {
+      "id": "b1-m17-l4-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il a raté le bus, ___ il est en retard.",
+      "options": [
+        {
+          "id": "a",
+          "text": "donc"
+        },
+        {
+          "id": "b",
+          "text": "car"
+        },
+        {
+          "id": "c",
+          "text": "puisque"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Следствие."
+    },
+    {
+      "id": "b1-m17-l4-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La tempête a ___ des dégâts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "provoqué"
+        },
+        {
+          "id": "b",
+          "text": "permis"
+        },
+        {
+          "id": "c",
+          "text": "empêché"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Provoquer."
+    },
+    {
+      "id": "b1-m17-l4-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il y a tellement ___ monde que je ne vois rien.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tellement de."
+    },
+    {
+      "id": "b1-m17-l4-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Cette application me permet ___ apprendre partout.",
+      "options": [
+        {
+          "id": "a",
+          "text": "d'"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "—"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Permettre de."
+    },
+    {
+      "id": "b1-m17-l4-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} tu as fini, tu {2} partir.",
+      "text_ru": "Раз ты закончил, можешь идти.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Puisque"
+        },
+        {
+          "id": "b",
+          "text": "peux"
+        },
+        {
+          "id": "c",
+          "text": "Car"
+        },
+        {
+          "id": "d",
+          "text": "peut"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Известная причина."
+    },
+    {
+      "id": "b1-m17-l4-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il n'a pas plu ; c'est {1} les agriculteurs sont {2}.",
+      "text_ru": "Дождя не было, поэтому фермеры обеспокоены.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "pourquoi"
+        },
+        {
+          "id": "b",
+          "text": "inquiets"
+        },
+        {
+          "id": "c",
+          "text": "parce que"
+        },
+        {
+          "id": "d",
+          "text": "inquiètes"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "C'est pourquoi."
+    },
+    {
+      "id": "b1-m17-l4-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "La {1} a {2} des problèmes d'eau.",
+      "text_ru": "Засуха вызвала проблемы с водой.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "sécheresse"
+        },
+        {
+          "id": "b",
+          "text": "entraîné"
+        },
+        {
+          "id": "c",
+          "text": "inondation"
+        },
+        {
+          "id": "d",
+          "text": "empêché"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Entraîner: влечь за собой."
+    },
+    {
+      "id": "b1-m17-l4-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините причину и следствие.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Il a trop mangé,",
+          "right": "donc il a mal au ventre."
+        },
+        {
+          "id": "p2",
+          "left": "Il a bien travaillé,",
+          "right": "donc il a réussi."
+        },
+        {
+          "id": "p3",
+          "left": "Il n'a pas dormi,",
+          "right": "donc il est fatigué."
+        },
+        {
+          "id": "p4",
+          "left": "Il a perdu sa clé,",
+          "right": "donc il est dehors."
+        }
+      ],
+      "explanation_ru": "Donc связывает готовые пары."
+    },
+    {
+      "id": "b1-m17-l4-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После à cause de стоит глагол.",
+      "answer": false,
+      "explanation_ru": "Существительное или местоимение: à cause de toi."
+    },
+    {
+      "id": "b1-m17-l4-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Grâce à говорят о хорошей причине.",
+      "answer": true,
+      "explanation_ru": "Grâce à vous !"
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "b1-m17-l4-q011",
+      "b1-m17-l4-q012",
+      "b1-m17-l4-q013",
+      "b1-m17-l4-q014",
+      "b1-m17-l4-q015",
+      "b1-m17-l4-q016",
+      "b1-m17-l4-q017",
+      "b1-m17-l4-q018",
+      "b1-m17-l4-q019",
+      "b1-m17-l4-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "b1-m17-l4-q031",
+          "b1-m17-l4-q032",
+          "b1-m17-l4-q033",
+          "b1-m17-l4-q034",
+          "b1-m17-l4-q035",
+          "b1-m17-l4-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "b1-m17-l4-q037",
+          "b1-m17-l4-q038",
+          "b1-m17-l4-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "b1-m17-l4-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "b1-m17-l4-q041",
+          "b1-m17-l4-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

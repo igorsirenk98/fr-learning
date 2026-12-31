@@ -1,0 +1,2597 @@
+{
+  "schema_version": 1,
+  "id": "a1-m1-l2",
+  "title_ru": "Кто это?",
+  "title_fr": "Qui est-ce ?",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m1-l2-s01",
+        "translation_ru": "Вот Олена. Это подруга.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Voici",
+            "lemma_ids": [
+              "voici-prep"
+            ],
+            "gloss_ru": "вот"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "Olena",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "одна, какая-то",
+            "note_ru": "Неопределённый артикль женского рода."
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "amie",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "gloss_ru": "подруга",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t4",
+              "s01-t5"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "После c'est перед существительным нужен артикль: c'est une amie, c'est un livre.",
+        "audio": "audio/dialogues/a1-m1-l2/s01.mp3"
+      },
+      {
+        "id": "a1-m1-l2-s02",
+        "translation_ru": "Она украинка.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "ukrainienne",
+            "lemma_ids": [
+              "ukrainien-adj"
+            ],
+            "gloss_ru": "украинка",
+            "form_ru": "женский род",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "После il est и elle est национальность и профессия стоят без артикля.",
+        "audio": "audio/dialogues/a1-m1-l2/s02.mp3"
+      },
+      {
+        "id": "a1-m1-l2-s03",
+        "translation_ru": "Она работает поваром в ресторане.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "cuisinière",
+            "lemma_ids": [
+              "cuisinier-noun"
+            ],
+            "gloss_ru": "повар",
+            "number": "sg"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "один, какой-то",
+            "note_ru": "Неопределённый артикль мужского рода."
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "restaurant",
+            "lemma_ids": [
+              "restaurant-noun"
+            ],
+            "gloss_ru": "ресторан",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Женские профессии часто меняют окончание: cuisinier и cuisinière, serveur и serveuse, acteur и actrice.",
+        "audio": "audio/dialogues/a1-m1-l2/s03.mp3"
+      },
+      {
+        "id": "a1-m1-l2-s04",
+        "translation_ru": "А это кто? Это Жюльен, коллега.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "а"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "он, а он",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "кто"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "есть это"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "Julien",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "один, какой-то",
+            "note_ru": "Неопределённый артикль мужского рода."
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "collègue",
+            "lemma_ids": [
+              "collègue-noun"
+            ],
+            "gloss_ru": "коллега",
+            "number": "sg",
+            "gender": "m",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t4",
+              "s04-t5"
+            ],
+            "lemma_ids": [
+              "qui-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "кто это"
+          },
+          {
+            "unit_id": "s04-u2",
+            "type": "expression",
+            "token_ids": [
+              "s04-t7",
+              "s04-t8"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l2/s04.mp3"
+      },
+      {
+        "id": "a1-m1-l2-s05",
+        "translation_ru": "Он официант, но он ещё и студент.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "serveur",
+            "lemma_ids": [
+              "serveur-noun"
+            ],
+            "gloss_ru": "официант",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "aussi",
+            "lemma_ids": [
+              "aussi-adv"
+            ],
+            "gloss_ru": "ещё и, также"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "étudiant",
+            "lemma_ids": [
+              "étudiant-noun"
+            ],
+            "gloss_ru": "студент",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l2/s05.mp3"
+      },
+      {
+        "id": "a1-m1-l2-s06",
+        "translation_ru": "У Олены и Жюльена есть друзья-французы.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Olena",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "Julien",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "ont",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "gloss_ru": "имеют",
+            "form_ru": "настоящее время, ils"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(несколько, какие-то)",
+            "note_ru": "Неопределённый артикль множественного числа."
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "amis",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "gloss_ru": "друзья",
+            "number": "pl"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "français",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "французские",
+            "form_ru": "множественное число",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Des amis читается слитно, со звуком [z]: [dezami]. А конечная -s в amis не читается.",
+        "audio": "audio/dialogues/a1-m1-l2/s06.mp3"
+      },
+      {
+        "id": "a1-m1-l2-s07",
+        "translation_ru": "Это журналисты.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, ils"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(несколько, какие-то)",
+            "note_ru": "Неопределённый артикль множественного числа."
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "journalistes",
+            "lemma_ids": [
+              "journaliste-noun"
+            ],
+            "gloss_ru": "журналисты",
+            "number": "pl",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t1",
+              "s07-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)",
+            "note_ru": "Множественное число от c'est."
+          }
+        ],
+        "note_ru": "Об одном говорят c'est, о нескольких ce sont.",
+        "audio": "audio/dialogues/a1-m1-l2/s07.mp3"
+      },
+      {
+        "id": "a1-m1-l2-s08",
+        "translation_ru": "Они работают в Лионе.",
+        "tokens": [
+          {
+            "token_id": "s08-t1",
+            "surface": "Ils",
+            "lemma_ids": [
+              "ils-pron"
+            ],
+            "gloss_ru": "они"
+          },
+          {
+            "token_id": "s08-t2",
+            "surface": "travaillent",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "gloss_ru": "работают",
+            "form_ru": "настоящее время, ils"
+          },
+          {
+            "token_id": "s08-t3",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s08-t4",
+            "surface": "Lyon",
+            "lemma_ids": [],
+            "gloss_ru": "Лион",
+            "glue_next": true
+          },
+          {
+            "token_id": "s08-t5",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Окончание -ent у глаголов не читается: travaille и travaillent звучат одинаково.",
+        "audio": "audio/dialogues/a1-m1-l2/s08.mp3"
+      },
+      {
+        "id": "a1-m1-l2-s09",
+        "translation_ru": "Ресторан маленький. Это украинский ресторан.",
+        "tokens": [
+          {
+            "token_id": "s09-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(определённый артикль)",
+            "note_ru": "Определённый артикль мужского рода: речь о чём-то известном."
+          },
+          {
+            "token_id": "s09-t2",
+            "surface": "restaurant",
+            "lemma_ids": [
+              "restaurant-noun"
+            ],
+            "gloss_ru": "ресторан",
+            "number": "sg"
+          },
+          {
+            "token_id": "s09-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s09-t4",
+            "surface": "petit",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "gloss_ru": "маленький",
+            "glue_next": true
+          },
+          {
+            "token_id": "s09-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s09-t6",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s09-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s09-t8",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "один, какой-то",
+            "note_ru": "Неопределённый артикль мужского рода."
+          },
+          {
+            "token_id": "s09-t9",
+            "surface": "restaurant",
+            "lemma_ids": [
+              "restaurant-noun"
+            ],
+            "gloss_ru": "ресторан",
+            "number": "sg"
+          },
+          {
+            "token_id": "s09-t10",
+            "surface": "ukrainien",
+            "lemma_ids": [
+              "ukrainien-adj"
+            ],
+            "gloss_ru": "украинский",
+            "glue_next": true
+          },
+          {
+            "token_id": "s09-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s09-u1",
+            "type": "expression",
+            "token_ids": [
+              "s09-t6",
+              "s09-t7"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "Le restaurant: тот, о котором уже говорили. Un restaurant: какой-то, один из многих.",
+        "audio": "audio/dialogues/a1-m1-l2/s09.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "acteur-noun",
+        "example_fr": "Paul est acteur.",
+        "example_ru": "Поль актёр.",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-acteur-noun.mp3"
+      },
+      {
+        "lemma_id": "cuisinier-noun",
+        "example_fr": "Mon frère est cuisinier.",
+        "example_ru": "Мой брат повар.",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-cuisinier-noun.mp3"
+      },
+      {
+        "lemma_id": "serveur-noun",
+        "example_fr": "Le serveur est français.",
+        "example_ru": "Официант француз.",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-serveur-noun.mp3"
+      },
+      {
+        "lemma_id": "journaliste-noun",
+        "example_fr": "Elle est journaliste.",
+        "example_ru": "Она журналистка.",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-journaliste-noun.mp3"
+      },
+      {
+        "lemma_id": "collègue-noun",
+        "example_fr": "C'est une collègue.",
+        "example_ru": "Это коллега.",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-collegue-noun.mp3"
+      },
+      {
+        "lemma_id": "restaurant-noun",
+        "example_fr": "Le restaurant est petit.",
+        "example_ru": "Ресторан маленький.",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-restaurant-noun.mp3"
+      },
+      {
+        "lemma_id": "cadeau-noun",
+        "example_fr": "C'est un cadeau.",
+        "example_ru": "Это подарок.",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-cadeau-noun.mp3"
+      },
+      {
+        "lemma_id": "livre-noun",
+        "example_fr": "J'ai un livre français.",
+        "example_ru": "У меня есть французская книга.",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-livre-noun.mp3"
+      },
+      {
+        "lemma_id": "fleur-noun",
+        "example_fr": "C'est une fleur.",
+        "example_ru": "Это цветок.",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-fleur-noun.mp3"
+      },
+      {
+        "lemma_id": "travailler-verb",
+        "example_fr": "Ils travaillent à Lyon.",
+        "example_ru": "Они работают в Лионе.",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-travailler-verb.mp3"
+      },
+      {
+        "lemma_id": "petit-adj",
+        "example_fr": "Le restaurant est petit.",
+        "example_ru": "Ресторан маленький.",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-petit-adj.mp3"
+      },
+      {
+        "lemma_id": "qui-pron",
+        "example_fr": "Qui est-ce ?",
+        "example_ru": "Кто это?",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-qui-pron.mp3"
+      },
+      {
+        "lemma_id": "que-pron",
+        "example_fr": "Qu'est-ce que c'est ?",
+        "example_ru": "Что это?",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-que-pron.mp3"
+      },
+      {
+        "lemma_id": "lui-pron",
+        "example_fr": "Et lui, il est médecin.",
+        "example_ru": "А он врач.",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-lui-pron.mp3"
+      },
+      {
+        "lemma_id": "le-det",
+        "example_fr": "Le livre est petit.",
+        "example_ru": "Книга маленькая.",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-le-det.mp3"
+      },
+      {
+        "lemma_id": "dans-prep",
+        "example_fr": "Il travaille dans un restaurant.",
+        "example_ru": "Он работает в ресторане.",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-dans-prep.mp3"
+      },
+      {
+        "lemma_id": "pour-prep",
+        "example_fr": "C'est un cadeau pour Marie.",
+        "example_ru": "Это подарок для Мари.",
+        "example_audio": "audio/dialogues/a1-m1-l2/ex-pour-prep.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m1-l2-g01",
+        "title_ru": "Артикли un, une, des",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Почти перед каждым существительным стоит артикль. Un, une, des ставят, когда называют что-то впервые: «один, какой-то»."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "un",
+                "livre",
+                "книга (м. р.)"
+              ],
+              [
+                "une",
+                "fleur",
+                "цветок (ж. р.)"
+              ],
+              [
+                "des",
+                "livres, fleurs",
+                "мн. число"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Род во французском и русском часто не совпадает: un livre мужского рода, une fleur женского. Учите слово сразу с артиклем."
+          }
+        ]
+      },
+      {
+        "id": "a1-m1-l2-g02",
+        "title_ru": "C'est или il est",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "C'est ставят перед именем и перед существительным с артиклем. Il est и elle est ставят перед профессией и национальностью без артикля."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "C'est Julien. C'est un collègue.",
+                "ru": "Это Жюльен. Это коллега."
+              },
+              {
+                "fr": "Il est serveur. Il est français.",
+                "ru": "Он официант. Он француз."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Проверьте себя: видите un, une, des или имя, говорите c'est. Для нескольких людей или предметов: ce sont."
+          }
+        ]
+      },
+      {
+        "id": "a1-m1-l2-g03",
+        "title_ru": "Профессии: мужчина и женщина",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "étudiant",
+                "étudiante",
+                "+ e"
+              ],
+              [
+                "cuisinier",
+                "cuisinière",
+                "-ier, -ière"
+              ],
+              [
+                "serveur",
+                "serveuse",
+                "-eur, -euse"
+              ],
+              [
+                "acteur",
+                "actrice",
+                "-teur, -trice"
+              ],
+              [
+                "journaliste",
+                "journaliste",
+                "не меняется"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "От буквы -e в конце оживает согласная: в étudiant последняя t молчит, в étudiante она слышна."
+          }
+        ]
+      },
+      {
+        "id": "a1-m1-l2-g04",
+        "title_ru": "Вопросы о людях и предметах",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Qui est-ce ?",
+                "ru": "Кто это?"
+              },
+              {
+                "fr": "Qu'est-ce que c'est ?",
+                "ru": "Что это?"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Qu'est-ce que c'est пишется длинно, а звучит коротко: [kɛskəsɛ]. Запоминайте его как одно слово."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Кто пришёл в гости?",
+    "lines": [
+      {
+        "id": "a1-m1-l2-d01",
+        "translation_ru": "А это кто? Это коллега?",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "кто"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "есть это"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "одна, какая-то",
+            "note_ru": "Неопределённый артикль женского рода."
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "collègue",
+            "lemma_ids": [
+              "collègue-noun"
+            ],
+            "gloss_ru": "коллега",
+            "number": "sg",
+            "gender": "f"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t1",
+              "d01-t2"
+            ],
+            "lemma_ids": [
+              "qui-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "кто это"
+          },
+          {
+            "unit_id": "d01-u2",
+            "type": "expression",
+            "token_ids": [
+              "d01-t4",
+              "d01-t5"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l2/d01.mp3"
+      },
+      {
+        "id": "a1-m1-l2-d02",
+        "translation_ru": "Нет, это подруга. Её зовут Мари.",
+        "speaker": "Клэр",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "одна, какая-то",
+            "note_ru": "Неопределённый артикль женского рода."
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "amie",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "gloss_ru": "подруга",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут",
+            "form_ru": "настоящее время, je, il"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "Marie",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t3",
+              "d02-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          },
+          {
+            "unit_id": "d02-u2",
+            "type": "reflexive",
+            "token_ids": [
+              "d02-t9",
+              "d02-t10"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут (её)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l2/d02.mp3"
+      },
+      {
+        "id": "a1-m1-l2-d03",
+        "translation_ru": "Она актриса?",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "actrice",
+            "lemma_ids": [
+              "acteur-noun"
+            ],
+            "gloss_ru": "актриса",
+            "number": "sg"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Чтобы задать вопрос, достаточно поднять голос в конце. Порядок слов не меняется.",
+        "audio": "audio/dialogues/a1-m1-l2/d03.mp3"
+      },
+      {
+        "id": "a1-m1-l2-d04",
+        "translation_ru": "Нет, она журналистка. А это Поль, друг Мари.",
+        "speaker": "Клэр",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "journaliste",
+            "lemma_ids": [
+              "journaliste-noun"
+            ],
+            "gloss_ru": "журналистка",
+            "number": "sg",
+            "gender": "f",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "а"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "он, а он",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "Paul",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "один, какой-то",
+            "note_ru": "Неопределённый артикль мужского рода."
+          },
+          {
+            "token_id": "d04-t15",
+            "surface": "ami",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "gloss_ru": "друг",
+            "number": "sg"
+          },
+          {
+            "token_id": "d04-t16",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "(чей?) Мари"
+          },
+          {
+            "token_id": "d04-t17",
+            "surface": "Marie",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t18",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t10",
+              "d04-t11"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "Un ami de Marie: «друг Мари». Принадлежность показывает de.",
+        "audio": "audio/dialogues/a1-m1-l2/d04.mp3"
+      },
+      {
+        "id": "a1-m1-l2-d05",
+        "translation_ru": "А что это? Это подарок?",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "а"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "есть это"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "один, какой-то",
+            "note_ru": "Неопределённый артикль мужского рода."
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "cadeau",
+            "lemma_ids": [
+              "cadeau-noun"
+            ],
+            "gloss_ru": "подарок",
+            "number": "sg"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t2",
+              "d05-t3",
+              "d05-t4",
+              "d05-t5",
+              "d05-t6"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "что это"
+          },
+          {
+            "unit_id": "d05-u2",
+            "type": "expression",
+            "token_ids": [
+              "d05-t8",
+              "d05-t9"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "Qui est-ce спрашивает о человеке, qu'est-ce que c'est о предмете.",
+        "audio": "audio/dialogues/a1-m1-l2/d05.mp3"
+      },
+      {
+        "id": "a1-m1-l2-d06",
+        "translation_ru": "Да, это книга для Мари.",
+        "speaker": "Клэр",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "один, какой-то",
+            "note_ru": "Неопределённый артикль мужского рода."
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "livre",
+            "lemma_ids": [
+              "livre-noun"
+            ],
+            "gloss_ru": "книга",
+            "number": "sg"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "Marie",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t3",
+              "d06-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l2/d06.mp3"
+      },
+      {
+        "id": "a1-m1-l2-d07",
+        "translation_ru": "А у меня цветы!",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "а"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "(у) меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "gloss_ru": "имею",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(несколько, какие-то)",
+            "note_ru": "Неопределённый артикль множественного числа."
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "fleurs",
+            "lemma_ids": [
+              "fleur-noun"
+            ],
+            "gloss_ru": "цветы",
+            "number": "pl"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l2/d07.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m1-l2-q001",
+      "a1-m1-l2-q002",
+      "a1-m1-l2-q003",
+      "a1-m1-l2-q004",
+      "a1-m1-l2-q005"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m1-l2-q001",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Мари коллега Клэр.",
+      "answer": false,
+      "explanation_ru": "Клэр отвечает: « Non, c'est une amie. » Мари её подруга."
+    },
+    {
+      "id": "a1-m1-l2-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто Мари по профессии?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Журналистка"
+        },
+        {
+          "id": "b",
+          "text": "Актриса"
+        },
+        {
+          "id": "c",
+          "text": "Врач"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Elle est journaliste. »"
+    },
+    {
+      "id": "a1-m1-l2-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто такой Поль?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Друг Мари"
+        },
+        {
+          "id": "b",
+          "text": "Брат Клэр"
+        },
+        {
+          "id": "c",
+          "text": "Коллега Андрия"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« C'est Paul, un ami de Marie. »"
+    },
+    {
+      "id": "a1-m1-l2-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что подарит Клэр?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Книгу"
+        },
+        {
+          "id": "b",
+          "text": "Цветы"
+        },
+        {
+          "id": "c",
+          "text": "Билет"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« C'est un livre pour Marie. » Livre значит «книга»."
+    },
+    {
+      "id": "a1-m1-l2-q005",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "У Андрия есть цветы.",
+      "answer": true,
+      "explanation_ru": "Андрий говорит: « Et moi, j'ai des fleurs ! »"
+    },
+    {
+      "id": "a1-m1-l2-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините профессии с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "cuisinier",
+          "right": "повар"
+        },
+        {
+          "id": "p2",
+          "left": "serveur",
+          "right": "официант"
+        },
+        {
+          "id": "p3",
+          "left": "acteur",
+          "right": "актёр"
+        },
+        {
+          "id": "p4",
+          "left": "journaliste",
+          "right": "журналист"
+        },
+        {
+          "id": "p5",
+          "left": "médecin",
+          "right": "врач"
+        }
+      ],
+      "explanation_ru": "Профессии стоит учить сразу парой: serveur и serveuse, acteur и actrice."
+    },
+    {
+      "id": "a1-m1-l2-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите артикль.",
+      "prompt_fr": "C'est ___ amie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "une"
+        },
+        {
+          "id": "b",
+          "text": "un"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Amie женского рода, поэтому une."
+    },
+    {
+      "id": "a1-m1-l2-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите артикль.",
+      "prompt_fr": "C'est ___ livre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "un"
+        },
+        {
+          "id": "b",
+          "text": "une"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Livre («книга») мужского рода, хотя в русском переводе женский."
+    },
+    {
+      "id": "a1-m1-l2-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Она актриса»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est actrice."
+        },
+        {
+          "id": "b",
+          "text": "Elle est une acteur."
+        },
+        {
+          "id": "c",
+          "text": "C'est actrice."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После elle est профессия стоит без артикля и в женской форме."
+    },
+    {
+      "id": "a1-m1-l2-q015",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} une amie. {2} est journaliste.",
+      "text_ru": "Это подруга. Она журналистка.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "C'est"
+        },
+        {
+          "id": "b",
+          "text": "Elle"
+        },
+        {
+          "id": "c",
+          "text": "Ce sont"
+        },
+        {
+          "id": "d",
+          "text": "Il"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Перед артиклем c'est, перед профессией без артикля elle est."
+    },
+    {
+      "id": "a1-m1-l2-q016",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "___ des collègues.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce sont"
+        },
+        {
+          "id": "b",
+          "text": "C'est"
+        },
+        {
+          "id": "c",
+          "text": "Il est"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Коллег несколько, поэтому ce sont."
+    },
+    {
+      "id": "a1-m1-l2-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините мужскую и женскую форму.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "acteur",
+          "right": "actrice"
+        },
+        {
+          "id": "p2",
+          "left": "cuisinier",
+          "right": "cuisinière"
+        },
+        {
+          "id": "p3",
+          "left": "serveur",
+          "right": "serveuse"
+        },
+        {
+          "id": "p4",
+          "left": "ami",
+          "right": "amie"
+        },
+        {
+          "id": "p5",
+          "left": "étudiant",
+          "right": "étudiante"
+        }
+      ],
+      "explanation_ru": "Чаще всего добавляется -e, но есть особые пары: -eur и -rice или -euse, -ier и -ière."
+    },
+    {
+      "id": "a1-m1-l2-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Olena et Julien {1} {2} amis français.",
+      "text_ru": "У Олены и Жюльена есть друзья-французы.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ont"
+        },
+        {
+          "id": "b",
+          "text": "des"
+        },
+        {
+          "id": "c",
+          "text": "sont"
+        },
+        {
+          "id": "d",
+          "text": "un"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "«У них есть»: ils ont. Друзей несколько, поэтому des."
+    },
+    {
+      "id": "a1-m1-l2-q019",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Жюльен работает официантом и ещё учится.",
+      "answer": true,
+      "explanation_ru": "В тексте: « Il est serveur, mais il est aussi étudiant. »"
+    },
+    {
+      "id": "a1-m1-l2-q020",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить «Кто это?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Qui est-ce ?"
+        },
+        {
+          "id": "b",
+          "text": "Qu'est-ce que c'est ?"
+        },
+        {
+          "id": "c",
+          "text": "Qui es-tu ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Qui: кто. Qu'est-ce que c'est спрашивает о предмете, а qui es-tu значит «кто ты»."
+    },
+    {
+      "id": "a1-m1-l2-q021",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ils {1} dans {2} restaurant.",
+      "text_ru": "Они работают в ресторане.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "travaillent"
+        },
+        {
+          "id": "b",
+          "text": "un"
+        },
+        {
+          "id": "c",
+          "text": "travaille"
+        },
+        {
+          "id": "d",
+          "text": "une"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ils требует окончания -ent. Restaurant мужского рода."
+    },
+    {
+      "id": "a1-m1-l2-q022",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Поставьте во множественное число: une fleur → des …",
+      "prompt_fr": "des ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "fleurs"
+        },
+        {
+          "id": "b",
+          "text": "fleur"
+        },
+        {
+          "id": "c",
+          "text": "fleures"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Множественное число обычно получает -s. Она не читается."
+    },
+    {
+      "id": "a1-m1-l2-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите артикль.",
+      "prompt_fr": "C'est ___ fleur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "une"
+        },
+        {
+          "id": "b",
+          "text": "un"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Fleur женского рода: une fleur."
+    },
+    {
+      "id": "a1-m1-l2-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите артикль.",
+      "prompt_fr": "Ce sont ___ livres.",
+      "options": [
+        {
+          "id": "a",
+          "text": "des"
+        },
+        {
+          "id": "b",
+          "text": "un"
+        },
+        {
+          "id": "c",
+          "text": "une"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Livres во множественном числе, поэтому des."
+    },
+    {
+      "id": "a1-m1-l2-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "___ est serveur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il"
+        },
+        {
+          "id": "b",
+          "text": "C'"
+        },
+        {
+          "id": "c",
+          "text": "Ce"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Профессия без артикля, значит il est."
+    },
+    {
+      "id": "a1-m1-l2-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "___ un ami de Marie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C'est"
+        },
+        {
+          "id": "b",
+          "text": "Il est"
+        },
+        {
+          "id": "c",
+          "text": "Ce sont"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед существительным с артиклем говорят c'est."
+    },
+    {
+      "id": "a1-m1-l2-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить «Что это?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Qu'est-ce que c'est ?"
+        },
+        {
+          "id": "b",
+          "text": "Qui est-ce ?"
+        },
+        {
+          "id": "c",
+          "text": "Qui est Marie ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Qu'est-ce que спрашивает о предмете, qui о человеке."
+    },
+    {
+      "id": "a1-m1-l2-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Ils ___ à Lyon.",
+      "options": [
+        {
+          "id": "a",
+          "text": "travaillent"
+        },
+        {
+          "id": "b",
+          "text": "travaille"
+        },
+        {
+          "id": "c",
+          "text": "travaillons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С ils глаголы на -er оканчиваются на -ent."
+    },
+    {
+      "id": "a1-m1-l2-q037",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Он повар»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est cuisinier."
+        },
+        {
+          "id": "b",
+          "text": "C'est cuisinier."
+        },
+        {
+          "id": "c",
+          "text": "Il est cuisinière."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После il est профессия без артикля. Cuisinière говорят о женщине."
+    },
+    {
+      "id": "a1-m1-l2-q038",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Вы уже говорили об этом ресторане. Как сказать «Ресторан маленький»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le restaurant est petit."
+        },
+        {
+          "id": "b",
+          "text": "Un restaurant est petit."
+        },
+        {
+          "id": "c",
+          "text": "Des restaurants est petit."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "О том, что уже известно, говорят с определённым артиклем le."
+    },
+    {
+      "id": "a1-m1-l2-q041",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} Paul. {2} est médecin.",
+      "text_ru": "Это Поль. Он врач.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "C'est"
+        },
+        {
+          "id": "b",
+          "text": "Il"
+        },
+        {
+          "id": "c",
+          "text": "Elle"
+        },
+        {
+          "id": "d",
+          "text": "Ce sont"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Имя вводит c'est, профессию называет il est."
+    },
+    {
+      "id": "a1-m1-l2-q042",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'ai {1} frère et {2} sœur.",
+      "text_ru": "У меня есть брат и сестра.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "un"
+        },
+        {
+          "id": "b",
+          "text": "une"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        },
+        {
+          "id": "d",
+          "text": "de"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Frère мужского рода, sœur женского."
+    },
+    {
+      "id": "a1-m1-l2-q043",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Nous avons {1} amis. Ce {2} des journalistes.",
+      "text_ru": "У нас есть друзья. Это журналисты.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "des"
+        },
+        {
+          "id": "b",
+          "text": "sont"
+        },
+        {
+          "id": "c",
+          "text": "est"
+        },
+        {
+          "id": "d",
+          "text": "un"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Несколько людей: des amis, ce sont."
+    },
+    {
+      "id": "a1-m1-l2-q044",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ce n'est {1} un livre, c'est {2} cadeau.",
+      "text_ru": "Это не книга, это подарок.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "pas"
+        },
+        {
+          "id": "b",
+          "text": "un"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "une"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "После c'est артикль в отрицании не меняется: ce n'est pas un livre. На de он меняется после avoir."
+    },
+    {
+      "id": "a1-m1-l2-q045",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle {1} {2} un restaurant.",
+      "text_ru": "Она работает в ресторане.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "travaille"
+        },
+        {
+          "id": "b",
+          "text": "dans"
+        },
+        {
+          "id": "c",
+          "text": "travaillent"
+        },
+        {
+          "id": "d",
+          "text": "et"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Elle travaille. «Внутри, в»: dans."
+    },
+    {
+      "id": "a1-m1-l2-q046",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Et {1}, qui est-ce ? — C'est {2} collègue.",
+      "text_ru": "А он кто? — Это коллега.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "lui"
+        },
+        {
+          "id": "b",
+          "text": "un"
+        },
+        {
+          "id": "c",
+          "text": "il"
+        },
+        {
+          "id": "d",
+          "text": "des"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Отдельно от глагола вместо il говорят lui."
+    },
+    {
+      "id": "a1-m1-l2-q051",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините вопрос с ответом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Qui est-ce ?",
+          "right": "C'est Olena."
+        },
+        {
+          "id": "p2",
+          "left": "Qu'est-ce que c'est ?",
+          "right": "C'est un cadeau."
+        },
+        {
+          "id": "p3",
+          "left": "Vous êtes serveur ?",
+          "right": "Non, je suis cuisinier."
+        },
+        {
+          "id": "p4",
+          "left": "Ils travaillent à Paris ?",
+          "right": "Non, à Lyon."
+        }
+      ],
+      "explanation_ru": "Qui: о человеке. Qu'est-ce que: о предмете."
+    },
+    {
+      "id": "a1-m1-l2-q052",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините единственное и множественное число.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "un ami",
+          "right": "des amis"
+        },
+        {
+          "id": "p2",
+          "left": "une fleur",
+          "right": "des fleurs"
+        },
+        {
+          "id": "p3",
+          "left": "c'est",
+          "right": "ce sont"
+        },
+        {
+          "id": "p4",
+          "left": "il est",
+          "right": "ils sont"
+        }
+      ],
+      "explanation_ru": "Un и une превращаются в des, c'est в ce sont."
+    },
+    {
+      "id": "a1-m1-l2-q061",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В слове travaillent окончание -ent не читается.",
+      "answer": true,
+      "explanation_ru": "Il travaille и ils travaillent звучат одинаково."
+    },
+    {
+      "id": "a1-m1-l2-q062",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Фраза « Il est un médecin » обычно лучше, чем « Il est médecin ».",
+      "answer": false,
+      "explanation_ru": "После il est профессию называют без артикля."
+    },
+    {
+      "id": "a1-m1-l2-q063",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Un и une во множественном числе превращаются в des.",
+      "answer": true,
+      "explanation_ru": "Un ami, une amie, но des amis, des amies."
+    },
+    {
+      "id": "a1-m1-l2-q064",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Qui est-ce ? » спрашивает о предмете.",
+      "answer": false,
+      "explanation_ru": "Qui спрашивает о человеке. О предмете: qu'est-ce que c'est."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m1-l2-q011",
+      "a1-m1-l2-q012",
+      "a1-m1-l2-q013",
+      "a1-m1-l2-q014",
+      "a1-m1-l2-q015",
+      "a1-m1-l2-q016",
+      "a1-m1-l2-q017",
+      "a1-m1-l2-q018",
+      "a1-m1-l2-q019",
+      "a1-m1-l2-q020",
+      "a1-m1-l2-q021",
+      "a1-m1-l2-q022"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m1-l2-q031",
+          "a1-m1-l2-q032",
+          "a1-m1-l2-q033",
+          "a1-m1-l2-q034",
+          "a1-m1-l2-q035",
+          "a1-m1-l2-q036",
+          "a1-m1-l2-q037",
+          "a1-m1-l2-q038"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l2-q041",
+          "a1-m1-l2-q042",
+          "a1-m1-l2-q043",
+          "a1-m1-l2-q044",
+          "a1-m1-l2-q045",
+          "a1-m1-l2-q046"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l2-q051",
+          "a1-m1-l2-q052"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l2-q061",
+          "a1-m1-l2-q062",
+          "a1-m1-l2-q063",
+          "a1-m1-l2-q064"
+        ],
+        "pick": 2
+      }
+    ]
+  }
+}

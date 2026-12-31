@@ -1,0 +1,2610 @@
+{
+  "schema_version": 1,
+  "id": "a2-m7-l2",
+  "title_ru": "Я поехал в Лион",
+  "title_fr": "Je suis allé à Lyon",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m7-l2-s01",
+        "translation_ru": "В прошлые выходные я ездила в Лион с подругой Ниной.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "week-end",
+            "lemma_ids": [
+              "week-end-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "выходные"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "dernier",
+            "lemma_ids": [
+              "dernier-adj"
+            ],
+            "gloss_ru": "последний",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "allée",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "съездила"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "Lyon",
+            "lemma_ids": [],
+            "gloss_ru": "Лион"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "amie",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "подруга"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "Nina",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s01-t6",
+              "s01-t7"
+            ],
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "gloss_ru": "съездила"
+          }
+        ],
+        "note_ru": "Глаголы движения строят прошедшее с être. Говорит женщина, поэтому allée с -e.",
+        "audio": "audio/dialogues/a2-m7-l2/s01.mp3"
+      },
+      {
+        "id": "a2-m7-l2-s02",
+        "translation_ru": "Мы уехали в пятницу вечером и приехали в десять.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "sommes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "parties",
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "уехали"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "vendredi",
+            "lemma_ids": [
+              "vendredi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пятница"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "sommes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "arrivées",
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "приехали"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s02-t2",
+              "s02-t3"
+            ],
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "gloss_ru": "уехали"
+          },
+          {
+            "unit_id": "s02-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s02-t8",
+              "s02-t9"
+            ],
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "gloss_ru": "приехали"
+          }
+        ],
+        "note_ru": "Две женщины: parties, arrivées. С être причастие согласуется, как прилагательное.",
+        "audio": "audio/dialogues/a2-m7-l2/s02.mp3"
+      },
+      {
+        "id": "a2-m7-l2-s03",
+        "translation_ru": "В субботу мы поднялись на Фурвьер, знаменитый холм.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Samedi",
+            "lemma_ids": [
+              "samedi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суббота",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "sommes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "montées",
+            "lemma_ids": [
+              "monter-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "поднялись"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "Fourvière",
+            "lemma_ids": [],
+            "gloss_ru": "Фурвьер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "colline",
+            "lemma_ids": [
+              "colline-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "холм"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "célèbre",
+            "lemma_ids": [
+              "célèbre-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "знаменитая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s03-t4",
+              "s03-t5"
+            ],
+            "lemma_ids": [
+              "monter-verb"
+            ],
+            "gloss_ru": "поднялись"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m7-l2/s03.mp3"
+      },
+      {
+        "id": "a2-m7-l2-s04",
+        "translation_ru": "Нина упала на лестнице, но ничего страшного!",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Nina",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "tombée",
+            "lemma_ids": [
+              "tomber-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "упала"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "escalier",
+            "lemma_ids": [
+              "escalier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лестница",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "grave",
+            "lemma_ids": [
+              "grave-adj"
+            ],
+            "gloss_ru": "серьёзный"
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t9",
+              "s04-t10",
+              "s04-t11",
+              "s04-t12"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "ne-particle",
+              "être-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "это не"
+          },
+          {
+            "unit_id": "s04-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s04-t2",
+              "s04-t3"
+            ],
+            "lemma_ids": [
+              "tomber-verb"
+            ],
+            "gloss_ru": "упала"
+          }
+        ],
+        "note_ru": "Ce n'est pas grave: «ничего страшного».",
+        "audio": "audio/dialogues/a2-m7-l2/s04.mp3"
+      },
+      {
+        "id": "a2-m7-l2-s05",
+        "translation_ru": "Писатель Сент-Экзюпери родился в Лионе в 1900 году.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "écrivain",
+            "lemma_ids": [
+              "écrivain-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "писатель"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "Saint-Exupéry",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "né",
+            "lemma_ids": [
+              "né-adj"
+            ],
+            "gloss_ru": "рождённый"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "Lyon",
+            "lemma_ids": [],
+            "gloss_ru": "Лион"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "1900",
+            "lemma_ids": [],
+            "gloss_ru": "1900 году",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Naître: né. Je suis né en…: «я родился в…».",
+        "audio": "audio/dialogues/a2-m7-l2/s05.mp3"
+      },
+      {
+        "id": "a2-m7-l2-s06",
+        "translation_ru": "Вечером пришли друзья, и мы просидели вместе до полуночи.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "amis",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "друзья"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "venus",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "пришли"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "sommes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "restés",
+            "lemma_ids": [
+              "rester-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "остались"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "ensemble",
+            "lemma_ids": [
+              "ensemble-adv"
+            ],
+            "gloss_ru": "вместе"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "jusqu'",
+            "lemma_ids": [
+              "jusque-prep"
+            ],
+            "gloss_ru": "до",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s06-t15",
+            "surface": "minuit",
+            "lemma_ids": [
+              "minuit-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "полночь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s06-t6",
+              "s06-t7"
+            ],
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "gloss_ru": "пришли"
+          },
+          {
+            "unit_id": "s06-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s06-t10",
+              "s06-t11"
+            ],
+            "lemma_ids": [
+              "rester-verb"
+            ],
+            "gloss_ru": "остались"
+          }
+        ],
+        "note_ru": "Если в компании есть хоть один мужчина, ставят мужской род: restés.",
+        "audio": "audio/dialogues/a2-m7-l2/s06.mp3"
+      },
+      {
+        "id": "a2-m7-l2-s07",
+        "translation_ru": "В воскресенье мы вернулись очень поздно.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Dimanche",
+            "lemma_ids": [
+              "dimanche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "воскресенье",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "sommes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "rentrées",
+            "lemma_ids": [
+              "rentrer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "вернулись"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "tard",
+            "lemma_ids": [
+              "tard-adv"
+            ],
+            "gloss_ru": "поздно",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s07-t4",
+              "s07-t5"
+            ],
+            "lemma_ids": [
+              "rentrer-verb"
+            ],
+            "gloss_ru": "вернулись"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m7-l2/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "aller-verb",
+        "example_fr": "Je vais à la gare.",
+        "example_ru": "Я иду на вокзал.",
+        "example_audio": "audio/dialogues/a2-m7-l2/ex-aller-verb.mp3"
+      },
+      {
+        "lemma_id": "venir-verb",
+        "example_fr": "Je viens de Kyiv.",
+        "example_ru": "Я из Киева.",
+        "example_audio": "audio/dialogues/a2-m7-l2/ex-venir-verb.mp3"
+      },
+      {
+        "lemma_id": "monter-verb",
+        "example_fr": "Je monte dans le wagon et je trouve ma place, côté fenêtre.",
+        "example_ru": "Я сажусь в вагон и нахожу своё место, у окна.",
+        "example_audio": "audio/dialogues/a2-m7-l2/ex-monter-verb.mp3"
+      },
+      {
+        "lemma_id": "descendre-verb",
+        "example_fr": "Vous descendez à la cinquième station.",
+        "example_ru": "Выходите на пятой станции.",
+        "example_audio": "audio/dialogues/a2-m7-l2/ex-descendre-verb.mp3"
+      },
+      {
+        "lemma_id": "entrer-verb",
+        "example_fr": "Il est entré dans la chambre.",
+        "example_ru": "Он вошёл в комнату.",
+        "example_audio": "audio/dialogues/a2-m7-l2/ex-entrer-verb.mp3"
+      },
+      {
+        "lemma_id": "sortir-verb",
+        "example_fr": "Nous sortons rarement le soir et nous ne regardons plus la télévision.",
+        "example_ru": "Вечером мы редко куда-то ходим и больше не смотрим телевизор.",
+        "example_audio": "audio/dialogues/a2-m7-l2/ex-sortir-verb.mp3"
+      },
+      {
+        "lemma_id": "tomber-verb",
+        "example_fr": "Nina est tombée dans l'escalier, mais ce n'est pas grave !",
+        "example_ru": "Нина упала на лестнице, но ничего страшного!",
+        "example_audio": "audio/dialogues/a2-m7-l2/ex-tomber-verb.mp3"
+      },
+      {
+        "lemma_id": "naître-verb",
+        "example_fr": "L'écrivain Saint-Exupéry est né à Lyon en 1900.",
+        "example_ru": "Писатель Сент-Экзюпери родился в Лионе в 1900 году.",
+        "example_audio": "audio/dialogues/a2-m7-l2/ex-naitre-verb.mp3"
+      },
+      {
+        "lemma_id": "mourir-verb",
+        "example_fr": "L'écrivain est mort en France.",
+        "example_ru": "Писатель умер во Франции.",
+        "example_audio": "audio/dialogues/a2-m7-l2/ex-mourir-verb.mp3"
+      },
+      {
+        "lemma_id": "retourner-verb",
+        "example_fr": "Je suis retourné à Lyon.",
+        "example_ru": "Я снова съездил в Лион.",
+        "example_audio": "audio/dialogues/a2-m7-l2/ex-retourner-verb.mp3"
+      },
+      {
+        "lemma_id": "devenir-verb",
+        "example_fr": "Elle est devenue médecin.",
+        "example_ru": "Она стала врачом.",
+        "example_audio": "audio/dialogues/a2-m7-l2/ex-devenir-verb.mp3"
+      },
+      {
+        "lemma_id": "tour-noun",
+        "example_fr": "La tour Eiffel est à Paris.",
+        "example_ru": "Эйфелева башня в Париже.",
+        "example_audio": "audio/dialogues/a2-m7-l2/ex-tour-noun.mp3"
+      },
+      {
+        "lemma_id": "château-noun",
+        "example_fr": "Nous avons visité un château.",
+        "example_ru": "Мы посетили замок.",
+        "example_audio": "audio/dialogues/a2-m7-l2/ex-chateau-noun.mp3"
+      },
+      {
+        "lemma_id": "escalier-noun",
+        "example_fr": "Nina est tombée dans l'escalier, mais ce n'est pas grave !",
+        "example_ru": "Нина упала на лестнице, но ничего страшного!",
+        "example_audio": "audio/dialogues/a2-m7-l2/ex-escalier-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m7-l2-g01",
+        "title_ru": "Кто берёт être",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Глаголы «движения и перемены состояния»: их около пятнадцати."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "пришёл, ушёл",
+                "aller, venir, arriver, partir",
+                "allé, venu, arrivé, parti"
+              ],
+              [
+                "вошёл, вышел",
+                "entrer, sortir, rentrer",
+                "entré, sorti, rentré"
+              ],
+              [
+                "вверх, вниз",
+                "monter, descendre, tomber",
+                "monté, descendu, tombé"
+              ],
+              [
+                "жизнь",
+                "naître, devenir, mourir",
+                "né, devenu, mort"
+              ],
+              [
+                "остался",
+                "rester, retourner",
+                "resté, retourné"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Marcher, courir, voyager тоже движение, но с avoir: j'ai marché, j'ai voyagé."
+          }
+        ]
+      },
+      {
+        "id": "a2-m7-l2-g02",
+        "title_ru": "Согласование",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "он",
+                "il est parti",
+                "-"
+              ],
+              [
+                "она",
+                "elle est partie",
+                "+ e"
+              ],
+              [
+                "они",
+                "ils sont partis",
+                "+ s"
+              ],
+              [
+                "они (ж.)",
+                "elles sont parties",
+                "+ es"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "На слух разницы почти нет: parti, partie, partis звучат одинаково. Следите на письме."
+          }
+        ]
+      },
+      {
+        "id": "a2-m7-l2-g03",
+        "title_ru": "Отрицание",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je ne suis pas sorti.",
+                "ru": "Я не выходил."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Как прошли выходные",
+    "lines": [
+      {
+        "id": "a2-m7-l2-d01",
+        "translation_ru": "Ну что, Оксана, ездила куда-нибудь на выходные?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Oksana",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "es",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "partie",
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "уехал"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "week-end",
+            "lemma_ids": [
+              "week-end-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "выходные"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d01-t6",
+              "d01-t7"
+            ],
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "gloss_ru": "уехал"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m7-l2/d01.mp3"
+      },
+      {
+        "id": "a2-m7-l2-d02",
+        "translation_ru": "Да, я ездила в Лилль с мужем.",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "allée",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "съездила"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "Lille",
+            "lemma_ids": [],
+            "gloss_ru": "Лилль"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d02-t4",
+              "d02-t5"
+            ],
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "gloss_ru": "съездила"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m7-l2/d02.mp3"
+      },
+      {
+        "id": "a2-m7-l2-d03",
+        "translation_ru": "Вы поехали на машине?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "partis",
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "уехали"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "voiture",
+            "lemma_ids": [
+              "voiture-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "машина"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d03-t2",
+              "d03-t3"
+            ],
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "gloss_ru": "уехали"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m7-l2/d03.mp3"
+      },
+      {
+        "id": "a2-m7-l2-d04",
+        "translation_ru": "Нет, поездом. Приехали в субботу утром.",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "avons",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "имеем"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "pris",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "взяли"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "train",
+            "lemma_ids": [
+              "train-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "поезд",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "sommes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "arrivés",
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "приехали"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "samedi",
+            "lemma_ids": [
+              "samedi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суббота"
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d04-t4",
+              "d04-t5"
+            ],
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "gloss_ru": "взяли"
+          },
+          {
+            "unit_id": "d04-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d04-t10",
+              "d04-t11"
+            ],
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "gloss_ru": "приехали"
+          }
+        ],
+        "note_ru": "Prendre с avoir, arriver с être: в одном рассказе встречаются оба.",
+        "audio": "audio/dialogues/a2-m7-l2/d04.mp3"
+      },
+      {
+        "id": "a2-m7-l2-d05",
+        "translation_ru": "А на башню поднимались?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "montés",
+            "lemma_ids": [
+              "monter-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "поднялись"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "tour",
+            "lemma_ids": [
+              "tour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "башня"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d05-t3",
+              "d05-t4"
+            ],
+            "lemma_ids": [
+              "monter-verb"
+            ],
+            "gloss_ru": "поднялись"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m7-l2/d05.mp3"
+      },
+      {
+        "id": "a2-m7-l2-d06",
+        "translation_ru": "Я да, а муж остался внизу!",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "resté",
+            "lemma_ids": [
+              "rester-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "остался"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "bas",
+            "lemma_ids": [
+              "bas-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "низ"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t9",
+              "d06-t10"
+            ],
+            "lemma_ids": [
+              "en-prep",
+              "bas-noun"
+            ],
+            "gloss_ru": "внизу"
+          },
+          {
+            "unit_id": "d06-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d06-t7",
+              "d06-t8"
+            ],
+            "lemma_ids": [
+              "rester-verb"
+            ],
+            "gloss_ru": "остался"
+          }
+        ],
+        "note_ru": "En bas «внизу», en haut «наверху».",
+        "audio": "audio/dialogues/a2-m7-l2/d06.mp3"
+      },
+      {
+        "id": "a2-m7-l2-d07",
+        "translation_ru": "Боится?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "peur",
+            "lemma_ids": [
+              "peur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "страх"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t2",
+              "d07-t3"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "peur-noun"
+            ],
+            "gloss_ru": "страшно"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m7-l2/d07.mp3"
+      },
+      {
+        "id": "a2-m7-l2-d08",
+        "translation_ru": "Да! А я очень быстро спустилась, потому что пошёл дождь.",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "descendue",
+            "lemma_ids": [
+              "descendre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "спустилась"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "vite",
+            "lemma_ids": [
+              "vite-adv"
+            ],
+            "gloss_ru": "быстро",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "parce",
+            "lemma_ids": [
+              "parce-adv"
+            ],
+            "gloss_ru": "потому (в parce que)"
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t14",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d08-t15",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d08-t16",
+            "surface": "plu",
+            "lemma_ids": [
+              "pleuvoir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "шёл дождь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t12",
+              "d08-t13"
+            ],
+            "lemma_ids": [
+              "parce-adv",
+              "que-pron"
+            ],
+            "gloss_ru": "потому что"
+          },
+          {
+            "unit_id": "d08-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d08-t7",
+              "d08-t8"
+            ],
+            "lemma_ids": [
+              "descendre-verb"
+            ],
+            "gloss_ru": "спустилась"
+          },
+          {
+            "unit_id": "d08-u3",
+            "type": "compound_tense",
+            "token_ids": [
+              "d08-t15",
+              "d08-t16"
+            ],
+            "lemma_ids": [
+              "pleuvoir-verb"
+            ],
+            "gloss_ru": "шёл дождь"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m7-l2/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m7-l2-q001",
+      "a2-m7-l2-q002",
+      "a2-m7-l2-q003",
+      "a2-m7-l2-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m7-l2-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Куда ездила Оксана?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В Лилль"
+        },
+        {
+          "id": "b",
+          "text": "В Лион"
+        },
+        {
+          "id": "c",
+          "text": "В Париж"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je suis allée à Lille avec mon mari. »"
+    },
+    {
+      "id": "a2-m7-l2-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "На чём они поехали?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На поезде"
+        },
+        {
+          "id": "b",
+          "text": "На машине"
+        },
+        {
+          "id": "c",
+          "text": "На автобусе"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Nous avons pris le train. »"
+    },
+    {
+      "id": "a2-m7-l2-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто остался внизу?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Муж"
+        },
+        {
+          "id": "b",
+          "text": "Оксана"
+        },
+        {
+          "id": "c",
+          "text": "Никто"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Mon mari est resté en bas ! »"
+    },
+    {
+      "id": "a2-m7-l2-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Пошёл дождь.",
+      "answer": true,
+      "explanation_ru": "« Parce qu'il a plu. »"
+    },
+    {
+      "id": "a2-m7-l2-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle ___ allée au marché.",
+      "options": [
+        {
+          "id": "a",
+          "text": "est"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "ai"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Aller с être."
+    },
+    {
+      "id": "a2-m7-l2-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ mangé à midi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avons"
+        },
+        {
+          "id": "b",
+          "text": "sommes"
+        },
+        {
+          "id": "c",
+          "text": "sont"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Manger с avoir."
+    },
+    {
+      "id": "a2-m7-l2-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "О женщине:",
+      "prompt_fr": "Oksana est ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "partie"
+        },
+        {
+          "id": "b",
+          "text": "parti"
+        },
+        {
+          "id": "c",
+          "text": "partis"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Согласование: -e."
+    },
+    {
+      "id": "a2-m7-l2-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "О сёстрах:",
+      "prompt_fr": "Mes sœurs sont ___ hier.",
+      "options": [
+        {
+          "id": "a",
+          "text": "arrivées"
+        },
+        {
+          "id": "b",
+          "text": "arrivés"
+        },
+        {
+          "id": "c",
+          "text": "arrivée"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Женский род, множественное число."
+    },
+    {
+      "id": "a2-m7-l2-q015",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините глагол с причастием.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "venir",
+          "right": "venu"
+        },
+        {
+          "id": "p2",
+          "left": "naître",
+          "right": "né"
+        },
+        {
+          "id": "p3",
+          "left": "mourir",
+          "right": "mort"
+        },
+        {
+          "id": "p4",
+          "left": "descendre",
+          "right": "descendu"
+        },
+        {
+          "id": "p5",
+          "left": "sortir",
+          "right": "sorti"
+        }
+      ],
+      "explanation_ru": "Mourir и naître: самые необычные."
+    },
+    {
+      "id": "a2-m7-l2-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il {1} tombé et il {2} eu mal.",
+      "text_ru": "Он упал, и ему было больно.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "est"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "ai"
+        },
+        {
+          "id": "d",
+          "text": "es"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Tomber с être, avoir с avoir."
+    },
+    {
+      "id": "a2-m7-l2-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какой глагол берёт avoir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "marcher"
+        },
+        {
+          "id": "b",
+          "text": "aller"
+        },
+        {
+          "id": "c",
+          "text": "partir"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "J'ai marché."
+    },
+    {
+      "id": "a2-m7-l2-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Nous {1} {2} à la maison.",
+      "text_ru": "Мы остались дома. (мужчина и женщина)",
+      "bank": [
+        {
+          "id": "a",
+          "text": "sommes"
+        },
+        {
+          "id": "b",
+          "text": "restés"
+        },
+        {
+          "id": "c",
+          "text": "avons"
+        },
+        {
+          "id": "d",
+          "text": "restées"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Смешанная компания: -és."
+    },
+    {
+      "id": "a2-m7-l2-q019",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Я родилась в Одессе»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je suis née à Odessa."
+        },
+        {
+          "id": "b",
+          "text": "J'ai née à Odessa."
+        },
+        {
+          "id": "c",
+          "text": "Je suis né à Odessa."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Женщина: née."
+    },
+    {
+      "id": "a2-m7-l2-q020",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Marc n'{1} pas {2} hier soir.",
+      "text_ru": "Марк не выходил вчера вечером.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "est"
+        },
+        {
+          "id": "b",
+          "text": "sorti"
+        },
+        {
+          "id": "c",
+          "text": "a"
+        },
+        {
+          "id": "d",
+          "text": "sortie"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "N'est pas sorti."
+    },
+    {
+      "id": "a2-m7-l2-q021",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Рассказчица вернулась в воскресенье рано.",
+      "answer": false,
+      "explanation_ru": "« Nous sommes rentrées très tard. »"
+    },
+    {
+      "id": "a2-m7-l2-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils ___ venus en train.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sont"
+        },
+        {
+          "id": "b",
+          "text": "ont"
+        },
+        {
+          "id": "c",
+          "text": "sommes"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Venir с être."
+    },
+    {
+      "id": "a2-m7-l2-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous ___ pris le bus ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "avez"
+        },
+        {
+          "id": "b",
+          "text": "êtes"
+        },
+        {
+          "id": "c",
+          "text": "sont"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Prendre с avoir."
+    },
+    {
+      "id": "a2-m7-l2-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Halyna est ___ professeur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "devenue"
+        },
+        {
+          "id": "b",
+          "text": "devenu"
+        },
+        {
+          "id": "c",
+          "text": "devenir"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "О женщине: devenue."
+    },
+    {
+      "id": "a2-m7-l2-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous sommes ___ dans le musée. (мужчины)",
+      "options": [
+        {
+          "id": "a",
+          "text": "entrés"
+        },
+        {
+          "id": "b",
+          "text": "entrées"
+        },
+        {
+          "id": "c",
+          "text": "entré"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Мужской род, множественное число."
+    },
+    {
+      "id": "a2-m7-l2-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'___ beaucoup voyagé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ai"
+        },
+        {
+          "id": "b",
+          "text": "suis"
+        },
+        {
+          "id": "c",
+          "text": "est"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Voyager с avoir."
+    },
+    {
+      "id": "a2-m7-l2-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle n'est pas ___ .",
+      "options": [
+        {
+          "id": "a",
+          "text": "descendue"
+        },
+        {
+          "id": "b",
+          "text": "descendu"
+        },
+        {
+          "id": "c",
+          "text": "descendre"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Согласование: -e."
+    },
+    {
+      "id": "a2-m7-l2-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Hier, Emma est {1} au cinéma et elle a {2} un film.",
+      "text_ru": "Вчера Эмма ходила в кино и посмотрела фильм.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "allée"
+        },
+        {
+          "id": "b",
+          "text": "vu"
+        },
+        {
+          "id": "c",
+          "text": "allé"
+        },
+        {
+          "id": "d",
+          "text": "vue"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Allée согласуется, vu с avoir нет."
+    },
+    {
+      "id": "a2-m7-l2-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je suis {1} à six heures et j'ai {2}.",
+      "text_ru": "Я (муж.) вернулся в шесть и поужинал.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "rentré"
+        },
+        {
+          "id": "b",
+          "text": "dîné"
+        },
+        {
+          "id": "c",
+          "text": "rentrée"
+        },
+        {
+          "id": "d",
+          "text": "dîner"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Rentrer с être, dîner с avoir."
+    },
+    {
+      "id": "a2-m7-l2-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Mes parents {1} nés {2} Ukraine.",
+      "text_ru": "Мои родители родились в Украине.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "sont"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "ont"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Naître с être."
+    },
+    {
+      "id": "a2-m7-l2-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "je suis",
+          "right": "parti"
+        },
+        {
+          "id": "p2",
+          "left": "j'ai",
+          "right": "marché"
+        },
+        {
+          "id": "p3",
+          "left": "elle est",
+          "right": "venue"
+        },
+        {
+          "id": "p4",
+          "left": "elles sont",
+          "right": "tombées"
+        }
+      ],
+      "explanation_ru": "Смотрите и на глагол, и на согласование."
+    },
+    {
+      "id": "a2-m7-l2-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "С être причастие согласуется с подлежащим.",
+      "answer": true,
+      "explanation_ru": "Elle est partie, ils sont partis."
+    },
+    {
+      "id": "a2-m7-l2-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Courir берёт être.",
+      "answer": false,
+      "explanation_ru": "J'ai couru."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m7-l2-q011",
+      "a2-m7-l2-q012",
+      "a2-m7-l2-q013",
+      "a2-m7-l2-q014",
+      "a2-m7-l2-q015",
+      "a2-m7-l2-q016",
+      "a2-m7-l2-q017",
+      "a2-m7-l2-q018",
+      "a2-m7-l2-q019",
+      "a2-m7-l2-q020",
+      "a2-m7-l2-q021"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m7-l2-q031",
+          "a2-m7-l2-q032",
+          "a2-m7-l2-q033",
+          "a2-m7-l2-q034",
+          "a2-m7-l2-q035",
+          "a2-m7-l2-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m7-l2-q037",
+          "a2-m7-l2-q038",
+          "a2-m7-l2-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a2-m7-l2-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m7-l2-q041",
+          "a2-m7-l2-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

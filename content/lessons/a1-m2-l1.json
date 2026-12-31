@@ -1,0 +1,2320 @@
+{
+  "schema_version": 1,
+  "id": "a1-m2-l1",
+  "title_ru": "Моя семья",
+  "title_fr": "Ma famille",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m2-l1-s01",
+        "translation_ru": "Вот фотография моей семьи.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Voici",
+            "lemma_ids": [
+              "voici-prep"
+            ],
+            "gloss_ru": "вот"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "photo",
+            "lemma_ids": [
+              "photo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "фотография"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "famille",
+            "lemma_ids": [
+              "famille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "семья",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "De показывает принадлежность: une photo de ma famille, «фотография (кого?) моей семьи».",
+        "audio": "audio/dialogues/a1-m2-l1/s01.mp3"
+      },
+      {
+        "id": "a1-m2-l1-s02",
+        "translation_ru": "На фотографии мои родители, мой муж и мои дети.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "photo",
+            "lemma_ids": [
+              "photo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "фотография",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "parents",
+            "lemma_ids": [
+              "parents-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "родители",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t14",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s02-t15",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t5",
+              "s02-t6",
+              "s02-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Mon, ma, mes зависят от следующего слова: mon mari, ma famille, mes enfants.",
+        "audio": "audio/dialogues/a1-m2-l1/s02.mp3"
+      },
+      {
+        "id": "a1-m2-l1-s03",
+        "translation_ru": "Мою маму зовут Галина, моего папу зовут Иван.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "mère",
+            "lemma_ids": [
+              "mère-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мать"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "зовут"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "Halyna",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "père",
+            "lemma_ids": [
+              "père-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "отец"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "зовут"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "Ivan",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s03-t3",
+              "s03-t4"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут"
+          },
+          {
+            "unit_id": "s03-u2",
+            "type": "reflexive",
+            "token_ids": [
+              "s03-t9",
+              "s03-t10"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l1/s03.mp3"
+      },
+      {
+        "id": "a1-m2-l1-s04",
+        "translation_ru": "Нашему сыну Богдану восемь лет, а нашей дочери Софии три года.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Notre",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наш"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "fils",
+            "lemma_ids": [
+              "fils-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сын"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "Bohdan",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "huit",
+            "lemma_ids": [
+              "huit-num"
+            ],
+            "gloss_ru": "восемь"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "notre",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наш"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дочь"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "Sofia",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t4",
+              "s04-t5",
+              "s04-t6"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "huit-num",
+              "an-noun"
+            ],
+            "gloss_ru": "(возраст) восемь лет"
+          },
+          {
+            "unit_id": "s04-u2",
+            "type": "expression",
+            "token_ids": [
+              "s04-t11",
+              "s04-t12",
+              "s04-t13"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "trois-num",
+              "an-noun"
+            ],
+            "gloss_ru": "(возраст) три года"
+          }
+        ],
+        "note_ru": "Notre одинаково для мужского и женского рода. Во множественном числе nos.",
+        "audio": "audio/dialogues/a1-m2-l1/s04.mp3"
+      },
+      {
+        "id": "a1-m2-l1-s05",
+        "translation_ru": "Мой брат Тарас высокий.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "frère",
+            "lemma_ids": [
+              "frère-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "брат"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "Taras",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "grand",
+            "lemma_ids": [
+              "grand-adj"
+            ],
+            "gloss_ru": "большой",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l1/s05.mp3"
+      },
+      {
+        "id": "a1-m2-l1-s06",
+        "translation_ru": "Его жена француженка, и их дети говорят по-французски и по-украински.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Sa",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "femme",
+            "lemma_ids": [
+              "femme-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "женщина"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "française",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "французская"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "leurs",
+            "lemma_ids": [
+              "leur-det"
+            ],
+            "gloss_ru": "их"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "parlent",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "говорят"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "français",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "французский"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "ukrainien",
+            "lemma_ids": [
+              "ukrainien-adj"
+            ],
+            "gloss_ru": "украинский",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Leur и leurs «их»: leur fils, leurs enfants.",
+        "audio": "audio/dialogues/a1-m2-l1/s06.mp3"
+      },
+      {
+        "id": "a1-m2-l1-s07",
+        "translation_ru": "Моя бабушка живёт в Киеве с моим дедушкой.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "grand-mère",
+            "lemma_ids": [
+              "grand-mère-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бабушка"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "habite",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "живёт"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "Kyiv",
+            "lemma_ids": [],
+            "gloss_ru": "Киев"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "grand-père",
+            "lemma_ids": [
+              "grand-père-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дедушка",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "В grand-mère буквы -e после grand нет, хотя слово женского рода.",
+        "audio": "audio/dialogues/a1-m2-l1/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "famille-noun",
+        "example_fr": "C'est ta famille, sur la photo ?",
+        "example_ru": "Это твоя семья на фотографии?",
+        "example_audio": "audio/dialogues/a1-m2-l1/ex-famille-noun.mp3"
+      },
+      {
+        "lemma_id": "mère-noun",
+        "example_fr": "Voici mon père et ma mère.",
+        "example_ru": "Вот мой папа и моя мама.",
+        "example_audio": "audio/dialogues/a1-m2-l1/ex-mere-noun.mp3"
+      },
+      {
+        "lemma_id": "père-noun",
+        "example_fr": "Voici mon père et ma mère.",
+        "example_ru": "Вот мой папа и моя мама.",
+        "example_audio": "audio/dialogues/a1-m2-l1/ex-pere-noun.mp3"
+      },
+      {
+        "lemma_id": "parents-noun",
+        "example_fr": "Mes parents sont à Kyiv.",
+        "example_ru": "Мои родители в Киеве.",
+        "example_audio": "audio/dialogues/a1-m2-l1/ex-parents-noun.mp3"
+      },
+      {
+        "lemma_id": "mari-noun",
+        "example_fr": "Son mari est médecin.",
+        "example_ru": "Её муж врач.",
+        "example_audio": "audio/dialogues/a1-m2-l1/ex-mari-noun.mp3"
+      },
+      {
+        "lemma_id": "fils-noun",
+        "example_fr": "Son fils a deux ans.",
+        "example_ru": "Её сыну два года.",
+        "example_audio": "audio/dialogues/a1-m2-l1/ex-fils-noun.mp3"
+      },
+      {
+        "lemma_id": "fille-noun",
+        "example_fr": "Et la petite fille, qui est-ce ?",
+        "example_ru": "А маленькая девочка, кто это?",
+        "example_audio": "audio/dialogues/a1-m2-l1/ex-fille-noun.mp3"
+      },
+      {
+        "lemma_id": "enfant-noun",
+        "example_fr": "Ta sœur a deux enfants ?",
+        "example_ru": "У твоей сестры двое детей?",
+        "example_audio": "audio/dialogues/a1-m2-l1/ex-enfant-noun.mp3"
+      },
+      {
+        "lemma_id": "grand-mère-noun",
+        "example_fr": "Ma grand-mère habite à Kyiv avec mon grand-père.",
+        "example_ru": "Моя бабушка живёт в Киеве с моим дедушкой.",
+        "example_audio": "audio/dialogues/a1-m2-l1/ex-grand-mere-noun.mp3"
+      },
+      {
+        "lemma_id": "grand-père-noun",
+        "example_fr": "Ma grand-mère habite à Kyiv avec mon grand-père.",
+        "example_ru": "Моя бабушка живёт в Киеве с моим дедушкой.",
+        "example_audio": "audio/dialogues/a1-m2-l1/ex-grand-pere-noun.mp3"
+      },
+      {
+        "lemma_id": "photo-noun",
+        "example_fr": "C'est ta famille, sur la photo ?",
+        "example_ru": "Это твоя семья на фотографии?",
+        "example_audio": "audio/dialogues/a1-m2-l1/ex-photo-noun.mp3"
+      },
+      {
+        "lemma_id": "grand-adj",
+        "example_fr": "Mon frère Taras est grand.",
+        "example_ru": "Мой брат Тарас высокий.",
+        "example_audio": "audio/dialogues/a1-m2-l1/ex-grand-adj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m2-l1-g01",
+        "title_ru": "Чей? Мой, твой, его",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "мой",
+                "mon père, ma mère",
+                "mes parents"
+              ],
+              [
+                "твой",
+                "ton père, ta mère",
+                "tes parents"
+              ],
+              [
+                "его, её",
+                "son père, sa mère",
+                "ses parents"
+              ],
+              [
+                "наш",
+                "notre père, notre mère",
+                "nos parents"
+              ],
+              [
+                "ваш",
+                "votre père, votre mère",
+                "vos parents"
+              ],
+              [
+                "их",
+                "leur père, leur mère",
+                "leurs parents"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Перед гласной и немым h вместо ma, ta, sa говорят mon, ton, son: mon amie, ton adresse."
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l1-g02",
+        "title_ru": "Его или её?",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Son, sa, ses согласуются с тем, что принадлежит, а не с хозяином."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Voici Anna et son mari.",
+                "ru": "Вот Анна и её муж."
+              },
+              {
+                "fr": "Voici Paul et sa femme.",
+                "ru": "Вот Поль и его жена."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l1-g03",
+        "title_ru": "Принадлежность с de",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "«Дочь моей сестры» строится через de: сначала предмет, потом хозяин."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "la fille de ma sœur",
+                "ru": "дочь моей сестры"
+              },
+              {
+                "fr": "le mari d'Olena",
+                "ru": "муж Олены"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Перед гласной de превращается в d': la mère d'Olena."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Фотография семьи",
+    "lines": [
+      {
+        "id": "a1-m2-l1-d01",
+        "translation_ru": "Это твоя семья на фотографии?",
+        "speaker": "Жюли",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "ta",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твоя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "famille",
+            "lemma_ids": [
+              "famille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "семья",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "photo",
+            "lemma_ids": [
+              "photo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "фотография"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t1",
+              "d01-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l1/d01.mp3"
+      },
+      {
+        "id": "a1-m2-l1-d02",
+        "translation_ru": "Да! Вот мой папа и моя мама.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "Voici",
+            "lemma_ids": [
+              "voici-prep"
+            ],
+            "gloss_ru": "вот"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "père",
+            "lemma_ids": [
+              "père-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "отец"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "mère",
+            "lemma_ids": [
+              "mère-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l1/d02.mp3"
+      },
+      {
+        "id": "a1-m2-l1-d03",
+        "translation_ru": "А маленькая девочка, кто это?",
+        "speaker": "Жюли",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "petite",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "маленькая"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "девочка, девушка",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть это",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l1/d03.mp3"
+      },
+      {
+        "id": "a1-m2-l1-d04",
+        "translation_ru": "Это София, дочь моей сестры.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "Sofia",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дочь"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "sœur",
+            "lemma_ids": [
+              "sœur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сестра",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t1",
+              "d04-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "По-русски «племянница», а здесь сказано проще: la fille de ma sœur.",
+        "audio": "audio/dialogues/a1-m2-l1/d04.mp3"
+      },
+      {
+        "id": "a1-m2-l1-d05",
+        "translation_ru": "У твоей сестры двое детей?",
+        "speaker": "Жюли",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Ta",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твоя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "sœur",
+            "lemma_ids": [
+              "sœur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сестра"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l1/d05.mp3"
+      },
+      {
+        "id": "a1-m2-l1-d06",
+        "translation_ru": "Да, сын и дочь. Её муж врач.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "fils",
+            "lemma_ids": [
+              "fils-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сын"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "девочка, девушка",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "Son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "médecin",
+            "lemma_ids": [
+              "médecin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "врач",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Son mari: «её муж». Son потому, что mari мужского рода.",
+        "audio": "audio/dialogues/a1-m2-l1/d06.mp3"
+      },
+      {
+        "id": "a1-m2-l1-d07",
+        "translation_ru": "А твои бабушка и дедушка где живут?",
+        "speaker": "Жюли",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "tes",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "grands-parents",
+            "lemma_ids": [
+              "grands-parents-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "бабушки и дедушка",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "ils",
+            "lemma_ids": [
+              "ils-pron"
+            ],
+            "gloss_ru": "они"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "habitent",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "живут"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l1/d07.mp3"
+      },
+      {
+        "id": "a1-m2-l1-d08",
+        "translation_ru": "Они живут во Львове. Они на пенсии.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Ils",
+            "lemma_ids": [
+              "ils-pron"
+            ],
+            "gloss_ru": "они"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "habitent",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "живут"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "Lviv",
+            "lemma_ids": [],
+            "gloss_ru": "Львов",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "Ils",
+            "lemma_ids": [
+              "ils-pron"
+            ],
+            "gloss_ru": "они"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "retraite",
+            "lemma_ids": [
+              "retraite-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пенсии",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l1/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m2-l1-q001",
+      "a1-m2-l1-q002",
+      "a1-m2-l1-q003",
+      "a1-m2-l1-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m2-l1-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто такая София?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Дочь сестры Тараса"
+        },
+        {
+          "id": "b",
+          "text": "Сестра Тараса"
+        },
+        {
+          "id": "c",
+          "text": "Жена Тараса"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« C'est Sofia, la fille de ma sœur. »"
+    },
+    {
+      "id": "a1-m2-l1-q002",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "У сестры Тараса двое детей.",
+      "answer": true,
+      "explanation_ru": "« Oui, un fils et une fille. »"
+    },
+    {
+      "id": "a1-m2-l1-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кем работает муж сестры?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Врачом"
+        },
+        {
+          "id": "b",
+          "text": "Преподавателем"
+        },
+        {
+          "id": "c",
+          "text": "Поваром"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Son mari est médecin. »"
+    },
+    {
+      "id": "a1-m2-l1-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где живут бабушка и дедушка?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Во Львове"
+        },
+        {
+          "id": "b",
+          "text": "В Киеве"
+        },
+        {
+          "id": "c",
+          "text": "В Лионе"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Ils habitent à Lviv. »"
+    },
+    {
+      "id": "a1-m2-l1-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la mère",
+          "right": "мать"
+        },
+        {
+          "id": "p2",
+          "left": "le père",
+          "right": "отец"
+        },
+        {
+          "id": "p3",
+          "left": "le fils",
+          "right": "сын"
+        },
+        {
+          "id": "p4",
+          "left": "la fille",
+          "right": "дочь"
+        },
+        {
+          "id": "p5",
+          "left": "le mari",
+          "right": "муж"
+        }
+      ],
+      "explanation_ru": "Fils читается [fis], fille [fij]: не перепутайте на слух."
+    },
+    {
+      "id": "a1-m2-l1-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est ___ mère.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ma"
+        },
+        {
+          "id": "b",
+          "text": "mon"
+        },
+        {
+          "id": "c",
+          "text": "mes"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Mère женского рода: ma mère."
+    },
+    {
+      "id": "a1-m2-l1-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Voici ___ parents.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mes"
+        },
+        {
+          "id": "b",
+          "text": "mon"
+        },
+        {
+          "id": "c",
+          "text": "ma"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Parents множественное число: mes parents."
+    },
+    {
+      "id": "a1-m2-l1-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «её муж»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "son mari"
+        },
+        {
+          "id": "b",
+          "text": "sa mari"
+        },
+        {
+          "id": "c",
+          "text": "ses mari"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Mari мужского рода, поэтому son, даже если речь о женщине."
+    },
+    {
+      "id": "a1-m2-l1-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ amie Olena habite à Lyon.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mon"
+        },
+        {
+          "id": "b",
+          "text": "Ma"
+        },
+        {
+          "id": "c",
+          "text": "Mes"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Amie женского рода, но начинается с гласной: mon amie."
+    },
+    {
+      "id": "a1-m2-l1-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} fils a huit ans et {2} enfants parlent français.",
+      "text_ru": "Нашему сыну восемь лет, и наши дети говорят по-французски.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Notre"
+        },
+        {
+          "id": "b",
+          "text": "nos"
+        },
+        {
+          "id": "c",
+          "text": "Nos"
+        },
+        {
+          "id": "d",
+          "text": "notre"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Одно: notre. Несколько: nos."
+    },
+    {
+      "id": "a1-m2-l1-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «дочь моего брата»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la fille de mon frère"
+        },
+        {
+          "id": "b",
+          "text": "mon frère la fille"
+        },
+        {
+          "id": "c",
+          "text": "la fille mon frère"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Сначала предмет, затем de и хозяин."
+    },
+    {
+      "id": "a1-m2-l1-q018",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "ma sœur",
+          "right": "mes sœurs"
+        },
+        {
+          "id": "p2",
+          "left": "ton frère",
+          "right": "tes frères"
+        },
+        {
+          "id": "p3",
+          "left": "notre fille",
+          "right": "nos filles"
+        },
+        {
+          "id": "p4",
+          "left": "leur fils",
+          "right": "leurs fils"
+        }
+      ],
+      "explanation_ru": "Leur получает -s, если предметов несколько."
+    },
+    {
+      "id": "a1-m2-l1-q019",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Галина живёт в Париже.",
+      "answer": false,
+      "explanation_ru": "В тексте Галина мама рассказчицы. Про Париж ничего не сказано."
+    },
+    {
+      "id": "a1-m2-l1-q020",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Voici Paul et {1} femme. Voici Anna et {2} mari.",
+      "text_ru": "Вот Поль и его жена. Вот Анна и её муж.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "sa"
+        },
+        {
+          "id": "b",
+          "text": "son"
+        },
+        {
+          "id": "c",
+          "text": "ses"
+        },
+        {
+          "id": "d",
+          "text": "leur"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Femme женского рода: sa. Mari мужского: son."
+    },
+    {
+      "id": "a1-m2-l1-q021",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Taras et Oksana habitent avec ___ enfants.",
+      "options": [
+        {
+          "id": "a",
+          "text": "leurs"
+        },
+        {
+          "id": "b",
+          "text": "leur"
+        },
+        {
+          "id": "c",
+          "text": "ses"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Хозяев двое, детей несколько: leurs enfants."
+    },
+    {
+      "id": "a1-m2-l1-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ père est à la retraite.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mon"
+        },
+        {
+          "id": "b",
+          "text": "Ma"
+        },
+        {
+          "id": "c",
+          "text": "Mes"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Père мужского рода."
+    },
+    {
+      "id": "a1-m2-l1-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous habitez avec ___ parents ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vos"
+        },
+        {
+          "id": "b",
+          "text": "votre"
+        },
+        {
+          "id": "c",
+          "text": "vous"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Parents множественное число: vos."
+    },
+    {
+      "id": "a1-m2-l1-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «её сын»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "son fils"
+        },
+        {
+          "id": "b",
+          "text": "sa fils"
+        },
+        {
+          "id": "c",
+          "text": "ses fils"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Fils мужского рода: son fils."
+    },
+    {
+      "id": "a1-m2-l1-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu as une photo de ___ famille ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ta"
+        },
+        {
+          "id": "b",
+          "text": "ton"
+        },
+        {
+          "id": "c",
+          "text": "tes"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Famille женского рода: ta famille."
+    },
+    {
+      "id": "a1-m2-l1-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто такая ma grand-mère?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Моя бабушка"
+        },
+        {
+          "id": "b",
+          "text": "Моя мама"
+        },
+        {
+          "id": "c",
+          "text": "Моя старшая сестра"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Grand-mère: бабушка."
+    },
+    {
+      "id": "a1-m2-l1-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est le mari ___ Olena.",
+      "options": [
+        {
+          "id": "a",
+          "text": "d'"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "du"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед гласной de превращается в d'."
+    },
+    {
+      "id": "a1-m2-l1-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} mère s'appelle Halyna et {2} père s'appelle Ivan.",
+      "text_ru": "Её маму зовут Галина, а её папу Иван.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Sa"
+        },
+        {
+          "id": "b",
+          "text": "son"
+        },
+        {
+          "id": "c",
+          "text": "Son"
+        },
+        {
+          "id": "d",
+          "text": "sa"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Mère: sa. Père: son."
+    },
+    {
+      "id": "a1-m2-l1-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Nous avons un {1} et une {2}.",
+      "text_ru": "У нас сын и дочь.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "fils"
+        },
+        {
+          "id": "b",
+          "text": "fille"
+        },
+        {
+          "id": "c",
+          "text": "mari"
+        },
+        {
+          "id": "d",
+          "text": "père"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Un fils, une fille."
+    },
+    {
+      "id": "a1-m2-l1-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ils habitent avec {1} fils et {2} filles.",
+      "text_ru": "Они живут со своим сыном и дочерьми.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "leur"
+        },
+        {
+          "id": "b",
+          "text": "leurs"
+        },
+        {
+          "id": "c",
+          "text": "son"
+        },
+        {
+          "id": "d",
+          "text": "ses"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Один сын: leur. Несколько дочерей: leurs."
+    },
+    {
+      "id": "a1-m2-l1-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "mon",
+          "right": "père"
+        },
+        {
+          "id": "p2",
+          "left": "ma",
+          "right": "mère"
+        },
+        {
+          "id": "p3",
+          "left": "mes",
+          "right": "parents"
+        },
+        {
+          "id": "p4",
+          "left": "mon (перед гласной)",
+          "right": "amie"
+        }
+      ],
+      "explanation_ru": "Mon amie: перед гласной говорят mon."
+    },
+    {
+      "id": "a1-m2-l1-q041",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le père",
+          "right": "la mère"
+        },
+        {
+          "id": "p2",
+          "left": "le frère",
+          "right": "la sœur"
+        },
+        {
+          "id": "p3",
+          "left": "le fils",
+          "right": "la fille"
+        },
+        {
+          "id": "p4",
+          "left": "le mari",
+          "right": "la femme"
+        }
+      ],
+      "explanation_ru": "Femme значит и «женщина», и «жена»."
+    },
+    {
+      "id": "a1-m2-l1-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В слове fils слышна последняя буква s.",
+      "answer": true,
+      "explanation_ru": "Читается [fis]."
+    },
+    {
+      "id": "a1-m2-l1-q043",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Фраза « ma amie » правильная.",
+      "answer": false,
+      "explanation_ru": "Перед гласной: mon amie."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m2-l1-q011",
+      "a1-m2-l1-q012",
+      "a1-m2-l1-q013",
+      "a1-m2-l1-q014",
+      "a1-m2-l1-q015",
+      "a1-m2-l1-q016",
+      "a1-m2-l1-q017",
+      "a1-m2-l1-q018",
+      "a1-m2-l1-q019",
+      "a1-m2-l1-q020",
+      "a1-m2-l1-q021"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m2-l1-q031",
+          "a1-m2-l1-q032",
+          "a1-m2-l1-q033",
+          "a1-m2-l1-q034",
+          "a1-m2-l1-q035",
+          "a1-m2-l1-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l1-q037",
+          "a1-m2-l1-q038",
+          "a1-m2-l1-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l1-q040",
+          "a1-m2-l1-q041"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l1-q042",
+          "a1-m2-l1-q043"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

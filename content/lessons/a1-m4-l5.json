@@ -1,0 +1,2300 @@
+{
+  "schema_version": 1,
+  "id": "a1-m4-l5",
+  "title_ru": "Нравится и не нравится",
+  "title_fr": "J'aime, je n'aime pas",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m4-l5-s01",
+        "translation_ru": "В моей семье у каждого свои вкусы.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "famille",
+            "lemma_ids": [
+              "famille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "семья",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "monde",
+            "lemma_ids": [
+              "monde-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мир"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "ses",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "goûts",
+            "lemma_ids": [
+              "goût-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "вкусы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t5",
+              "s01-t6",
+              "s01-t7"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "le-det",
+              "monde-noun"
+            ],
+            "gloss_ru": "все"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l5/s01.mp3"
+      },
+      {
+        "id": "a1-m4-l5-s02",
+        "translation_ru": "Я обожаю украинскую кухню, особенно борщ.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "adore",
+            "lemma_ids": [
+              "adorer-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "обожаю"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "cuisine",
+            "lemma_ids": [
+              "cuisine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кухня"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "ukrainienne",
+            "lemma_ids": [
+              "ukrainien-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "украинская",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "surtout",
+            "lemma_ids": [
+              "surtout-adv"
+            ],
+            "gloss_ru": "особенно"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "borchtch",
+            "lemma_ids": [
+              "borchtch-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "борщ",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "После adorer, aimer, détester, préférer всегда le, la, les.",
+        "audio": "audio/dialogues/a1-m4-l5/s02.mp3"
+      },
+      {
+        "id": "a1-m4-l5-s03",
+        "translation_ru": "Мой муж предпочитает мясо и терпеть не может грибы.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "préfère",
+            "lemma_ids": [
+              "préférer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "предпочитает"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "viande",
+            "lemma_ids": [
+              "viande-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мясо"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "déteste",
+            "lemma_ids": [
+              "détester-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "ненавидит"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "champignons",
+            "lemma_ids": [
+              "champignon-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "грибы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l5/s03.mp3"
+      },
+      {
+        "id": "a1-m4-l5-s04",
+        "translation_ru": "Наша дочь вегетарианка: она не ест мяса.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Notre",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наш"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дочь"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "végétarienne",
+            "lemma_ids": [
+              "végétarien-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "вегетарианская"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "mange",
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "ест"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "viande",
+            "lemma_ids": [
+              "viande-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мясо",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "negation",
+            "token_ids": [
+              "s04-t7",
+              "s04-t8",
+              "s04-t9"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "manger-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не ест"
+          }
+        ],
+        "note_ru": "Сравните: elle n'aime pas la viande, но elle ne mange pas de viande.",
+        "audio": "audio/dialogues/a1-m4-l5/s04.mp3"
+      },
+      {
+        "id": "a1-m4-l5-s05",
+        "translation_ru": "Наш сын любит всё, но больше всего шоколад!",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Notre",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наш"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "fils",
+            "lemma_ids": [
+              "fils-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сын"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "aime",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "любит"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "préfère",
+            "lemma_ids": [
+              "préférer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "предпочитает"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "chocolat",
+            "lemma_ids": [
+              "chocolat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "шоколад"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l5/s05.mp3"
+      },
+      {
+        "id": "a1-m4-l5-s06",
+        "translation_ru": "На ужин я готовлю рис с овощами.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "dîner",
+            "lemma_ids": [
+              "dîner-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ужин",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "fais",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "делаю"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "riz",
+            "lemma_ids": [
+              "riz-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рис"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "légumes",
+            "lemma_ids": [
+              "légume-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "овощи",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l5/s06.mp3"
+      },
+      {
+        "id": "a1-m4-l5-s07",
+        "translation_ru": "Это вкусно, не слишком солоно, и все довольны.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "bon",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "gloss_ru": "хороший",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "trop",
+            "lemma_ids": [
+              "trop-adv"
+            ],
+            "gloss_ru": "слишком"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "salé",
+            "lemma_ids": [
+              "salé-adj"
+            ],
+            "gloss_ru": "солёный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "monde",
+            "lemma_ids": [
+              "monde-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мир"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": "content",
+            "lemma_ids": [
+              "content-adj"
+            ],
+            "gloss_ru": "довольный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t10",
+              "s07-t11",
+              "s07-t12"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "le-det",
+              "monde-noun"
+            ],
+            "gloss_ru": "все"
+          },
+          {
+            "unit_id": "s07-u2",
+            "type": "expression",
+            "token_ids": [
+              "s07-t1",
+              "s07-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "C'est bon: «вкусно». C'est bien: «хорошо, правильно».",
+        "audio": "audio/dialogues/a1-m4-l5/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "adorer-verb",
+        "example_fr": "Moi, j'adore la cuisine ukrainienne, surtout le borchtch.",
+        "example_ru": "Я обожаю украинскую кухню, особенно борщ.",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-adorer-verb.mp3"
+      },
+      {
+        "lemma_id": "détester-verb",
+        "example_fr": "Ah non, je déteste ça !",
+        "example_ru": "О нет, терпеть их не могу!",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-detester-verb.mp3"
+      },
+      {
+        "lemma_id": "préférer-verb",
+        "example_fr": "Tu préfères ce café ou cette terrasse ?",
+        "example_ru": "Тебе больше нравится это кафе или эта терраса?",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-preferer-verb.mp3"
+      },
+      {
+        "lemma_id": "goût-noun",
+        "example_fr": "Dans ma famille, tout le monde a ses goûts.",
+        "example_ru": "В моей семье у каждого свои вкусы.",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-gout-noun.mp3"
+      },
+      {
+        "lemma_id": "cuisine-noun",
+        "example_fr": "Il y a une grande cuisine, un salon et deux chambres.",
+        "example_ru": "Есть большая кухня, гостиная и две спальни.",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-cuisine-noun.mp3"
+      },
+      {
+        "lemma_id": "dîner-noun",
+        "example_fr": "Pour le dîner, je fais du riz avec des légumes.",
+        "example_ru": "На ужин я готовлю рис с овощами.",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-diner-noun.mp3"
+      },
+      {
+        "lemma_id": "déjeuner-noun",
+        "example_fr": "Le déjeuner est à midi.",
+        "example_ru": "Обед в полдень.",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-dejeuner-noun.mp3"
+      },
+      {
+        "lemma_id": "riz-noun",
+        "example_fr": "Alors, un poulet avec du riz ?",
+        "example_ru": "Тогда курица с рисом?",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-riz-noun.mp3"
+      },
+      {
+        "lemma_id": "champignon-noun",
+        "example_fr": "Et les champignons ?",
+        "example_ru": "А грибы?",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-champignon-noun.mp3"
+      },
+      {
+        "lemma_id": "chocolat-noun",
+        "example_fr": "Des crêpes, une glace au chocolat ou un gâteau aux pommes.",
+        "example_ru": "Блинчики, шоколадное мороженое или яблочный пирог.",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-chocolat-noun.mp3"
+      },
+      {
+        "lemma_id": "légume-noun",
+        "example_fr": "Il achète un poulet, un morceau de fromage et beaucoup de légumes.",
+        "example_ru": "Он покупает курицу, кусок сыра и много овощей.",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-legume-noun.mp3"
+      },
+      {
+        "lemma_id": "sucré-adj",
+        "example_fr": "Ce gâteau est trop sucré.",
+        "example_ru": "Этот торт слишком сладкий.",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-sucre-adj.mp3"
+      },
+      {
+        "lemma_id": "salé-adj",
+        "example_fr": "C'est bon, pas trop salé, et tout le monde est content.",
+        "example_ru": "Это вкусно, не слишком солоно, и все довольны.",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-sale-adj.mp3"
+      },
+      {
+        "lemma_id": "bon-adj",
+        "example_fr": "Alors, bon anniversaire, Lucas !",
+        "example_ru": "Тогда с днём рождения, Люка!",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-bon-adj.mp3"
+      },
+      {
+        "lemma_id": "mauvais-adj",
+        "example_fr": "Ce vin est mauvais.",
+        "example_ru": "Это вино плохое.",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-mauvais-adj.mp3"
+      },
+      {
+        "lemma_id": "surtout-adv",
+        "example_fr": "Moi, j'adore la cuisine ukrainienne, surtout le borchtch.",
+        "example_ru": "Я обожаю украинскую кухню, особенно борщ.",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-surtout-adv.mp3"
+      },
+      {
+        "lemma_id": "allergique-adj",
+        "example_fr": "Je suis allergique au lait.",
+        "example_ru": "У меня аллергия на молоко.",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-allergique-adj.mp3"
+      },
+      {
+        "lemma_id": "plutôt-adv",
+        "example_fr": "Je prends plutôt un thé.",
+        "example_ru": "Я лучше возьму чай.",
+        "example_audio": "audio/dialogues/a1-m4-l5/ex-plutot-adv.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m4-l5-g01",
+        "title_ru": "Шкала вкусов",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "♥♥♥",
+                "j'adore",
+                "обожаю"
+              ],
+              [
+                "♥♥",
+                "j'aime beaucoup",
+                "очень люблю"
+              ],
+              [
+                "♥",
+                "j'aime bien",
+                "мне нравится"
+              ],
+              [
+                "–",
+                "je n'aime pas",
+                "не люблю"
+              ],
+              [
+                "– –",
+                "je déteste",
+                "терпеть не могу"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "J'aime bien слабее, чем j'aime. О человеке j'aime значит «люблю», а j'aime bien «он мне симпатичен»."
+          }
+        ]
+      },
+      {
+        "id": "a1-m4-l5-g02",
+        "title_ru": "Люблю le, ем du",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "вообще",
+                "J'aime le riz.",
+                "Je n'aime pas le riz."
+              ],
+              [
+                "сколько-то",
+                "Je mange du riz.",
+                "Je ne mange pas de riz."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m4-l5-g03",
+        "title_ru": "Я тоже, я тоже нет",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "J'aime le thé. — Moi aussi.",
+                "ru": "Люблю чай. — Я тоже."
+              },
+              {
+                "fr": "Je n'aime pas le thé. — Moi non plus.",
+                "ru": "Не люблю чай. — Я тоже."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "По-русски ответ одинаковый, по-французски разный."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Что приготовить на ужин?",
+    "lines": [
+      {
+        "id": "a1-m4-l5-d01",
+        "translation_ru": "Что едим сегодня вечером?",
+        "speaker": "Гюго",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "mange",
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "ест"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t1",
+              "d01-t2",
+              "d01-t3"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "что"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l5/d01.mp3"
+      },
+      {
+        "id": "a1-m4-l5-d02",
+        "translation_ru": "Ты любишь рыбу?",
+        "speaker": "София",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "aimes",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "любишь"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "poisson",
+            "lemma_ids": [
+              "poisson-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рыба"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l5/d02.mp3"
+      },
+      {
+        "id": "a1-m4-l5-d03",
+        "translation_ru": "Не очень. Я больше люблю курицу.",
+        "speaker": "Гюго",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "préfère",
+            "lemma_ids": [
+              "préférer-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "предпочитаю"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "poulet",
+            "lemma_ids": [
+              "poulet-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "курица",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Pas beaucoup: «не очень». Это вежливее, чем je déteste.",
+        "audio": "audio/dialogues/a1-m4-l5/d03.mp3"
+      },
+      {
+        "id": "a1-m4-l5-d04",
+        "translation_ru": "А грибы?",
+        "speaker": "София",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "champignons",
+            "lemma_ids": [
+              "champignon-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "грибы"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l5/d04.mp3"
+      },
+      {
+        "id": "a1-m4-l5-d05",
+        "translation_ru": "О нет, терпеть их не могу!",
+        "speaker": "Гюго",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Ah",
+            "lemma_ids": [
+              "ah-intj"
+            ],
+            "gloss_ru": "а"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "déteste",
+            "lemma_ids": [
+              "détester-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "ненавижу"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l5/d05.mp3"
+      },
+      {
+        "id": "a1-m4-l5-d06",
+        "translation_ru": "Я тоже! Тогда курица с рисом?",
+        "speaker": "София",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "aussi",
+            "lemma_ids": [
+              "aussi-adv"
+            ],
+            "gloss_ru": "тоже"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "Alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "poulet",
+            "lemma_ids": [
+              "poulet-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "курица"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "riz",
+            "lemma_ids": [
+              "riz-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рис"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "С отрицанием вместо moi aussi говорят moi non plus.",
+        "audio": "audio/dialogues/a1-m4-l5/d06.mp3"
+      },
+      {
+        "id": "a1-m4-l5-d07",
+        "translation_ru": "Отлично. А на десерт шоколадный торт!",
+        "speaker": "Гюго",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Parfait",
+            "lemma_ids": [
+              "parfait-adj"
+            ],
+            "gloss_ru": "прекрасный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "dessert",
+            "lemma_ids": [
+              "dessert-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "десерт",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "gâteau",
+            "lemma_ids": [
+              "gâteau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "торт"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "chocolat",
+            "lemma_ids": [
+              "chocolat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "шоколад"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l5/d07.mp3"
+      },
+      {
+        "id": "a1-m4-l5-d08",
+        "translation_ru": "Я совсем не люблю шоколад. Я больше люблю фрукты.",
+        "speaker": "София",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "aime",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "люблю"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "chocolat",
+            "lemma_ids": [
+              "chocolat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "шоколад",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "préfère",
+            "lemma_ids": [
+              "préférer-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "предпочитаю"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": "fruits",
+            "lemma_ids": [
+              "fruit-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "фрукты",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t4",
+              "d08-t5",
+              "d08-t6"
+            ],
+            "lemma_ids": [
+              "pas-particle",
+              "de-prep",
+              "le-det",
+              "tout-det"
+            ],
+            "gloss_ru": "совсем не"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l5/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m4-l5-q001",
+      "a1-m4-l5-q002",
+      "a1-m4-l5-q003",
+      "a1-m4-l5-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m4-l5-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что больше любит Гюго?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Курицу"
+        },
+        {
+          "id": "b",
+          "text": "Рыбу"
+        },
+        {
+          "id": "c",
+          "text": "Грибы"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je préfère le poulet. »"
+    },
+    {
+      "id": "a1-m4-l5-q002",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "София любит грибы.",
+      "answer": false,
+      "explanation_ru": "На « je déteste ça » она отвечает « moi aussi »."
+    },
+    {
+      "id": "a1-m4-l5-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что они приготовят?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Курицу с рисом"
+        },
+        {
+          "id": "b",
+          "text": "Рыбу с рисом"
+        },
+        {
+          "id": "c",
+          "text": "Грибы"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Un poulet avec du riz. »"
+    },
+    {
+      "id": "a1-m4-l5-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что София предпочитает на десерт?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Фрукты"
+        },
+        {
+          "id": "b",
+          "text": "Шоколад"
+        },
+        {
+          "id": "c",
+          "text": "Торт"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je préfère les fruits. »"
+    },
+    {
+      "id": "a1-m4-l5-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините выражения с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "j'adore",
+          "right": "обожаю"
+        },
+        {
+          "id": "p2",
+          "left": "j'aime bien",
+          "right": "мне нравится"
+        },
+        {
+          "id": "p3",
+          "left": "je préfère",
+          "right": "предпочитаю"
+        },
+        {
+          "id": "p4",
+          "left": "je déteste",
+          "right": "терпеть не могу"
+        }
+      ],
+      "explanation_ru": "Идут от самого тёплого к самому холодному."
+    },
+    {
+      "id": "a1-m4-l5-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'adore ___ fromage.",
+      "options": [
+        {
+          "id": "a",
+          "text": "le"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После adorer: le, la, les."
+    },
+    {
+      "id": "a1-m4-l5-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle ne mange pas ___ viande.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "la"
+        },
+        {
+          "id": "c",
+          "text": "de la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Есть + отрицание: de."
+    },
+    {
+      "id": "a1-m4-l5-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle n'aime pas ___ viande.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "de la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Любить + отрицание: артикль не меняется."
+    },
+    {
+      "id": "a1-m4-l5-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "— Je n'aime pas les champignons. — ___. (Я тоже)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moi non plus"
+        },
+        {
+          "id": "b",
+          "text": "Moi aussi"
+        },
+        {
+          "id": "c",
+          "text": "Moi oui"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После отрицания: moi non plus."
+    },
+    {
+      "id": "a1-m4-l5-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} aime pas {2} tout le café.",
+      "text_ru": "Я совсем не люблю кофе.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "n'"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "ne"
+        },
+        {
+          "id": "d",
+          "text": "de"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Pas du tout: совсем не."
+    },
+    {
+      "id": "a1-m4-l5-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините противоположности.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "bon",
+          "right": "mauvais"
+        },
+        {
+          "id": "p2",
+          "left": "sucré",
+          "right": "salé"
+        },
+        {
+          "id": "p3",
+          "left": "j'adore",
+          "right": "je déteste"
+        },
+        {
+          "id": "p4",
+          "left": "chaud",
+          "right": "froid"
+        }
+      ],
+      "explanation_ru": "Bon о еде значит «вкусный»."
+    },
+    {
+      "id": "a1-m4-l5-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "О вкусном супе говорят:",
+      "options": [
+        {
+          "id": "a",
+          "text": "C'est bon !"
+        },
+        {
+          "id": "b",
+          "text": "C'est bien !"
+        },
+        {
+          "id": "c",
+          "text": "C'est beau !"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Bon: вкусно. Bien: хорошо сделано. Beau: красиво."
+    },
+    {
+      "id": "a1-m4-l5-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Tu {1} le thé ou {2} café ? — Le thé.",
+      "text_ru": "Ты предпочитаешь чай или кофе? — Чай.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "préfères"
+        },
+        {
+          "id": "b",
+          "text": "le"
+        },
+        {
+          "id": "c",
+          "text": "préfère"
+        },
+        {
+          "id": "d",
+          "text": "du"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Préférer + le."
+    },
+    {
+      "id": "a1-m4-l5-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Дочь рассказчицы ест мясо.",
+      "answer": false,
+      "explanation_ru": "« Elle est végétarienne. »"
+    },
+    {
+      "id": "a1-m4-l5-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous détestons ___ carottes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "les"
+        },
+        {
+          "id": "b",
+          "text": "des"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После détester: les."
+    },
+    {
+      "id": "a1-m4-l5-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je mange ___ riz avec du poisson.",
+      "options": [
+        {
+          "id": "a",
+          "text": "du"
+        },
+        {
+          "id": "b",
+          "text": "le"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Сколько-то риса: du."
+    },
+    {
+      "id": "a1-m4-l5-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "— J'aime le chocolat. — ___. (Я тоже)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moi aussi"
+        },
+        {
+          "id": "b",
+          "text": "Moi non plus"
+        },
+        {
+          "id": "c",
+          "text": "Moi non"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Без отрицания: moi aussi."
+    },
+    {
+      "id": "a1-m4-l5-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ma mère ___ le thé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "préfère"
+        },
+        {
+          "id": "b",
+          "text": "préfére"
+        },
+        {
+          "id": "c",
+          "text": "préfères"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Elle préfère."
+    },
+    {
+      "id": "a1-m4-l5-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что сильнее?",
+      "options": [
+        {
+          "id": "a",
+          "text": "j'adore"
+        },
+        {
+          "id": "b",
+          "text": "j'aime bien"
+        },
+        {
+          "id": "c",
+          "text": "j'aime"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Adorer: обожать."
+    },
+    {
+      "id": "a1-m4-l5-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Cette soupe est trop ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "salée"
+        },
+        {
+          "id": "b",
+          "text": "salé"
+        },
+        {
+          "id": "c",
+          "text": "salés"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Soupe женского рода."
+    },
+    {
+      "id": "a1-m4-l5-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'aime {1} poisson, mais ce soir, je mange {2} poulet.",
+      "text_ru": "Я люблю рыбу, но сегодня ем курицу.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "le"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "la"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Любить: le. Есть: du."
+    },
+    {
+      "id": "a1-m4-l5-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il {1} les légumes, {2} les tomates.",
+      "text_ru": "Он обожает овощи, особенно помидоры.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "adore"
+        },
+        {
+          "id": "b",
+          "text": "surtout"
+        },
+        {
+          "id": "c",
+          "text": "adorent"
+        },
+        {
+          "id": "d",
+          "text": "très"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Surtout: особенно."
+    },
+    {
+      "id": "a1-m4-l5-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Mon fils est {1} : il ne mange pas {2} noix.",
+      "text_ru": "У моего сына аллергия: он не ест орехи.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "allergique"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "végétarien"
+        },
+        {
+          "id": "d",
+          "text": "les"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "После отрицания de."
+    },
+    {
+      "id": "a1-m4-l5-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "J'aime",
+          "right": "le riz"
+        },
+        {
+          "id": "p2",
+          "left": "Je mange",
+          "right": "du riz"
+        },
+        {
+          "id": "p3",
+          "left": "Je ne mange pas",
+          "right": "de riz"
+        },
+        {
+          "id": "p4",
+          "left": "Un kilo",
+          "right": "de pommes"
+        }
+      ],
+      "explanation_ru": "Четыре главных случая в одном задании."
+    },
+    {
+      "id": "a1-m4-l5-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« C'est bon » и « c'est bien » значат одно и то же.",
+      "answer": false,
+      "explanation_ru": "Bon о вкусе, bien об оценке."
+    },
+    {
+      "id": "a1-m4-l5-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Je n'aime pas du tout сильнее, чем je n'aime pas.",
+      "answer": true,
+      "explanation_ru": "Du tout усиливает: «совсем»."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m4-l5-q011",
+      "a1-m4-l5-q012",
+      "a1-m4-l5-q013",
+      "a1-m4-l5-q014",
+      "a1-m4-l5-q015",
+      "a1-m4-l5-q016",
+      "a1-m4-l5-q017",
+      "a1-m4-l5-q018",
+      "a1-m4-l5-q019",
+      "a1-m4-l5-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m4-l5-q031",
+          "a1-m4-l5-q032",
+          "a1-m4-l5-q033",
+          "a1-m4-l5-q034",
+          "a1-m4-l5-q035",
+          "a1-m4-l5-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l5-q037",
+          "a1-m4-l5-q038",
+          "a1-m4-l5-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l5-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l5-q041",
+          "a1-m4-l5-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

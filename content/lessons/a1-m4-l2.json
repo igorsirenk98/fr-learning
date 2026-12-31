@@ -1,0 +1,2519 @@
+{
+  "schema_version": 1,
+  "id": "a1-m4-l2",
+  "title_ru": "В магазине",
+  "title_fr": "Faire les courses",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m4-l2-s01",
+        "translation_ru": "По субботам Тарас ходит за покупками на рынок.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "samedi",
+            "lemma_ids": [
+              "samedi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суббота",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "Taras",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "делает"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "courses",
+            "lemma_ids": [
+              "courses-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "покупки"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "marché",
+            "lemma_ids": [
+              "marché-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рынок",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Faire les courses: «ходить за покупками» (продукты).",
+        "audio": "audio/dialogues/a1-m4-l2/s01.mp3"
+      },
+      {
+        "id": "a1-m4-l2-s02",
+        "translation_ru": "У него список: килограмм яблок, два килограмма картошки и литр молока.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "liste",
+            "lemma_ids": [
+              "liste-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "список"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "kilo",
+            "lemma_ids": [
+              "kilo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "килограмм"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "pommes",
+            "lemma_ids": [
+              "pomme-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "яблоки",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "kilos",
+            "lemma_ids": [
+              "kilo-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "килограммы"
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t14",
+            "surface": "pommes",
+            "lemma_ids": [
+              "pomme-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "яблоки"
+          },
+          {
+            "token_id": "s02-t15",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t16",
+            "surface": "terre",
+            "lemma_ids": [
+              "terre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "земля"
+          },
+          {
+            "token_id": "s02-t17",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t18",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t19",
+            "surface": "litre",
+            "lemma_ids": [
+              "litre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "литр"
+          },
+          {
+            "token_id": "s02-t20",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t21",
+            "surface": "lait",
+            "lemma_ids": [
+              "lait-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "молоко",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t22",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "После любого количества стоит de, без артикля.",
+        "audio": "audio/dialogues/a1-m4-l2/s02.mp3"
+      },
+      {
+        "id": "a1-m4-l2-s03",
+        "translation_ru": "Он покупает курицу, кусок сыра и много овощей.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "achète",
+            "lemma_ids": [
+              "acheter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "покупает"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "poulet",
+            "lemma_ids": [
+              "poulet-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "курица",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "morceau",
+            "lemma_ids": [
+              "morceau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кусок"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "fromage",
+            "lemma_ids": [
+              "fromage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сыр"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": "légumes",
+            "lemma_ids": [
+              "légume-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "овощи",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t11",
+              "s03-t12"
+            ],
+            "lemma_ids": [
+              "beaucoup-adv",
+              "de-prep"
+            ],
+            "gloss_ru": "много"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l2/s03.mp3"
+      },
+      {
+        "id": "a1-m4-l2-s04",
+        "translation_ru": "Он не покупает мясо: его жена не любит мясо.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "achète",
+            "lemma_ids": [
+              "acheter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "покупает"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "viande",
+            "lemma_ids": [
+              "viande-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мясо"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "sa",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "femme",
+            "lemma_ids": [
+              "femme-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "женщина"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "aime",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "любит"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": "viande",
+            "lemma_ids": [
+              "viande-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мясо",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "negation",
+            "token_ids": [
+              "s04-t2",
+              "s04-t3",
+              "s04-t4"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "acheter-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не покупает"
+          },
+          {
+            "unit_id": "s04-u2",
+            "type": "negation",
+            "token_ids": [
+              "s04-t10",
+              "s04-t11",
+              "s04-t12"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "aimer-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не любит"
+          }
+        ],
+        "note_ru": "После aimer всегда le, la, les, даже в отрицании.",
+        "audio": "audio/dialogues/a1-m4-l2/s04.mp3"
+      },
+      {
+        "id": "a1-m4-l2-s05",
+        "translation_ru": "В супермаркете он берёт пачку макарон и бутылку вина.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "supermarché",
+            "lemma_ids": [
+              "supermarché-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "супермаркет",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "prend",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "берёт"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "paquet",
+            "lemma_ids": [
+              "paquet-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пачка"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "pâtes",
+            "lemma_ids": [
+              "pâtes-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "макароны"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "bouteille",
+            "lemma_ids": [
+              "bouteille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бутылка"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "vin",
+            "lemma_ids": [
+              "vin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вино",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l2/s05.mp3"
+      },
+      {
+        "id": "a1-m4-l2-s06",
+        "translation_ru": "Дома достаточно воды?",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "assez",
+            "lemma_ids": [
+              "assez-adv"
+            ],
+            "gloss_ru": "достаточно"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "eau",
+            "lemma_ids": [
+              "eau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вода"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "maison",
+            "lemma_ids": [
+              "maison-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дом"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t9",
+              "s06-t10",
+              "s06-t11"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "le-det",
+              "maison-noun"
+            ],
+            "gloss_ru": "дома"
+          },
+          {
+            "unit_id": "s06-u2",
+            "type": "expression",
+            "token_ids": [
+              "s06-t1",
+              "s06-t2"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          },
+          {
+            "unit_id": "s06-u3",
+            "type": "expression",
+            "token_ids": [
+              "s06-t3",
+              "s06-t4",
+              "s06-t5"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Assez de «достаточно», trop de «слишком много», peu de «мало».",
+        "audio": "audio/dialogues/a1-m4-l2/s06.mp3"
+      },
+      {
+        "id": "a1-m4-l2-s07",
+        "translation_ru": "Да, но морковки не хватает!",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "assez",
+            "lemma_ids": [
+              "assez-adv"
+            ],
+            "gloss_ru": "достаточно"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "carottes",
+            "lemma_ids": [
+              "carotte-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "моркови"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t4",
+              "s07-t5",
+              "s07-t6",
+              "s07-t7",
+              "s07-t8"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "ne-particle",
+              "y-pron",
+              "avoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "нет"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l2/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "faire-verb",
+        "example_fr": "Le samedi, Taras fait les courses au marché.",
+        "example_ru": "По субботам Тарас ходит за покупками на рынок.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-faire-verb.mp3"
+      },
+      {
+        "lemma_id": "courses-noun",
+        "example_fr": "Le samedi, Taras fait les courses au marché.",
+        "example_ru": "По субботам Тарас ходит за покупками на рынок.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-courses-noun.mp3"
+      },
+      {
+        "lemma_id": "kilo-noun",
+        "example_fr": "Un kilo de tomates, s'il vous plaît.",
+        "example_ru": "Килограмм помидоров, пожалуйста.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-kilo-noun.mp3"
+      },
+      {
+        "lemma_id": "litre-noun",
+        "example_fr": "Il a une liste : un kilo de pommes, deux kilos de pommes de terre et un litre de lait.",
+        "example_ru": "У него список: килограмм яблок, два килограмма картошки и литр молока.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-litre-noun.mp3"
+      },
+      {
+        "lemma_id": "bouteille-noun",
+        "example_fr": "Au supermarché, il prend un paquet de pâtes et une bouteille de vin.",
+        "example_ru": "В супермаркете он берёт пачку макарон и бутылку вина.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-bouteille-noun.mp3"
+      },
+      {
+        "lemma_id": "paquet-noun",
+        "example_fr": "Au supermarché, il prend un paquet de pâtes et une bouteille de vin.",
+        "example_ru": "В супермаркете он берёт пачку макарон и бутылку вина.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-paquet-noun.mp3"
+      },
+      {
+        "lemma_id": "légume-noun",
+        "example_fr": "Il achète un poulet, un morceau de fromage et beaucoup de légumes.",
+        "example_ru": "Он покупает курицу, кусок сыра и много овощей.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-legume-noun.mp3"
+      },
+      {
+        "lemma_id": "pomme-noun",
+        "example_fr": "Cinq pommes et un peu de carottes.",
+        "example_ru": "Пять яблок и немного моркови.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-pomme-noun.mp3"
+      },
+      {
+        "lemma_id": "pomme-de-terre-noun",
+        "example_fr": "J'aime les pommes de terre.",
+        "example_ru": "Я люблю картофель.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-pomme-de-terre-noun.mp3"
+      },
+      {
+        "lemma_id": "tomate-noun",
+        "example_fr": "Un kilo de tomates, s'il vous plaît.",
+        "example_ru": "Килограмм помидоров, пожалуйста.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-tomate-noun.mp3"
+      },
+      {
+        "lemma_id": "carotte-noun",
+        "example_fr": "Cinq pommes et un peu de carottes.",
+        "example_ru": "Пять яблок и немного моркови.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-carotte-noun.mp3"
+      },
+      {
+        "lemma_id": "viande-noun",
+        "example_fr": "Il n'achète pas de viande : sa femme n'aime pas la viande.",
+        "example_ru": "Он не покупает мясо: его жена не любит мясо.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-viande-noun.mp3"
+      },
+      {
+        "lemma_id": "poulet-noun",
+        "example_fr": "Il achète un poulet, un morceau de fromage et beaucoup de légumes.",
+        "example_ru": "Он покупает курицу, кусок сыра и много овощей.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-poulet-noun.mp3"
+      },
+      {
+        "lemma_id": "poisson-noun",
+        "example_fr": "Et un beau poisson pour ce soir ?",
+        "example_ru": "А красивую рыбу на вечер?",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-poisson-noun.mp3"
+      },
+      {
+        "lemma_id": "assez-adv",
+        "example_fr": "Non merci, j'ai assez de poisson.",
+        "example_ru": "Нет, спасибо, рыбы у меня достаточно.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-assez-adv.mp3"
+      },
+      {
+        "lemma_id": "morceau-noun",
+        "example_fr": "Il achète un poulet, un morceau de fromage et beaucoup de légumes.",
+        "example_ru": "Он покупает курицу, кусок сыра и много овощей.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-morceau-noun.mp3"
+      },
+      {
+        "lemma_id": "liste-noun",
+        "example_fr": "Il a une liste : un kilo de pommes, deux kilos de pommes de terre et un litre de lait.",
+        "example_ru": "У него список: килограмм яблок, два килограмма картошки и литр молока.",
+        "example_audio": "audio/dialogues/a1-m4-l2/ex-liste-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m4-l2-g01",
+        "title_ru": "Количество + de",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "un kilo de",
+                "un kilo de tomates",
+                "килограмм"
+              ],
+              [
+                "une bouteille de",
+                "une bouteille d'eau",
+                "бутылка"
+              ],
+              [
+                "un paquet de",
+                "un paquet de pâtes",
+                "пачка"
+              ],
+              [
+                "un peu de",
+                "un peu de lait",
+                "немного"
+              ],
+              [
+                "beaucoup de",
+                "beaucoup de fruits",
+                "много"
+              ],
+              [
+                "assez de, trop de",
+                "trop de sucre",
+                "достаточно, слишком много"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Beaucoup des légumes неправильно. После количества только de или d'."
+          }
+        ]
+      },
+      {
+        "id": "a1-m4-l2-g02",
+        "title_ru": "Aimer + le, la, les",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Когда речь о еде вообще («люблю сыр»), ставят определённый артикль."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "J'aime le fromage.",
+                "ru": "Я люблю сыр."
+              },
+              {
+                "fr": "Je n'aime pas la viande.",
+                "ru": "Я не люблю мясо."
+              },
+              {
+                "fr": "Je mange du fromage.",
+                "ru": "Я ем сыр (сколько-то)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m4-l2-g03",
+        "title_ru": "Глагол faire",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je fais",
+                "tu fais",
+                "il fait"
+              ],
+              [
+                "nous faisons",
+                "vous faites",
+                "ils font"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Vous faites, vous êtes, vous dites: только эти три глагола с vous не оканчиваются на -ez."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "На рынке",
+    "lines": [
+      {
+        "id": "a1-m4-l2-d01",
+        "translation_ru": "Здравствуйте, мадам! Что желаете?",
+        "speaker": "Продавец",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "désirez",
+            "lemma_ids": [
+              "désirer-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "желаете"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Так часто спрашивают продавцы.",
+        "audio": "audio/dialogues/a1-m4-l2/d01.mp3"
+      },
+      {
+        "id": "a1-m4-l2-d02",
+        "translation_ru": "Здравствуйте! Килограмм помидоров, пожалуйста.",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "Un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "kilo",
+            "lemma_ids": [
+              "kilo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "килограмм"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "tomates",
+            "lemma_ids": [
+              "tomate-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "помидоры",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t8",
+              "d02-t9",
+              "d02-t10",
+              "d02-t11"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "vous-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l2/d02.mp3"
+      },
+      {
+        "id": "a1-m4-l2-d03",
+        "translation_ru": "Вот. Что-нибудь ещё?",
+        "speaker": "Продавец",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Voici",
+            "lemma_ids": [
+              "voici-prep"
+            ],
+            "gloss_ru": "вот",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Et avec ça ? «А к этому?»: спрашивают, нужно ли что-то ещё.",
+        "audio": "audio/dialogues/a1-m4-l2/d03.mp3"
+      },
+      {
+        "id": "a1-m4-l2-d04",
+        "translation_ru": "Пять яблок и немного моркови.",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Cinq",
+            "lemma_ids": [
+              "cinq-num"
+            ],
+            "gloss_ru": "пять"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "pommes",
+            "lemma_ids": [
+              "pomme-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "яблоки"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "peu",
+            "lemma_ids": [
+              "peu-adv"
+            ],
+            "gloss_ru": "мало"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "carottes",
+            "lemma_ids": [
+              "carotte-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "моркови",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t4",
+              "d04-t5"
+            ],
+            "lemma_ids": [
+              "un-det",
+              "peu-adv"
+            ],
+            "gloss_ru": "немного"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l2/d04.mp3"
+      },
+      {
+        "id": "a1-m4-l2-d05",
+        "translation_ru": "Килограмм моркови?",
+        "speaker": "Продавец",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "kilo",
+            "lemma_ids": [
+              "kilo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "килограмм"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "carottes",
+            "lemma_ids": [
+              "carotte-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "моркови"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l2/d05.mp3"
+      },
+      {
+        "id": "a1-m4-l2-d06",
+        "translation_ru": "Нет, это слишком много! Пятьсот граммов.",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "trop",
+            "lemma_ids": [
+              "trop-adv"
+            ],
+            "gloss_ru": "слишком"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "Cinq",
+            "lemma_ids": [
+              "cinq-num"
+            ],
+            "gloss_ru": "пять"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "cents",
+            "lemma_ids": [],
+            "gloss_ru": "пятьсот"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "grammes",
+            "lemma_ids": [
+              "gramme-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "граммы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t3",
+              "d06-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l2/d06.mp3"
+      },
+      {
+        "id": "a1-m4-l2-d07",
+        "translation_ru": "А красивую рыбу на вечер?",
+        "speaker": "Продавец",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "beau",
+            "lemma_ids": [
+              "beau-adj"
+            ],
+            "gloss_ru": "красивый"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "poisson",
+            "lemma_ids": [
+              "poisson-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рыба"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l2/d07.mp3"
+      },
+      {
+        "id": "a1-m4-l2-d08",
+        "translation_ru": "Нет, спасибо, рыбы у меня достаточно. Это всё!",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "assez",
+            "lemma_ids": [
+              "assez-adv"
+            ],
+            "gloss_ru": "достаточно"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "poisson",
+            "lemma_ids": [
+              "poisson-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рыба",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t10",
+              "d08-t11"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l2/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m4-l2-q001",
+      "a1-m4-l2-q002",
+      "a1-m4-l2-q003",
+      "a1-m4-l2-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m4-l2-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько помидоров берёт Галина?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Килограмм"
+        },
+        {
+          "id": "b",
+          "text": "Полкило"
+        },
+        {
+          "id": "c",
+          "text": "Пять штук"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Un kilo de tomates. »"
+    },
+    {
+      "id": "a1-m4-l2-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько яблок?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Пять"
+        },
+        {
+          "id": "b",
+          "text": "Два"
+        },
+        {
+          "id": "c",
+          "text": "Десять"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Cinq pommes. »"
+    },
+    {
+      "id": "a1-m4-l2-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько моркови?",
+      "options": [
+        {
+          "id": "a",
+          "text": "500 граммов"
+        },
+        {
+          "id": "b",
+          "text": "Килограмм"
+        },
+        {
+          "id": "c",
+          "text": "Два килограмма"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Cinq cents grammes. »"
+    },
+    {
+      "id": "a1-m4-l2-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Галина покупает рыбу.",
+      "answer": false,
+      "explanation_ru": "« Non merci, j'ai assez de poisson. »"
+    },
+    {
+      "id": "a1-m4-l2-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "un kilo de",
+          "right": "pommes"
+        },
+        {
+          "id": "p2",
+          "left": "une bouteille d'",
+          "right": "eau"
+        },
+        {
+          "id": "p3",
+          "left": "un paquet de",
+          "right": "pâtes"
+        },
+        {
+          "id": "p4",
+          "left": "un morceau de",
+          "right": "fromage"
+        }
+      ],
+      "explanation_ru": "Каждому продукту своя упаковка."
+    },
+    {
+      "id": "a1-m4-l2-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Un kilo ___ pommes de terre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "des"
+        },
+        {
+          "id": "c",
+          "text": "les"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После количества: de."
+    },
+    {
+      "id": "a1-m4-l2-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'aime ___ poisson.",
+      "options": [
+        {
+          "id": "a",
+          "text": "le"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После aimer определённый артикль."
+    },
+    {
+      "id": "a1-m4-l2-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je mange ___ poisson.",
+      "options": [
+        {
+          "id": "a",
+          "text": "du"
+        },
+        {
+          "id": "b",
+          "text": "le"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Сколько-то рыбы: du."
+    },
+    {
+      "id": "a1-m4-l2-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous ___ les courses ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "faites"
+        },
+        {
+          "id": "b",
+          "text": "faisez"
+        },
+        {
+          "id": "c",
+          "text": "font"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vous faites: без -ez."
+    },
+    {
+      "id": "a1-m4-l2-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il y a {1} de légumes, mais il n'y a pas {2} de fruits.",
+      "text_ru": "Много овощей, но фруктов не хватает.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "beaucoup"
+        },
+        {
+          "id": "b",
+          "text": "assez"
+        },
+        {
+          "id": "c",
+          "text": "très"
+        },
+        {
+          "id": "d",
+          "text": "trop"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Très с существительным не говорят."
+    },
+    {
+      "id": "a1-m4-l2-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la viande",
+          "right": "мясо"
+        },
+        {
+          "id": "p2",
+          "left": "le poulet",
+          "right": "курица"
+        },
+        {
+          "id": "p3",
+          "left": "le poisson",
+          "right": "рыба"
+        },
+        {
+          "id": "p4",
+          "left": "le légume",
+          "right": "овощ"
+        },
+        {
+          "id": "p5",
+          "left": "la pomme",
+          "right": "яблоко"
+        }
+      ],
+      "explanation_ru": "Pomme de terre буквально «земляное яблоко»: картофель."
+    },
+    {
+      "id": "a1-m4-l2-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Я не люблю мясо»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je n'aime pas la viande."
+        },
+        {
+          "id": "b",
+          "text": "Je n'aime pas de viande."
+        },
+        {
+          "id": "c",
+          "text": "Je n'aime pas du viande."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После aimer артикль в отрицании не меняется."
+    },
+    {
+      "id": "a1-m4-l2-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Une bouteille {1} eau et un litre {2} lait.",
+      "text_ru": "Бутылка воды и литр молока.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "d'"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "du"
+        },
+        {
+          "id": "d",
+          "text": "de l'"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Перед гласной d'."
+    },
+    {
+      "id": "a1-m4-l2-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Жена Тараса любит мясо.",
+      "answer": false,
+      "explanation_ru": "« Sa femme n'aime pas la viande. »"
+    },
+    {
+      "id": "a1-m4-l2-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ les courses le samedi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "faisons"
+        },
+        {
+          "id": "b",
+          "text": "faites"
+        },
+        {
+          "id": "c",
+          "text": "fesons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous faisons, читается [fəzɔ̃]."
+    },
+    {
+      "id": "a1-m4-l2-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle achète beaucoup ___ tomates.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "des"
+        },
+        {
+          "id": "c",
+          "text": "les"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Beaucoup de."
+    },
+    {
+      "id": "a1-m4-l2-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Un paquet ___ sucre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После упаковки: de."
+    },
+    {
+      "id": "a1-m4-l2-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Les enfants aiment ___ fruits.",
+      "options": [
+        {
+          "id": "a",
+          "text": "les"
+        },
+        {
+          "id": "b",
+          "text": "des"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Aimer + les."
+    },
+    {
+      "id": "a1-m4-l2-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что спросит продавец, если нужно что-то ещё?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Et avec ça ?"
+        },
+        {
+          "id": "b",
+          "text": "C'est tout droit ?"
+        },
+        {
+          "id": "c",
+          "text": "Ça va ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Et avec ça ? Что-нибудь ещё?"
+    },
+    {
+      "id": "a1-m4-l2-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il y a ___ de sucre dans mon café ! (слишком много)",
+      "options": [
+        {
+          "id": "a",
+          "text": "trop"
+        },
+        {
+          "id": "b",
+          "text": "très"
+        },
+        {
+          "id": "c",
+          "text": "assez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Trop de: слишком много."
+    },
+    {
+      "id": "a1-m4-l2-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} les courses et mon mari {2} une bouteille de vin.",
+      "text_ru": "Я хожу за покупками, а муж берёт бутылку вина.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "fais"
+        },
+        {
+          "id": "b",
+          "text": "prend"
+        },
+        {
+          "id": "c",
+          "text": "fait"
+        },
+        {
+          "id": "d",
+          "text": "prends"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Je fais. Il prend."
+    },
+    {
+      "id": "a1-m4-l2-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'aime {1} fromage, mais je n'achète pas {2} fromage.",
+      "text_ru": "Я люблю сыр, но сыр не покупаю.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "le"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "du"
+        },
+        {
+          "id": "d",
+          "text": "des"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Любить: le. Отрицание: de."
+    },
+    {
+      "id": "a1-m4-l2-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Un {1} de fromage et un {2} de tomates.",
+      "text_ru": "Кусок сыра и килограмм помидоров.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "morceau"
+        },
+        {
+          "id": "b",
+          "text": "kilo"
+        },
+        {
+          "id": "c",
+          "text": "litre"
+        },
+        {
+          "id": "d",
+          "text": "bouteille"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Bouteille женского рода и не для сыра."
+    },
+    {
+      "id": "a1-m4-l2-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините количество с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "un peu de",
+          "right": "немного"
+        },
+        {
+          "id": "p2",
+          "left": "beaucoup de",
+          "right": "много"
+        },
+        {
+          "id": "p3",
+          "left": "assez de",
+          "right": "достаточно"
+        },
+        {
+          "id": "p4",
+          "left": "trop de",
+          "right": "слишком много"
+        }
+      ],
+      "explanation_ru": "Везде de."
+    },
+    {
+      "id": "a1-m4-l2-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После количества артикль исчезает.",
+      "answer": true,
+      "explanation_ru": "Un kilo de pommes, beaucoup de pommes."
+    },
+    {
+      "id": "a1-m4-l2-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Vous faisez » правильная форма.",
+      "answer": false,
+      "explanation_ru": "Vous faites."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m4-l2-q011",
+      "a1-m4-l2-q012",
+      "a1-m4-l2-q013",
+      "a1-m4-l2-q014",
+      "a1-m4-l2-q015",
+      "a1-m4-l2-q016",
+      "a1-m4-l2-q017",
+      "a1-m4-l2-q018",
+      "a1-m4-l2-q019",
+      "a1-m4-l2-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m4-l2-q031",
+          "a1-m4-l2-q032",
+          "a1-m4-l2-q033",
+          "a1-m4-l2-q034",
+          "a1-m4-l2-q035",
+          "a1-m4-l2-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l2-q037",
+          "a1-m4-l2-q038",
+          "a1-m4-l2-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l2-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l2-q041",
+          "a1-m4-l2-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

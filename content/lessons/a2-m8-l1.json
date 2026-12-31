@@ -1,0 +1,2402 @@
+{
+  "schema_version": 1,
+  "id": "a2-m8-l1",
+  "title_ru": "Когда я был маленьким",
+  "title_fr": "Quand j'étais petit",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m8-l1-s01",
+        "translation_ru": "Когда я была маленькой, я жила в деревне под Полтавой.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Quand",
+            "lemma_ids": [
+              "quand-adv"
+            ],
+            "gloss_ru": "когда"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "étais",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "была"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "petite",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "маленькая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "habitais",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "жила"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "campagne",
+            "lemma_ids": [
+              "campagne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сельская местность",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "près",
+            "lemma_ids": [
+              "près-adv"
+            ],
+            "gloss_ru": "близко"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": "Poltava",
+            "lemma_ids": [],
+            "gloss_ru": "Полтава",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t8",
+              "s01-t9",
+              "s01-t10"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "le-det",
+              "campagne-noun"
+            ],
+            "gloss_ru": "в деревне"
+          },
+          {
+            "unit_id": "s01-u2",
+            "type": "expression",
+            "token_ids": [
+              "s01-t12",
+              "s01-t13"
+            ],
+            "lemma_ids": [
+              "près-adv",
+              "de-prep"
+            ],
+            "gloss_ru": "около"
+          }
+        ],
+        "note_ru": "Imparfait рисует фон: как было, что бывало. По-русски это несовершенный вид: жила, играла, любила.",
+        "audio": "audio/dialogues/a2-m8-l1/s01.mp3"
+      },
+      {
+        "id": "a2-m8-l1-s02",
+        "translation_ru": "У бабушки с дедушкой была ферма с коровами и курами.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "grands-parents",
+            "lemma_ids": [
+              "grands-parents-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "бабушки и дедушка"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "avaient",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, ils",
+            "gloss_ru": "имели"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "ferme",
+            "lemma_ids": [
+              "ferme-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ферма"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "vaches",
+            "lemma_ids": [
+              "vache-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "коровы"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "poules",
+            "lemma_ids": [
+              "poule-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "курицы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l1/s02.mp3"
+      },
+      {
+        "id": "a2-m8-l1-s03",
+        "translation_ru": "Каждое утро я пила тёплое молоко.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Tous",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "все",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "matins",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "утра",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "buvais",
+            "lemma_ids": [
+              "boire-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "пила"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "lait",
+            "lemma_ids": [
+              "lait-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "молоко"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "chaud",
+            "lemma_ids": [
+              "chaud-adj"
+            ],
+            "gloss_ru": "горячий",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Повторялось много раз: imparfait. Подсказка: tous les matins, souvent, toujours.",
+        "audio": "audio/dialogues/a2-m8-l1/s03.mp3"
+      },
+      {
+        "id": "a2-m8-l1-s04",
+        "translation_ru": "С двоюродными братьями мы лазили по деревьям и проказничали.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "cousins",
+            "lemma_ids": [
+              "cousin-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "двоюродные брат",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "grimpions",
+            "lemma_ids": [
+              "grimper-verb"
+            ],
+            "form_ru": "imparfait, nous",
+            "gloss_ru": "лазили"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "aux",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и les всегда сливаются в aux."
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "arbres",
+            "lemma_ids": [
+              "arbre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "деревья"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "faisions",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "imparfait, nous",
+            "gloss_ru": "делали"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "bêtises",
+            "lemma_ids": [
+              "bêtise-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "шалости",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Grimper aux arbres: французы лазят «к деревьям», aux.",
+        "audio": "audio/dialogues/a2-m8-l1/s04.mp3"
+      },
+      {
+        "id": "a2-m8-l1-s05",
+        "translation_ru": "Дедушка был высокий и спокойный, с белыми усами.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "grand-père",
+            "lemma_ids": [
+              "grand-père-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дедушка"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "grand",
+            "lemma_ids": [
+              "grand-adj"
+            ],
+            "gloss_ru": "большой"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "calme",
+            "lemma_ids": [
+              "calme-adj"
+            ],
+            "gloss_ru": "спокойный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "moustache",
+            "lemma_ids": [
+              "moustache-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "усы"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "blanche",
+            "lemma_ids": [
+              "blanc-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "белая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l1/s05.mp3"
+      },
+      {
+        "id": "a2-m8-l1-s06",
+        "translation_ru": "Вечером он рассказывал истории, а мы слушали не шевелясь.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "racontait",
+            "lemma_ids": [
+              "raconter-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "рассказывал"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "histoires",
+            "lemma_ids": [
+              "histoire-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "истории"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "écoutions",
+            "lemma_ids": [
+              "écouter-verb"
+            ],
+            "form_ru": "imparfait, nous",
+            "gloss_ru": "слушали"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "sans",
+            "lemma_ids": [
+              "sans-prep"
+            ],
+            "gloss_ru": "без"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "bouger",
+            "lemma_ids": [
+              "bouger-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "двигаться",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l1/s06.mp3"
+      },
+      {
+        "id": "a2-m8-l1-s07",
+        "translation_ru": "Это было счастливое детство.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "enfance",
+            "lemma_ids": [
+              "enfance-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "детство"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "heureuse",
+            "lemma_ids": [
+              "heureux-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "счастливая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "C'est в прошлом: c'était.",
+        "audio": "audio/dialogues/a2-m8-l1/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "enfance-noun",
+        "example_fr": "C'était une enfance heureuse.",
+        "example_ru": "Это было счастливое детство.",
+        "example_audio": "audio/dialogues/a2-m8-l1/ex-enfance-noun.mp3"
+      },
+      {
+        "lemma_id": "petit-adj",
+        "example_fr": "Le restaurant est petit.",
+        "example_ru": "Ресторан маленький.",
+        "example_audio": "audio/dialogues/a2-m8-l1/ex-petit-adj.mp3"
+      },
+      {
+        "lemma_id": "grandir-verb",
+        "example_fr": "J'ai grandi à Kyiv.",
+        "example_ru": "Я вырос в Киеве.",
+        "example_audio": "audio/dialogues/a2-m8-l1/ex-grandir-verb.mp3"
+      },
+      {
+        "lemma_id": "campagne-noun",
+        "example_fr": "Quand j'étais petite, j'habitais à la campagne, près de Poltava.",
+        "example_ru": "Когда я была маленькой, я жила в деревне под Полтавой.",
+        "example_audio": "audio/dialogues/a2-m8-l1/ex-campagne-noun.mp3"
+      },
+      {
+        "lemma_id": "jeu-noun",
+        "example_fr": "C'est un jeu pour les enfants.",
+        "example_ru": "Это игра для детей.",
+        "example_audio": "audio/dialogues/a2-m8-l1/ex-jeu-noun.mp3"
+      },
+      {
+        "lemma_id": "jouet-noun",
+        "example_fr": "Tu avais beaucoup de jouets ?",
+        "example_ru": "У тебя было много игрушек?",
+        "example_audio": "audio/dialogues/a2-m8-l1/ex-jouet-noun.mp3"
+      },
+      {
+        "lemma_id": "poupée-noun",
+        "example_fr": "Elle avait une poupée et un chien noir.",
+        "example_ru": "У неё были кукла и чёрная собака.",
+        "example_audio": "audio/dialogues/a2-m8-l1/ex-poupee-noun.mp3"
+      },
+      {
+        "lemma_id": "sage-adj",
+        "example_fr": "Elle était sage ?",
+        "example_ru": "Она была послушная?",
+        "example_audio": "audio/dialogues/a2-m8-l1/ex-sage-adj.mp3"
+      },
+      {
+        "lemma_id": "timide-adj",
+        "example_fr": "Il est timide, mais très drôle.",
+        "example_ru": "Он застенчивый, но очень забавный.",
+        "example_audio": "audio/dialogues/a2-m8-l1/ex-timide-adj.mp3"
+      },
+      {
+        "lemma_id": "curieux-adj",
+        "example_fr": "J'étais timide, mais très curieux.",
+        "example_ru": "Я был застенчивый, но очень любопытный.",
+        "example_audio": "audio/dialogues/a2-m8-l1/ex-curieux-adj.mp3"
+      },
+      {
+        "lemma_id": "bêtise-noun",
+        "example_fr": "Il a fait une bêtise.",
+        "example_ru": "Он напроказничал.",
+        "example_audio": "audio/dialogues/a2-m8-l1/ex-betise-noun.mp3"
+      },
+      {
+        "lemma_id": "raconter-verb",
+        "example_fr": "Le soir, il racontait des histoires et nous écoutions sans bouger.",
+        "example_ru": "Вечером он рассказывал истории, а мы слушали не шевелясь.",
+        "example_audio": "audio/dialogues/a2-m8-l1/ex-raconter-verb.mp3"
+      },
+      {
+        "lemma_id": "histoire-noun",
+        "example_fr": "Quelle histoire !",
+        "example_ru": "Целая история!",
+        "example_audio": "audio/dialogues/a2-m8-l1/ex-histoire-noun.mp3"
+      },
+      {
+        "lemma_id": "arbre-noun",
+        "example_fr": "Il y a beaucoup d'arbres, mais il n'y a pas de cinéma.",
+        "example_ru": "Много деревьев, но нет кинотеатра.",
+        "example_audio": "audio/dialogues/a2-m8-l1/ex-arbre-noun.mp3"
+      },
+      {
+        "lemma_id": "ferme-noun",
+        "example_fr": "Mes grands-parents avaient une ferme avec des vaches et des poules.",
+        "example_ru": "У бабушки с дедушкой была ферма с коровами и курами.",
+        "example_audio": "audio/dialogues/a2-m8-l1/ex-ferme-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m8-l1-g01",
+        "title_ru": "Как образовать imparfait",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Возьмите форму nous в настоящем, уберите -ons и добавьте окончания."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "nous parlons, parl-",
+                "je parlais",
+                "я говорил(а)"
+              ],
+              [
+                "nous finissons, finiss-",
+                "tu finissais",
+                "ты заканчивал(а)"
+              ],
+              [
+                "nous avons, av-",
+                "il avait",
+                "у него было"
+              ],
+              [
+                "nous faisons, fais-",
+                "nous faisions",
+                "мы делали"
+              ],
+              [
+                "nous buvons, buv-",
+                "vous buviez",
+                "вы пили"
+              ],
+              [
+                "nous prenons, pren-",
+                "ils prenaient",
+                "они брали"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Окончания у всех глаголов одни: -ais, -ais, -ait, -ions, -iez, -aient. Единственное исключение быть: être, ét-, j'étais."
+          }
+        ]
+      },
+      {
+        "id": "a2-m8-l1-g02",
+        "title_ru": "Как это звучит",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Je parlais, tu parlais, il parlait, ils parlaient произносятся одинаково: [paʁlɛ]."
+          }
+        ]
+      },
+      {
+        "id": "a2-m8-l1-g03",
+        "title_ru": "Когда нужен imparfait",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Il était grand.",
+                "ru": "Он был высокий. (описание)"
+              },
+              {
+                "fr": "Je jouais souvent dehors.",
+                "ru": "Я часто играл на улице. (привычка)"
+              },
+              {
+                "fr": "Il pleuvait.",
+                "ru": "Шёл дождь. (фон)"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Manger и commencer перед a: je mangeais, je commençais. Так сохраняется звук."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Какой ты был в детстве?",
+    "lines": [
+      {
+        "id": "a2-m8-l1-d01",
+        "translation_ru": "Дедушка, каким ты был в детстве?",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Papi",
+            "lemma_ids": [],
+            "gloss_ru": "дедушка",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "étais",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, tu",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "comment",
+            "lemma_ids": [
+              "comment-adv"
+            ],
+            "gloss_ru": "как"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "quand",
+            "lemma_ids": [
+              "quand-adv"
+            ],
+            "gloss_ru": "когда"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "étais",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, tu",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "petit",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "gloss_ru": "маленький"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l1/d01.mp3"
+      },
+      {
+        "id": "a2-m8-l1-d02",
+        "translation_ru": "Я был застенчивый, но очень любопытный.",
+        "speaker": "Дедушка",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "étais",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "timide",
+            "lemma_ids": [
+              "timide-adj"
+            ],
+            "gloss_ru": "застенчивый",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "curieux",
+            "lemma_ids": [
+              "curieux-adj"
+            ],
+            "gloss_ru": "любопытный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l1/d02.mp3"
+      },
+      {
+        "id": "a2-m8-l1-d03",
+        "translation_ru": "У тебя было много игрушек?",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "avais",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, tu",
+            "gloss_ru": "имел"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "jouets",
+            "lemma_ids": [
+              "jouet-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "игрушки"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t3",
+              "d03-t4"
+            ],
+            "lemma_ids": [
+              "beaucoup-adv",
+              "de-prep"
+            ],
+            "gloss_ru": "много"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l1/d03.mp3"
+      },
+      {
+        "id": "a2-m8-l1-d04",
+        "translation_ru": "Нет, у нас не было денег. Я играл старым мячом.",
+        "speaker": "Дедушка",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "avions",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, nous",
+            "gloss_ru": "имели"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "argent",
+            "lemma_ids": [
+              "argent-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "деньги",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "jouais",
+            "lemma_ids": [
+              "jouer-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "играл"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": "vieux",
+            "lemma_ids": [
+              "vieux-adj"
+            ],
+            "gloss_ru": "старый"
+          },
+          {
+            "token_id": "d04-t15",
+            "surface": "ballon",
+            "lemma_ids": [
+              "ballon-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мяч",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "negation",
+            "token_ids": [
+              "d04-t4",
+              "d04-t5",
+              "d04-t6"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "avoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не имели"
+          }
+        ],
+        "note_ru": "Avoir в imparfait: j'avais, nous avions.",
+        "audio": "audio/dialogues/a2-m8-l1/d04.mp3"
+      },
+      {
+        "id": "a2-m8-l1-d05",
+        "translation_ru": "А бабушку ты знал?",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "grand-mère",
+            "lemma_ids": [
+              "grand-mère-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бабушка",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "la",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "её"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "connaissais",
+            "lemma_ids": [
+              "connaître-verb"
+            ],
+            "form_ru": "imparfait, tu",
+            "gloss_ru": "знал"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l1/d05.mp3"
+      },
+      {
+        "id": "a2-m8-l1-d06",
+        "translation_ru": "Да! Она жила на той же улице. У неё были кукла и чёрная собака.",
+        "speaker": "Дедушка",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "habitait",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "жила"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "même",
+            "lemma_ids": [
+              "même-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "та же"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "rue",
+            "lemma_ids": [
+              "rue-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "улица",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "avait",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "имела"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "poupée",
+            "lemma_ids": [
+              "poupée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кукла"
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t15",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d06-t16",
+            "surface": "chien",
+            "lemma_ids": [
+              "chien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собака"
+          },
+          {
+            "token_id": "d06-t17",
+            "surface": "noir",
+            "lemma_ids": [
+              "noir-adj"
+            ],
+            "gloss_ru": "чёрный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t18",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l1/d06.mp3"
+      },
+      {
+        "id": "a2-m8-l1-d07",
+        "translation_ru": "Она была послушная?",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "была"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "sage",
+            "lemma_ids": [
+              "sage-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "послушная"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l1/d07.mp3"
+      },
+      {
+        "id": "a2-m8-l1-d08",
+        "translation_ru": "Совсем нет! Она всюду бегала и хотела быть лётчицей.",
+        "speaker": "Дедушка",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "courait",
+            "lemma_ids": [
+              "courir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "бегала"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "partout",
+            "lemma_ids": [
+              "partout-adv"
+            ],
+            "gloss_ru": "повсюду"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "voulait",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "хотела"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "être",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "быть"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "pilote",
+            "lemma_ids": [
+              "pilote-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лётчик",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t1",
+              "d08-t2",
+              "d08-t3"
+            ],
+            "lemma_ids": [
+              "pas-particle",
+              "de-prep",
+              "le-det",
+              "tout-det"
+            ],
+            "gloss_ru": "совсем не"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l1/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m8-l1-q001",
+      "a2-m8-l1-q002",
+      "a2-m8-l1-q003",
+      "a2-m8-l1-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m8-l1-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Каким был дедушка в детстве?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Застенчивым и любопытным"
+        },
+        {
+          "id": "b",
+          "text": "Послушным и спокойным"
+        },
+        {
+          "id": "c",
+          "text": "Шумным"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'étais timide, mais très curieux. »"
+    },
+    {
+      "id": "a2-m8-l1-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Чем он играл?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Старым мячом"
+        },
+        {
+          "id": "b",
+          "text": "Куклой"
+        },
+        {
+          "id": "c",
+          "text": "Машинкой"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je jouais avec un vieux ballon. »"
+    },
+    {
+      "id": "a2-m8-l1-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где жила бабушка?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На той же улице"
+        },
+        {
+          "id": "b",
+          "text": "В другом городе"
+        },
+        {
+          "id": "c",
+          "text": "На ферме"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Dans la même rue. »"
+    },
+    {
+      "id": "a2-m8-l1-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кем она хотела стать?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Лётчицей"
+        },
+        {
+          "id": "b",
+          "text": "Врачом"
+        },
+        {
+          "id": "c",
+          "text": "Учительницей"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Elle voulait être pilote. »"
+    },
+    {
+      "id": "a2-m8-l1-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Quand j'___ petit, j'habitais à Kyiv.",
+      "options": [
+        {
+          "id": "a",
+          "text": "étais"
+        },
+        {
+          "id": "b",
+          "text": "était"
+        },
+        {
+          "id": "c",
+          "text": "ai été"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "J'étais."
+    },
+    {
+      "id": "a2-m8-l1-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ dans le jardin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "jouions"
+        },
+        {
+          "id": "b",
+          "text": "jouons"
+        },
+        {
+          "id": "c",
+          "text": "jouaient"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous: -ions."
+    },
+    {
+      "id": "a2-m8-l1-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "От какой формы берут основу?",
+      "options": [
+        {
+          "id": "a",
+          "text": "nous в настоящем"
+        },
+        {
+          "id": "b",
+          "text": "je в настоящем"
+        },
+        {
+          "id": "c",
+          "text": "инфинитив"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous prenons → je prenais."
+    },
+    {
+      "id": "a2-m8-l1-q014",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините местоимение с формой.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "je",
+          "right": "parlais"
+        },
+        {
+          "id": "p2",
+          "left": "il",
+          "right": "parlait"
+        },
+        {
+          "id": "p3",
+          "left": "nous",
+          "right": "parlions"
+        },
+        {
+          "id": "p4",
+          "left": "vous",
+          "right": "parliez"
+        },
+        {
+          "id": "p5",
+          "left": "ils",
+          "right": "parlaient"
+        }
+      ],
+      "explanation_ru": "Четыре из шести форм звучат одинаково."
+    },
+    {
+      "id": "a2-m8-l1-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle ___ un chien. (у неё была)",
+      "options": [
+        {
+          "id": "a",
+          "text": "avait"
+        },
+        {
+          "id": "b",
+          "text": "avais"
+        },
+        {
+          "id": "c",
+          "text": "était"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Avoir: elle avait."
+    },
+    {
+      "id": "a2-m8-l1-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il {1} grand et il {2} une moustache.",
+      "text_ru": "Он был высокий, у него были усы.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "était"
+        },
+        {
+          "id": "b",
+          "text": "avait"
+        },
+        {
+          "id": "c",
+          "text": "étais"
+        },
+        {
+          "id": "d",
+          "text": "avais"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Описание: imparfait."
+    },
+    {
+      "id": "a2-m8-l1-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mes cousins ___ des bêtises.",
+      "options": [
+        {
+          "id": "a",
+          "text": "faisaient"
+        },
+        {
+          "id": "b",
+          "text": "faisait"
+        },
+        {
+          "id": "c",
+          "text": "faisions"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils: -aient."
+    },
+    {
+      "id": "a2-m8-l1-q018",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "sage",
+          "right": "послушный"
+        },
+        {
+          "id": "p2",
+          "left": "timide",
+          "right": "застенчивый"
+        },
+        {
+          "id": "p3",
+          "left": "curieux",
+          "right": "любопытный"
+        },
+        {
+          "id": "p4",
+          "left": "le jouet",
+          "right": "игрушка"
+        },
+        {
+          "id": "p5",
+          "left": "la bêtise",
+          "right": "шалость"
+        }
+      ],
+      "explanation_ru": "Sois sage ! «Веди себя хорошо!» говорят детям."
+    },
+    {
+      "id": "a2-m8-l1-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Tous les étés, nous {1} à la mer et je {2} beaucoup.",
+      "text_ru": "Каждое лето мы ездили на море, и я много плавал.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "allions"
+        },
+        {
+          "id": "b",
+          "text": "nageais"
+        },
+        {
+          "id": "c",
+          "text": "allons"
+        },
+        {
+          "id": "d",
+          "text": "nagais"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Nager: nageais, с e перед a."
+    },
+    {
+      "id": "a2-m8-l1-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Рассказчица выросла в городе.",
+      "answer": false,
+      "explanation_ru": "« J'habitais à la campagne. »"
+    },
+    {
+      "id": "a2-m8-l1-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous ___ quel sport ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "faisiez"
+        },
+        {
+          "id": "b",
+          "text": "faisez"
+        },
+        {
+          "id": "c",
+          "text": "faisaient"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vous faisiez."
+    },
+    {
+      "id": "a2-m8-l1-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu ___ du lait le matin ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "buvais"
+        },
+        {
+          "id": "b",
+          "text": "buvait"
+        },
+        {
+          "id": "c",
+          "text": "boivais"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous buvons → tu buvais."
+    },
+    {
+      "id": "a2-m8-l1-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils ___ dans une ferme.",
+      "options": [
+        {
+          "id": "a",
+          "text": "habitaient"
+        },
+        {
+          "id": "b",
+          "text": "habitait"
+        },
+        {
+          "id": "c",
+          "text": "habitions"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils: -aient."
+    },
+    {
+      "id": "a2-m8-l1-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'___ une belle journée.",
+      "options": [
+        {
+          "id": "a",
+          "text": "était"
+        },
+        {
+          "id": "b",
+          "text": "étais"
+        },
+        {
+          "id": "c",
+          "text": "étaient"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "C'était."
+    },
+    {
+      "id": "a2-m8-l1-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ___ toujours à huit heures. (начинал)",
+      "options": [
+        {
+          "id": "a",
+          "text": "commençais"
+        },
+        {
+          "id": "b",
+          "text": "commencais"
+        },
+        {
+          "id": "c",
+          "text": "commençait"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ç перед a."
+    },
+    {
+      "id": "a2-m8-l1-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ sages.",
+      "options": [
+        {
+          "id": "a",
+          "text": "étions"
+        },
+        {
+          "id": "b",
+          "text": "étaient"
+        },
+        {
+          "id": "c",
+          "text": "êtions"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Être: ét- + -ions."
+    },
+    {
+      "id": "a2-m8-l1-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Mon grand-père {1} des histoires et nous {2}.",
+      "text_ru": "Дедушка рассказывал истории, а мы слушали.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "racontait"
+        },
+        {
+          "id": "b",
+          "text": "écoutions"
+        },
+        {
+          "id": "c",
+          "text": "racontais"
+        },
+        {
+          "id": "d",
+          "text": "écoutons"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Привычка в прошлом."
+    },
+    {
+      "id": "a2-m8-l1-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle {1} être pilote quand elle {2} petite.",
+      "text_ru": "Она хотела быть лётчицей, когда была маленькой.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "voulait"
+        },
+        {
+          "id": "b",
+          "text": "était"
+        },
+        {
+          "id": "c",
+          "text": "voulais"
+        },
+        {
+          "id": "d",
+          "text": "avait"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Vouloir: nous voulons → voulait."
+    },
+    {
+      "id": "a2-m8-l1-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} peur du noir et je {2} mal.",
+      "text_ru": "Я боялся темноты и плохо спал.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "avais"
+        },
+        {
+          "id": "b",
+          "text": "dormais"
+        },
+        {
+          "id": "c",
+          "text": "étais"
+        },
+        {
+          "id": "d",
+          "text": "dormait"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Avoir peur: j'avais peur."
+    },
+    {
+      "id": "a2-m8-l1-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините настоящее и прошедшее.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "c'est",
+          "right": "c'était"
+        },
+        {
+          "id": "p2",
+          "left": "il y a",
+          "right": "il y avait"
+        },
+        {
+          "id": "p3",
+          "left": "j'ai",
+          "right": "j'avais"
+        },
+        {
+          "id": "p4",
+          "left": "il fait",
+          "right": "il faisait"
+        }
+      ],
+      "explanation_ru": "Готовые пары для описаний."
+    },
+    {
+      "id": "a2-m8-l1-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Je parlais и ils parlaient звучат одинаково.",
+      "answer": true,
+      "explanation_ru": "Окончания -ais, -ait, -aient читаются [ɛ]."
+    },
+    {
+      "id": "a2-m8-l1-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Основу imparfait берут от инфинитива.",
+      "answer": false,
+      "explanation_ru": "От формы nous: nous buvons → je buvais."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m8-l1-q011",
+      "a2-m8-l1-q012",
+      "a2-m8-l1-q013",
+      "a2-m8-l1-q014",
+      "a2-m8-l1-q015",
+      "a2-m8-l1-q016",
+      "a2-m8-l1-q017",
+      "a2-m8-l1-q018",
+      "a2-m8-l1-q019",
+      "a2-m8-l1-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m8-l1-q031",
+          "a2-m8-l1-q032",
+          "a2-m8-l1-q033",
+          "a2-m8-l1-q034",
+          "a2-m8-l1-q035",
+          "a2-m8-l1-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m8-l1-q037",
+          "a2-m8-l1-q038",
+          "a2-m8-l1-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a2-m8-l1-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m8-l1-q041",
+          "a2-m8-l1-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

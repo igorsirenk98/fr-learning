@@ -1,0 +1,2462 @@
+{
+  "schema_version": 1,
+  "id": "b1-m14-l2",
+  "title_ru": "Он сказал, что…",
+  "title_fr": "Il dit que…",
+  "intro": {
+    "sentences": [
+      {
+        "id": "b1-m14-l2-s01",
+        "translation_ru": "Мой дедушка глуховат, поэтому я всё ему повторяю.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "grand-père",
+            "lemma_ids": [
+              "grand-père-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дедушка"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "peu",
+            "lemma_ids": [
+              "peu-adv"
+            ],
+            "gloss_ru": "мало"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "sourd",
+            "lemma_ids": [
+              "sourd-adj"
+            ],
+            "gloss_ru": "глухой",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "répète",
+            "lemma_ids": [
+              "répéter-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "повторяю"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t4",
+              "s01-t5"
+            ],
+            "lemma_ids": [
+              "un-det",
+              "peu-adv"
+            ],
+            "gloss_ru": "немного"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l2/s01.mp3"
+      },
+      {
+        "id": "b1-m14-l2-s02",
+        "translation_ru": "Звонит мама. Она говорит, что приедет около восьми.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Maman",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "téléphone",
+            "lemma_ids": [
+              "téléphone-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "телефон",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "dit",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "говорит"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "arrivera",
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "form_ru": "futur simple, il",
+            "gloss_ru": "приедет"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "vers",
+            "lemma_ids": [
+              "vers-prep"
+            ],
+            "gloss_ru": "около"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "huit",
+            "lemma_ids": [
+              "huit-num"
+            ],
+            "gloss_ru": "восемь"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Косвенная речь: dire que. Меняется лицо: «я приеду» становится «она приедет».",
+        "audio": "audio/dialogues/b1-m14-l2/s02.mp3"
+      },
+      {
+        "id": "b1-m14-l2-s03",
+        "translation_ru": "Она спрашивает, голодны ли мы.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "demande",
+            "lemma_ids": [
+              "demander-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "требует"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "si",
+            "lemma_ids": [
+              "si-conj"
+            ],
+            "gloss_ru": "если"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "avons",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "имеем"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "faim",
+            "lemma_ids": [
+              "faim-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "голод",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t5",
+              "s03-t6"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "faim-noun"
+            ],
+            "gloss_ru": "хочется есть"
+          }
+        ],
+        "note_ru": "Вопрос «да или нет» вводит si: «ли». Est-ce que исчезает.",
+        "audio": "audio/dialogues/b1-m14-l2/s03.mp3"
+      },
+      {
+        "id": "b1-m14-l2-s04",
+        "translation_ru": "Она хочет знать, что мы хотим есть.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "veut",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "хочет"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "savoir",
+            "lemma_ids": [
+              "savoir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "знать"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "то"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "voulons",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "хотим"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "manger",
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "есть",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t4",
+              "s04-t5"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "то, что"
+          }
+        ],
+        "note_ru": "Qu'est-ce que превращается в ce que.",
+        "audio": "audio/dialogues/b1-m14-l2/s04.mp3"
+      },
+      {
+        "id": "b1-m14-l2-s05",
+        "translation_ru": "Дедушка отвечает, что уже поел.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Grand-père",
+            "lemma_ids": [
+              "grand-père-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дедушка"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "répond",
+            "lemma_ids": [
+              "répondre-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "отвечает"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "déjà",
+            "lemma_ids": [
+              "déjà-adv"
+            ],
+            "gloss_ru": "уже"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "mangé",
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "съел",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s05-t5",
+              "s05-t7"
+            ],
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "gloss_ru": "съел"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l2/s05.mp3"
+      },
+      {
+        "id": "b1-m14-l2-s06",
+        "translation_ru": "Она говорит нам её не ждать.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "нам, нас"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "dit",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "говорит"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его, её",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "attendre",
+            "lemma_ids": [
+              "attendre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "ждать",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Приказ передают через de + инфинитив. Отрицание: ne pas вместе, перед глаголом.",
+        "audio": "audio/dialogues/b1-m14-l2/s06.mp3"
+      },
+      {
+        "id": "b1-m14-l2-s07",
+        "translation_ru": "И добавляет, что любит нас. Вот это дедушка слышит отлично!",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "ajoute",
+            "lemma_ids": [
+              "ajouter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "добавляет"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "неё, ней"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "нам, нас"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "aime",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "любит",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "Ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "grand-père",
+            "lemma_ids": [
+              "grand-père-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дедушка"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его, её",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "entend",
+            "lemma_ids": [
+              "entendre-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "слышит"
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "s07-t15",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "s07-t16",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m14-l2/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "dire-verb",
+        "example_fr": "Ils ont dit bonjour en ukrainien !",
+        "example_ru": "Они поздоровались по-украински!",
+        "example_audio": "audio/dialogues/b1-m14-l2/ex-dire-verb.mp3"
+      },
+      {
+        "lemma_id": "raconter-verb",
+        "example_fr": "Le soir, il racontait des histoires et nous écoutions sans bouger.",
+        "example_ru": "Вечером он рассказывал истории, а мы слушали не шевелясь.",
+        "example_audio": "audio/dialogues/b1-m14-l2/ex-raconter-verb.mp3"
+      },
+      {
+        "lemma_id": "répondre-verb",
+        "example_fr": "Ils me répondent toujours par téléphone, jamais par lettre !",
+        "example_ru": "Они всегда отвечают мне по телефону, никогда письмом!",
+        "example_audio": "audio/dialogues/b1-m14-l2/ex-repondre-verb.mp3"
+      },
+      {
+        "lemma_id": "demander-verb",
+        "example_fr": "Et surtout, soyez patient : la santé demande du temps.",
+        "example_ru": "И главное, будьте терпеливы: здоровье требует времени.",
+        "example_audio": "audio/dialogues/b1-m14-l2/ex-demander-verb.mp3"
+      },
+      {
+        "lemma_id": "expliquer-verb",
+        "example_fr": "Marc va vous expliquer le projet.",
+        "example_ru": "Марк объяснит вам проект.",
+        "example_audio": "audio/dialogues/b1-m14-l2/ex-expliquer-verb.mp3"
+      },
+      {
+        "lemma_id": "affirmer-verb",
+        "example_fr": "Il affirme que c'est vrai.",
+        "example_ru": "Он утверждает, что это правда.",
+        "example_audio": "audio/dialogues/b1-m14-l2/ex-affirmer-verb.mp3"
+      },
+      {
+        "lemma_id": "ajouter-verb",
+        "example_fr": "Et elle ajoute qu'elle nous aime.",
+        "example_ru": "И добавляет, что любит нас.",
+        "example_audio": "audio/dialogues/b1-m14-l2/ex-ajouter-verb.mp3"
+      },
+      {
+        "lemma_id": "promettre-verb",
+        "example_fr": "Promis !",
+        "example_ru": "Обещаю!",
+        "example_audio": "audio/dialogues/b1-m14-l2/ex-promettre-verb.mp3"
+      },
+      {
+        "lemma_id": "prétendre-verb",
+        "example_fr": "Elle prétend qu'elle parle dix langues.",
+        "example_ru": "Она заявляет, что говорит на десяти языках.",
+        "example_audio": "audio/dialogues/b1-m14-l2/ex-pretendre-verb.mp3"
+      },
+      {
+        "lemma_id": "rapporter-verb",
+        "example_fr": "Il a rapporté mes paroles.",
+        "example_ru": "Он передал мои слова.",
+        "example_audio": "audio/dialogues/b1-m14-l2/ex-rapporter-verb.mp3"
+      },
+      {
+        "lemma_id": "ordre-noun",
+        "example_fr": "Le chef donne des ordres.",
+        "example_ru": "Начальник отдаёт приказы.",
+        "example_audio": "audio/dialogues/b1-m14-l2/ex-ordre-noun.mp3"
+      },
+      {
+        "lemma_id": "message-noun",
+        "example_fr": "Marc écrit un message à Oksana.",
+        "example_ru": "Марк пишет Оксане сообщение.",
+        "example_audio": "audio/dialogues/b1-m14-l2/ex-message-noun.mp3"
+      },
+      {
+        "lemma_id": "répondeur-noun",
+        "example_fr": "J'ai laissé un message sur le répondeur.",
+        "example_ru": "Я оставил сообщение на автоответчике.",
+        "example_audio": "audio/dialogues/b1-m14-l2/ex-repondeur-noun.mp3"
+      },
+      {
+        "lemma_id": "sourd-adj",
+        "example_fr": "Mon grand-père est un peu sourd, alors je lui répète tout.",
+        "example_ru": "Мой дедушка глуховат, поэтому я всё ему повторяю.",
+        "example_audio": "audio/dialogues/b1-m14-l2/ex-sourd-adj.mp3"
+      },
+      {
+        "lemma_id": "vérité-noun",
+        "example_fr": "Dis-moi la vérité.",
+        "example_ru": "Скажи мне правду.",
+        "example_audio": "audio/dialogues/b1-m14-l2/ex-verite-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "b1-m14-l2-g01",
+        "title_ru": "Прямая и косвенная речь",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "« Je suis fatigué. »",
+                "Il dit qu'il est fatigué.",
+                "утверждение: que"
+              ],
+              [
+                "« Tu viens ? »",
+                "Il demande si je viens.",
+                "да или нет: si"
+              ],
+              [
+                "« Où vas-tu ? »",
+                "Il demande où je vais.",
+                "слово вопроса остаётся"
+              ],
+              [
+                "« Qu'est-ce que tu fais ? »",
+                "Il demande ce que je fais.",
+                "ce que"
+              ],
+              [
+                "« Qu'est-ce qui se passe ? »",
+                "Il demande ce qui se passe.",
+                "ce qui"
+              ],
+              [
+                "« Attends ! »",
+                "Il me dit d'attendre.",
+                "приказ: de + инфинитив"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "После si и вопросительных слов порядок обычный: où je vais, а не «où vais-je». Знак вопроса пропадает."
+          }
+        ]
+      },
+      {
+        "id": "b1-m14-l2-g02",
+        "title_ru": "Меняется лицо",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "« Mon fils t'attend. » Elle dit que son fils m'attend.",
+                "ru": "«Мой сын тебя ждёт». Она говорит, что её сын меня ждёт."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b1-m14-l2-g03",
+        "title_ru": "Dire или demander",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "dire que",
+                "ru": "сказать, что"
+              },
+              {
+                "fr": "dire de",
+                "ru": "велеть"
+              },
+              {
+                "fr": "demander si",
+                "ru": "спросить"
+              },
+              {
+                "fr": "demander de",
+                "ru": "попросить"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Передай папе",
+    "lines": [
+      {
+        "id": "b1-m14-l2-d01",
+        "translation_ru": "Алло, Гюго? Папа вернулся?",
+        "speaker": "Мама",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Allô",
+            "lemma_ids": [],
+            "gloss_ru": "алло",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Hugo",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "Est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "papa",
+            "lemma_ids": [],
+            "gloss_ru": "папа"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "rentré",
+            "lemma_ids": [
+              "rentrer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "вернулся"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t5",
+              "d01-t6"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          },
+          {
+            "unit_id": "d01-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d01-t8",
+              "d01-t9"
+            ],
+            "lemma_ids": [
+              "rentrer-verb"
+            ],
+            "gloss_ru": "вернулся"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l2/d01.mp3"
+      },
+      {
+        "id": "b1-m14-l2-d02",
+        "translation_ru": "Папа, мама спрашивает, вернулся ли ты!",
+        "speaker": "Гюго",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Papa",
+            "lemma_ids": [],
+            "gloss_ru": "папа",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "maman",
+            "lemma_ids": [],
+            "gloss_ru": "мама"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "demande",
+            "lemma_ids": [
+              "demande-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "просьба"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "si",
+            "lemma_ids": [
+              "si-conj"
+            ],
+            "gloss_ru": "если"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "es",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "rentré",
+            "lemma_ids": [
+              "rentrer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "вернулся"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d02-t7",
+              "d02-t8"
+            ],
+            "lemma_ids": [
+              "rentrer-verb"
+            ],
+            "gloss_ru": "вернулся"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l2/d02.mp3"
+      },
+      {
+        "id": "b1-m14-l2-d03",
+        "translation_ru": "Скажи ей, что я уже иду и что купил хлеб.",
+        "speaker": "Папа",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Dis-lui",
+            "lemma_ids": [
+              "dire-verb",
+              "lui-pron"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "говори",
+            "note_ru": "Повелительная форма: местоимение стоит после глагола, через дефис."
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "arrive",
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "приезжаю"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "acheté",
+            "lemma_ids": [
+              "acheter-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "купил"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": "pain",
+            "lemma_ids": [
+              "pain-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "хлеб",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d03-t8",
+              "d03-t9"
+            ],
+            "lemma_ids": [
+              "acheter-verb"
+            ],
+            "gloss_ru": "купил"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l2/d03.mp3"
+      },
+      {
+        "id": "b1-m14-l2-d04",
+        "translation_ru": "Он говорит, что уже идёт и что купил хлеб.",
+        "speaker": "Гюго",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "dit",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "говорит"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "arrive",
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "приезжает"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "acheté",
+            "lemma_ids": [
+              "acheter-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "купил"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "pain",
+            "lemma_ids": [
+              "pain-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "хлеб",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d04-t9",
+              "d04-t10"
+            ],
+            "lemma_ids": [
+              "acheter-verb"
+            ],
+            "gloss_ru": "купил"
+          }
+        ],
+        "note_ru": "Que повторяют перед каждой частью: qu'il arrive et qu'il a acheté.",
+        "audio": "audio/dialogues/b1-m14-l2/d04.mp3"
+      },
+      {
+        "id": "b1-m14-l2-d05",
+        "translation_ru": "Спроси, где он и что делает.",
+        "speaker": "Мама",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Demande-lui",
+            "lemma_ids": [
+              "demander-verb",
+              "lui-pron"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "требуй",
+            "note_ru": "Повелительная форма: местоимение стоит после глагола, через дефис."
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "то"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "сделал",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t8",
+              "d05-t9"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "faire-verb"
+            ],
+            "gloss_ru": "(о погоде) стоит"
+          },
+          {
+            "unit_id": "d05-u2",
+            "type": "expression",
+            "token_ids": [
+              "d05-t6",
+              "d05-t7"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "то, что"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l2/d05.mp3"
+      },
+      {
+        "id": "b1-m14-l2-d06",
+        "translation_ru": "Она спрашивает, где ты и что делаешь.",
+        "speaker": "Гюго",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "demande",
+            "lemma_ids": [
+              "demander-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "требует"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "es",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "то"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "fais",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "делаешь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t7",
+              "d06-t8"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "то, что"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l2/d06.mp3"
+      },
+      {
+        "id": "b1-m14-l2-d07",
+        "translation_ru": "Скажи, чтобы не волновалась. Я в кафе с Марком.",
+        "speaker": "Папа",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Dis-lui",
+            "lemma_ids": [
+              "dire-verb",
+              "lui-pron"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "говори",
+            "note_ru": "Повелительная форма: местоимение стоит после глагола, через дефис."
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "inquiéter",
+            "lemma_ids": [
+              "s-inquiéter-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "беспокоиться",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кафе"
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d07-t13",
+            "surface": "Marc",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d07-t5",
+              "d07-t6"
+            ],
+            "lemma_ids": [
+              "s-inquiéter-verb"
+            ],
+            "gloss_ru": "беспокоиться"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m14-l2/d07.mp3"
+      },
+      {
+        "id": "b1-m14-l2-d08",
+        "translation_ru": "Он говорит, что любит тебя, мама!",
+        "speaker": "Гюго",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "dit",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "говорит"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "t'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "тебе, тебя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "aime",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "любит",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "maman",
+            "lemma_ids": [],
+            "gloss_ru": "мама"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m14-l2/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "b1-m14-l2-q001",
+      "b1-m14-l2-q002",
+      "b1-m14-l2-q003",
+      "b1-m14-l2-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "b1-m14-l2-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что купил папа?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Хлеб"
+        },
+        {
+          "id": "b",
+          "text": "Молоко"
+        },
+        {
+          "id": "c",
+          "text": "Цветы"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'ai acheté du pain. »"
+    },
+    {
+      "id": "b1-m14-l2-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где он на самом деле?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В кафе с Марком"
+        },
+        {
+          "id": "b",
+          "text": "В магазине"
+        },
+        {
+          "id": "c",
+          "text": "На работе"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je suis au café avec Marc. »"
+    },
+    {
+      "id": "b1-m14-l2-q003",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Гюго точно передал последние слова отца.",
+      "answer": false,
+      "explanation_ru": "Он сказал: « Il dit qu'il t'aime ! »"
+    },
+    {
+      "id": "b1-m14-l2-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "О чём папа просит маму?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Не волноваться"
+        },
+        {
+          "id": "b",
+          "text": "Приготовить ужин"
+        },
+        {
+          "id": "c",
+          "text": "Позвонить Марку"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Dis-lui de ne pas s'inquiéter. »"
+    },
+    {
+      "id": "b1-m14-l2-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Je suis malade. »",
+      "prompt_fr": "Il dit ___ il est malade.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qu'"
+        },
+        {
+          "id": "b",
+          "text": "si"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Утверждение: que."
+    },
+    {
+      "id": "b1-m14-l2-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Tu as faim ? »",
+      "prompt_fr": "Elle demande ___ j'ai faim.",
+      "options": [
+        {
+          "id": "a",
+          "text": "si"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "ce que"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Да или нет: si."
+    },
+    {
+      "id": "b1-m14-l2-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Qu'est-ce que tu lis ? »",
+      "prompt_fr": "Il demande ___ je lis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ce que"
+        },
+        {
+          "id": "b",
+          "text": "si"
+        },
+        {
+          "id": "c",
+          "text": "qu'est-ce que"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ce que."
+    },
+    {
+      "id": "b1-m14-l2-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Ferme la porte ! »",
+      "prompt_fr": "Elle me dit ___ fermer la porte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "à"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Приказ: de + инфинитив."
+    },
+    {
+      "id": "b1-m14-l2-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Ne crie pas ! »",
+      "prompt_fr": "Il me dit de ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ne pas crier"
+        },
+        {
+          "id": "b",
+          "text": "ne crier pas"
+        },
+        {
+          "id": "c",
+          "text": "ne crie pas"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ne pas вместе."
+    },
+    {
+      "id": "b1-m14-l2-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините прямую речь с косвенной.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "« Tu viens ? »",
+          "right": "Il demande si je viens."
+        },
+        {
+          "id": "p2",
+          "left": "« Viens ! »",
+          "right": "Il me dit de venir."
+        },
+        {
+          "id": "p3",
+          "left": "« Je viens. »",
+          "right": "Il dit qu'il vient."
+        },
+        {
+          "id": "p4",
+          "left": "« Où vas-tu ? »",
+          "right": "Il demande où je vais."
+        }
+      ],
+      "explanation_ru": "Четыре типа фраз."
+    },
+    {
+      "id": "b1-m14-l2-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "« J'ai mon billet. » Elle dit qu'{1} a {2} billet.",
+      "text_ru": "Она говорит, что у неё есть билет.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "elle"
+        },
+        {
+          "id": "b",
+          "text": "son"
+        },
+        {
+          "id": "c",
+          "text": "je"
+        },
+        {
+          "id": "d",
+          "text": "mon"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Меняется лицо и притяжательное."
+    },
+    {
+      "id": "b1-m14-l2-q018",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "ajouter",
+          "right": "добавлять"
+        },
+        {
+          "id": "p2",
+          "left": "promettre",
+          "right": "обещать"
+        },
+        {
+          "id": "p3",
+          "left": "prétendre",
+          "right": "утверждать без доказательств"
+        },
+        {
+          "id": "p4",
+          "left": "expliquer",
+          "right": "объяснять"
+        }
+      ],
+      "explanation_ru": "Prétendre не «претендовать», а «заявлять»."
+    },
+    {
+      "id": "b1-m14-l2-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il {1} si le musée est {2}.",
+      "text_ru": "Он спрашивает, открыт ли музей.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "demande"
+        },
+        {
+          "id": "b",
+          "text": "ouvert"
+        },
+        {
+          "id": "c",
+          "text": "dit"
+        },
+        {
+          "id": "d",
+          "text": "ouvre-t-il"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Demander si."
+    },
+    {
+      "id": "b1-m14-l2-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Дедушка голоден.",
+      "answer": false,
+      "explanation_ru": "« Il a déjà mangé. »"
+    },
+    {
+      "id": "b1-m14-l2-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Quand pars-tu ? »",
+      "prompt_fr": "Il veut savoir quand ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "je pars"
+        },
+        {
+          "id": "b",
+          "text": "pars-je"
+        },
+        {
+          "id": "c",
+          "text": "est-ce que je pars"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Обычный порядок слов."
+    },
+    {
+      "id": "b1-m14-l2-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Nous sommes prêts. »",
+      "prompt_fr": "Ils disent qu'___ prêts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ils sont"
+        },
+        {
+          "id": "b",
+          "text": "nous sommes"
+        },
+        {
+          "id": "c",
+          "text": "on êtes"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous → ils."
+    },
+    {
+      "id": "b1-m14-l2-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Qu'est-ce qui ne va pas ? »",
+      "prompt_fr": "Elle demande ___ ne va pas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ce qui"
+        },
+        {
+          "id": "b",
+          "text": "ce que"
+        },
+        {
+          "id": "c",
+          "text": "si"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ce qui: подлежащее."
+    },
+    {
+      "id": "b1-m14-l2-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il promet ___ m'appeler.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "à"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Promettre de."
+    },
+    {
+      "id": "b1-m14-l2-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Dis-___ que je suis là. (им)",
+      "options": [
+        {
+          "id": "a",
+          "text": "leur"
+        },
+        {
+          "id": "b",
+          "text": "les"
+        },
+        {
+          "id": "c",
+          "text": "lui"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Dire à: leur."
+    },
+    {
+      "id": "b1-m14-l2-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle dit qu'elle est fatiguée et ___ veut dormir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qu'elle"
+        },
+        {
+          "id": "b",
+          "text": "elle si"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Que повторяют."
+    },
+    {
+      "id": "b1-m14-l2-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le médecin me {1} {2} fumer moins.",
+      "text_ru": "Врач говорит мне меньше курить.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "dit"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "demande"
+        },
+        {
+          "id": "d",
+          "text": "que"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Dire de: велеть, советовать."
+    },
+    {
+      "id": "b1-m14-l2-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je ne {1} pas {2} il viendra.",
+      "text_ru": "Я не знаю, придёт ли он.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "sais"
+        },
+        {
+          "id": "b",
+          "text": "s'"
+        },
+        {
+          "id": "c",
+          "text": "connais"
+        },
+        {
+          "id": "d",
+          "text": "qu'"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Si + il = s'il, «ли»."
+    },
+    {
+      "id": "b1-m14-l2-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle me demande {1} est la gare et si c'est {2}.",
+      "text_ru": "Она спрашивает меня, где вокзал и далеко ли это.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "où"
+        },
+        {
+          "id": "b",
+          "text": "loin"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        },
+        {
+          "id": "d",
+          "text": "est-ce loin"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Два вопроса в одном."
+    },
+    {
+      "id": "b1-m14-l2-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините глагол и продолжение.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "dire",
+          "right": "que c'est vrai"
+        },
+        {
+          "id": "p2",
+          "left": "demander",
+          "right": "si c'est vrai"
+        },
+        {
+          "id": "p3",
+          "left": "promettre",
+          "right": "de venir"
+        },
+        {
+          "id": "p4",
+          "left": "savoir",
+          "right": "où il est"
+        }
+      ],
+      "explanation_ru": "Глагол выбирает связку."
+    },
+    {
+      "id": "b1-m14-l2-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В косвенном вопросе остаётся est-ce que.",
+      "answer": false,
+      "explanation_ru": "Est-ce que → si."
+    },
+    {
+      "id": "b1-m14-l2-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Dire de и dire que значат разное.",
+      "answer": true,
+      "explanation_ru": "Велеть и сообщить."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "b1-m14-l2-q011",
+      "b1-m14-l2-q012",
+      "b1-m14-l2-q013",
+      "b1-m14-l2-q014",
+      "b1-m14-l2-q015",
+      "b1-m14-l2-q016",
+      "b1-m14-l2-q017",
+      "b1-m14-l2-q018",
+      "b1-m14-l2-q019",
+      "b1-m14-l2-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "b1-m14-l2-q031",
+          "b1-m14-l2-q032",
+          "b1-m14-l2-q033",
+          "b1-m14-l2-q034",
+          "b1-m14-l2-q035",
+          "b1-m14-l2-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "b1-m14-l2-q037",
+          "b1-m14-l2-q038",
+          "b1-m14-l2-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "b1-m14-l2-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "b1-m14-l2-q041",
+          "b1-m14-l2-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

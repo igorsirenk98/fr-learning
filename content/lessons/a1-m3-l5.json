@@ -1,0 +1,2092 @@
+{
+  "schema_version": 1,
+  "id": "a1-m3-l5",
+  "title_ru": "Ce, cette, ces",
+  "title_fr": "Choisir un lieu",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m3-l5-s01",
+        "translation_ru": "Этот город очень красивый.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Cette",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "эта",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "ville",
+            "lemma_ids": [
+              "ville-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "город"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "jolie",
+            "lemma_ids": [
+              "joli-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "красивая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Cette перед женским родом: cette ville, cette rue.",
+        "audio": "audio/dialogues/a1-m3-l5/s01.mp3"
+      },
+      {
+        "id": "a1-m3-l5-s02",
+        "translation_ru": "Этот музей интересный, но по понедельникам он закрыт.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "musée",
+            "lemma_ids": [
+              "musée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "музей"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "intéressant",
+            "lemma_ids": [
+              "intéressant-adj"
+            ],
+            "gloss_ru": "интересный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "fermé",
+            "lemma_ids": [
+              "fermé-adj"
+            ],
+            "gloss_ru": "закрытый"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "lundi",
+            "lemma_ids": [
+              "lundi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "понедельник",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Ce перед мужским родом: ce musée.",
+        "audio": "audio/dialogues/a1-m3-l5/s02.mp3"
+      },
+      {
+        "id": "a1-m3-l5-s03",
+        "translation_ru": "Эта гостиница слишком дорогая, а эта улица шумная.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Cet",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "hôtel",
+            "lemma_ids": [
+              "hôtel-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "гостиница"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "trop",
+            "lemma_ids": [
+              "trop-adv"
+            ],
+            "gloss_ru": "слишком"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "cher",
+            "lemma_ids": [
+              "cher-adj"
+            ],
+            "gloss_ru": "дорогой"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "cette",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "эта",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "rue",
+            "lemma_ids": [
+              "rue-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "улица"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "bruyante",
+            "lemma_ids": [
+              "bruyant-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "шумная",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Cet перед мужским родом на гласную или немое h. Звучит как cette.",
+        "audio": "audio/dialogues/a1-m3-l5/s03.mp3"
+      },
+      {
+        "id": "a1-m3-l5-s04",
+        "translation_ru": "У этих кафе красивые террасы.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Ces",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "эти",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "cafés",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "кафе"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "ont",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "имеют"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "belles",
+            "lemma_ids": [
+              "beau-adj"
+            ],
+            "form_ru": "женский род, множественное число",
+            "gloss_ru": "красивые"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "terrasses",
+            "lemma_ids": [
+              "terrasse-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "террасы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Ces одинаково для обоих родов: ces cafés, ces rues.",
+        "audio": "audio/dialogues/a1-m3-l5/s04.mp3"
+      },
+      {
+        "id": "a1-m3-l5-s05",
+        "translation_ru": "Туристы предпочитают это место: здесь красивый вид на мост.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "touristes",
+            "lemma_ids": [
+              "touriste-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "туристы"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "préfèrent",
+            "lemma_ids": [
+              "préférer-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "предпочитают"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "cet",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "endroit",
+            "lemma_ids": [
+              "endroit-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "место"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "belle",
+            "lemma_ids": [
+              "beau-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "красивая"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "vue",
+            "lemma_ids": [
+              "vue-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вид"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": "pont",
+            "lemma_ids": [
+              "pont-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мост",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t7",
+              "s05-t8",
+              "s05-t9"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Préférer: в je préfère второй значок меняет направление, в nous préférons нет.",
+        "audio": "audio/dialogues/a1-m3-l5/s05.mp3"
+      },
+      {
+        "id": "a1-m3-l5-s06",
+        "translation_ru": "Сегодня вечером мы выбираем вон тот маленький открытый ресторан.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "choisissons",
+            "lemma_ids": [
+              "choisir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "выбираем"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "petit",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "gloss_ru": "маленький"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "restaurant",
+            "lemma_ids": [
+              "restaurant-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ресторан"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "ouvert",
+            "lemma_ids": [
+              "ouvert-adj"
+            ],
+            "gloss_ru": "открытый",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "là-bas",
+            "lemma_ids": [
+              "là-bas-adv"
+            ],
+            "gloss_ru": "там",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t11"
+            ],
+            "lemma_ids": [
+              "là-bas-adv"
+            ],
+            "gloss_ru": "там"
+          }
+        ],
+        "note_ru": "Là-bas уточняет: «вон тот».",
+        "audio": "audio/dialogues/a1-m3-l5/s06.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "endroit-noun",
+        "example_fr": "Et cet endroit est calme.",
+        "example_ru": "И место тихое.",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-endroit-noun.mp3"
+      },
+      {
+        "lemma_id": "café-noun",
+        "example_fr": "Ces cafés ont de belles terrasses.",
+        "example_ru": "У этих кафе красивые террасы.",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-cafe-noun.mp3"
+      },
+      {
+        "lemma_id": "terrasse-noun",
+        "example_fr": "Ces cafés ont de belles terrasses.",
+        "example_ru": "У этих кафе красивые террасы.",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-terrasse-noun.mp3"
+      },
+      {
+        "lemma_id": "rue-noun",
+        "example_fr": "La rue est petite.",
+        "example_ru": "Улица маленькая.",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-rue-noun.mp3"
+      },
+      {
+        "lemma_id": "vue-noun",
+        "example_fr": "Les touristes préfèrent cet endroit : il y a une belle vue sur le pont.",
+        "example_ru": "Туристы предпочитают это место: здесь красивый вид на мост.",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-vue-noun.mp3"
+      },
+      {
+        "lemma_id": "prix-noun",
+        "example_fr": "Oui, et les prix sont bien.",
+        "example_ru": "Да, и цены хорошие.",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-prix-noun.mp3"
+      },
+      {
+        "lemma_id": "joli-adj",
+        "example_fr": "Cette ville est très jolie.",
+        "example_ru": "Этот город очень красивый.",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-joli-adj.mp3"
+      },
+      {
+        "lemma_id": "bruyant-adj",
+        "example_fr": "Cette terrasse est jolie, mais trop bruyante.",
+        "example_ru": "Терраса красивая, но слишком шумная.",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-bruyant-adj.mp3"
+      },
+      {
+        "lemma_id": "ouvert-adj",
+        "example_fr": "Il est ouvert ?",
+        "example_ru": "Он открыт?",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-ouvert-adj.mp3"
+      },
+      {
+        "lemma_id": "fermé-adj",
+        "example_fr": "Ce musée est intéressant, mais il est fermé le lundi.",
+        "example_ru": "Этот музей интересный, но по понедельникам он закрыт.",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-ferme-adj.mp3"
+      },
+      {
+        "lemma_id": "intéressant-adj",
+        "example_fr": "Ce musée est intéressant, mais il est fermé le lundi.",
+        "example_ru": "Этот музей интересный, но по понедельникам он закрыт.",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-interessant-adj.mp3"
+      },
+      {
+        "lemma_id": "préférer-verb",
+        "example_fr": "Tu préfères ce café ou cette terrasse ?",
+        "example_ru": "Тебе больше нравится это кафе или эта терраса?",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-preferer-verb.mp3"
+      },
+      {
+        "lemma_id": "choisir-verb",
+        "example_fr": "On choisit ce restaurant !",
+        "example_ru": "Выбираем этот ресторан!",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-choisir-verb.mp3"
+      },
+      {
+        "lemma_id": "visiter-verb",
+        "example_fr": "Nous visitons le musée.",
+        "example_ru": "Мы осматриваем музей.",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-visiter-verb.mp3"
+      },
+      {
+        "lemma_id": "là-bas-adv",
+        "example_fr": "Et ce restaurant ukrainien, là-bas ?",
+        "example_ru": "А вон тот украинский ресторан?",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-la-bas-adv.mp3"
+      },
+      {
+        "lemma_id": "trop-adv",
+        "example_fr": "Cette terrasse est jolie, mais trop bruyante.",
+        "example_ru": "Терраса красивая, но слишком шумная.",
+        "example_audio": "audio/dialogues/a1-m3-l5/ex-trop-adv.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m3-l5-g01",
+        "title_ru": "Этот, эта, эти",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "м. р.",
+                "ce",
+                "ce musée"
+              ],
+              [
+                "м. р. + гласная",
+                "cet",
+                "cet hôtel"
+              ],
+              [
+                "ж. р.",
+                "cette",
+                "cette rue"
+              ],
+              [
+                "мн. ч.",
+                "ces",
+                "ces cafés, ces rues"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Cet и cette звучат одинаково: [sɛt]. На письме смотрите на род."
+          },
+          {
+            "type": "text",
+            "text_ru": "Чтобы сказать «вон тот», добавьте là-bas или -là: ce café-là."
+          }
+        ]
+      },
+      {
+        "id": "a1-m3-l5-g02",
+        "title_ru": "Глаголы второй группы",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je choisis",
+                "tu choisis",
+                "il choisit"
+              ],
+              [
+                "nous choisissons",
+                "vous choisissez",
+                "ils choisissent"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text_ru": "Так же спрягаются finir «заканчивать» и remplir «заполнять»."
+          },
+          {
+            "type": "note",
+            "text_ru": "Во множественном числе появляется -iss-: nous choisissons."
+          }
+        ]
+      },
+      {
+        "id": "a1-m3-l5-g03",
+        "title_ru": "On значит «мы»",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "On va au cinéma ?",
+                "ru": "Пойдём в кино?"
+              },
+              {
+                "fr": "On habite à Lyon.",
+                "ru": "Мы живём в Лионе."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Куда пойдём сегодня вечером?",
+    "lines": [
+      {
+        "id": "a1-m3-l5-d01",
+        "translation_ru": "Куда пойдём сегодня вечером?",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "On в разговоре значит «мы», а глагол стоит как с il: on va.",
+        "audio": "audio/dialogues/a1-m3-l5/d01.mp3"
+      },
+      {
+        "id": "a1-m3-l5-d02",
+        "translation_ru": "Тебе больше нравится это кафе или эта терраса?",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "préfères",
+            "lemma_ids": [
+              "préférer-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "предпочитаешь"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кафе"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "ou",
+            "lemma_ids": [
+              "ou-conj"
+            ],
+            "gloss_ru": "или"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "cette",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "эта",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "terrasse",
+            "lemma_ids": [
+              "terrasse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "терраса"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l5/d02.mp3"
+      },
+      {
+        "id": "a1-m3-l5-d03",
+        "translation_ru": "Терраса красивая, но слишком шумная.",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Cette",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "эта",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "terrasse",
+            "lemma_ids": [
+              "terrasse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "терраса"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "jolie",
+            "lemma_ids": [
+              "joli-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "красивая",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "trop",
+            "lemma_ids": [
+              "trop-adv"
+            ],
+            "gloss_ru": "слишком"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "bruyante",
+            "lemma_ids": [
+              "bruyant-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "шумная",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l5/d03.mp3"
+      },
+      {
+        "id": "a1-m3-l5-d04",
+        "translation_ru": "А вон тот украинский ресторан?",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "restaurant",
+            "lemma_ids": [
+              "restaurant-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ресторан"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "ukrainien",
+            "lemma_ids": [
+              "ukrainien-adj"
+            ],
+            "gloss_ru": "украинский",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "là-bas",
+            "lemma_ids": [
+              "là-bas-adv"
+            ],
+            "gloss_ru": "там"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t6"
+            ],
+            "lemma_ids": [
+              "là-bas-adv"
+            ],
+            "gloss_ru": "там"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l5/d04.mp3"
+      },
+      {
+        "id": "a1-m3-l5-d05",
+        "translation_ru": "Хорошая идея! Он открыт?",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "idée",
+            "lemma_ids": [
+              "idée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "идея"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "ouvert",
+            "lemma_ids": [
+              "ouvert-adj"
+            ],
+            "gloss_ru": "открытый"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l5/d05.mp3"
+      },
+      {
+        "id": "a1-m3-l5-d06",
+        "translation_ru": "Да, и цены хорошие.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "prix",
+            "lemma_ids": [
+              "prix-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "цены"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l5/d06.mp3"
+      },
+      {
+        "id": "a1-m3-l5-d07",
+        "translation_ru": "И место тихое. Выбираем этот ресторан!",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "cet",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "endroit",
+            "lemma_ids": [
+              "endroit-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "место"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "calme",
+            "lemma_ids": [
+              "calme-adj"
+            ],
+            "gloss_ru": "спокойный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "choisit",
+            "lemma_ids": [
+              "choisir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "выбирает"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "restaurant",
+            "lemma_ids": [
+              "restaurant-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ресторан"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l5/d07.mp3"
+      },
+      {
+        "id": "a1-m3-l5-d08",
+        "translation_ru": "Отлично. А в субботу сходим в эти два музея?",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Parfait",
+            "lemma_ids": [
+              "parfait-adj"
+            ],
+            "gloss_ru": "прекрасный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "samedi",
+            "lemma_ids": [
+              "samedi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суббота",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "visite",
+            "lemma_ids": [
+              "visiter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "посещает"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "ces",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "эти",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "musées",
+            "lemma_ids": [
+              "musée-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "музеи"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l5/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m3-l5-q001",
+      "a1-m3-l5-q002",
+      "a1-m3-l5-q003",
+      "a1-m3-l5-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m3-l5-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Почему Эмма не хочет на террасу?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Там шумно"
+        },
+        {
+          "id": "b",
+          "text": "Там дорого"
+        },
+        {
+          "id": "c",
+          "text": "Она закрыта"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Trop bruyante »: слишком шумная."
+    },
+    {
+      "id": "a1-m3-l5-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что они выбирают?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Украинский ресторан"
+        },
+        {
+          "id": "b",
+          "text": "Кафе"
+        },
+        {
+          "id": "c",
+          "text": "Кинотеатр"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« On choisit ce restaurant ! »"
+    },
+    {
+      "id": "a1-m3-l5-q003",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Ресторан закрыт.",
+      "answer": false,
+      "explanation_ru": "« Il est ouvert ? — Oui. »"
+    },
+    {
+      "id": "a1-m3-l5-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что они хотят делать в субботу?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сходить в два музея"
+        },
+        {
+          "id": "b",
+          "text": "Пойти на рынок"
+        },
+        {
+          "id": "c",
+          "text": "Остаться дома"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« On visite ces deux musées ? »"
+    },
+    {
+      "id": "a1-m3-l5-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "ce",
+          "right": "café"
+        },
+        {
+          "id": "p2",
+          "left": "cet",
+          "right": "endroit"
+        },
+        {
+          "id": "p3",
+          "left": "cette",
+          "right": "terrasse"
+        },
+        {
+          "id": "p4",
+          "left": "ces",
+          "right": "musées"
+        }
+      ],
+      "explanation_ru": "Смотрите на род, первую букву и число."
+    },
+    {
+      "id": "a1-m3-l5-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ rue est bruyante.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cette"
+        },
+        {
+          "id": "b",
+          "text": "Ce"
+        },
+        {
+          "id": "c",
+          "text": "Cet"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Rue женского рода."
+    },
+    {
+      "id": "a1-m3-l5-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ hôtel est cher.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cet"
+        },
+        {
+          "id": "b",
+          "text": "Ce"
+        },
+        {
+          "id": "c",
+          "text": "Cette"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Мужской род и немое h: cet."
+    },
+    {
+      "id": "a1-m3-l5-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'aime ___ cafés.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ces"
+        },
+        {
+          "id": "b",
+          "text": "ce"
+        },
+        {
+          "id": "c",
+          "text": "cette"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Множественное число: ces."
+    },
+    {
+      "id": "a1-m3-l5-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ ce restaurant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "choisissons"
+        },
+        {
+          "id": "b",
+          "text": "choisons"
+        },
+        {
+          "id": "c",
+          "text": "choisit"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Во множественном числе есть -iss-."
+    },
+    {
+      "id": "a1-m3-l5-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} soir, {2} va au cinéma.",
+      "text_ru": "Сегодня вечером мы идём в кино.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Ce"
+        },
+        {
+          "id": "b",
+          "text": "on"
+        },
+        {
+          "id": "c",
+          "text": "Cet"
+        },
+        {
+          "id": "d",
+          "text": "nous"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ce soir. С va возможно только on: nous allons."
+    },
+    {
+      "id": "a1-m3-l5-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините противоположности.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "ouvert",
+          "right": "fermé"
+        },
+        {
+          "id": "p2",
+          "left": "calme",
+          "right": "bruyant"
+        },
+        {
+          "id": "p3",
+          "left": "petit",
+          "right": "grand"
+        },
+        {
+          "id": "p4",
+          "left": "près",
+          "right": "loin"
+        }
+      ],
+      "explanation_ru": "Парами слова учить легче."
+    },
+    {
+      "id": "a1-m3-l5-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ___ ce musée.",
+      "options": [
+        {
+          "id": "a",
+          "text": "préfère"
+        },
+        {
+          "id": "b",
+          "text": "préfére"
+        },
+        {
+          "id": "c",
+          "text": "préfères"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "В je préfère вторая e со значком è."
+    },
+    {
+      "id": "a1-m3-l5-q019",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «слишком дорого»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "trop cher"
+        },
+        {
+          "id": "b",
+          "text": "très cher"
+        },
+        {
+          "id": "c",
+          "text": "beaucoup cher"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Trop слишком, très очень. Beaucoup перед прилагательным не ставят."
+    },
+    {
+      "id": "a1-m3-l5-q020",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le musée est {1} le lundi, mais il est {2} le mardi.",
+      "text_ru": "Музей закрыт по понедельникам, но открыт по вторникам.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "fermé"
+        },
+        {
+          "id": "b",
+          "text": "ouvert"
+        },
+        {
+          "id": "c",
+          "text": "fermée"
+        },
+        {
+          "id": "d",
+          "text": "ouverte"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Musée мужского рода."
+    },
+    {
+      "id": "a1-m3-l5-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ arbre est très vieux.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cet"
+        },
+        {
+          "id": "b",
+          "text": "Ce"
+        },
+        {
+          "id": "c",
+          "text": "Cette"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Arbre мужского рода с гласной."
+    },
+    {
+      "id": "a1-m3-l5-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ fleurs sont jolies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ces"
+        },
+        {
+          "id": "b",
+          "text": "Cette"
+        },
+        {
+          "id": "c",
+          "text": "Ce"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Множественное число."
+    },
+    {
+      "id": "a1-m3-l5-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ quartier est calme.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce"
+        },
+        {
+          "id": "b",
+          "text": "Cet"
+        },
+        {
+          "id": "c",
+          "text": "Cette"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Мужской род, согласная."
+    },
+    {
+      "id": "a1-m3-l5-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils ___ une terrasse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "choisissent"
+        },
+        {
+          "id": "b",
+          "text": "choisit"
+        },
+        {
+          "id": "c",
+          "text": "choisissons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils: -issent."
+    },
+    {
+      "id": "a1-m3-l5-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "On ___ au musée demain ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "va"
+        },
+        {
+          "id": "b",
+          "text": "allons"
+        },
+        {
+          "id": "c",
+          "text": "vont"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "On требует формы как у il."
+    },
+    {
+      "id": "a1-m3-l5-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что можно visiter?",
+      "options": [
+        {
+          "id": "a",
+          "text": "un musée"
+        },
+        {
+          "id": "b",
+          "text": "une amie"
+        },
+        {
+          "id": "c",
+          "text": "un médecin"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Visiter говорят о местах, не о людях."
+    },
+    {
+      "id": "a1-m3-l5-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} église est jolie, mais {2} musée est trop petit.",
+      "text_ru": "Эта церковь красивая, но этот музей слишком маленький.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Cette"
+        },
+        {
+          "id": "b",
+          "text": "ce"
+        },
+        {
+          "id": "c",
+          "text": "Cet"
+        },
+        {
+          "id": "d",
+          "text": "ces"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Église женского рода: cette."
+    },
+    {
+      "id": "a1-m3-l5-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Tu {1} ce café {2} cette terrasse ?",
+      "text_ru": "Ты предпочитаешь это кафе или эту террасу?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "préfères"
+        },
+        {
+          "id": "b",
+          "text": "ou"
+        },
+        {
+          "id": "c",
+          "text": "préfère"
+        },
+        {
+          "id": "d",
+          "text": "où"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ou без значка: «или»."
+    },
+    {
+      "id": "a1-m3-l5-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} prix sont {2} bien.",
+      "text_ru": "Эти цены очень хорошие.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Ces"
+        },
+        {
+          "id": "b",
+          "text": "très"
+        },
+        {
+          "id": "c",
+          "text": "Ce"
+        },
+        {
+          "id": "d",
+          "text": "trop"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Prix множественное число: ces."
+    },
+    {
+      "id": "a1-m3-l5-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "un endroit",
+          "right": "место"
+        },
+        {
+          "id": "p2",
+          "left": "une vue",
+          "right": "вид"
+        },
+        {
+          "id": "p3",
+          "left": "un prix",
+          "right": "цена"
+        },
+        {
+          "id": "p4",
+          "left": "là-bas",
+          "right": "вон там"
+        },
+        {
+          "id": "p5",
+          "left": "trop",
+          "right": "слишком"
+        }
+      ],
+      "explanation_ru": "Prix не меняется во множественном числе."
+    },
+    {
+      "id": "a1-m3-l5-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Cet и cette звучат одинаково.",
+      "answer": true,
+      "explanation_ru": "Оба читаются [sɛt]."
+    },
+    {
+      "id": "a1-m3-l5-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "On va значит «они идут».",
+      "answer": false,
+      "explanation_ru": "On va: «мы идём». Они идут: ils vont."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m3-l5-q011",
+      "a1-m3-l5-q012",
+      "a1-m3-l5-q013",
+      "a1-m3-l5-q014",
+      "a1-m3-l5-q015",
+      "a1-m3-l5-q016",
+      "a1-m3-l5-q017",
+      "a1-m3-l5-q018",
+      "a1-m3-l5-q019",
+      "a1-m3-l5-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m3-l5-q031",
+          "a1-m3-l5-q032",
+          "a1-m3-l5-q033",
+          "a1-m3-l5-q034",
+          "a1-m3-l5-q035",
+          "a1-m3-l5-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m3-l5-q037",
+          "a1-m3-l5-q038",
+          "a1-m3-l5-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m3-l5-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m3-l5-q041",
+          "a1-m3-l5-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

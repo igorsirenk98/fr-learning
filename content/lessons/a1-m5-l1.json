@@ -1,0 +1,2118 @@
+{
+  "schema_version": 1,
+  "id": "a1-m5-l1",
+  "title_ru": "Который час?",
+  "title_fr": "Quelle heure est-il ?",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m5-l1-s01",
+        "translation_ru": "В Париже полдень, а в Киеве тринадцать часов.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "midi",
+            "lemma_ids": [
+              "midi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "полдень"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "Paris",
+            "lemma_ids": [],
+            "gloss_ru": "Париж"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "treize",
+            "lemma_ids": [],
+            "gloss_ru": "тринадцать"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "Kyiv",
+            "lemma_ids": [],
+            "gloss_ru": "Киев",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Время называют безлично: il est… Слово heures обязательно, кроме midi и minuit.",
+        "audio": "audio/dialogues/a1-m5-l1/s01.mp3"
+      },
+      {
+        "id": "a1-m5-l1-s02",
+        "translation_ru": "Банк открывается в девять и закрывается в половине шестого.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "banque",
+            "lemma_ids": [
+              "banque-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "банк"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "ouvre",
+            "lemma_ids": [
+              "ouvrir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "открывает"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "neuf",
+            "lemma_ids": [
+              "neuf-num"
+            ],
+            "gloss_ru": "девять"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "ferme",
+            "lemma_ids": [
+              "fermer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "закрывает"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "cinq",
+            "lemma_ids": [
+              "cinq-num"
+            ],
+            "gloss_ru": "пять"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "demie",
+            "lemma_ids": [
+              "demi-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "половина",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Et demie прибавляют к прошедшему часу: cinq heures et demie это 5:30, «половина шестого».",
+        "audio": "audio/dialogues/a1-m5-l1/s02.mp3"
+      },
+      {
+        "id": "a1-m5-l1-s03",
+        "translation_ru": "Утром метро начинает работать в пять часов.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "métro",
+            "lemma_ids": [
+              "métro-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "метро"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "commence",
+            "lemma_ids": [
+              "commencer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "начинает"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "cinq",
+            "lemma_ids": [
+              "cinq-num"
+            ],
+            "gloss_ru": "пять"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l1/s03.mp3"
+      },
+      {
+        "id": "a1-m5-l1-s04",
+        "translation_ru": "У Олены встреча без четверти три.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Olena",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "rendez-vous",
+            "lemma_ids": [
+              "rendez-vous-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "встреча"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "moins",
+            "lemma_ids": [
+              "moins-adv"
+            ],
+            "gloss_ru": "без"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "quart",
+            "lemma_ids": [
+              "quart-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "четверть",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Moins le quart «без четверти», но et quart «и четверть»: без артикля.",
+        "audio": "audio/dialogues/a1-m5-l1/s04.mp3"
+      },
+      {
+        "id": "a1-m5-l1-s05",
+        "translation_ru": "Уже четверть четвёртого: она опаздывает!",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "déjà",
+            "lemma_ids": [
+              "déjà-adv"
+            ],
+            "gloss_ru": "уже"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "quart",
+            "lemma_ids": [
+              "quart-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "четверть"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "retard",
+            "lemma_ids": [
+              "retard-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "опоздание"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t11",
+              "s05-t12"
+            ],
+            "lemma_ids": [
+              "en-prep",
+              "retard-noun"
+            ],
+            "gloss_ru": "с опозданием"
+          }
+        ],
+        "note_ru": "Être en retard: «опаздывать».",
+        "audio": "audio/dialogues/a1-m5-l1/s05.mp3"
+      },
+      {
+        "id": "a1-m5-l1-s06",
+        "translation_ru": "Занятия заканчиваются поздно, в девять вечера.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "cours",
+            "lemma_ids": [
+              "cours-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "занятия"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "finissent",
+            "lemma_ids": [
+              "finir-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "заканчивают"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "tard",
+            "lemma_ids": [
+              "tard-adv"
+            ],
+            "gloss_ru": "поздно",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "neuf",
+            "lemma_ids": [
+              "neuf-num"
+            ],
+            "gloss_ru": "девять"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Du matin, de l'après-midi, du soir уточняют время суток.",
+        "audio": "audio/dialogues/a1-m5-l1/s06.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "heure-noun",
+        "example_fr": "Le train arrive à la gare à huit heures.",
+        "example_ru": "Поезд приходит на вокзал в восемь часов.",
+        "example_audio": "audio/dialogues/a1-m5-l1/ex-heure-noun.mp3"
+      },
+      {
+        "lemma_id": "midi-noun",
+        "example_fr": "Il est midi à Paris et treize heures à Kyiv.",
+        "example_ru": "В Париже полдень, а в Киеве тринадцать часов.",
+        "example_audio": "audio/dialogues/a1-m5-l1/ex-midi-noun.mp3"
+      },
+      {
+        "lemma_id": "minuit-noun",
+        "example_fr": "Il est minuit.",
+        "example_ru": "Полночь.",
+        "example_audio": "audio/dialogues/a1-m5-l1/ex-minuit-noun.mp3"
+      },
+      {
+        "lemma_id": "quart-noun",
+        "example_fr": "Rendez-vous à six heures et quart devant le cinéma.",
+        "example_ru": "Встречаемся в четверть седьмого у кинотеатра.",
+        "example_audio": "audio/dialogues/a1-m5-l1/ex-quart-noun.mp3"
+      },
+      {
+        "lemma_id": "demi-adj",
+        "example_fr": "À sept heures et demie.",
+        "example_ru": "В половине восьмого.",
+        "example_audio": "audio/dialogues/a1-m5-l1/ex-demi-adj.mp3"
+      },
+      {
+        "lemma_id": "moins-adv",
+        "example_fr": "Il est six heures moins dix.",
+        "example_ru": "Без десяти шесть.",
+        "example_audio": "audio/dialogues/a1-m5-l1/ex-moins-adv.mp3"
+      },
+      {
+        "lemma_id": "après-midi-noun",
+        "example_fr": "L'après-midi, je travaille.",
+        "example_ru": "После обеда я работаю.",
+        "example_audio": "audio/dialogues/a1-m5-l1/ex-apres-midi-noun.mp3"
+      },
+      {
+        "lemma_id": "nuit-noun",
+        "example_fr": "La nuit, je dors.",
+        "example_ru": "Ночью я сплю.",
+        "example_audio": "audio/dialogues/a1-m5-l1/ex-nuit-noun.mp3"
+      },
+      {
+        "lemma_id": "tôt-adv",
+        "example_fr": "Je me lève tôt.",
+        "example_ru": "Я встаю рано.",
+        "example_audio": "audio/dialogues/a1-m5-l1/ex-tot-adv.mp3"
+      },
+      {
+        "lemma_id": "tard-adv",
+        "example_fr": "Les cours finissent tard, à neuf heures du soir.",
+        "example_ru": "Занятия заканчиваются поздно, в девять вечера.",
+        "example_audio": "audio/dialogues/a1-m5-l1/ex-tard-adv.mp3"
+      },
+      {
+        "lemma_id": "retard-noun",
+        "example_fr": "Et pas en retard, Lucas !",
+        "example_ru": "И не опаздывай, Люка!",
+        "example_audio": "audio/dialogues/a1-m5-l1/ex-retard-noun.mp3"
+      },
+      {
+        "lemma_id": "rendez-vous-noun",
+        "example_fr": "Rendez-vous à six heures et quart devant le cinéma.",
+        "example_ru": "Встречаемся в четверть седьмого у кинотеатра.",
+        "example_audio": "audio/dialogues/a1-m5-l1/ex-rendez-vous-noun.mp3"
+      },
+      {
+        "lemma_id": "ouvrir-verb",
+        "example_fr": "La banque ouvre à neuf heures et ferme à cinq heures et demie.",
+        "example_ru": "Банк открывается в девять и закрывается в половине шестого.",
+        "example_audio": "audio/dialogues/a1-m5-l1/ex-ouvrir-verb.mp3"
+      },
+      {
+        "lemma_id": "fermer-verb",
+        "example_fr": "La banque ouvre à neuf heures et ferme à cinq heures et demie.",
+        "example_ru": "Банк открывается в девять и закрывается в половине шестого.",
+        "example_audio": "audio/dialogues/a1-m5-l1/ex-fermer-verb.mp3"
+      },
+      {
+        "lemma_id": "finir-verb",
+        "example_fr": "Les cours finissent tard, à neuf heures du soir.",
+        "example_ru": "Занятия заканчиваются поздно, в девять вечера.",
+        "example_audio": "audio/dialogues/a1-m5-l1/ex-finir-verb.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m5-l1-g01",
+        "title_ru": "Который час",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "8:00",
+                "huit heures",
+                "восемь часов"
+              ],
+              [
+                "8:10",
+                "huit heures dix",
+                "десять минут девятого"
+              ],
+              [
+                "8:15",
+                "huit heures et quart",
+                "четверть девятого"
+              ],
+              [
+                "8:30",
+                "huit heures et demie",
+                "половина девятого"
+              ],
+              [
+                "8:45",
+                "neuf heures moins le quart",
+                "без четверти девять"
+              ],
+              [
+                "8:50",
+                "neuf heures moins dix",
+                "без десяти девять"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "По-русски мы считаем к следующему часу («половина девятого»), французы от прошедшего: huit heures et demie."
+          }
+        ]
+      },
+      {
+        "id": "a1-m5-l1-g02",
+        "title_ru": "Официальное время",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "На вокзале и по телевизору считают до 24 и называют минуты числом."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Le train est à dix-huit heures trente.",
+                "ru": "Поезд в 18:30."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m5-l1-g03",
+        "title_ru": "Утро, день, вечер",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "à sept heures du matin",
+                "ru": "в семь утра"
+              },
+              {
+                "fr": "à trois heures de l'après-midi",
+                "ru": "в три часа дня"
+              },
+              {
+                "fr": "à huit heures du soir",
+                "ru": "в восемь вечера"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Во сколько встречаемся?",
+    "lines": [
+      {
+        "id": "a1-m5-l1-d01",
+        "translation_ru": "Который час, скажи, пожалуйста?",
+        "speaker": "Лукас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Quelle",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какая",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "heure",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "час"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "est-il",
+            "lemma_ids": [
+              "être-verb",
+              "il-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис.",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "te",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "тебе, тебя"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t5",
+              "d01-t6",
+              "d01-t7",
+              "d01-t8"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l1/d01.mp3"
+      },
+      {
+        "id": "a1-m5-l1-d02",
+        "translation_ru": "Без десяти шесть.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "six",
+            "lemma_ids": [
+              "six-num"
+            ],
+            "gloss_ru": "шесть"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "moins",
+            "lemma_ids": [
+              "moins-adv"
+            ],
+            "gloss_ru": "без"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l1/d02.mp3"
+      },
+      {
+        "id": "a1-m5-l1-d03",
+        "translation_ru": "Во сколько начинается фильм?",
+        "speaker": "Лукас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "film",
+            "lemma_ids": [
+              "film-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "фильм"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "commence",
+            "lemma_ids": [
+              "commencer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "начинает"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "quelle",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какая",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "heure",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "час"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l1/d03.mp3"
+      },
+      {
+        "id": "a1-m5-l1-d04",
+        "translation_ru": "В половине восьмого.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "sept",
+            "lemma_ids": [
+              "sept-num"
+            ],
+            "gloss_ru": "семь"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "demie",
+            "lemma_ids": [
+              "demi-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "половина",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l1/d04.mp3"
+      },
+      {
+        "id": "a1-m5-l1-d05",
+        "translation_ru": "Он поздно закончится?",
+        "speaker": "Лукас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "finit",
+            "lemma_ids": [
+              "finir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "заканчивает"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "tard",
+            "lemma_ids": [
+              "tard-adv"
+            ],
+            "gloss_ru": "поздно"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l1/d05.mp3"
+      },
+      {
+        "id": "a1-m5-l1-d06",
+        "translation_ru": "Около десяти. Выпьем кофе до этого?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Vers",
+            "lemma_ids": [
+              "vers-prep"
+            ],
+            "gloss_ru": "около"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "prend",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "берёт"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кофе"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "avant",
+            "lemma_ids": [
+              "avant-adv"
+            ],
+            "gloss_ru": "до"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l1/d06.mp3"
+      },
+      {
+        "id": "a1-m5-l1-d07",
+        "translation_ru": "Хорошо. Встречаемся в четверть седьмого у кинотеатра.",
+        "speaker": "Лукас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "D'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "accord",
+            "lemma_ids": [
+              "accord-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "согласие",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "Rendez-vous",
+            "lemma_ids": [
+              "rendez-vous-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "встреча"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "six",
+            "lemma_ids": [
+              "six-num"
+            ],
+            "gloss_ru": "шесть"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "quart",
+            "lemma_ids": [
+              "quart-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "четверть"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "devant",
+            "lemma_ids": [
+              "devant-prep"
+            ],
+            "gloss_ru": "перед"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": "cinéma",
+            "lemma_ids": [
+              "cinéma-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кино",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t1",
+              "d07-t2"
+            ],
+            "lemma_ids": [
+              "de-prep",
+              "accord-noun"
+            ],
+            "gloss_ru": "хорошо, согласен"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l1/d07.mp3"
+      },
+      {
+        "id": "a1-m5-l1-d08",
+        "translation_ru": "Отлично. И не опаздывай, Люка!",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Parfait",
+            "lemma_ids": [
+              "parfait-adj"
+            ],
+            "gloss_ru": "прекрасный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "retard",
+            "lemma_ids": [
+              "retard-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "опоздание",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "Lucas",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t5",
+              "d08-t6"
+            ],
+            "lemma_ids": [
+              "en-prep",
+              "retard-noun"
+            ],
+            "gloss_ru": "с опозданием"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l1/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m5-l1-q001",
+      "a1-m5-l1-q002",
+      "a1-m5-l1-q003",
+      "a1-m5-l1-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m5-l1-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Который час в начале разговора?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5:50"
+        },
+        {
+          "id": "b",
+          "text": "6:10"
+        },
+        {
+          "id": "c",
+          "text": "6:50"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Six heures moins dix. »"
+    },
+    {
+      "id": "a1-m5-l1-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Во сколько начинается фильм?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7:30"
+        },
+        {
+          "id": "b",
+          "text": "8:30"
+        },
+        {
+          "id": "c",
+          "text": "6:30"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« À sept heures et demie. »"
+    },
+    {
+      "id": "a1-m5-l1-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Во сколько они встречаются?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6:15"
+        },
+        {
+          "id": "b",
+          "text": "6:45"
+        },
+        {
+          "id": "c",
+          "text": "7:15"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« À six heures et quart. »"
+    },
+    {
+      "id": "a1-m5-l1-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где они встречаются?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Перед кинотеатром"
+        },
+        {
+          "id": "b",
+          "text": "В кафе"
+        },
+        {
+          "id": "c",
+          "text": "У метро"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Devant le cinéma. »"
+    },
+    {
+      "id": "a1-m5-l1-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините время.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "3:15",
+          "right": "trois heures et quart"
+        },
+        {
+          "id": "p2",
+          "left": "3:30",
+          "right": "trois heures et demie"
+        },
+        {
+          "id": "p3",
+          "left": "3:45",
+          "right": "quatre heures moins le quart"
+        },
+        {
+          "id": "p4",
+          "left": "12:00",
+          "right": "midi"
+        }
+      ],
+      "explanation_ru": "Moins le quart относится к следующему часу."
+    },
+    {
+      "id": "a1-m5-l1-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «половина восьмого»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sept heures et demie"
+        },
+        {
+          "id": "b",
+          "text": "huit heures et demie"
+        },
+        {
+          "id": "c",
+          "text": "huit heures moins demie"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Французы считают от прошедшего часа: 7 + половина."
+    },
+    {
+      "id": "a1-m5-l1-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько это: dix heures moins cinq?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9:55"
+        },
+        {
+          "id": "b",
+          "text": "10:05"
+        },
+        {
+          "id": "c",
+          "text": "10:55"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Десять минус пять минут."
+    },
+    {
+      "id": "a1-m5-l1-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Quelle heure ___-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "est"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "fait"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Quelle heure est-il ?"
+    },
+    {
+      "id": "a1-m5-l1-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le magasin ouvre ___ neuf heures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "dans"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "«В девять»: à neuf heures."
+    },
+    {
+      "id": "a1-m5-l1-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il est trois heures {1} le {2}.",
+      "text_ru": "Без четверти три.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "moins"
+        },
+        {
+          "id": "b",
+          "text": "quart"
+        },
+        {
+          "id": "c",
+          "text": "et"
+        },
+        {
+          "id": "d",
+          "text": "demie"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Moins le quart."
+    },
+    {
+      "id": "a1-m5-l1-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "midi",
+          "right": "полдень"
+        },
+        {
+          "id": "p2",
+          "left": "minuit",
+          "right": "полночь"
+        },
+        {
+          "id": "p3",
+          "left": "tôt",
+          "right": "рано"
+        },
+        {
+          "id": "p4",
+          "left": "tard",
+          "right": "поздно"
+        },
+        {
+          "id": "p5",
+          "left": "la nuit",
+          "right": "ночь"
+        }
+      ],
+      "explanation_ru": "Midi и minuit мужского рода, nuit женского."
+    },
+    {
+      "id": "a1-m5-l1-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous êtes ___ retard !",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "au"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "En retard: с опозданием."
+    },
+    {
+      "id": "a1-m5-l1-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Les cours {1} à huit heures et {2} à midi.",
+      "text_ru": "Занятия начинаются в восемь и заканчиваются в полдень.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "commencent"
+        },
+        {
+          "id": "b",
+          "text": "finissent"
+        },
+        {
+          "id": "c",
+          "text": "commence"
+        },
+        {
+          "id": "d",
+          "text": "finit"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ils finissent: вторая группа."
+    },
+    {
+      "id": "a1-m5-l1-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Банк закрывается в 17:30.",
+      "answer": true,
+      "explanation_ru": "« À cinq heures et demie. »"
+    },
+    {
+      "id": "a1-m5-l1-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько это: cinq heures et quart?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5:15"
+        },
+        {
+          "id": "b",
+          "text": "4:45"
+        },
+        {
+          "id": "c",
+          "text": "5:25"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Et quart: плюс 15 минут."
+    },
+    {
+      "id": "a1-m5-l1-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «в девять вечера»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "à neuf heures du soir"
+        },
+        {
+          "id": "b",
+          "text": "à neuf heures le soir de"
+        },
+        {
+          "id": "c",
+          "text": "en neuf heures soir"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Du soir после времени."
+    },
+    {
+      "id": "a1-m5-l1-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il est ___. (12:00 дня)",
+      "options": [
+        {
+          "id": "a",
+          "text": "midi"
+        },
+        {
+          "id": "b",
+          "text": "minuit"
+        },
+        {
+          "id": "c",
+          "text": "demie"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Midi: полдень."
+    },
+    {
+      "id": "a1-m5-l1-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько это по-разговорному: vingt heures?",
+      "options": [
+        {
+          "id": "a",
+          "text": "huit heures du soir"
+        },
+        {
+          "id": "b",
+          "text": "dix heures du soir"
+        },
+        {
+          "id": "c",
+          "text": "deux heures"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "20 − 12 = 8."
+    },
+    {
+      "id": "a1-m5-l1-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La pharmacie ___ à sept heures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ferme"
+        },
+        {
+          "id": "b",
+          "text": "fermes"
+        },
+        {
+          "id": "c",
+          "text": "fermez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Elle ferme."
+    },
+    {
+      "id": "a1-m5-l1-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить «Во сколько?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "À quelle heure ?"
+        },
+        {
+          "id": "b",
+          "text": "Quelle est l'heure de ?"
+        },
+        {
+          "id": "c",
+          "text": "En quelle heure ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "À quelle heure…"
+    },
+    {
+      "id": "a1-m5-l1-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il est une {1} et {2}.",
+      "text_ru": "Половина второго.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "heure"
+        },
+        {
+          "id": "b",
+          "text": "demie"
+        },
+        {
+          "id": "c",
+          "text": "heures"
+        },
+        {
+          "id": "d",
+          "text": "quart"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Une heure: без -s."
+    },
+    {
+      "id": "a1-m5-l1-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le train {1} à minuit {2} dix.",
+      "text_ru": "Поезд приходит без десяти двенадцать ночи.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "arrive"
+        },
+        {
+          "id": "b",
+          "text": "moins"
+        },
+        {
+          "id": "c",
+          "text": "arrivent"
+        },
+        {
+          "id": "d",
+          "text": "et"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Minuit moins dix."
+    },
+    {
+      "id": "a1-m5-l1-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'ai un {1} chez le médecin à trois {2}.",
+      "text_ru": "У меня приём у врача в три часа.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "rendez-vous"
+        },
+        {
+          "id": "b",
+          "text": "heures"
+        },
+        {
+          "id": "c",
+          "text": "retard"
+        },
+        {
+          "id": "d",
+          "text": "heure"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Rendez-vous: и встреча, и запись к врачу."
+    },
+    {
+      "id": "a1-m5-l1-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "7:00",
+          "right": "sept heures"
+        },
+        {
+          "id": "p2",
+          "left": "7:10",
+          "right": "sept heures dix"
+        },
+        {
+          "id": "p3",
+          "left": "6:50",
+          "right": "sept heures moins dix"
+        },
+        {
+          "id": "p4",
+          "left": "7:30",
+          "right": "sept heures et demie"
+        }
+      ],
+      "explanation_ru": "Внимательно с moins."
+    },
+    {
+      "id": "a1-m5-l1-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Huit heures et demie это «половина восьмого».",
+      "answer": false,
+      "explanation_ru": "Это 8:30, половина девятого."
+    },
+    {
+      "id": "a1-m5-l1-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После midi не говорят heures.",
+      "answer": true,
+      "explanation_ru": "Просто midi, midi dix."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m5-l1-q011",
+      "a1-m5-l1-q012",
+      "a1-m5-l1-q013",
+      "a1-m5-l1-q014",
+      "a1-m5-l1-q015",
+      "a1-m5-l1-q016",
+      "a1-m5-l1-q017",
+      "a1-m5-l1-q018",
+      "a1-m5-l1-q019",
+      "a1-m5-l1-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m5-l1-q031",
+          "a1-m5-l1-q032",
+          "a1-m5-l1-q033",
+          "a1-m5-l1-q034",
+          "a1-m5-l1-q035",
+          "a1-m5-l1-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m5-l1-q037",
+          "a1-m5-l1-q038",
+          "a1-m5-l1-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m5-l1-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m5-l1-q041",
+          "a1-m5-l1-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,2826 @@
+{
+  "schema_version": 1,
+  "id": "b1-m18-l3",
+  "title_ru": "Фильмы и книги",
+  "title_fr": "Un film dont tout le monde parle",
+  "intro": {
+    "sentences": [
+      {
+        "id": "b1-m18-l3-s01",
+        "translation_ru": "«Письма из порта»: фильм, о котором все говорят.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "Lettres",
+            "lemma_ids": [
+              "lettre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "письма"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "port",
+            "lemma_ids": [
+              "port-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "порт"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "»",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "film",
+            "lemma_ids": [
+              "film-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "фильм"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "dont",
+            "lemma_ids": [
+              "dont-pron"
+            ],
+            "gloss_ru": "которого, о котором"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "monde",
+            "lemma_ids": [
+              "monde-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мир"
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": "parle",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "говорит",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t11",
+              "s01-t12",
+              "s01-t13"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "le-det",
+              "monde-noun"
+            ],
+            "gloss_ru": "все"
+          }
+        ],
+        "note_ru": "Dont заменяет de + кто или что: parler de → dont on parle.",
+        "audio": "audio/dialogues/b1-m18-l3/s01.mp3"
+      },
+      {
+        "id": "b1-m18-l3-s02",
+        "translation_ru": "Он рассказывает историю двух братьев, которых разлучила война.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "raconte",
+            "lemma_ids": [
+              "raconter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "рассказывает"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "histoire",
+            "lemma_ids": [
+              "histoire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "история"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "frères",
+            "lemma_ids": [
+              "frère-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "братья"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "guerre",
+            "lemma_ids": [
+              "guerre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "война"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "séparés",
+            "lemma_ids": [
+              "séparer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "разлучила",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s02-t11",
+              "s02-t12"
+            ],
+            "lemma_ids": [
+              "séparer-verb"
+            ],
+            "gloss_ru": "разлучила"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m18-l3/s02.mp3"
+      },
+      {
+        "id": "b1-m18-l3-s03",
+        "translation_ru": "Главная актриса, для которой это первая роль, необыкновенна.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "actrice",
+            "lemma_ids": [
+              "acteur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "актриса"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "principale",
+            "lemma_ids": [
+              "principal-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "главная",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "dont",
+            "lemma_ids": [
+              "dont-pron"
+            ],
+            "gloss_ru": "которого, о котором"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "premier",
+            "lemma_ids": [
+              "premier-adj"
+            ],
+            "gloss_ru": "первый"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "rôle",
+            "lemma_ids": [
+              "rôle-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "роль",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": "extraordinaire",
+            "lemma_ids": [
+              "extraordinaire-adj"
+            ],
+            "gloss_ru": "необыкновенный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t6",
+              "s03-t7"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "Dont значит и «чей, у которого»: dont c'est le premier rôle.",
+        "audio": "audio/dialogues/b1-m18-l3/s03.mp3"
+      },
+      {
+        "id": "b1-m18-l3-s04",
+        "translation_ru": "Сцена, в которой она читает последнее письмо, заставила меня плакать.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "scène",
+            "lemma_ids": [
+              "scène-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сцена"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "laquelle",
+            "lemma_ids": [
+              "laquelle-pron"
+            ],
+            "gloss_ru": "которая"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "lit",
+            "lemma_ids": [
+              "lire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "читает"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "dernière",
+            "lemma_ids": [
+              "dernier-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "последняя"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "lettre",
+            "lemma_ids": [
+              "lettre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "письмо"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "сделала"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "pleurer",
+            "lemma_ids": [
+              "pleurer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "плакать",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s04-t11",
+              "s04-t12"
+            ],
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "gloss_ru": "сделал"
+          }
+        ],
+        "note_ru": "Lequel, laquelle после предлога, о вещах: la scène dans laquelle. Faire + инфинитив: «заставить».",
+        "audio": "audio/dialogues/b1-m18-l3/s04.mp3"
+      },
+      {
+        "id": "b1-m18-l3-s05",
+        "translation_ru": "А вот музыки немного многовато.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "musique",
+            "lemma_ids": [
+              "musique-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "музыка",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "peu",
+            "lemma_ids": [
+              "peu-adv"
+            ],
+            "gloss_ru": "мало"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "trop",
+            "lemma_ids": [
+              "trop-adv"
+            ],
+            "gloss_ru": "слишком"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "présente",
+            "lemma_ids": [
+              "présent-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "присутствующая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t7",
+              "s05-t8"
+            ],
+            "lemma_ids": [
+              "un-det",
+              "peu-adv"
+            ],
+            "gloss_ru": "немного"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m18-l3/s05.mp3"
+      },
+      {
+        "id": "b1-m18-l3-s06",
+        "translation_ru": "Конец неожиданный, но я вам его не расскажу!",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "fin",
+            "lemma_ids": [
+              "fin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "конец"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "surprenante",
+            "lemma_ids": [
+              "surprenant-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "неожиданная",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "la",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "её"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "raconterai",
+            "lemma_ids": [
+              "raconter-verb"
+            ],
+            "form_ru": "futur simple, je",
+            "gloss_ru": "расскажу"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "negation",
+            "token_ids": [
+              "s06-t8",
+              "s06-t11",
+              "s06-t12"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "raconter-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не расскажу"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m18-l3/s06.mp3"
+      },
+      {
+        "id": "b1-m18-l3-s07",
+        "translation_ru": "В общем, это трогательный фильм, рекомендую его всем.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "résumé",
+            "lemma_ids": [
+              "résumé-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "краткое изложение",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "film",
+            "lemma_ids": [
+              "film-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "фильм"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "émouvant",
+            "lemma_ids": [
+              "émouvant-adj"
+            ],
+            "gloss_ru": "трогательный"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "recommande",
+            "lemma_ids": [
+              "recommander-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "рекомендую"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "tous",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "все",
+            "form_ru": "множественное число",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t4",
+              "s07-t5"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "En résumé, bref, en un mot: так подводят итог отзыва.",
+        "audio": "audio/dialogues/b1-m18-l3/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "réalisateur-noun",
+        "example_fr": "Qui est le réalisateur ?",
+        "example_ru": "Кто режиссёр?",
+        "example_audio": "audio/dialogues/b1-m18-l3/ex-realisateur-noun.mp3"
+      },
+      {
+        "lemma_id": "acteur-noun",
+        "example_fr": "Paul est acteur.",
+        "example_ru": "Поль актёр.",
+        "example_audio": "audio/dialogues/b1-m18-l3/ex-acteur-noun.mp3"
+      },
+      {
+        "lemma_id": "actrice-noun",
+        "example_fr": "L'actrice principale, dont c'est le premier rôle, est extraordinaire.",
+        "example_ru": "Главная актриса, для которой это первая роль, необыкновенна.",
+        "example_audio": "audio/dialogues/b1-m18-l3/ex-actrice-noun.mp3"
+      },
+      {
+        "lemma_id": "scène-noun",
+        "example_fr": "Et la scène avec laquelle il commence ?",
+        "example_ru": "А сцена, с которой он начинается?",
+        "example_audio": "audio/dialogues/b1-m18-l3/ex-scene-noun.mp3"
+      },
+      {
+        "lemma_id": "critique-noun",
+        "example_fr": "J'ai lu une bonne critique.",
+        "example_ru": "Я читал хорошую рецензию.",
+        "example_audio": "audio/dialogues/b1-m18-l3/ex-critique-noun.mp3"
+      },
+      {
+        "lemma_id": "chef-d-œuvre-noun",
+        "example_fr": "Ce film est un chef-d'œuvre.",
+        "example_ru": "Этот фильм шедевр.",
+        "example_audio": "audio/dialogues/b1-m18-l3/ex-chef-d-oeuvre-noun.mp3"
+      },
+      {
+        "lemma_id": "émouvant-adj",
+        "example_fr": "En résumé, c'est un film émouvant que je recommande à tous.",
+        "example_ru": "В общем, это трогательный фильм, рекомендую его всем.",
+        "example_audio": "audio/dialogues/b1-m18-l3/ex-emouvant-adj.mp3"
+      },
+      {
+        "lemma_id": "ennuyeux-adj",
+        "example_fr": "Il était si ennuyeux !",
+        "example_ru": "Он был такой скучный!",
+        "example_audio": "audio/dialogues/b1-m18-l3/ex-ennuyeux-adj.mp3"
+      },
+      {
+        "lemma_id": "passionnant-adj",
+        "example_fr": "On m'a dit que c'était passionnant !",
+        "example_ru": "Мне сказали, что он увлекательный!",
+        "example_audio": "audio/dialogues/b1-m18-l3/ex-passionnant-adj.mp3"
+      },
+      {
+        "lemma_id": "drôle-adj",
+        "example_fr": "Il est timide, mais très drôle.",
+        "example_ru": "Он застенчивый, но очень забавный.",
+        "example_audio": "audio/dialogues/b1-m18-l3/ex-drole-adj.mp3"
+      },
+      {
+        "lemma_id": "décevant-adj",
+        "example_fr": "La fin est décevante.",
+        "example_ru": "Конец разочаровывает.",
+        "example_audio": "audio/dialogues/b1-m18-l3/ex-decevant-adj.mp3"
+      },
+      {
+        "lemma_id": "se-dérouler-verb",
+        "example_fr": "L'histoire se déroule à Lyon.",
+        "example_ru": "Действие происходит в Лионе.",
+        "example_audio": "audio/dialogues/b1-m18-l3/ex-se-derouler-verb.mp3"
+      },
+      {
+        "lemma_id": "recommander-verb",
+        "example_fr": "En résumé, c'est un film émouvant que je recommande à tous.",
+        "example_ru": "В общем, это трогательный фильм, рекомендую его всем.",
+        "example_audio": "audio/dialogues/b1-m18-l3/ex-recommander-verb.mp3"
+      },
+      {
+        "lemma_id": "décrire-verb",
+        "example_fr": "Décrivez votre maison.",
+        "example_ru": "Опишите ваш дом.",
+        "example_audio": "audio/dialogues/b1-m18-l3/ex-decrire-verb.mp3"
+      },
+      {
+        "lemma_id": "fin-noun",
+        "example_fr": "Et à la fin ?",
+        "example_ru": "А в конце?",
+        "example_audio": "audio/dialogues/b1-m18-l3/ex-fin-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "b1-m18-l3-g01",
+        "title_ru": "Dont: везде, где есть de",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "parler de",
+                "le film dont je parle",
+                "о котором"
+              ],
+              [
+                "avoir besoin de",
+                "le livre dont j'ai besoin",
+                "который мне нужен"
+              ],
+              [
+                "se souvenir de",
+                "le jour dont je me souviens",
+                "который я помню"
+              ],
+              [
+                "чей",
+                "l'homme dont la fille est actrice",
+                "дочь которого"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "После dont обычный порядок слов: dont la fille est actrice. По-русски «дочь которого», а по-французски «которого дочь»."
+          }
+        ]
+      },
+      {
+        "id": "b1-m18-l3-g02",
+        "title_ru": "Lequel после предлога",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "м. р.",
+                "lequel",
+                "le stylo avec lequel j'écris"
+              ],
+              [
+                "ж. р.",
+                "laquelle",
+                "la maison dans laquelle je vis"
+              ],
+              [
+                "мн. ч.",
+                "lesquels, lesquelles",
+                "les raisons pour lesquelles je pars"
+              ],
+              [
+                "à +",
+                "auquel, à laquelle",
+                "le projet auquel je pense"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "О людях после предлога проще qui: l'ami avec qui je voyage."
+          }
+        ]
+      },
+      {
+        "id": "b1-m18-l3-g03",
+        "title_ru": "План отзыва",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Il s'agit d'un film de…",
+                "ru": "Это фильм режиссёра…"
+              },
+              {
+                "fr": "L'histoire se déroule à…",
+                "ru": "Действие происходит в…"
+              },
+              {
+                "fr": "Ce qui m'a plu, c'est…",
+                "ru": "Мне понравилось то, что…"
+              },
+              {
+                "fr": "Je le recommande à ceux qui…",
+                "ru": "Рекомендую его тем, кто…"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Идти ли на этот фильм?",
+    "lines": [
+      {
+        "id": "b1-m18-l3-d01",
+        "translation_ru": "Ты посмотрел фильм, о котором я тебе говорила?",
+        "speaker": "Клер",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "as",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "имеешь"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "vu",
+            "lemma_ids": [
+              "voir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "увидел"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "film",
+            "lemma_ids": [
+              "film-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "фильм"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "dont",
+            "lemma_ids": [
+              "dont-pron"
+            ],
+            "gloss_ru": "которого, о котором"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "t'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "тебе, тебя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "parlé",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "говорила"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d01-t2",
+              "d01-t3"
+            ],
+            "lemma_ids": [
+              "voir-verb"
+            ],
+            "gloss_ru": "увидел"
+          },
+          {
+            "unit_id": "d01-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d01-t9",
+              "d01-t10"
+            ],
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "gloss_ru": "говорила"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m18-l3/d01.mp3"
+      },
+      {
+        "id": "b1-m18-l3-d02",
+        "translation_ru": "Да, вчера. Честно говоря, я уснул.",
+        "speaker": "Богдан",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "hier",
+            "lemma_ids": [
+              "hier-adv"
+            ],
+            "gloss_ru": "вчера",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "Franchement",
+            "lemma_ids": [
+              "franchement-adv"
+            ],
+            "gloss_ru": "откровенно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "endormi",
+            "lemma_ids": [
+              "s-endormir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "заснул",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d02-t8",
+              "d02-t9",
+              "d02-t10"
+            ],
+            "lemma_ids": [
+              "s-endormir-verb"
+            ],
+            "gloss_ru": "заснул"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m18-l3/d02.mp3"
+      },
+      {
+        "id": "b1-m18-l3-d03",
+        "translation_ru": "Нет! Это же шедевр!",
+        "speaker": "Клер",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "chef-d'",
+            "lemma_ids": [],
+            "gloss_ru": "шедевр",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "œuvre",
+            "lemma_ids": [],
+            "gloss_ru": "шедевр"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t6",
+              "d03-t7"
+            ],
+            "lemma_ids": [],
+            "gloss_ru": "шедевр"
+          },
+          {
+            "unit_id": "d03-u2",
+            "type": "expression",
+            "token_ids": [
+              "d03-t3",
+              "d03-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m18-l3/d03.mp3"
+      },
+      {
+        "id": "b1-m18-l3-d04",
+        "translation_ru": "Играют актёры хорошо, это правда. Но он длинный, и ничего не происходит.",
+        "speaker": "Богдан",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "acteurs",
+            "lemma_ids": [
+              "acteur-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "актёры"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "jouent",
+            "lemma_ids": [
+              "jouer-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "играют"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "vrai",
+            "lemma_ids": [
+              "vrai-adj"
+            ],
+            "gloss_ru": "правда",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "Mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "long",
+            "lemma_ids": [
+              "long-adj"
+            ],
+            "gloss_ru": "длинный"
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t15",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t16",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d04-t17",
+            "surface": "se",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся"
+          },
+          {
+            "token_id": "d04-t18",
+            "surface": "passe",
+            "lemma_ids": [
+              "se-passer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "происходит"
+          },
+          {
+            "token_id": "d04-t19",
+            "surface": "rien",
+            "lemma_ids": [
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t20",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t6",
+              "d04-t7"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          },
+          {
+            "unit_id": "d04-u2",
+            "type": "expression",
+            "token_ids": [
+              "d04-t11",
+              "d04-t12"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          },
+          {
+            "unit_id": "d04-u3",
+            "type": "negation",
+            "token_ids": [
+              "d04-t16",
+              "d04-t17",
+              "d04-t18",
+              "d04-t19"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "se-pron",
+              "se-passer-verb",
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего не происходит"
+          }
+        ],
+        "note_ru": "Il ne se passe rien: «ничего не происходит». Il безличное.",
+        "audio": "audio/dialogues/b1-m18-l3/d04.mp3"
+      },
+      {
+        "id": "b1-m18-l3-d05",
+        "translation_ru": "А сцена, с которой он начинается? Она великолепна!",
+        "speaker": "Клер",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "scène",
+            "lemma_ids": [
+              "scène-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сцена"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "laquelle",
+            "lemma_ids": [
+              "laquelle-pron"
+            ],
+            "gloss_ru": "которая"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "commence",
+            "lemma_ids": [
+              "commencer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "начинает"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "magnifique",
+            "lemma_ids": [
+              "magnifique-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "великолепная"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m18-l3/d05.mp3"
+      },
+      {
+        "id": "b1-m18-l3-d06",
+        "translation_ru": "Согласен. Но мне нужно действие. Роман, по которому он снят, лучше.",
+        "speaker": "Богдан",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "D'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "accord",
+            "lemma_ids": [
+              "accord-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "согласие",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "Mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "besoin",
+            "lemma_ids": [
+              "besoin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "нужда"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "action",
+            "lemma_ids": [
+              "action-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "действие",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": "roman",
+            "lemma_ids": [
+              "roman-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "роман"
+          },
+          {
+            "token_id": "d06-t15",
+            "surface": "dont",
+            "lemma_ids": [
+              "dont-pron"
+            ],
+            "gloss_ru": "которого, о котором"
+          },
+          {
+            "token_id": "d06-t16",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d06-t17",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t18",
+            "surface": "tiré",
+            "lemma_ids": [
+              "tirer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "взят(а)"
+          },
+          {
+            "token_id": "d06-t19",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t20",
+            "surface": "meilleur",
+            "lemma_ids": [
+              "meilleur-adj"
+            ],
+            "gloss_ru": "лучший",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t21",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t1",
+              "d06-t2"
+            ],
+            "lemma_ids": [
+              "de-prep",
+              "accord-noun"
+            ],
+            "gloss_ru": "хорошо, согласен"
+          },
+          {
+            "unit_id": "d06-u2",
+            "type": "expression",
+            "token_ids": [
+              "d06-t8",
+              "d06-t9"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "besoin-noun"
+            ],
+            "gloss_ru": "нужно"
+          },
+          {
+            "unit_id": "d06-u3",
+            "type": "passive",
+            "token_ids": [
+              "d06-t17",
+              "d06-t18"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "tirer-verb"
+            ],
+            "gloss_ru": "взят(а)"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m18-l3/d06.mp3"
+      },
+      {
+        "id": "b1-m18-l3-d07",
+        "translation_ru": "Ты его читал?",
+        "speaker": "Клер",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его, её",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "as",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "имеешь"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "lu",
+            "lemma_ids": [
+              "lire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "прочитал"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d07-t3",
+              "d07-t4"
+            ],
+            "lemma_ids": [
+              "lire-verb"
+            ],
+            "gloss_ru": "прочитал"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m18-l3/d07.mp3"
+      },
+      {
+        "id": "b1-m18-l3-d08",
+        "translation_ru": "Ещё нет. Мне сказали, что он увлекательный!",
+        "speaker": "Богдан",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "encore",
+            "lemma_ids": [
+              "encore-adv"
+            ],
+            "gloss_ru": "ещё",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "dit",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "сказал"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "passionnant",
+            "lemma_ids": [
+              "passionnant-adj"
+            ],
+            "gloss_ru": "увлекательный"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d08-t6",
+              "d08-t7"
+            ],
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "gloss_ru": "сказал"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m18-l3/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "b1-m18-l3-q001",
+      "b1-m18-l3-q002",
+      "b1-m18-l3-q003",
+      "b1-m18-l3-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "b1-m18-l3-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что сделал Богдан во время фильма?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Уснул"
+        },
+        {
+          "id": "b",
+          "text": "Плакал"
+        },
+        {
+          "id": "c",
+          "text": "Ушёл"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je me suis endormi. »"
+    },
+    {
+      "id": "b1-m18-l3-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что ему понравилось?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Игра актёров"
+        },
+        {
+          "id": "b",
+          "text": "Музыка"
+        },
+        {
+          "id": "c",
+          "text": "Конец"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Les acteurs jouent bien. »"
+    },
+    {
+      "id": "b1-m18-l3-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Чего ему не хватило?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Действия"
+        },
+        {
+          "id": "b",
+          "text": "Юмора"
+        },
+        {
+          "id": "c",
+          "text": "Любви"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'ai besoin d'action. »"
+    },
+    {
+      "id": "b1-m18-l3-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Он прочитал роман.",
+      "answer": false,
+      "explanation_ru": "« Pas encore. »"
+    },
+    {
+      "id": "b1-m18-l3-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le film ___ je parle est drôle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dont"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "qui"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Parler de → dont."
+    },
+    {
+      "id": "b1-m18-l3-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le film ___ j'ai vu est drôle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "dont"
+        },
+        {
+          "id": "c",
+          "text": "qui"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Voir quelque chose → que."
+    },
+    {
+      "id": "b1-m18-l3-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "L'outil ___ j'ai besoin est cher.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dont"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Avoir besoin de."
+    },
+    {
+      "id": "b1-m18-l3-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La chaise sur ___ je suis assis est cassée.",
+      "options": [
+        {
+          "id": "a",
+          "text": "laquelle"
+        },
+        {
+          "id": "b",
+          "text": "lequel"
+        },
+        {
+          "id": "c",
+          "text": "dont"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Chaise ж. р. + предлог."
+    },
+    {
+      "id": "b1-m18-l3-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "L'amie avec ___ je voyage est médecin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qui"
+        },
+        {
+          "id": "b",
+          "text": "dont"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "О человеке после предлога: qui."
+    },
+    {
+      "id": "b1-m18-l3-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le chef-d'œuvre",
+          "right": "шедевр"
+        },
+        {
+          "id": "p2",
+          "left": "émouvant",
+          "right": "трогательный"
+        },
+        {
+          "id": "p3",
+          "left": "ennuyeux",
+          "right": "скучный"
+        },
+        {
+          "id": "p4",
+          "left": "décevant",
+          "right": "разочаровывающий"
+        },
+        {
+          "id": "p5",
+          "left": "la critique",
+          "right": "рецензия"
+        }
+      ],
+      "explanation_ru": "В chef-d'œuvre f не читается: [ʃɛdœvʁ]."
+    },
+    {
+      "id": "b1-m18-l3-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините начало и конец.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Le livre que",
+          "right": "je lis"
+        },
+        {
+          "id": "p2",
+          "left": "Le livre dont",
+          "right": "je parle"
+        },
+        {
+          "id": "p3",
+          "left": "Le livre qui",
+          "right": "est sur la table"
+        },
+        {
+          "id": "p4",
+          "left": "Le livre dans lequel",
+          "right": "j'ai trouvé cette photo"
+        }
+      ],
+      "explanation_ru": "Что требует глагол?"
+    },
+    {
+      "id": "b1-m18-l3-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "L'homme {1} la fille est {2} habite ici.",
+      "text_ru": "Здесь живёт мужчина, дочь которого актриса.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "dont"
+        },
+        {
+          "id": "b",
+          "text": "actrice"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        },
+        {
+          "id": "d",
+          "text": "acteur"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Dont la fille: дочь которого."
+    },
+    {
+      "id": "b1-m18-l3-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "L'histoire se {1} à Kyiv et la {2} est triste.",
+      "text_ru": "Действие происходит в Киеве, и конец грустный.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "déroule"
+        },
+        {
+          "id": "b",
+          "text": "fin"
+        },
+        {
+          "id": "c",
+          "text": "passer"
+        },
+        {
+          "id": "d",
+          "text": "fini"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Se dérouler."
+    },
+    {
+      "id": "b1-m18-l3-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Рассказчица раскрывает конец фильма.",
+      "answer": false,
+      "explanation_ru": "« Je ne vous la raconterai pas ! »"
+    },
+    {
+      "id": "b1-m18-l3-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est un jour ___ je me souviens bien.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dont"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Se souvenir de."
+    },
+    {
+      "id": "b1-m18-l3-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Les amis chez ___ je dors sont gentils.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qui"
+        },
+        {
+          "id": "b",
+          "text": "lesquelles"
+        },
+        {
+          "id": "c",
+          "text": "dont"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Люди после предлога."
+    },
+    {
+      "id": "b1-m18-l3-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La raison pour ___ je t'appelle…",
+      "options": [
+        {
+          "id": "a",
+          "text": "laquelle"
+        },
+        {
+          "id": "b",
+          "text": "lequel"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Raison ж. р."
+    },
+    {
+      "id": "b1-m18-l3-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le roman est ___ : je l'ai lu en une nuit.",
+      "options": [
+        {
+          "id": "a",
+          "text": "passionnant"
+        },
+        {
+          "id": "b",
+          "text": "ennuyeux"
+        },
+        {
+          "id": "c",
+          "text": "décevant"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Увлекательный."
+    },
+    {
+      "id": "b1-m18-l3-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ce ___ m'a plu, c'est la musique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qui"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "dont"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Подлежащее: ce qui."
+    },
+    {
+      "id": "b1-m18-l3-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il s'___ d'un film français.",
+      "options": [
+        {
+          "id": "a",
+          "text": "agit"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "fait"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Il s'agit de: речь идёт о."
+    },
+    {
+      "id": "b1-m18-l3-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "C'est le {1} avec {2} j'ai écrit la lettre.",
+      "text_ru": "Это ручка, которой я написал письмо.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "stylo"
+        },
+        {
+          "id": "b",
+          "text": "lequel"
+        },
+        {
+          "id": "c",
+          "text": "laquelle"
+        },
+        {
+          "id": "d",
+          "text": "que"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Stylo мужского рода."
+    },
+    {
+      "id": "b1-m18-l3-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Cette scène m'a {1} {2}.",
+      "text_ru": "Эта сцена заставила меня смеяться.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "fait"
+        },
+        {
+          "id": "b",
+          "text": "rire"
+        },
+        {
+          "id": "c",
+          "text": "faire"
+        },
+        {
+          "id": "d",
+          "text": "ri"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Faire + инфинитив."
+    },
+    {
+      "id": "b1-m18-l3-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je le {1} à ceux {2} aiment l'histoire.",
+      "text_ru": "Рекомендую его тем, кто любит историю.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "recommande"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "recommander"
+        },
+        {
+          "id": "d",
+          "text": "que"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ceux qui: те, кто."
+    },
+    {
+      "id": "b1-m18-l3-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините глагол с формой связки.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "parler de",
+          "right": "dont"
+        },
+        {
+          "id": "p2",
+          "left": "voir",
+          "right": "que"
+        },
+        {
+          "id": "p3",
+          "left": "vivre dans",
+          "right": "dans lequel"
+        },
+        {
+          "id": "p4",
+          "left": "compter sur",
+          "right": "sur lequel"
+        }
+      ],
+      "explanation_ru": "De всегда даёт dont."
+    },
+    {
+      "id": "b1-m18-l3-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Dont заменяет предлог à.",
+      "answer": false,
+      "explanation_ru": "De. С à: auquel, à laquelle."
+    },
+    {
+      "id": "b1-m18-l3-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Lequel согласуется в роде и числе.",
+      "answer": true,
+      "explanation_ru": "Lequel, laquelle, lesquels, lesquelles."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "b1-m18-l3-q011",
+      "b1-m18-l3-q012",
+      "b1-m18-l3-q013",
+      "b1-m18-l3-q014",
+      "b1-m18-l3-q015",
+      "b1-m18-l3-q016",
+      "b1-m18-l3-q017",
+      "b1-m18-l3-q018",
+      "b1-m18-l3-q019",
+      "b1-m18-l3-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "b1-m18-l3-q031",
+          "b1-m18-l3-q032",
+          "b1-m18-l3-q033",
+          "b1-m18-l3-q034",
+          "b1-m18-l3-q035",
+          "b1-m18-l3-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "b1-m18-l3-q037",
+          "b1-m18-l3-q038",
+          "b1-m18-l3-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "b1-m18-l3-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "b1-m18-l3-q041",
+          "b1-m18-l3-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

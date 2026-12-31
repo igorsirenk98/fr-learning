@@ -1,0 +1,2593 @@
+{
+  "schema_version": 1,
+  "id": "a1-m5-l2",
+  "title_ru": "Моё утро",
+  "title_fr": "Ma matinée",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m5-l2-s01",
+        "translation_ru": "Я просыпаюсь в половине седьмого.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "réveille",
+            "lemma_ids": [
+              "se-réveiller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "просыпаюсь"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "six",
+            "lemma_ids": [
+              "six-num"
+            ],
+            "gloss_ru": "шесть"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "demie",
+            "lemma_ids": [
+              "demi-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "половина",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s01-t2",
+              "s01-t3"
+            ],
+            "lemma_ids": [
+              "se-réveiller-verb"
+            ],
+            "gloss_ru": "просыпаюсь"
+          }
+        ],
+        "note_ru": "Возвратные глаголы: русское -ся по-французски стоит перед глаголом и меняется по лицам: je me, tu te, il se.",
+        "audio": "audio/dialogues/a1-m5-l2/s01.mp3"
+      },
+      {
+        "id": "a1-m5-l2-s02",
+        "translation_ru": "Я встаю, принимаю душ и быстро одеваюсь.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "lève",
+            "lemma_ids": [
+              "se-lever-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "встаю",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "douche",
+            "lemma_ids": [
+              "se-doucher-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "принимаю душ"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "habille",
+            "lemma_ids": [
+              "s-habiller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "одеваюсь"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "vite",
+            "lemma_ids": [
+              "vite-adv"
+            ],
+            "gloss_ru": "быстро",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s02-t2",
+              "s02-t3"
+            ],
+            "lemma_ids": [
+              "se-lever-verb"
+            ],
+            "gloss_ru": "встаю"
+          },
+          {
+            "unit_id": "s02-u2",
+            "type": "reflexive",
+            "token_ids": [
+              "s02-t6",
+              "s02-t7"
+            ],
+            "lemma_ids": [
+              "se-doucher-verb"
+            ],
+            "gloss_ru": "принимаю душ"
+          },
+          {
+            "unit_id": "s02-u3",
+            "type": "reflexive",
+            "token_ids": [
+              "s02-t10",
+              "s02-t11"
+            ],
+            "lemma_ids": [
+              "s-habiller-verb"
+            ],
+            "gloss_ru": "одеваюсь"
+          }
+        ],
+        "note_ru": "Перед гласной и немым h: je m'habille.",
+        "audio": "audio/dialogues/a1-m5-l2/s02.mp3"
+      },
+      {
+        "id": "a1-m5-l2-s03",
+        "translation_ru": "Муж встаёт позже: он не торопится!",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "se",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "lève",
+            "lemma_ids": [
+              "se-lever-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "встаёт"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "tard",
+            "lemma_ids": [
+              "tard-adv"
+            ],
+            "gloss_ru": "поздно"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "se",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "dépêche",
+            "lemma_ids": [
+              "se-dépêcher-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "торопится"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t5",
+              "s03-t6"
+            ],
+            "lemma_ids": [
+              "plus-adv",
+              "tard-adv"
+            ],
+            "gloss_ru": "позже"
+          },
+          {
+            "unit_id": "s03-u2",
+            "type": "reflexive",
+            "token_ids": [
+              "s03-t3",
+              "s03-t4"
+            ],
+            "lemma_ids": [
+              "se-lever-verb"
+            ],
+            "gloss_ru": "встаёт"
+          },
+          {
+            "unit_id": "s03-u3",
+            "type": "negation",
+            "token_ids": [
+              "s03-t9",
+              "s03-t10",
+              "s03-t11",
+              "s03-t12"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "se-pron",
+              "se-dépêcher-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не торопится"
+          }
+        ],
+        "note_ru": "В отрицании ne и pas обнимают всё вместе: il ne se dépêche pas.",
+        "audio": "audio/dialogues/a1-m5-l2/s03.mp3"
+      },
+      {
+        "id": "a1-m5-l2-s04",
+        "translation_ru": "Дети умываются и чистят зубы.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "se",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "lavent",
+            "lemma_ids": [
+              "se-laver-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "моются"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "se",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "brossent",
+            "lemma_ids": [
+              "se-brosser-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "чистят (зубы"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "dents",
+            "lemma_ids": [
+              "dent-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "зубы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s04-t3",
+              "s04-t4"
+            ],
+            "lemma_ids": [
+              "se-laver-verb"
+            ],
+            "gloss_ru": "моются"
+          },
+          {
+            "unit_id": "s04-u2",
+            "type": "reflexive",
+            "token_ids": [
+              "s04-t6",
+              "s04-t7"
+            ],
+            "lemma_ids": [
+              "se-brosser-verb"
+            ],
+            "gloss_ru": "чистят (зубы"
+          }
+        ],
+        "note_ru": "«Чистить себе зубы»: se brosser les dents, а не mes dents.",
+        "audio": "audio/dialogues/a1-m5-l2/s04.mp3"
+      },
+      {
+        "id": "a1-m5-l2-s05",
+        "translation_ru": "Мы вместе завтракаем, потом выходим в восемь часов.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "prenons",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "берём"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "petit",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "gloss_ru": "маленький"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "déjeuner",
+            "lemma_ids": [
+              "déjeuner-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "обед"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "ensemble",
+            "lemma_ids": [
+              "ensemble-adv"
+            ],
+            "gloss_ru": "вместе",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "puis",
+            "lemma_ids": [
+              "puis-adv"
+            ],
+            "gloss_ru": "затем"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "partons",
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "уходим"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "huit",
+            "lemma_ids": [
+              "huit-num"
+            ],
+            "gloss_ru": "восемь"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t4",
+              "s05-t5"
+            ],
+            "lemma_ids": [
+              "petit-adj",
+              "déjeuner-noun"
+            ],
+            "gloss_ru": "завтрак"
+          }
+        ],
+        "note_ru": "Во Франции «завтракать»: prendre le petit déjeuner.",
+        "audio": "audio/dialogues/a1-m5-l2/s05.mp3"
+      },
+      {
+        "id": "a1-m5-l2-s06",
+        "translation_ru": "Вечером я возвращаюсь в шесть и немного отдыхаю.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "rentre",
+            "lemma_ids": [
+              "rentrer-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "возвращаюсь"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "six",
+            "lemma_ids": [
+              "six-num"
+            ],
+            "gloss_ru": "шесть"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "repose",
+            "lemma_ids": [
+              "se-reposer-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "отдыхаю"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": "peu",
+            "lemma_ids": [
+              "peu-adv"
+            ],
+            "gloss_ru": "мало",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t13",
+              "s06-t14"
+            ],
+            "lemma_ids": [
+              "un-det",
+              "peu-adv"
+            ],
+            "gloss_ru": "немного"
+          },
+          {
+            "unit_id": "s06-u2",
+            "type": "reflexive",
+            "token_ids": [
+              "s06-t11",
+              "s06-t12"
+            ],
+            "lemma_ids": [
+              "se-reposer-verb"
+            ],
+            "gloss_ru": "отдыхаю"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l2/s06.mp3"
+      },
+      {
+        "id": "a1-m5-l2-s07",
+        "translation_ru": "Мы ложимся в одиннадцать.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "нам, нас"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "couchons",
+            "lemma_ids": [
+              "se-coucher-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "ложимся спать"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "onze",
+            "lemma_ids": [
+              "onze-num"
+            ],
+            "gloss_ru": "одиннадцать"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s07-t2",
+              "s07-t3"
+            ],
+            "lemma_ids": [
+              "se-coucher-verb"
+            ],
+            "gloss_ru": "ложимся спать"
+          }
+        ],
+        "note_ru": "Nous nous couchons: первое nous «мы», второе «-ся». Оба нужны.",
+        "audio": "audio/dialogues/a1-m5-l2/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "se-réveiller-verb",
+        "example_fr": "Je me réveille à six heures et demie.",
+        "example_ru": "Я просыпаюсь в половине седьмого.",
+        "example_audio": "audio/dialogues/a1-m5-l2/ex-se-reveiller-verb.mp3"
+      },
+      {
+        "lemma_id": "se-lever-verb",
+        "example_fr": "Je me lève à sept heures.",
+        "example_ru": "Я встаю в семь часов.",
+        "example_audio": "audio/dialogues/a1-m5-l2/ex-se-lever-verb.mp3"
+      },
+      {
+        "lemma_id": "se-laver-verb",
+        "example_fr": "Les enfants se lavent et se brossent les dents.",
+        "example_ru": "Дети умываются и чистят зубы.",
+        "example_audio": "audio/dialogues/a1-m5-l2/ex-se-laver-verb.mp3"
+      },
+      {
+        "lemma_id": "se-doucher-verb",
+        "example_fr": "Je me lève, je me douche et je m'habille vite.",
+        "example_ru": "Я встаю, принимаю душ и быстро одеваюсь.",
+        "example_audio": "audio/dialogues/a1-m5-l2/ex-se-doucher-verb.mp3"
+      },
+      {
+        "lemma_id": "s-habiller-verb",
+        "example_fr": "Et ton frère, il s'habille ?",
+        "example_ru": "А брат одевается?",
+        "example_audio": "audio/dialogues/a1-m5-l2/ex-s-habiller-verb.mp3"
+      },
+      {
+        "lemma_id": "se-dépêcher-verb",
+        "example_fr": "Vous vous dépêchez ?",
+        "example_ru": "Вы поторопитесь?",
+        "example_audio": "audio/dialogues/a1-m5-l2/ex-se-depecher-verb.mp3"
+      },
+      {
+        "lemma_id": "se-reposer-verb",
+        "example_fr": "Le soir, je rentre à six heures et je me repose un peu.",
+        "example_ru": "Вечером я возвращаюсь в шесть и немного отдыхаю.",
+        "example_audio": "audio/dialogues/a1-m5-l2/ex-se-reposer-verb.mp3"
+      },
+      {
+        "lemma_id": "se-coucher-verb",
+        "example_fr": "Nous nous couchons à onze heures.",
+        "example_ru": "Мы ложимся в одиннадцать.",
+        "example_audio": "audio/dialogues/a1-m5-l2/ex-se-coucher-verb.mp3"
+      },
+      {
+        "lemma_id": "se-brosser-verb",
+        "example_fr": "Les enfants se lavent et se brossent les dents.",
+        "example_ru": "Дети умываются и чистят зубы.",
+        "example_audio": "audio/dialogues/a1-m5-l2/ex-se-brosser-verb.mp3"
+      },
+      {
+        "lemma_id": "dent-noun",
+        "example_fr": "Les enfants se lavent et se brossent les dents.",
+        "example_ru": "Дети умываются и чистят зубы.",
+        "example_audio": "audio/dialogues/a1-m5-l2/ex-dent-noun.mp3"
+      },
+      {
+        "lemma_id": "partir-verb",
+        "example_fr": "Le bus part à huit heures.",
+        "example_ru": "Автобус уходит в восемь.",
+        "example_audio": "audio/dialogues/a1-m5-l2/ex-partir-verb.mp3"
+      },
+      {
+        "lemma_id": "rentrer-verb",
+        "example_fr": "Le soir, je rentre à six heures et je me repose un peu.",
+        "example_ru": "Вечером я возвращаюсь в шесть и немного отдыхаю.",
+        "example_audio": "audio/dialogues/a1-m5-l2/ex-rentrer-verb.mp3"
+      },
+      {
+        "lemma_id": "vêtement-noun",
+        "example_fr": "Mes vêtements sont sur le lit.",
+        "example_ru": "Моя одежда на кровати.",
+        "example_audio": "audio/dialogues/a1-m5-l2/ex-vetement-noun.mp3"
+      },
+      {
+        "lemma_id": "salle-de-bains-noun",
+        "example_fr": "Il est dans la salle de bains.",
+        "example_ru": "Он в ванной.",
+        "example_audio": "audio/dialogues/a1-m5-l2/ex-salle-de-bains-noun.mp3"
+      },
+      {
+        "lemma_id": "vite-adv",
+        "example_fr": "Je me lève, je me douche et je m'habille vite.",
+        "example_ru": "Я встаю, принимаю душ и быстро одеваюсь.",
+        "example_audio": "audio/dialogues/a1-m5-l2/ex-vite-adv.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m5-l2-g01",
+        "title_ru": "Возвратные глаголы",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je",
+                "me lève",
+                "я встаю"
+              ],
+              [
+                "tu",
+                "te lèves",
+                "ты"
+              ],
+              [
+                "il / elle",
+                "se lève",
+                "он / она"
+              ],
+              [
+                "nous",
+                "nous levons",
+                "мы"
+              ],
+              [
+                "vous",
+                "vous levez",
+                "вы"
+              ],
+              [
+                "ils / elles",
+                "se lèvent",
+                "они"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Русское «-ся» стоит в конце, французское me, te, se перед глаголом."
+          }
+        ]
+      },
+      {
+        "id": "a1-m5-l2-g02",
+        "title_ru": "Отрицание",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Ne + me, te, se + глагол + pas."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je ne me lève pas tôt.",
+                "ru": "Я не встаю рано."
+              },
+              {
+                "fr": "Elle ne se repose pas.",
+                "ru": "Она не отдыхает."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m5-l2-g03",
+        "title_ru": "Me, te, se перед гласной",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "je m'habille, tu t'habilles, il s'habille",
+                "ru": "я одеваюсь, ты одеваешься, он одевается"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m5-l2-g04",
+        "title_ru": "Не всё совпадает с русским",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "se lever",
+                "вставать",
+                "в русском без -ся"
+              ],
+              [
+                "se reposer",
+                "отдыхать",
+                "в русском без -ся"
+              ],
+              [
+                "finir",
+                "заканчиваться",
+                "во французском без se"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Утро в семье",
+    "lines": [
+      {
+        "id": "a1-m5-l2-d01",
+        "translation_ru": "Эмма! Семь часов! Ты встаёшь?",
+        "speaker": "Мама",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Emma",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "sept",
+            "lemma_ids": [
+              "sept-num"
+            ],
+            "gloss_ru": "семь"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "te",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "тебе, тебя"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "lèves",
+            "lemma_ids": [
+              "se-lever-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "встаёшь"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d01-t9",
+              "d01-t10"
+            ],
+            "lemma_ids": [
+              "se-lever-verb"
+            ],
+            "gloss_ru": "встаёшь"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l2/d01.mp3"
+      },
+      {
+        "id": "a1-m5-l2-d02",
+        "translation_ru": "Да, мам, просыпаюсь…",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "maman",
+            "lemma_ids": [],
+            "gloss_ru": "мама",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "réveille",
+            "lemma_ids": [
+              "se-réveiller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "просыпаюсь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "…",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d02-t6",
+              "d02-t7"
+            ],
+            "lemma_ids": [
+              "se-réveiller-verb"
+            ],
+            "gloss_ru": "просыпаюсь"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l2/d02.mp3"
+      },
+      {
+        "id": "a1-m5-l2-d03",
+        "translation_ru": "А брат одевается?",
+        "speaker": "Мама",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "ton",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твой"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "frère",
+            "lemma_ids": [
+              "frère-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "брат",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "habille",
+            "lemma_ids": [
+              "s-habiller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "одевается"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d03-t6",
+              "d03-t7"
+            ],
+            "lemma_ids": [
+              "s-habiller-verb"
+            ],
+            "gloss_ru": "одевается"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l2/d03.mp3"
+      },
+      {
+        "id": "a1-m5-l2-d04",
+        "translation_ru": "Нет, он принимает душ. Он вечно в ванной!",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "se",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "douche",
+            "lemma_ids": [
+              "se-doucher-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "принимает душ",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "toujours",
+            "lemma_ids": [
+              "toujours-adv"
+            ],
+            "gloss_ru": "всегда"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "salle",
+            "lemma_ids": [
+              "salle-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "зал"
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": "bains",
+            "lemma_ids": [
+              "bain-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ванны"
+          },
+          {
+            "token_id": "d04-t15",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t12",
+              "d04-t13",
+              "d04-t14"
+            ],
+            "lemma_ids": [
+              "salle-noun",
+              "de-prep",
+              "bain-noun"
+            ],
+            "gloss_ru": "ванная"
+          },
+          {
+            "unit_id": "d04-u2",
+            "type": "reflexive",
+            "token_ids": [
+              "d04-t4",
+              "d04-t5"
+            ],
+            "lemma_ids": [
+              "se-doucher-verb"
+            ],
+            "gloss_ru": "принимает душ"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l2/d04.mp3"
+      },
+      {
+        "id": "a1-m5-l2-d05",
+        "translation_ru": "Вы поторопитесь? Автобус уходит в восемь.",
+        "speaker": "Мама",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "dépêchez",
+            "lemma_ids": [
+              "se-dépêcher-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "торопитесь"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "bus",
+            "lemma_ids": [
+              "bus-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "автобус"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "part",
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "уходит"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "huit",
+            "lemma_ids": [
+              "huit-num"
+            ],
+            "gloss_ru": "восемь"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d05-t2",
+              "d05-t3"
+            ],
+            "lemma_ids": [
+              "se-dépêcher-verb"
+            ],
+            "gloss_ru": "торопитесь"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l2/d05.mp3"
+      },
+      {
+        "id": "a1-m5-l2-d06",
+        "translation_ru": "Я сегодня не мою голову, так что я готова.",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "lave",
+            "lemma_ids": [
+              "se-laver-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "моюсь"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "cheveux",
+            "lemma_ids": [
+              "cheveu-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "волосы"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "aujourd'hui",
+            "lemma_ids": [
+              "aujourd-hui-adv"
+            ],
+            "gloss_ru": "сегодня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "prête",
+            "lemma_ids": [
+              "prêt-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "готовая",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "negation",
+            "token_ids": [
+              "d06-t2",
+              "d06-t3",
+              "d06-t4",
+              "d06-t5"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "se-pron",
+              "se-laver-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не моюсь"
+          }
+        ],
+        "note_ru": "«Мыть голову» по-французски «мыть волосы»: se laver les cheveux.",
+        "audio": "audio/dialogues/a1-m5-l2/d06.mp3"
+      },
+      {
+        "id": "a1-m5-l2-d07",
+        "translation_ru": "А зубы?",
+        "speaker": "Мама",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "dents",
+            "lemma_ids": [
+              "dent-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "зубы"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l2/d07.mp3"
+      },
+      {
+        "id": "a1-m5-l2-d08",
+        "translation_ru": "Да, я чищу зубы после завтрака.",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "brosse",
+            "lemma_ids": [
+              "se-brosser-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "чищу (зубы"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "dents",
+            "lemma_ids": [
+              "dent-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "зубы"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "après",
+            "lemma_ids": [
+              "après-prep"
+            ],
+            "gloss_ru": "после"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "petit",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "gloss_ru": "маленький"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "déjeuner",
+            "lemma_ids": [
+              "déjeuner-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "обед",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t10",
+              "d08-t11"
+            ],
+            "lemma_ids": [
+              "petit-adj",
+              "déjeuner-noun"
+            ],
+            "gloss_ru": "завтрак"
+          },
+          {
+            "unit_id": "d08-u2",
+            "type": "reflexive",
+            "token_ids": [
+              "d08-t4",
+              "d08-t5"
+            ],
+            "lemma_ids": [
+              "se-brosser-verb"
+            ],
+            "gloss_ru": "чищу (зубы"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l2/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m5-l2-q001",
+      "a1-m5-l2-q002",
+      "a1-m5-l2-q003",
+      "a1-m5-l2-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m5-l2-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Во сколько мама будит Эмму?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В 7"
+        },
+        {
+          "id": "b",
+          "text": "В 8"
+        },
+        {
+          "id": "c",
+          "text": "В 6:30"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Il est sept heures ! »"
+    },
+    {
+      "id": "a1-m5-l2-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где брат Эммы?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В душе"
+        },
+        {
+          "id": "b",
+          "text": "В кровати"
+        },
+        {
+          "id": "c",
+          "text": "На кухне"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Il se douche. »"
+    },
+    {
+      "id": "a1-m5-l2-q003",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Эмма сегодня моет голову.",
+      "answer": false,
+      "explanation_ru": "« Je ne me lave pas les cheveux aujourd'hui. »"
+    },
+    {
+      "id": "a1-m5-l2-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Когда уходит автобус?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В 8"
+        },
+        {
+          "id": "b",
+          "text": "В 7"
+        },
+        {
+          "id": "c",
+          "text": "В 8:30"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Le bus part à huit heures. »"
+    },
+    {
+      "id": "a1-m5-l2-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините глаголы с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "se lever",
+          "right": "вставать"
+        },
+        {
+          "id": "p2",
+          "left": "se coucher",
+          "right": "ложиться спать"
+        },
+        {
+          "id": "p3",
+          "left": "s'habiller",
+          "right": "одеваться"
+        },
+        {
+          "id": "p4",
+          "left": "se reposer",
+          "right": "отдыхать"
+        },
+        {
+          "id": "p5",
+          "left": "se dépêcher",
+          "right": "торопиться"
+        }
+      ],
+      "explanation_ru": "Se lever и se coucher начало и конец дня."
+    },
+    {
+      "id": "a1-m5-l2-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ___ lève à sept heures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "me"
+        },
+        {
+          "id": "b",
+          "text": "se"
+        },
+        {
+          "id": "c",
+          "text": "te"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Je me lève."
+    },
+    {
+      "id": "a1-m5-l2-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ couchons tard.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nous"
+        },
+        {
+          "id": "b",
+          "text": "se"
+        },
+        {
+          "id": "c",
+          "text": "vous"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous nous couchons."
+    },
+    {
+      "id": "a1-m5-l2-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle ___ habille vite.",
+      "options": [
+        {
+          "id": "a",
+          "text": "s'"
+        },
+        {
+          "id": "b",
+          "text": "se"
+        },
+        {
+          "id": "c",
+          "text": "m'"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед немым h: s'."
+    },
+    {
+      "id": "a1-m5-l2-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где правильное отрицание?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il ne se lave pas."
+        },
+        {
+          "id": "b",
+          "text": "Il se ne lave pas."
+        },
+        {
+          "id": "c",
+          "text": "Il ne lave se pas."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ne стоит перед se, pas после глагола."
+    },
+    {
+      "id": "a1-m5-l2-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Tu {1} réveilles à quelle heure ? — Je {2} réveille à six heures.",
+      "text_ru": "Во сколько ты просыпаешься? — В шесть.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "te"
+        },
+        {
+          "id": "b",
+          "text": "me"
+        },
+        {
+          "id": "c",
+          "text": "se"
+        },
+        {
+          "id": "d",
+          "text": "vous"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Tu te, je me."
+    },
+    {
+      "id": "a1-m5-l2-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "je",
+          "right": "me couche"
+        },
+        {
+          "id": "p2",
+          "left": "tu",
+          "right": "te couches"
+        },
+        {
+          "id": "p3",
+          "left": "il",
+          "right": "se couche"
+        },
+        {
+          "id": "p4",
+          "left": "vous",
+          "right": "vous couchez"
+        }
+      ],
+      "explanation_ru": "Местоимение и частица ходят парой."
+    },
+    {
+      "id": "a1-m5-l2-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils se brossent ___ dents.",
+      "options": [
+        {
+          "id": "a",
+          "text": "les"
+        },
+        {
+          "id": "b",
+          "text": "leurs"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С частями тела артикль: les dents."
+    },
+    {
+      "id": "a1-m5-l2-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Vous {1} {2} tôt ?",
+      "text_ru": "Вы рано встаёте?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "vous"
+        },
+        {
+          "id": "b",
+          "text": "levez"
+        },
+        {
+          "id": "c",
+          "text": "se"
+        },
+        {
+          "id": "d",
+          "text": "lèvent"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Vous vous levez."
+    },
+    {
+      "id": "a1-m5-l2-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Муж рассказчицы встаёт раньше неё.",
+      "answer": false,
+      "explanation_ru": "« Mon mari se lève plus tard. »"
+    },
+    {
+      "id": "a1-m5-l2-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mes enfants ___ douchent le soir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "se"
+        },
+        {
+          "id": "b",
+          "text": "s'"
+        },
+        {
+          "id": "c",
+          "text": "les"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils se douchent."
+    },
+    {
+      "id": "a1-m5-l2-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous ___ reposez le dimanche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vous"
+        },
+        {
+          "id": "b",
+          "text": "se"
+        },
+        {
+          "id": "c",
+          "text": "nous"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vous vous reposez."
+    },
+    {
+      "id": "a1-m5-l2-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ___ brosse les cheveux.",
+      "options": [
+        {
+          "id": "a",
+          "text": "me"
+        },
+        {
+          "id": "b",
+          "text": "m'"
+        },
+        {
+          "id": "c",
+          "text": "se"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед согласной me."
+    },
+    {
+      "id": "a1-m5-l2-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu ne ___ dépêches pas !",
+      "options": [
+        {
+          "id": "a",
+          "text": "te"
+        },
+        {
+          "id": "b",
+          "text": "se"
+        },
+        {
+          "id": "c",
+          "text": "me"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tu te dépêches."
+    },
+    {
+      "id": "a1-m5-l2-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Я отдыхаю»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je me repose."
+        },
+        {
+          "id": "b",
+          "text": "Je repose."
+        },
+        {
+          "id": "c",
+          "text": "Je se repose."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Se reposer, с je: me."
+    },
+    {
+      "id": "a1-m5-l2-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ à huit heures. (уходим)",
+      "options": [
+        {
+          "id": "a",
+          "text": "partons"
+        },
+        {
+          "id": "b",
+          "text": "partent"
+        },
+        {
+          "id": "c",
+          "text": "parts"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Partir: nous partons."
+    },
+    {
+      "id": "a1-m5-l2-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} me {2} pas tôt le dimanche.",
+      "text_ru": "По воскресеньям я не встаю рано.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ne"
+        },
+        {
+          "id": "b",
+          "text": "lève"
+        },
+        {
+          "id": "c",
+          "text": "n'"
+        },
+        {
+          "id": "d",
+          "text": "lèves"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Je ne me lève pas."
+    },
+    {
+      "id": "a1-m5-l2-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il {1} à six heures et il {2} repose.",
+      "text_ru": "Он возвращается в шесть и отдыхает.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "rentre"
+        },
+        {
+          "id": "b",
+          "text": "se"
+        },
+        {
+          "id": "c",
+          "text": "rentres"
+        },
+        {
+          "id": "d",
+          "text": "s'"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Rentrer: возвращаться домой."
+    },
+    {
+      "id": "a1-m5-l2-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle s'{1} et elle prend le petit {2}.",
+      "text_ru": "Она одевается и завтракает.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "habille"
+        },
+        {
+          "id": "b",
+          "text": "déjeuner"
+        },
+        {
+          "id": "c",
+          "text": "habilles"
+        },
+        {
+          "id": "d",
+          "text": "dîner"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Le petit déjeuner: завтрак."
+    },
+    {
+      "id": "a1-m5-l2-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините начало и конец.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "se brosser",
+          "right": "les dents"
+        },
+        {
+          "id": "p2",
+          "left": "se laver",
+          "right": "les cheveux"
+        },
+        {
+          "id": "p3",
+          "left": "prendre",
+          "right": "le petit déjeuner"
+        },
+        {
+          "id": "p4",
+          "left": "se coucher",
+          "right": "à minuit"
+        }
+      ],
+      "explanation_ru": "Устойчивые пары на каждый день."
+    },
+    {
+      "id": "a1-m5-l2-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Je me lève pas так иногда говорят в разговоре, но пишут je ne me lève pas.",
+      "answer": true,
+      "explanation_ru": "В разговоре ne часто пропадает."
+    },
+    {
+      "id": "a1-m5-l2-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Nous couchons à onze heures » значит «мы ложимся в одиннадцать».",
+      "answer": false,
+      "explanation_ru": "Нужно второе nous: nous nous couchons."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m5-l2-q011",
+      "a1-m5-l2-q012",
+      "a1-m5-l2-q013",
+      "a1-m5-l2-q014",
+      "a1-m5-l2-q015",
+      "a1-m5-l2-q016",
+      "a1-m5-l2-q017",
+      "a1-m5-l2-q018",
+      "a1-m5-l2-q019",
+      "a1-m5-l2-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m5-l2-q031",
+          "a1-m5-l2-q032",
+          "a1-m5-l2-q033",
+          "a1-m5-l2-q034",
+          "a1-m5-l2-q035",
+          "a1-m5-l2-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m5-l2-q037",
+          "a1-m5-l2-q038",
+          "a1-m5-l2-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m5-l2-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m5-l2-q041",
+          "a1-m5-l2-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

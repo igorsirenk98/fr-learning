@@ -1,0 +1,2255 @@
+{
+  "schema_version": 1,
+  "id": "a1-m2-l3",
+  "title_ru": "Вопросы без страха",
+  "title_fr": "Poser des questions",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m2-l3-s01",
+        "translation_ru": "У Андрия новый сосед, и у него много вопросов.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Andriy",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "nouveau",
+            "lemma_ids": [
+              "nouveau-adj"
+            ],
+            "gloss_ru": "новый"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "voisin",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сосед"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "questions",
+            "lemma_ids": [
+              "question-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "вопросы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t9",
+              "s01-t10"
+            ],
+            "lemma_ids": [
+              "beaucoup-adv",
+              "de-prep"
+            ],
+            "gloss_ru": "много"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l3/s01.mp3"
+      },
+      {
+        "id": "a1-m2-l3-s02",
+        "translation_ru": "Вы француз?",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "français",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "французский"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t1",
+              "s02-t2"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          }
+        ],
+        "note_ru": "Est-ce que превращает любую фразу в вопрос. Порядок слов дальше обычный.",
+        "audio": "audio/dialogues/a1-m2-l3/s02.mp3"
+      },
+      {
+        "id": "a1-m2-l3-s03",
+        "translation_ru": "Вы живёте здесь с семьёй?",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "habitez",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "живёте"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "ici",
+            "lemma_ids": [
+              "ici-adv"
+            ],
+            "gloss_ru": "здесь"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "famille",
+            "lemma_ids": [
+              "famille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "семья"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "В разговоре хватает интонации: голос поднимается в конце.",
+        "audio": "audio/dialogues/a1-m2-l3/s03.mp3"
+      },
+      {
+        "id": "a1-m2-l3-s04",
+        "translation_ru": "У вас есть дети?",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Avez-vous",
+            "lemma_ids": [
+              "avoir-verb",
+              "vous-pron"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Глагол перед местоимением: это самый официальный вопрос.",
+        "audio": "audio/dialogues/a1-m2-l3/s04.mp3"
+      },
+      {
+        "id": "a1-m2-l3-s05",
+        "translation_ru": "Где вы работаете?",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "travaillez",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "работаете"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t2",
+              "s05-t3"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          }
+        ],
+        "note_ru": "Вопросительное слово ставят перед est-ce que.",
+        "audio": "audio/dialogues/a1-m2-l3/s05.mp3"
+      },
+      {
+        "id": "a1-m2-l3-s06",
+        "translation_ru": "Почему ваша собака не любит моего кота?",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Pourquoi",
+            "lemma_ids": [
+              "pourquoi-adv"
+            ],
+            "gloss_ru": "почему"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "chien",
+            "lemma_ids": [
+              "chien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собака"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "aime",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "любит"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "chat",
+            "lemma_ids": [
+              "chat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кошка"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t2",
+              "s06-t3"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          },
+          {
+            "unit_id": "s06-u2",
+            "type": "negation",
+            "token_ids": [
+              "s06-t6",
+              "s06-t7",
+              "s06-t8"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "aimer-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не любит"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l3/s06.mp3"
+      },
+      {
+        "id": "a1-m2-l3-s07",
+        "translation_ru": "У соседа тоже есть вопрос: «Почему вы так много говорите?»",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "voisin",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сосед"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "aussi",
+            "lemma_ids": [
+              "aussi-adv"
+            ],
+            "gloss_ru": "тоже"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "question",
+            "lemma_ids": [
+              "question-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вопрос"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "Pourquoi",
+            "lemma_ids": [
+              "pourquoi-adv"
+            ],
+            "gloss_ru": "почему"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "parlez",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "говорите"
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": "beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много"
+          },
+          {
+            "token_id": "s07-t15",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t16",
+            "surface": "»",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t10",
+              "s07-t11"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l3/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "question-noun",
+        "example_fr": "Andriy a un nouveau voisin et il a beaucoup de questions.",
+        "example_ru": "У Андрия новый сосед, и у него много вопросов.",
+        "example_audio": "audio/dialogues/a1-m2-l3/ex-question-noun.mp3"
+      },
+      {
+        "lemma_id": "chien-noun",
+        "example_fr": "Deux enfants et un chien.",
+        "example_ru": "Двое детей и собака.",
+        "example_audio": "audio/dialogues/a1-m2-l3/ex-chien-noun.mp3"
+      },
+      {
+        "lemma_id": "chat-noun",
+        "example_fr": "J'ai un chat.",
+        "example_ru": "У меня есть кот.",
+        "example_audio": "audio/dialogues/a1-m2-l3/ex-chat-noun.mp3"
+      },
+      {
+        "lemma_id": "appartement-noun",
+        "example_fr": "Ma femme cherche un appartement avec moi.",
+        "example_ru": "Моя жена ищет квартиру вместе со мной.",
+        "example_audio": "audio/dialogues/a1-m2-l3/ex-appartement-noun.mp3"
+      },
+      {
+        "lemma_id": "maison-noun",
+        "example_fr": "Quand est-ce qu'il est à la maison ?",
+        "example_ru": "А когда она бывает дома?",
+        "example_audio": "audio/dialogues/a1-m2-l3/ex-maison-noun.mp3"
+      },
+      {
+        "lemma_id": "aimer-verb",
+        "example_fr": "Pourquoi est-ce que votre chien n'aime pas mon chat ?",
+        "example_ru": "Почему ваша собака не любит моего кота?",
+        "example_audio": "audio/dialogues/a1-m2-l3/ex-aimer-verb.mp3"
+      },
+      {
+        "lemma_id": "chercher-verb",
+        "example_fr": "Ma femme cherche un appartement avec moi.",
+        "example_ru": "Моя жена ищет квартиру вместе со мной.",
+        "example_audio": "audio/dialogues/a1-m2-l3/ex-chercher-verb.mp3"
+      },
+      {
+        "lemma_id": "pourquoi-adv",
+        "example_fr": "Pourquoi est-ce que votre chien n'aime pas mon chat ?",
+        "example_ru": "Почему ваша собака не любит моего кота?",
+        "example_audio": "audio/dialogues/a1-m2-l3/ex-pourquoi-adv.mp3"
+      },
+      {
+        "lemma_id": "quand-adv",
+        "example_fr": "Quand est-ce qu'il est à la maison ?",
+        "example_ru": "А когда она бывает дома?",
+        "example_audio": "audio/dialogues/a1-m2-l3/ex-quand-adv.mp3"
+      },
+      {
+        "lemma_id": "combien-adv",
+        "example_fr": "Combien d'enfants avez-vous ?",
+        "example_ru": "Сколько у вас детей?",
+        "example_audio": "audio/dialogues/a1-m2-l3/ex-combien-adv.mp3"
+      },
+      {
+        "lemma_id": "nouveau-adj",
+        "example_fr": "Vous êtes le nouveau voisin ?",
+        "example_ru": "Вы новый сосед?",
+        "example_audio": "audio/dialogues/a1-m2-l3/ex-nouveau-adj.mp3"
+      },
+      {
+        "lemma_id": "ici-adv",
+        "example_fr": "Vous habitez ici avec votre famille ?",
+        "example_ru": "Вы живёте здесь с семьёй?",
+        "example_audio": "audio/dialogues/a1-m2-l3/ex-ici-adv.mp3"
+      },
+      {
+        "lemma_id": "marié-adj",
+        "example_fr": "Et est-ce que vous êtes marié ?",
+        "example_ru": "А вы женаты?",
+        "example_audio": "audio/dialogues/a1-m2-l3/ex-marie-adj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m2-l3-g01",
+        "title_ru": "Три способа спросить",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "разговор",
+                "Tu habites ici ?",
+                "интонация"
+              ],
+              [
+                "везде",
+                "Est-ce que tu habites ici ?",
+                "нейтрально"
+              ],
+              [
+                "официально",
+                "Habitez-vous ici ?",
+                "глагол вперёд"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Если сомневаетесь, говорите est-ce que: это правильно в любой ситуации."
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l3-g02",
+        "title_ru": "Вопросительные слова",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "où",
+                "Où est-ce que tu habites ?",
+                "где, куда"
+              ],
+              [
+                "quand",
+                "Quand est-ce que tu travailles ?",
+                "когда"
+              ],
+              [
+                "pourquoi",
+                "Pourquoi est-ce que tu es ici ?",
+                "почему"
+              ],
+              [
+                "comment",
+                "Comment est-ce que tu t'appelles ?",
+                "как"
+              ],
+              [
+                "combien de",
+                "Combien d'enfants avez-vous ?",
+                "сколько"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text_ru": "На pourquoi отвечают parce que: Parce que j'aime Paris."
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l3-g03",
+        "title_ru": "Буква t в вопросе",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Если il или elle стоит после глагола на гласную, между ними вставляют -t-. Так удобнее произносить."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "A-t-il un chien ?",
+                "ru": "У него есть собака?"
+              },
+              {
+                "fr": "Parle-t-elle français ?",
+                "ru": "Она говорит по-французски?"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Новый сосед",
+    "lines": [
+      {
+        "id": "a1-m2-l3-d01",
+        "translation_ru": "Здравствуйте! Вы новый сосед?",
+        "speaker": "Соседка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "nouveau",
+            "lemma_ids": [
+              "nouveau-adj"
+            ],
+            "gloss_ru": "новый"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "voisin",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сосед"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l3/d01.mp3"
+      },
+      {
+        "id": "a1-m2-l3-d02",
+        "translation_ru": "Да, здравствуйте! Меня зовут Мыкола.",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "зовут"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "Mykola",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d02-t6",
+              "d02-t7"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l3/d02.mp3"
+      },
+      {
+        "id": "a1-m2-l3-d03",
+        "translation_ru": "Очень приятно! Откуда вы?",
+        "speaker": "Соседка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Enchantée",
+            "lemma_ids": [
+              "enchanté-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "очень приятно"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "D'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "venez",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "(родом)"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t5",
+              "d03-t6"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          }
+        ],
+        "note_ru": "D'où «откуда»: de + où.",
+        "audio": "audio/dialogues/a1-m2-l3/d03.mp3"
+      },
+      {
+        "id": "a1-m2-l3-d04",
+        "translation_ru": "Я из Харькова, это в Украине.",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "viens",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "(родом)"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "Kharkiv",
+            "lemma_ids": [],
+            "gloss_ru": "Харьков",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "Ukraine",
+            "lemma_ids": [],
+            "gloss_ru": "Украина",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l3/d04.mp3"
+      },
+      {
+        "id": "a1-m2-l3-d05",
+        "translation_ru": "А вы женаты?",
+        "speaker": "Соседка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "marié",
+            "lemma_ids": [
+              "marié-adj"
+            ],
+            "gloss_ru": "женатый"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t2",
+              "d05-t3"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l3/d05.mp3"
+      },
+      {
+        "id": "a1-m2-l3-d06",
+        "translation_ru": "Да. Моя жена ищет квартиру вместе со мной.",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "Ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "femme",
+            "lemma_ids": [
+              "femme-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "женщина"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "cherche",
+            "lemma_ids": [
+              "chercher-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "ищет"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "appartement",
+            "lemma_ids": [
+              "appartement-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "квартира"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l3/d06.mp3"
+      },
+      {
+        "id": "a1-m2-l3-d07",
+        "translation_ru": "Сколько у вас детей?",
+        "speaker": "Соседка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Combien",
+            "lemma_ids": [
+              "combien-adv"
+            ],
+            "gloss_ru": "сколько"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "avez-vous",
+            "lemma_ids": [
+              "avoir-verb",
+              "vous-pron"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "После combien перед существительным ставят de или d'.",
+        "audio": "audio/dialogues/a1-m2-l3/d07.mp3"
+      },
+      {
+        "id": "a1-m2-l3-d08",
+        "translation_ru": "Двое детей и собака.",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "chien",
+            "lemma_ids": [
+              "chien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собака",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l3/d08.mp3"
+      },
+      {
+        "id": "a1-m2-l3-d09",
+        "translation_ru": "Собака! А когда она бывает дома?",
+        "speaker": "Соседка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "Un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "chien",
+            "lemma_ids": [
+              "chien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собака"
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "Quand",
+            "lemma_ids": [
+              "quand-adv"
+            ],
+            "gloss_ru": "когда"
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d09-t11",
+            "surface": "maison",
+            "lemma_ids": [
+              "maison-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дом"
+          },
+          {
+            "token_id": "d09-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d09-u1",
+            "type": "expression",
+            "token_ids": [
+              "d09-t9",
+              "d09-t10",
+              "d09-t11"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "le-det",
+              "maison-noun"
+            ],
+            "gloss_ru": "дома"
+          },
+          {
+            "unit_id": "d09-u2",
+            "type": "expression",
+            "token_ids": [
+              "d09-t5",
+              "d09-t6"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          }
+        ],
+        "note_ru": "À la maison значит «дома». Перед гласной que сокращается: est-ce qu'il.",
+        "audio": "audio/dialogues/a1-m2-l3/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m2-l3-q001",
+      "a1-m2-l3-q002",
+      "a1-m2-l3-q003",
+      "a1-m2-l3-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m2-l3-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Откуда Мыкола?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Из Харькова"
+        },
+        {
+          "id": "b",
+          "text": "Из Львова"
+        },
+        {
+          "id": "c",
+          "text": "Из Одессы"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je viens de Kharkiv, en Ukraine. »"
+    },
+    {
+      "id": "a1-m2-l3-q002",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Мыкола не женат.",
+      "answer": false,
+      "explanation_ru": "На вопрос « Est-ce que vous êtes marié ? » он отвечает oui."
+    },
+    {
+      "id": "a1-m2-l3-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что ищет жена Мыколы?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Квартиру"
+        },
+        {
+          "id": "b",
+          "text": "Работу"
+        },
+        {
+          "id": "c",
+          "text": "Собаку"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Ma femme cherche un appartement. »"
+    },
+    {
+      "id": "a1-m2-l3-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько у них детей?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Двое"
+        },
+        {
+          "id": "b",
+          "text": "Трое"
+        },
+        {
+          "id": "c",
+          "text": "Один"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Deux enfants et un chien. »"
+    },
+    {
+      "id": "a1-m2-l3-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините вопросительные слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "où",
+          "right": "где"
+        },
+        {
+          "id": "p2",
+          "left": "quand",
+          "right": "когда"
+        },
+        {
+          "id": "p3",
+          "left": "pourquoi",
+          "right": "почему"
+        },
+        {
+          "id": "p4",
+          "left": "comment",
+          "right": "как"
+        },
+        {
+          "id": "p5",
+          "left": "combien",
+          "right": "сколько"
+        }
+      ],
+      "explanation_ru": "Où с значком это «где», ou без него «или»."
+    },
+    {
+      "id": "a1-m2-l3-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сделайте вопрос с est-ce que: Tu as un chien.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Est-ce que tu as un chien ?"
+        },
+        {
+          "id": "b",
+          "text": "Est-ce que as-tu un chien ?"
+        },
+        {
+          "id": "c",
+          "text": "Est-ce tu as un chien ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После est-ce que порядок слов не меняется."
+    },
+    {
+      "id": "a1-m2-l3-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ est-ce que vous habitez ? — À Lyon.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Où"
+        },
+        {
+          "id": "b",
+          "text": "Quand"
+        },
+        {
+          "id": "c",
+          "text": "Pourquoi"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "В ответе место, значит, спрашивали «где»."
+    },
+    {
+      "id": "a1-m2-l3-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Est-ce ___ elle parle français ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "qu'"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "qui"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед гласной que сокращается до qu'."
+    },
+    {
+      "id": "a1-m2-l3-q015",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} d'enfants {2}-vous ?",
+      "text_ru": "Сколько у вас детей?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Combien"
+        },
+        {
+          "id": "b",
+          "text": "avez"
+        },
+        {
+          "id": "c",
+          "text": "Comment"
+        },
+        {
+          "id": "d",
+          "text": "êtes"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Combien de: сколько. Иметь: avez."
+    },
+    {
+      "id": "a1-m2-l3-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините вопрос с ответом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Où est-ce que tu travailles ?",
+          "right": "Dans un restaurant."
+        },
+        {
+          "id": "p2",
+          "left": "Pourquoi est-ce que tu cherches un appartement ?",
+          "right": "Parce que j'ai trois enfants."
+        },
+        {
+          "id": "p3",
+          "left": "Combien de frères as-tu ?",
+          "right": "Deux."
+        },
+        {
+          "id": "p4",
+          "left": "Comment t'appelles-tu ?",
+          "right": "Olena."
+        }
+      ],
+      "explanation_ru": "На pourquoi отвечают parce que."
+    },
+    {
+      "id": "a1-m2-l3-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "A-___-il des enfants ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "t"
+        },
+        {
+          "id": "b",
+          "text": "l"
+        },
+        {
+          "id": "c",
+          "text": "y"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Между двумя гласными вставляют -t-: a-t-il."
+    },
+    {
+      "id": "a1-m2-l3-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какой вопрос самый официальный?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parlez-vous français ?"
+        },
+        {
+          "id": "b",
+          "text": "Vous parlez français ?"
+        },
+        {
+          "id": "c",
+          "text": "Tu parles français ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Глагол впереди и vous: так пишут и говорят официально."
+    },
+    {
+      "id": "a1-m2-l3-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} est-ce que tu aimes Paris ? — {2} que c'est une belle ville.",
+      "text_ru": "Почему ты любишь Париж? — Потому что это красивый город.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Pourquoi"
+        },
+        {
+          "id": "b",
+          "text": "Parce"
+        },
+        {
+          "id": "c",
+          "text": "Quand"
+        },
+        {
+          "id": "d",
+          "text": "Pour"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Pourquoi и parce que ходят парой."
+    },
+    {
+      "id": "a1-m2-l3-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "У соседа Андрия есть собака.",
+      "answer": true,
+      "explanation_ru": "« Pourquoi est-ce que votre chien n'aime pas mon chat ? »"
+    },
+    {
+      "id": "a1-m2-l3-q021",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous avons un ___ appartement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nouvel"
+        },
+        {
+          "id": "b",
+          "text": "nouveau"
+        },
+        {
+          "id": "c",
+          "text": "nouvelle"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Appartement мужского рода, но начинается с гласной: nouvel."
+    },
+    {
+      "id": "a1-m2-l3-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ est-ce que tu es à la maison ? — Aujourd'hui.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quand"
+        },
+        {
+          "id": "b",
+          "text": "Où"
+        },
+        {
+          "id": "c",
+          "text": "Combien"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Сегодня: ответ о времени."
+    },
+    {
+      "id": "a1-m2-l3-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Combien ___ chats avez-vous ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "des"
+        },
+        {
+          "id": "c",
+          "text": "les"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После combien всегда de."
+    },
+    {
+      "id": "a1-m2-l3-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить «Ты любишь собак?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Est-ce que tu aimes les chiens ?"
+        },
+        {
+          "id": "b",
+          "text": "Est-ce que aimes-tu les chiens ?"
+        },
+        {
+          "id": "c",
+          "text": "Est-ce tu aimes les chiens ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Est-ce que + обычный порядок слов."
+    },
+    {
+      "id": "a1-m2-l3-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Parle-___-elle ukrainien ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "t"
+        },
+        {
+          "id": "b",
+          "text": "y"
+        },
+        {
+          "id": "c",
+          "text": "s"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Вставляем -t- между гласными."
+    },
+    {
+      "id": "a1-m2-l3-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как ответить на вопрос « Pourquoi ? »",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que…"
+        },
+        {
+          "id": "b",
+          "text": "Pour que…"
+        },
+        {
+          "id": "c",
+          "text": "Pourquoi que…"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Parce que: потому что."
+    },
+    {
+      "id": "a1-m2-l3-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ vous vous appelez ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comment"
+        },
+        {
+          "id": "b",
+          "text": "Combien"
+        },
+        {
+          "id": "c",
+          "text": "Où"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Comment vous vous appelez ? Как вас зовут?"
+    },
+    {
+      "id": "a1-m2-l3-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1}-vous un chien ? — Oui, il {2} dans la maison.",
+      "text_ru": "У вас есть собака? — Да, она в доме.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Avez"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "Êtes"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Иметь: avez. Находиться: est."
+    },
+    {
+      "id": "a1-m2-l3-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "D'{1} est-ce que vous {2} ?",
+      "text_ru": "Откуда вы?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "où"
+        },
+        {
+          "id": "b",
+          "text": "venez"
+        },
+        {
+          "id": "c",
+          "text": "ou"
+        },
+        {
+          "id": "d",
+          "text": "venir"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "D'où: откуда. Vous venez."
+    },
+    {
+      "id": "a1-m2-l3-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Est-ce {1} Marc {2} Lyon ?",
+      "text_ru": "Марк любит Лион?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "aime"
+        },
+        {
+          "id": "c",
+          "text": "qu'"
+        },
+        {
+          "id": "d",
+          "text": "aimes"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Перед согласной que полное. Marc aime."
+    },
+    {
+      "id": "a1-m2-l3-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la maison",
+          "right": "дом"
+        },
+        {
+          "id": "p2",
+          "left": "l'appartement",
+          "right": "квартира"
+        },
+        {
+          "id": "p3",
+          "left": "le voisin",
+          "right": "сосед"
+        },
+        {
+          "id": "p4",
+          "left": "le chien",
+          "right": "собака"
+        },
+        {
+          "id": "p5",
+          "left": "la question",
+          "right": "вопрос"
+        }
+      ],
+      "explanation_ru": "Maison и question женского рода: слова на -ion и -aison обычно женские."
+    },
+    {
+      "id": "a1-m2-l3-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После est-ce que глагол стоит перед местоимением.",
+      "answer": false,
+      "explanation_ru": "Порядок обычный: est-ce que tu habites."
+    },
+    {
+      "id": "a1-m2-l3-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "D'où значит «откуда».",
+      "answer": true,
+      "explanation_ru": "De + où."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m2-l3-q011",
+      "a1-m2-l3-q012",
+      "a1-m2-l3-q013",
+      "a1-m2-l3-q014",
+      "a1-m2-l3-q015",
+      "a1-m2-l3-q016",
+      "a1-m2-l3-q017",
+      "a1-m2-l3-q018",
+      "a1-m2-l3-q019",
+      "a1-m2-l3-q020",
+      "a1-m2-l3-q021"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m2-l3-q031",
+          "a1-m2-l3-q032",
+          "a1-m2-l3-q033",
+          "a1-m2-l3-q034",
+          "a1-m2-l3-q035",
+          "a1-m2-l3-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l3-q037",
+          "a1-m2-l3-q038",
+          "a1-m2-l3-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l3-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l3-q041",
+          "a1-m2-l3-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

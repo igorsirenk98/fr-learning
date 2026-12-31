@@ -1,0 +1,2525 @@
+{
+  "schema_version": 1,
+  "id": "a1-m2-l5",
+  "title_ru": "Дом и питомцы",
+  "title_fr": "La maison et les animaux",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m2-l5-s01",
+        "translation_ru": "В нашем доме четыре комнаты.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "notre",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наш"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "maison",
+            "lemma_ids": [
+              "maison-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дом",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "quatre",
+            "lemma_ids": [
+              "quatre-num"
+            ],
+            "gloss_ru": "четыре"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "pièces",
+            "lemma_ids": [
+              "pièce-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "комнаты",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t5",
+              "s01-t6",
+              "s01-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Il y a не меняется: il y a une pièce, il y a quatre pièces.",
+        "audio": "audio/dialogues/a1-m2-l5/s01.mp3"
+      },
+      {
+        "id": "a1-m2-l5-s02",
+        "translation_ru": "Есть большая кухня, гостиная и две спальни.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "grande",
+            "lemma_ids": [
+              "grand-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "большая"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "cuisine",
+            "lemma_ids": [
+              "cuisine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кухня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "salon",
+            "lemma_ids": [
+              "salon-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "гостиная"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "chambres",
+            "lemma_ids": [
+              "chambre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "спальни",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t1",
+              "s02-t2",
+              "s02-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Chambre это спальня, а комната вообще: pièce.",
+        "audio": "audio/dialogues/a1-m2-l5/s02.mp3"
+      },
+      {
+        "id": "a1-m2-l5-s03",
+        "translation_ru": "В гостиной стоит стол и лежат старые газеты.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "salon",
+            "lemma_ids": [
+              "salon-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "гостиная",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "table",
+            "lemma_ids": [
+              "table-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "стол"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "vieux",
+            "lemma_ids": [
+              "vieux-adj"
+            ],
+            "gloss_ru": "старый"
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": "journaux",
+            "lemma_ids": [
+              "journal-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "газеты",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t5",
+              "s03-t6",
+              "s03-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Journal, но des journaux: слова на -al во множественном числе получают -aux.",
+        "audio": "audio/dialogues/a1-m2-l5/s03.mp3"
+      },
+      {
+        "id": "a1-m2-l5-s04",
+        "translation_ru": "За домом есть маленький сад с птицами.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Derrière",
+            "lemma_ids": [
+              "derrière-prep"
+            ],
+            "gloss_ru": "за"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "maison",
+            "lemma_ids": [
+              "maison-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дом",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "petit",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "gloss_ru": "маленький"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "jardin",
+            "lemma_ids": [
+              "jardin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сад"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "oiseaux",
+            "lemma_ids": [
+              "oiseau-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "птицы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t5",
+              "s04-t6",
+              "s04-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Oiseau, но des oiseaux: слова на -eau получают -x. Она не читается.",
+        "audio": "audio/dialogues/a1-m2-l5/s04.mp3"
+      },
+      {
+        "id": "a1-m2-l5-s05",
+        "translation_ru": "У нас два животных: чёрная собака и белый кот.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "avons",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "имеем"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "animaux",
+            "lemma_ids": [
+              "animal-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "животные"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "chien",
+            "lemma_ids": [
+              "chien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собака"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "noir",
+            "lemma_ids": [
+              "noir-adj"
+            ],
+            "gloss_ru": "чёрный"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "chat",
+            "lemma_ids": [
+              "chat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кошка"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "blanc",
+            "lemma_ids": [
+              "blanc-adj"
+            ],
+            "gloss_ru": "белый",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Цвет всегда стоит после существительного: un chien noir.",
+        "audio": "audio/dialogues/a1-m2-l5/s05.mp3"
+      },
+      {
+        "id": "a1-m2-l5-s06",
+        "translation_ru": "Кот спит на моей кровати, а собака спит перед кухней.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "chat",
+            "lemma_ids": [
+              "chat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кошка"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "dort",
+            "lemma_ids": [
+              "dormir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "спит"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "lit",
+            "lemma_ids": [
+              "lit-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кровать"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "chien",
+            "lemma_ids": [
+              "chien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собака"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "dort",
+            "lemma_ids": [
+              "dormir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "спит"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "devant",
+            "lemma_ids": [
+              "devant-prep"
+            ],
+            "gloss_ru": "перед"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "cuisine",
+            "lemma_ids": [
+              "cuisine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кухня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l5/s06.mp3"
+      },
+      {
+        "id": "a1-m2-l5-s07",
+        "translation_ru": "Лошади нет, но моя дочь всё ещё ищет!",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "cheval",
+            "lemma_ids": [
+              "cheval-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лошадь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дочь"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "cherche",
+            "lemma_ids": [
+              "chercher-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "ищет"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "encore",
+            "lemma_ids": [
+              "encore-adv"
+            ],
+            "gloss_ru": "ещё"
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t1",
+              "s07-t2",
+              "s07-t3",
+              "s07-t4",
+              "s07-t5"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "ne-particle",
+              "y-pron",
+              "avoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "нет"
+          }
+        ],
+        "note_ru": "В отрицании: il n'y a pas de.",
+        "audio": "audio/dialogues/a1-m2-l5/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "pièce-noun",
+        "example_fr": "Dans notre maison, il y a quatre pièces.",
+        "example_ru": "В нашем доме четыре комнаты.",
+        "example_audio": "audio/dialogues/a1-m2-l5/ex-piece-noun.mp3"
+      },
+      {
+        "lemma_id": "chambre-noun",
+        "example_fr": "Trois chambres et un grand salon.",
+        "example_ru": "Три спальни и большая гостиная.",
+        "example_audio": "audio/dialogues/a1-m2-l5/ex-chambre-noun.mp3"
+      },
+      {
+        "lemma_id": "cuisine-noun",
+        "example_fr": "Il y a une grande cuisine, un salon et deux chambres.",
+        "example_ru": "Есть большая кухня, гостиная и две спальни.",
+        "example_audio": "audio/dialogues/a1-m2-l5/ex-cuisine-noun.mp3"
+      },
+      {
+        "lemma_id": "salon-noun",
+        "example_fr": "Trois chambres et un grand salon.",
+        "example_ru": "Три спальни и большая гостиная.",
+        "example_audio": "audio/dialogues/a1-m2-l5/ex-salon-noun.mp3"
+      },
+      {
+        "lemma_id": "jardin-noun",
+        "example_fr": "Est-ce qu'il y a un jardin ?",
+        "example_ru": "Есть ли сад?",
+        "example_audio": "audio/dialogues/a1-m2-l5/ex-jardin-noun.mp3"
+      },
+      {
+        "lemma_id": "table-noun",
+        "example_fr": "Dans le salon, il y a une table et de vieux journaux.",
+        "example_ru": "В гостиной стоит стол и лежат старые газеты.",
+        "example_audio": "audio/dialogues/a1-m2-l5/ex-table-noun.mp3"
+      },
+      {
+        "lemma_id": "lit-noun",
+        "example_fr": "Le chat dort sur mon lit et le chien dort devant la cuisine.",
+        "example_ru": "Кот спит на моей кровати, а собака спит перед кухней.",
+        "example_audio": "audio/dialogues/a1-m2-l5/ex-lit-noun.mp3"
+      },
+      {
+        "lemma_id": "animal-noun",
+        "example_fr": "J'aime les animaux.",
+        "example_ru": "Я люблю животных.",
+        "example_audio": "audio/dialogues/a1-m2-l5/ex-animal-noun.mp3"
+      },
+      {
+        "lemma_id": "oiseau-noun",
+        "example_fr": "Il y a deux oiseaux.",
+        "example_ru": "Есть две птицы.",
+        "example_audio": "audio/dialogues/a1-m2-l5/ex-oiseau-noun.mp3"
+      },
+      {
+        "lemma_id": "cheval-noun",
+        "example_fr": "Et vous n'avez pas de cheval ?",
+        "example_ru": "А лошади у вас нет?",
+        "example_audio": "audio/dialogues/a1-m2-l5/ex-cheval-noun.mp3"
+      },
+      {
+        "lemma_id": "noir-adj",
+        "example_fr": "Nous avons deux animaux : un chien noir et un chat blanc.",
+        "example_ru": "У нас два животных: чёрная собака и белый кот.",
+        "example_audio": "audio/dialogues/a1-m2-l5/ex-noir-adj.mp3"
+      },
+      {
+        "lemma_id": "blanc-adj",
+        "example_fr": "Mon chat est blanc.",
+        "example_ru": "Мой кот белый.",
+        "example_audio": "audio/dialogues/a1-m2-l5/ex-blanc-adj.mp3"
+      },
+      {
+        "lemma_id": "dormir-verb",
+        "example_fr": "Le chat dort sur mon lit et le chien dort devant la cuisine.",
+        "example_ru": "Кот спит на моей кровати, а собака спит перед кухней.",
+        "example_audio": "audio/dialogues/a1-m2-l5/ex-dormir-verb.mp3"
+      },
+      {
+        "lemma_id": "devant-prep",
+        "example_fr": "Le chat dort sur mon lit et le chien dort devant la cuisine.",
+        "example_ru": "Кот спит на моей кровати, а собака спит перед кухней.",
+        "example_audio": "audio/dialogues/a1-m2-l5/ex-devant-prep.mp3"
+      },
+      {
+        "lemma_id": "derrière-prep",
+        "example_fr": "Oui, derrière la maison.",
+        "example_ru": "Да, за домом.",
+        "example_audio": "audio/dialogues/a1-m2-l5/ex-derriere-prep.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m2-l5-g01",
+        "title_ru": "Il y a: что где есть",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Il y a значит «есть, имеется». Оно не меняется по числам."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Il y a un lit dans la chambre.",
+                "ru": "В спальне есть кровать."
+              },
+              {
+                "fr": "Est-ce qu'il y a un jardin ?",
+                "ru": "Есть ли сад?"
+              },
+              {
+                "fr": "Il n'y a pas de table.",
+                "ru": "Стола нет."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "После il n'y a pas вместо un, une, des стоит de."
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l5-g02",
+        "title_ru": "Множественное число",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "обычно",
+                "un lit, des lits",
+                "+ s"
+              ],
+              [
+                "-eau, -eu",
+                "un oiseau, des oiseaux",
+                "+ x"
+              ],
+              [
+                "-al",
+                "un animal, des animaux",
+                "-al, -aux"
+              ],
+              [
+                "-s, -x",
+                "un mois, des mois",
+                "не меняется"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Ни -s, ни -x в конце не слышны. Число слышно по артиклю: le lit [lə], les lits [le]."
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l5-g03",
+        "title_ru": "Где: предлоги места",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "dans",
+                "dans la chambre",
+                "в, внутри"
+              ],
+              [
+                "sur",
+                "sur la table",
+                "на"
+              ],
+              [
+                "sous",
+                "sous le lit",
+                "под"
+              ],
+              [
+                "devant",
+                "devant la maison",
+                "перед"
+              ],
+              [
+                "derrière",
+                "derrière la maison",
+                "за"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Кто живёт в доме?",
+    "lines": [
+      {
+        "id": "a1-m2-l5-d01",
+        "translation_ru": "Здравствуйте! Вот дом. Здесь пять комнат.",
+        "speaker": "Агент",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Voici",
+            "lemma_ids": [
+              "voici-prep"
+            ],
+            "gloss_ru": "вот"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "maison",
+            "lemma_ids": [
+              "maison-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дом",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "cinq",
+            "lemma_ids": [
+              "cinq-num"
+            ],
+            "gloss_ru": "пять"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "pièces",
+            "lemma_ids": [
+              "pièce-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "комнаты",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t7",
+              "d01-t8",
+              "d01-t9"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l5/d01.mp3"
+      },
+      {
+        "id": "a1-m2-l5-d02",
+        "translation_ru": "А сколько спален?",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "combien",
+            "lemma_ids": [
+              "combien-adv"
+            ],
+            "gloss_ru": "сколько"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "chambres",
+            "lemma_ids": [
+              "chambre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "спальни"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t1",
+              "d02-t2",
+              "d02-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l5/d02.mp3"
+      },
+      {
+        "id": "a1-m2-l5-d03",
+        "translation_ru": "Три спальни и большая гостиная.",
+        "speaker": "Агент",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "chambres",
+            "lemma_ids": [
+              "chambre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "спальни"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "grand",
+            "lemma_ids": [
+              "grand-adj"
+            ],
+            "gloss_ru": "большой"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "salon",
+            "lemma_ids": [
+              "salon-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "гостиная",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l5/d03.mp3"
+      },
+      {
+        "id": "a1-m2-l5-d04",
+        "translation_ru": "Есть ли сад? У нас животные.",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "jardin",
+            "lemma_ids": [
+              "jardin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сад"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "avons",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "имеем"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "animaux",
+            "lemma_ids": [
+              "animal-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "животные",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t1",
+              "d04-t2"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          },
+          {
+            "unit_id": "d04-u2",
+            "type": "expression",
+            "token_ids": [
+              "d04-t3",
+              "d04-t4",
+              "d04-t5"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l5/d04.mp3"
+      },
+      {
+        "id": "a1-m2-l5-d05",
+        "translation_ru": "Да, за домом. Какие у вас животные?",
+        "speaker": "Агент",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "derrière",
+            "lemma_ids": [
+              "derrière-prep"
+            ],
+            "gloss_ru": "за"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "maison",
+            "lemma_ids": [
+              "maison-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дом",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "Quels",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какие",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "animaux",
+            "lemma_ids": [
+              "animal-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "животные"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "avez-vous",
+            "lemma_ids": [
+              "avoir-verb",
+              "vous-pron"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l5/d05.mp3"
+      },
+      {
+        "id": "a1-m2-l5-d06",
+        "translation_ru": "Две собаки, три кошки и птицы.",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "chiens",
+            "lemma_ids": [
+              "chien-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "собаки",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "chats",
+            "lemma_ids": [
+              "chat-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "кошки"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "oiseaux",
+            "lemma_ids": [
+              "oiseau-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "птицы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l5/d06.mp3"
+      },
+      {
+        "id": "a1-m2-l5-d07",
+        "translation_ru": "А лошади у вас нет?",
+        "speaker": "Агент",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "avez",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "cheval",
+            "lemma_ids": [
+              "cheval-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лошадь"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "negation",
+            "token_ids": [
+              "d07-t3",
+              "d07-t4",
+              "d07-t5"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "avoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не имеете"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l5/d07.mp3"
+      },
+      {
+        "id": "a1-m2-l5-d08",
+        "translation_ru": "Нет, но это хороший вопрос!",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "question",
+            "lemma_ids": [
+              "question-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вопрос"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t4",
+              "d08-t5"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l5/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m2-l5-q001",
+      "a1-m2-l5-q002",
+      "a1-m2-l5-q003",
+      "a1-m2-l5-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m2-l5-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько комнат в доме?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Пять"
+        },
+        {
+          "id": "b",
+          "text": "Три"
+        },
+        {
+          "id": "c",
+          "text": "Четыре"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Il y a cinq pièces. »"
+    },
+    {
+      "id": "a1-m2-l5-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где сад?",
+      "options": [
+        {
+          "id": "a",
+          "text": "За домом"
+        },
+        {
+          "id": "b",
+          "text": "Перед домом"
+        },
+        {
+          "id": "c",
+          "text": "Рядом с гостиной"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Derrière la maison. »"
+    },
+    {
+      "id": "a1-m2-l5-q003",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "У Андрия три кошки.",
+      "answer": true,
+      "explanation_ru": "« Deux chiens, trois chats et des oiseaux. »"
+    },
+    {
+      "id": "a1-m2-l5-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "У Андрия есть лошадь.",
+      "answer": false,
+      "explanation_ru": "Он отвечает: « Non, mais c'est une bonne question ! »"
+    },
+    {
+      "id": "a1-m2-l5-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la chambre",
+          "right": "спальня"
+        },
+        {
+          "id": "p2",
+          "left": "la cuisine",
+          "right": "кухня"
+        },
+        {
+          "id": "p3",
+          "left": "le salon",
+          "right": "гостиная"
+        },
+        {
+          "id": "p4",
+          "left": "le jardin",
+          "right": "сад"
+        },
+        {
+          "id": "p5",
+          "left": "le lit",
+          "right": "кровать"
+        }
+      ],
+      "explanation_ru": "Chambre только спальня, комната вообще: pièce."
+    },
+    {
+      "id": "a1-m2-l5-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Поставьте во множественное число: un animal",
+      "options": [
+        {
+          "id": "a",
+          "text": "des animaux"
+        },
+        {
+          "id": "b",
+          "text": "des animals"
+        },
+        {
+          "id": "c",
+          "text": "des animales"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "-al меняется на -aux."
+    },
+    {
+      "id": "a1-m2-l5-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Поставьте во множественное число: un oiseau",
+      "options": [
+        {
+          "id": "a",
+          "text": "des oiseaux"
+        },
+        {
+          "id": "b",
+          "text": "des oiseaus"
+        },
+        {
+          "id": "c",
+          "text": "des oiseau"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "-eau получает -x."
+    },
+    {
+      "id": "a1-m2-l5-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Dans la cuisine, il y ___ une table.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "ont"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Оборот il y a."
+    },
+    {
+      "id": "a1-m2-l5-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il n'y a pas ___ jardin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "un"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После отрицания de."
+    },
+    {
+      "id": "a1-m2-l5-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le chat est {1} la table et le chien est {2} la table.",
+      "text_ru": "Кот на столе, а собака под столом.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "sur"
+        },
+        {
+          "id": "b",
+          "text": "sous"
+        },
+        {
+          "id": "c",
+          "text": "dans"
+        },
+        {
+          "id": "d",
+          "text": "devant"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Sur на, sous под: разница в одном звуке."
+    },
+    {
+      "id": "a1-m2-l5-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините предлоги с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "devant",
+          "right": "перед"
+        },
+        {
+          "id": "p2",
+          "left": "derrière",
+          "right": "за"
+        },
+        {
+          "id": "p3",
+          "left": "sous",
+          "right": "под"
+        },
+        {
+          "id": "p4",
+          "left": "sur",
+          "right": "на"
+        },
+        {
+          "id": "p5",
+          "left": "dans",
+          "right": "в"
+        }
+      ],
+      "explanation_ru": "Они не меняются и стоят перед существительным с артиклем."
+    },
+    {
+      "id": "a1-m2-l5-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где правильный порядок слов?",
+      "options": [
+        {
+          "id": "a",
+          "text": "un chat noir"
+        },
+        {
+          "id": "b",
+          "text": "un noir chat"
+        },
+        {
+          "id": "c",
+          "text": "noir un chat"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Цвет стоит после существительного."
+    },
+    {
+      "id": "a1-m2-l5-q019",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai une maison ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "blanche"
+        },
+        {
+          "id": "b",
+          "text": "blanc"
+        },
+        {
+          "id": "c",
+          "text": "blanches"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Maison женского рода: blanche."
+    },
+    {
+      "id": "a1-m2-l5-q020",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Est-ce qu'il y a {1} oiseaux ? — Non, il n'y a pas {2} oiseaux.",
+      "text_ru": "Есть птицы? — Нет, птиц нет.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "des"
+        },
+        {
+          "id": "b",
+          "text": "d'"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "les"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Перед гласной de сокращается до d'."
+    },
+    {
+      "id": "a1-m2-l5-q021",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В доме рассказчицы две спальни.",
+      "answer": true,
+      "explanation_ru": "« Un salon et deux chambres. »"
+    },
+    {
+      "id": "a1-m2-l5-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Поставьте во множественное число: un gâteau",
+      "options": [
+        {
+          "id": "a",
+          "text": "des gâteaux"
+        },
+        {
+          "id": "b",
+          "text": "des gâteaus"
+        },
+        {
+          "id": "c",
+          "text": "des gâtaux"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "-eau + x."
+    },
+    {
+      "id": "a1-m2-l5-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Поставьте во множественное число: un cheval",
+      "options": [
+        {
+          "id": "a",
+          "text": "des chevaux"
+        },
+        {
+          "id": "b",
+          "text": "des chevals"
+        },
+        {
+          "id": "c",
+          "text": "des cheveux"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Chevaux лошади, cheveux волосы: не перепутайте."
+    },
+    {
+      "id": "a1-m2-l5-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Les oiseaux sont ___ le jardin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dans"
+        },
+        {
+          "id": "b",
+          "text": "sur"
+        },
+        {
+          "id": "c",
+          "text": "sous"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Внутри: dans."
+    },
+    {
+      "id": "a1-m2-l5-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mes chats ___ sur le lit.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dorment"
+        },
+        {
+          "id": "b",
+          "text": "dort"
+        },
+        {
+          "id": "c",
+          "text": "dormez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Их несколько: dorment."
+    },
+    {
+      "id": "a1-m2-l5-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Перед домом есть сад»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Devant la maison, il y a un jardin."
+        },
+        {
+          "id": "b",
+          "text": "Derrière la maison, il y a un jardin."
+        },
+        {
+          "id": "c",
+          "text": "Sous la maison, il y a un jardin."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Devant: перед."
+    },
+    {
+      "id": "a1-m2-l5-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il y a deux ___ sur la table.",
+      "options": [
+        {
+          "id": "a",
+          "text": "journaux"
+        },
+        {
+          "id": "b",
+          "text": "journals"
+        },
+        {
+          "id": "c",
+          "text": "journal"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "-al, -aux."
+    },
+    {
+      "id": "a1-m2-l5-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il n'y {1} pas {2} lit dans le salon.",
+      "text_ru": "В гостиной нет кровати.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "est"
+        },
+        {
+          "id": "d",
+          "text": "un"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Il n'y a pas de."
+    },
+    {
+      "id": "a1-m2-l5-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le chien {1} dort {2} la maison.",
+      "text_ru": "Чёрная собака спит за домом.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "noir"
+        },
+        {
+          "id": "b",
+          "text": "derrière"
+        },
+        {
+          "id": "c",
+          "text": "noire"
+        },
+        {
+          "id": "d",
+          "text": "devant"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Chien мужского рода: noir."
+    },
+    {
+      "id": "a1-m2-l5-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il y a trois {1} : une {2} et deux chambres.",
+      "text_ru": "Есть три комнаты: кухня и две спальни.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "pièces"
+        },
+        {
+          "id": "b",
+          "text": "cuisine"
+        },
+        {
+          "id": "c",
+          "text": "pièce"
+        },
+        {
+          "id": "d",
+          "text": "salon"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Pièces множественное число. Salon мужского рода, поэтому не подходит к une."
+    },
+    {
+      "id": "a1-m2-l5-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Единственное и множественное число",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le chat",
+          "right": "les chats"
+        },
+        {
+          "id": "p2",
+          "left": "l'animal",
+          "right": "les animaux"
+        },
+        {
+          "id": "p3",
+          "left": "l'oiseau",
+          "right": "les oiseaux"
+        },
+        {
+          "id": "p4",
+          "left": "le mois",
+          "right": "les mois"
+        }
+      ],
+      "explanation_ru": "Mois уже кончается на -s."
+    },
+    {
+      "id": "a1-m2-l5-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Il y a меняется, если предметов много.",
+      "answer": false,
+      "explanation_ru": "Форма всегда одна: il y a deux chats."
+    },
+    {
+      "id": "a1-m2-l5-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Во множественном числе -s в конце слова не слышно.",
+      "answer": true,
+      "explanation_ru": "Число слышно по артиклю: le, les."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m2-l5-q011",
+      "a1-m2-l5-q012",
+      "a1-m2-l5-q013",
+      "a1-m2-l5-q014",
+      "a1-m2-l5-q015",
+      "a1-m2-l5-q016",
+      "a1-m2-l5-q017",
+      "a1-m2-l5-q018",
+      "a1-m2-l5-q019",
+      "a1-m2-l5-q020",
+      "a1-m2-l5-q021"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m2-l5-q031",
+          "a1-m2-l5-q032",
+          "a1-m2-l5-q033",
+          "a1-m2-l5-q034",
+          "a1-m2-l5-q035",
+          "a1-m2-l5-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l5-q037",
+          "a1-m2-l5-q038",
+          "a1-m2-l5-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l5-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l5-q041",
+          "a1-m2-l5-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,2684 @@
+{
+  "schema_version": 1,
+  "id": "a2-m8-l4",
+  "title_ru": "Школьные годы",
+  "title_fr": "Les années d'école",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m8-l4-s01",
+        "translation_ru": "Я очень хорошо помню свой первый школьный день.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "souviens",
+            "lemma_ids": [
+              "se-souvenir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "помню"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "premier",
+            "lemma_ids": [
+              "premier-adj"
+            ],
+            "gloss_ru": "первый"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "jour",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "école",
+            "lemma_ids": [
+              "école-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "школа",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s01-t2",
+              "s01-t3"
+            ],
+            "lemma_ids": [
+              "se-souvenir-verb"
+            ],
+            "gloss_ru": "помню"
+          }
+        ],
+        "note_ru": "Se souvenir de: помнить о ком-то, о чём-то. Возвратное и всегда с de.",
+        "audio": "audio/dialogues/a2-m8-l4/s01.mp3"
+      },
+      {
+        "id": "a2-m8-l4-s02",
+        "translation_ru": "Было первое сентября, и мне было шесть лет.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "premier",
+            "lemma_ids": [
+              "premier-adj"
+            ],
+            "gloss_ru": "первый"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "septembre",
+            "lemma_ids": [
+              "septembre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сентябрь"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "avais",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "имел"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "six",
+            "lemma_ids": [
+              "six-num"
+            ],
+            "gloss_ru": "шесть"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t8",
+              "s02-t9",
+              "s02-t10"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "six-num",
+              "an-noun"
+            ],
+            "gloss_ru": "(возраст) шесть лет"
+          }
+        ],
+        "note_ru": "Возраст в прошлом: j'avais six ans.",
+        "audio": "audio/dialogues/a2-m8-l4/s02.mp3"
+      },
+      {
+        "id": "a2-m8-l4-s03",
+        "translation_ru": "Мама дала мне цветы для учительницы.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "mère",
+            "lemma_ids": [
+              "mère-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мать"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "donné",
+            "lemma_ids": [
+              "donner-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "дала"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "fleurs",
+            "lemma_ids": [
+              "fleur-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "цветы"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "maîtresse",
+            "lemma_ids": [
+              "maîtresse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "учительница",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s03-t4",
+              "s03-t5"
+            ],
+            "lemma_ids": [
+              "donner-verb"
+            ],
+            "gloss_ru": "дала"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l4/s03.mp3"
+      },
+      {
+        "id": "a2-m8-l4-s04",
+        "translation_ru": "Наша учительница была строгой, но рассказывала прекрасные истории.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Notre",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наш"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "maîtresse",
+            "lemma_ids": [
+              "maîtresse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "учительница"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "была"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "stricte",
+            "lemma_ids": [
+              "strict-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "строгая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "racontait",
+            "lemma_ids": [
+              "raconter-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "рассказывала"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "histoires",
+            "lemma_ids": [
+              "histoire-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "истории"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "magnifiques",
+            "lemma_ids": [
+              "magnifique-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "великолепные",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l4/s04.mp3"
+      },
+      {
+        "id": "a2-m8-l4-s05",
+        "translation_ru": "У меня хорошо шла история и совсем плохо математика.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "étais",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "bon",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "gloss_ru": "хороший"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "histoire",
+            "lemma_ids": [
+              "histoire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "история"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "nul",
+            "lemma_ids": [
+              "nul-adj"
+            ],
+            "gloss_ru": "нулевой"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "mathématiques",
+            "lemma_ids": [
+              "mathématiques-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "математика",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Bon en, nul en + предмет без артикля.",
+        "audio": "audio/dialogues/a2-m8-l4/s05.mp3"
+      },
+      {
+        "id": "a2-m8-l4-s06",
+        "translation_ru": "На перемене мы играли в мяч или болтали.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Pendant",
+            "lemma_ids": [
+              "pendant-prep"
+            ],
+            "gloss_ru": "в течение"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "récréation",
+            "lemma_ids": [
+              "récréation-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "перемена",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "jouions",
+            "lemma_ids": [
+              "jouer-verb"
+            ],
+            "form_ru": "imparfait, nous",
+            "gloss_ru": "играли"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "ballon",
+            "lemma_ids": [
+              "ballon-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мяч"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "ou",
+            "lemma_ids": [
+              "ou-conj"
+            ],
+            "gloss_ru": "или"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "bavardions",
+            "lemma_ids": [
+              "bavarder-verb"
+            ],
+            "form_ru": "imparfait, nous",
+            "gloss_ru": "болтали",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l4/s06.mp3"
+      },
+      {
+        "id": "a2-m8-l4-s07",
+        "translation_ru": "Однажды я забыл стихотворение, и все засмеялись.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "jour",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "oublié",
+            "lemma_ids": [
+              "oublier-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "забыл"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "poème",
+            "lemma_ids": [
+              "poème-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "стихотворение"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "monde",
+            "lemma_ids": [
+              "monde-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мир"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": "ri",
+            "lemma_ids": [
+              "rire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "смеялся",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t10",
+              "s07-t11",
+              "s07-t12"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "le-det",
+              "monde-noun"
+            ],
+            "gloss_ru": "все"
+          },
+          {
+            "unit_id": "s07-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s07-t5",
+              "s07-t6"
+            ],
+            "lemma_ids": [
+              "oublier-verb"
+            ],
+            "gloss_ru": "забыл"
+          },
+          {
+            "unit_id": "s07-u3",
+            "type": "compound_tense",
+            "token_ids": [
+              "s07-t13",
+              "s07-t14"
+            ],
+            "lemma_ids": [
+              "rire-verb"
+            ],
+            "gloss_ru": "смеялся"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l4/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "école-noun",
+        "example_fr": "Et demain, tu vas à l'école ?",
+        "example_ru": "А завтра ты идёшь в школу?",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-ecole-noun.mp3"
+      },
+      {
+        "lemma_id": "élève-noun",
+        "example_fr": "Les élèves écoutent le professeur.",
+        "example_ru": "Ученики слушают преподавателя.",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-eleve-noun.mp3"
+      },
+      {
+        "lemma_id": "maître-noun",
+        "example_fr": "Le maître explique la leçon.",
+        "example_ru": "Учитель объясняет урок.",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-maitre-noun.mp3"
+      },
+      {
+        "lemma_id": "note-noun",
+        "example_fr": "J'ai eu une bonne note.",
+        "example_ru": "Я получил хорошую оценку.",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-note-noun.mp3"
+      },
+      {
+        "lemma_id": "matière-noun",
+        "example_fr": "Quelle est ta matière préférée ?",
+        "example_ru": "Какой твой любимый предмет?",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-matiere-noun.mp3"
+      },
+      {
+        "lemma_id": "mathématiques-noun",
+        "example_fr": "Le professeur de mathématiques ?",
+        "example_ru": "Учителя математики?",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-mathematiques-noun.mp3"
+      },
+      {
+        "lemma_id": "récréation-noun",
+        "example_fr": "Pendant la récréation, nous jouions au ballon ou nous bavardions.",
+        "example_ru": "На перемене мы играли в мяч или болтали.",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-recreation-noun.mp3"
+      },
+      {
+        "lemma_id": "cantine-noun",
+        "example_fr": "Mais je me souviens de la cantine… c'était horrible !",
+        "example_ru": "Зато помню столовую… это было ужасно!",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-cantine-noun.mp3"
+      },
+      {
+        "lemma_id": "se-souvenir-verb",
+        "example_fr": "Je me souviens de toi.",
+        "example_ru": "Я тебя помню.",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-se-souvenir-verb.mp3"
+      },
+      {
+        "lemma_id": "punir-verb",
+        "example_fr": "Un jour, il m'a punie : j'ai appris un poème par cœur.",
+        "example_ru": "Однажды он меня наказал: я выучила стихотворение наизусть.",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-punir-verb.mp3"
+      },
+      {
+        "lemma_id": "strict-adj",
+        "example_fr": "Notre maîtresse était stricte, mais elle racontait des histoires magnifiques.",
+        "example_ru": "Наша учительница была строгой, но рассказывала прекрасные истории.",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-strict-adj.mp3"
+      },
+      {
+        "lemma_id": "ennuyeux-adj",
+        "example_fr": "Il était si ennuyeux !",
+        "example_ru": "Он был такой скучный!",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-ennuyeux-adj.mp3"
+      },
+      {
+        "lemma_id": "oral-adj",
+        "example_fr": "L'examen oral est difficile.",
+        "example_ru": "Устный экзамен трудный.",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-oral-adj.mp3"
+      },
+      {
+        "lemma_id": "doué-adj",
+        "example_fr": "Elle est douée en musique.",
+        "example_ru": "У неё способности к музыке.",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-doue-adj.mp3"
+      },
+      {
+        "lemma_id": "lycée-noun",
+        "example_fr": "Mon fils est au lycée.",
+        "example_ru": "Мой сын учится в лицее.",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-lycee-noun.mp3"
+      },
+      {
+        "lemma_id": "collège-noun",
+        "example_fr": "Nous étions au collège ensemble.",
+        "example_ru": "Мы вместе учились в средней школе.",
+        "example_audio": "audio/dialogues/a2-m8-l4/ex-college-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m8-l4-g01",
+        "title_ru": "Se souvenir de",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je me souviens",
+                "de l'école",
+                "я помню школу"
+              ],
+              [
+                "tu te souviens",
+                "de Marc",
+                "ты помнишь Марка"
+              ],
+              [
+                "il se souvient",
+                "du professeur",
+                "он помнит учителя"
+              ],
+              [
+                "nous nous souvenons",
+                "des vacances",
+                "мы помним каникулы"
+              ]
+            ]
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je me souviens de toi.",
+                "ru": "Я тебя помню."
+              },
+              {
+                "fr": "Je m'en souviens.",
+                "ru": "Я это помню."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Есть и se rappeler, но без de: je me rappelle ce jour."
+          }
+        ]
+      },
+      {
+        "id": "a2-m8-l4-g02",
+        "title_ru": "Способности к предметам",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "bon en, doué en",
+                "хорошо идёт",
+                "Elle est bonne en français."
+              ],
+              [
+                "mauvais en, nul en",
+                "не даётся",
+                "Je suis nul en sport."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m8-l4-g03",
+        "title_ru": "Школа во Франции",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "6–10 лет",
+                "l'école primaire",
+                "начальная школа"
+              ],
+              [
+                "11–14 лет",
+                "le collège",
+                "средняя школа"
+              ],
+              [
+                "15–17 лет",
+                "le lycée",
+                "старшие классы"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Оценки ставят по шкале до 20: dix sur vingt уже зачёт, а vingt sur vingt почти чудо."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Встреча одноклассников",
+    "lines": [
+      {
+        "id": "a2-m8-l4-d01",
+        "translation_ru": "Эмма? Это ты? Ты меня помнишь?",
+        "speaker": "Лукас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Emma",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "toi",
+            "lemma_ids": [
+              "toi-pron"
+            ],
+            "gloss_ru": "ты, тебя"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "te",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "тебе, тебя"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "souviens",
+            "lemma_ids": [
+              "se-souvenir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "помнишь"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня"
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t3",
+              "d01-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          },
+          {
+            "unit_id": "d01-u2",
+            "type": "reflexive",
+            "token_ids": [
+              "d01-t8",
+              "d01-t9"
+            ],
+            "lemma_ids": [
+              "se-souvenir-verb"
+            ],
+            "gloss_ru": "помнишь"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l4/d01.mp3"
+      },
+      {
+        "id": "a2-m8-l4-d02",
+        "translation_ru": "Люка! Конечно! Мы вместе учились в средней школе.",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Lucas",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "Bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "sûr",
+            "lemma_ids": [
+              "sûr-adj"
+            ],
+            "gloss_ru": "уверенный"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "étions",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, nous",
+            "gloss_ru": "были"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "collège",
+            "lemma_ids": [
+              "collège-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "средняя школа"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "ensemble",
+            "lemma_ids": [
+              "ensemble-adv"
+            ],
+            "gloss_ru": "вместе",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t3",
+              "d02-t4"
+            ],
+            "lemma_ids": [
+              "bien-adv",
+              "sûr-adj"
+            ],
+            "gloss_ru": "конечно"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l4/d02.mp3"
+      },
+      {
+        "id": "a2-m8-l4-d03",
+        "translation_ru": "Помнишь месье Мартена?",
+        "speaker": "Лукас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "te",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "тебе, тебя"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "souviens",
+            "lemma_ids": [
+              "se-souvenir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "помнишь"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "monsieur",
+            "lemma_ids": [
+              "monsieur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месье"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "Martin",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d03-t2",
+              "d03-t3"
+            ],
+            "lemma_ids": [
+              "se-souvenir-verb"
+            ],
+            "gloss_ru": "помнишь"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l4/d03.mp3"
+      },
+      {
+        "id": "a2-m8-l4-d04",
+        "translation_ru": "Учителя математики? Он был такой скучный!",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "professeur",
+            "lemma_ids": [
+              "professeur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "преподаватель"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "mathématiques",
+            "lemma_ids": [
+              "mathématiques-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "математика"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "si",
+            "lemma_ids": [
+              "si-conj"
+            ],
+            "gloss_ru": "если"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "ennuyeux",
+            "lemma_ids": [
+              "ennuyeux-adj"
+            ],
+            "gloss_ru": "скучный"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l4/d04.mp3"
+      },
+      {
+        "id": "a2-m8-l4-d05",
+        "translation_ru": "А мне он нравился. Но ты всё время болтала.",
+        "speaker": "Лукас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его, её",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "aimais",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "любил"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "Mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "toi",
+            "lemma_ids": [
+              "toi-pron"
+            ],
+            "gloss_ru": "ты, тебя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "bavardais",
+            "lemma_ids": [
+              "bavarder-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "болтал"
+          },
+          {
+            "token_id": "d05-t13",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "d05-t14",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t15",
+            "surface": "temps",
+            "lemma_ids": [
+              "temps-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "время",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t13",
+              "d05-t14",
+              "d05-t15"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "le-det",
+              "temps-noun"
+            ],
+            "gloss_ru": "всё время"
+          }
+        ],
+        "note_ru": "Aimer bien слабее, чем aimer: «нравиться», а не «любить».",
+        "audio": "audio/dialogues/a2-m8-l4/d05.mp3"
+      },
+      {
+        "id": "a2-m8-l4-d06",
+        "translation_ru": "Правда. Однажды он меня наказал: я выучила стихотворение наизусть.",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "vrai",
+            "lemma_ids": [
+              "vrai-adj"
+            ],
+            "gloss_ru": "правда",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "Un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "jour",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "punie",
+            "lemma_ids": [
+              "punir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "наказал"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d06-t15",
+            "surface": "appris",
+            "lemma_ids": [
+              "apprendre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "выучила"
+          },
+          {
+            "token_id": "d06-t16",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d06-t17",
+            "surface": "poème",
+            "lemma_ids": [
+              "poème-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "стихотворение"
+          },
+          {
+            "token_id": "d06-t18",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "d06-t19",
+            "surface": "cœur",
+            "lemma_ids": [
+              "cœur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сердце",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t20",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t1",
+              "d06-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          },
+          {
+            "unit_id": "d06-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d06-t10",
+              "d06-t11"
+            ],
+            "lemma_ids": [
+              "punir-verb"
+            ],
+            "gloss_ru": "наказал"
+          },
+          {
+            "unit_id": "d06-u3",
+            "type": "compound_tense",
+            "token_ids": [
+              "d06-t14",
+              "d06-t15"
+            ],
+            "lemma_ids": [
+              "apprendre-verb"
+            ],
+            "gloss_ru": "выучила"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l4/d06.mp3"
+      },
+      {
+        "id": "a2-m8-l4-d07",
+        "translation_ru": "И ты до сих пор его помнишь?",
+        "speaker": "Лукас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "t'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "тебе, тебя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "en",
+            "lemma_ids": [
+              "en-pron"
+            ],
+            "gloss_ru": "(о нём)"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "souviens",
+            "lemma_ids": [
+              "se-souvenir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "помнишь"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "encore",
+            "lemma_ids": [
+              "encore-adv"
+            ],
+            "gloss_ru": "ещё"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d07-t3",
+              "d07-t5"
+            ],
+            "lemma_ids": [
+              "se-souvenir-verb"
+            ],
+            "gloss_ru": "помнишь"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l4/d07.mp3"
+      },
+      {
+        "id": "a2-m8-l4-d08",
+        "translation_ru": "Совсем нет! Зато помню столовую… это было ужасно!",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "Mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "souviens",
+            "lemma_ids": [
+              "se-souvenir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "помню"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "cantine",
+            "lemma_ids": [
+              "cantine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "столовая",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "…",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t14",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "d08-t15",
+            "surface": "horrible",
+            "lemma_ids": [
+              "horrible-adj"
+            ],
+            "gloss_ru": "ужасный"
+          },
+          {
+            "token_id": "d08-t16",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t1",
+              "d08-t2",
+              "d08-t3"
+            ],
+            "lemma_ids": [
+              "pas-particle",
+              "de-prep",
+              "le-det",
+              "tout-det"
+            ],
+            "gloss_ru": "совсем не"
+          },
+          {
+            "unit_id": "d08-u2",
+            "type": "reflexive",
+            "token_ids": [
+              "d08-t7",
+              "d08-t8"
+            ],
+            "lemma_ids": [
+              "se-souvenir-verb"
+            ],
+            "gloss_ru": "помню"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l4/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m8-l4-q001",
+      "a2-m8-l4-q002",
+      "a2-m8-l4-q003",
+      "a2-m8-l4-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m8-l4-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где Эмма и Люка учились вместе?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В collège"
+        },
+        {
+          "id": "b",
+          "text": "В лицее"
+        },
+        {
+          "id": "c",
+          "text": "В университете"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Nous étions au collège ensemble. »"
+    },
+    {
+      "id": "a2-m8-l4-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что преподавал месье Мартен?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Математику"
+        },
+        {
+          "id": "b",
+          "text": "Историю"
+        },
+        {
+          "id": "c",
+          "text": "Музыку"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Le professeur de mathématiques. »"
+    },
+    {
+      "id": "a2-m8-l4-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "За что наказали Эмму?",
+      "options": [
+        {
+          "id": "a",
+          "text": "За болтовню"
+        },
+        {
+          "id": "b",
+          "text": "За опоздание"
+        },
+        {
+          "id": "c",
+          "text": "За плохую оценку"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Tu bavardais tout le temps. »"
+    },
+    {
+      "id": "a2-m8-l4-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Эмме нравилась еда в столовой.",
+      "answer": false,
+      "explanation_ru": "« C'était horrible ! »"
+    },
+    {
+      "id": "a2-m8-l4-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je me souviens ___ mon école.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "sur"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Se souvenir de."
+    },
+    {
+      "id": "a2-m8-l4-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu te ___ de moi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "souviens"
+        },
+        {
+          "id": "b",
+          "text": "souvient"
+        },
+        {
+          "id": "c",
+          "text": "souvenir"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tu te souviens."
+    },
+    {
+      "id": "a2-m8-l4-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il est bon ___ français.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "au"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Bon en + предмет."
+    },
+    {
+      "id": "a2-m8-l4-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'___ six ans. (мне было)",
+      "options": [
+        {
+          "id": "a",
+          "text": "avais"
+        },
+        {
+          "id": "b",
+          "text": "étais"
+        },
+        {
+          "id": "c",
+          "text": "ai eu"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Возраст в прошлом: j'avais."
+    },
+    {
+      "id": "a2-m8-l4-q015",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la note",
+          "right": "оценка"
+        },
+        {
+          "id": "p2",
+          "left": "la matière",
+          "right": "предмет"
+        },
+        {
+          "id": "p3",
+          "left": "la récréation",
+          "right": "перемена"
+        },
+        {
+          "id": "p4",
+          "left": "la cantine",
+          "right": "столовая"
+        },
+        {
+          "id": "p5",
+          "left": "l'élève",
+          "right": "ученик"
+        }
+      ],
+      "explanation_ru": "Matière: школьный предмет."
+    },
+    {
+      "id": "a2-m8-l4-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Nous nous {1} {2} nos professeurs.",
+      "text_ru": "Мы помним наших учителей.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "souvenons"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "souviennent"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Nous nous souvenons de."
+    },
+    {
+      "id": "a2-m8-l4-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините возраст и школу.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "7 лет",
+          "right": "l'école primaire"
+        },
+        {
+          "id": "p2",
+          "left": "12 лет",
+          "right": "le collège"
+        },
+        {
+          "id": "p3",
+          "left": "16 лет",
+          "right": "le lycée"
+        },
+        {
+          "id": "p4",
+          "left": "20 лет",
+          "right": "l'université"
+        }
+      ],
+      "explanation_ru": "Collège по-французски не вуз."
+    },
+    {
+      "id": "a2-m8-l4-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Я это помню»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je m'en souviens."
+        },
+        {
+          "id": "b",
+          "text": "Je le souviens."
+        },
+        {
+          "id": "c",
+          "text": "Je me souviens le."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "De + это = en."
+    },
+    {
+      "id": "a2-m8-l4-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Un jour, j'ai {1} mon cahier et le professeur a {2} mes parents.",
+      "text_ru": "Однажды я забыл тетрадь, и учитель позвонил родителям.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "oublié"
+        },
+        {
+          "id": "b",
+          "text": "appelé"
+        },
+        {
+          "id": "c",
+          "text": "oubliais"
+        },
+        {
+          "id": "d",
+          "text": "appelait"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Un jour: события."
+    },
+    {
+      "id": "a2-m8-l4-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Рассказчику хорошо давалась математика.",
+      "answer": false,
+      "explanation_ru": "« Nul en mathématiques. »"
+    },
+    {
+      "id": "a2-m8-l4-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle se ___ du premier jour.",
+      "options": [
+        {
+          "id": "a",
+          "text": "souvient"
+        },
+        {
+          "id": "b",
+          "text": "souviens"
+        },
+        {
+          "id": "c",
+          "text": "souvenait à"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Elle se souvient."
+    },
+    {
+      "id": "a2-m8-l4-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous vous ___ de ce film ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "souvenez"
+        },
+        {
+          "id": "b",
+          "text": "souvenons"
+        },
+        {
+          "id": "c",
+          "text": "souviennent"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vous vous souvenez."
+    },
+    {
+      "id": "a2-m8-l4-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je suis ___ en sport. (совсем плох)",
+      "options": [
+        {
+          "id": "a",
+          "text": "nul"
+        },
+        {
+          "id": "b",
+          "text": "nulle part"
+        },
+        {
+          "id": "c",
+          "text": "bien"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nul en."
+    },
+    {
+      "id": "a2-m8-l4-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le maître ___ strict.",
+      "options": [
+        {
+          "id": "a",
+          "text": "était"
+        },
+        {
+          "id": "b",
+          "text": "avait"
+        },
+        {
+          "id": "c",
+          "text": "a été"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Описание: imparfait."
+    },
+    {
+      "id": "a2-m8-l4-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Un jour, elle m'___ puni.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "avait"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Событие: passé composé."
+    },
+    {
+      "id": "a2-m8-l4-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какая оценка лучшая во Франции?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vingt sur vingt"
+        },
+        {
+          "id": "b",
+          "text": "cinq sur cinq"
+        },
+        {
+          "id": "c",
+          "text": "dix sur vingt"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Шкала до 20."
+    },
+    {
+      "id": "a2-m8-l4-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je ne me {1} plus {2} son nom.",
+      "text_ru": "Я больше не помню его имени.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "souviens"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "souvient"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ne me souviens plus de."
+    },
+    {
+      "id": "a2-m8-l4-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle {1} douée {2} musique.",
+      "text_ru": "У неё были способности к музыке.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "était"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "avait"
+        },
+        {
+          "id": "d",
+          "text": "de"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Doué en."
+    },
+    {
+      "id": "a2-m8-l4-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Pendant la récréation, nous {1} et le professeur {2} du café.",
+      "text_ru": "На перемене мы болтали, а учитель пил кофе.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "bavardions"
+        },
+        {
+          "id": "b",
+          "text": "buvait"
+        },
+        {
+          "id": "c",
+          "text": "bavardons"
+        },
+        {
+          "id": "d",
+          "text": "buvais"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Привычка: imparfait."
+    },
+    {
+      "id": "a2-m8-l4-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "se souvenir",
+          "right": "de l'école"
+        },
+        {
+          "id": "p2",
+          "left": "être bon",
+          "right": "en français"
+        },
+        {
+          "id": "p3",
+          "left": "jouer",
+          "right": "au ballon"
+        },
+        {
+          "id": "p4",
+          "left": "apprendre",
+          "right": "par cœur"
+        }
+      ],
+      "explanation_ru": "Запоминайте глагол с предлогом."
+    },
+    {
+      "id": "a2-m8-l4-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Collège это университет.",
+      "answer": false,
+      "explanation_ru": "Это средняя школа, 11–14 лет."
+    },
+    {
+      "id": "a2-m8-l4-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Во Франции оценки ставят по двадцатибалльной шкале.",
+      "answer": true,
+      "explanation_ru": "Dix sur vingt: проходной балл."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m8-l4-q011",
+      "a2-m8-l4-q012",
+      "a2-m8-l4-q013",
+      "a2-m8-l4-q014",
+      "a2-m8-l4-q015",
+      "a2-m8-l4-q016",
+      "a2-m8-l4-q017",
+      "a2-m8-l4-q018",
+      "a2-m8-l4-q019",
+      "a2-m8-l4-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m8-l4-q031",
+          "a2-m8-l4-q032",
+          "a2-m8-l4-q033",
+          "a2-m8-l4-q034",
+          "a2-m8-l4-q035",
+          "a2-m8-l4-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m8-l4-q037",
+          "a2-m8-l4-q038",
+          "a2-m8-l4-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a2-m8-l4-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m8-l4-q041",
+          "a2-m8-l4-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

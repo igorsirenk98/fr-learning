@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
-import type { Course, Lemma, Lesson, Source, WordAudio } from '../src/content/types';
+import type { Course, Lemma, Lesson, Source } from '../src/content/types';
 
 export const root = join(import.meta.dirname, '..');
 const json = <T>(p: string): T => JSON.parse(readFileSync(join(root, p), 'utf8')) as T;
@@ -10,7 +10,6 @@ export interface ContentSet {
   course: Course;
   lexicon: Lemma[];
   sources: Source[];
-  wordAudio: Record<string, WordAudio>;
   /** слово или форма строчными буквами → MP3 */
   formAudio: Record<string, string>;
   lessons: { file: string; lesson: Lesson }[];
@@ -24,7 +23,6 @@ export function loadContent(): ContentSet {
     course: json('content/course.json'),
     lexicon: json('content/lexicon.json'),
     sources: json('content/sources.json'),
-    wordAudio: json('content/word-audio.json'),
     formAudio: json('content/form-audio.json'),
     audioManifest: json('content/audio-manifest.json'),
     lessons: readdirSync(join(root, 'content/lessons')).filter(f => f.endsWith('.json'))

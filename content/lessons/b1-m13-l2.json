@@ -1,0 +1,2654 @@
+{
+  "schema_version": 1,
+  "id": "b1-m13-l2",
+  "title_ru": "За и против",
+  "title_fr": "Pour et contre",
+  "intro": {
+    "sentences": [
+      {
+        "id": "b1-m13-l2-s01",
+        "translation_ru": "Жить в деревне или в городе? У каждого выбора свои плюсы и минусы.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Vivre",
+            "lemma_ids": [
+              "vivre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "жить"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "campagne",
+            "lemma_ids": [
+              "campagne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сельская местность"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "ou",
+            "lemma_ids": [
+              "ou-conj"
+            ],
+            "gloss_ru": "или"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "ville",
+            "lemma_ids": [
+              "ville-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "город"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "Chaque",
+            "lemma_ids": [
+              "chaque-det"
+            ],
+            "gloss_ru": "каждый"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "choix",
+            "lemma_ids": [
+              "choix-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "выбор"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "ses",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "avantages",
+            "lemma_ids": [
+              "avantage-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "преимущества"
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": "ses",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s01-t16",
+            "surface": "inconvénients",
+            "lemma_ids": [
+              "inconvénient-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "недостатки",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t2",
+              "s01-t3",
+              "s01-t4"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "le-det",
+              "campagne-noun"
+            ],
+            "gloss_ru": "в деревне"
+          },
+          {
+            "unit_id": "s01-u2",
+            "type": "expression",
+            "token_ids": [
+              "s01-t6",
+              "s01-t7"
+            ],
+            "lemma_ids": [
+              "en-prep",
+              "ville-noun"
+            ],
+            "gloss_ru": "в городе"
+          }
+        ],
+        "note_ru": "Инфинитив в начале как подлежащее: «жить». Vivre à la campagne, но en ville.",
+        "audio": "audio/dialogues/b1-m13-l2/s01.mp3"
+      },
+      {
+        "id": "b1-m13-l2-s02",
+        "translation_ru": "С одной стороны, деревня даёт покой, простор и природу.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "D'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "part",
+            "lemma_ids": [
+              "part-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сторона",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "campagne",
+            "lemma_ids": [
+              "campagne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сельская местность"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "offre",
+            "lemma_ids": [
+              "offrir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "дарит"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "calme",
+            "lemma_ids": [
+              "calme-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "покой",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "espace",
+            "lemma_ids": [
+              "espace-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пространство"
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t14",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t15",
+            "surface": "nature",
+            "lemma_ids": [
+              "nature-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "природа",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m13-l2/s02.mp3"
+      },
+      {
+        "id": "b1-m13-l2-s03",
+        "translation_ru": "С другой стороны, нужна машина, потому что транспорта мало.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "D'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "autre",
+            "lemma_ids": [
+              "autre-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "другая"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "part",
+            "lemma_ids": [
+              "part-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сторона",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "voiture",
+            "lemma_ids": [
+              "voiture-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "машина",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "car",
+            "lemma_ids": [
+              "car-conj"
+            ],
+            "gloss_ru": "потому что"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "transports",
+            "lemma_ids": [
+              "transport-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "транспорты"
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": "rares",
+            "lemma_ids": [
+              "rare-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "редкие",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t5",
+              "s03-t6"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "note_ru": "Car «так как» стоит только в середине фразы.",
+        "audio": "audio/dialogues/b1-m13-l2/s03.mp3"
+      },
+      {
+        "id": "b1-m13-l2-s04",
+        "translation_ru": "В городе легко найти врача или кинотеатр.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "ville",
+            "lemma_ids": [
+              "ville-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "город",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "trouve",
+            "lemma_ids": [
+              "trouver-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "найдёт"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "facilement",
+            "lemma_ids": [
+              "facilement-adv"
+            ],
+            "gloss_ru": "легко"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "médecin",
+            "lemma_ids": [
+              "médecin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "врач"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "ou",
+            "lemma_ids": [
+              "ou-conj"
+            ],
+            "gloss_ru": "или"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "cinéma",
+            "lemma_ids": [
+              "cinéma-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кино",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t1",
+              "s04-t2"
+            ],
+            "lemma_ids": [
+              "en-prep",
+              "ville-noun"
+            ],
+            "gloss_ru": "в городе"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m13-l2/s04.mp3"
+      },
+      {
+        "id": "b1-m13-l2-s05",
+        "translation_ru": "Зато аренда высокая и шумно.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "revanche",
+            "lemma_ids": [
+              "revanche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "реванш (en revanche: зато)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "loyers",
+            "lemma_ids": [
+              "loyer-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "арендная плата"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "élevés",
+            "lemma_ids": [
+              "élevé-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "высокие"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "bruit",
+            "lemma_ids": [
+              "bruit-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "шум",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t1",
+              "s05-t2"
+            ],
+            "lemma_ids": [
+              "en-prep",
+              "revanche-noun"
+            ],
+            "gloss_ru": "зато, напротив"
+          },
+          {
+            "unit_id": "s05-u2",
+            "type": "expression",
+            "token_ids": [
+              "s05-t9",
+              "s05-t10",
+              "s05-t11"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "En revanche, par contre: «зато, а вот». Par contre более разговорное.",
+        "audio": "audio/dialogues/b1-m13-l2/s05.mp3"
+      },
+      {
+        "id": "b1-m13-l2-s06",
+        "translation_ru": "Многие мечтают уехать, и всё же остаются.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "gens",
+            "lemma_ids": [
+              "gens-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "люди"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "rêvent",
+            "lemma_ids": [
+              "rêver-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "мечтают"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "partir",
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "уходить"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": ";",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "pourtant",
+            "lemma_ids": [
+              "pourtant-adv"
+            ],
+            "gloss_ru": "тем не менее",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "ils",
+            "lemma_ids": [
+              "ils-pron"
+            ],
+            "gloss_ru": "они"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "restent",
+            "lemma_ids": [
+              "rester-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "остаются",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t1",
+              "s06-t2"
+            ],
+            "lemma_ids": [
+              "beaucoup-adv",
+              "de-prep"
+            ],
+            "gloss_ru": "много"
+          }
+        ],
+        "note_ru": "Pourtant: вопреки ожиданию. Cependant «однако», книжнее.",
+        "audio": "audio/dialogues/b1-m13-l2/s06.mp3"
+      },
+      {
+        "id": "b1-m13-l2-s07",
+        "translation_ru": "Итак, город удобен, а деревня даёт отдых.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "ville",
+            "lemma_ids": [
+              "ville-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "город"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "donc",
+            "lemma_ids": [
+              "donc-conj"
+            ],
+            "gloss_ru": "значит, поэтому"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "pratique",
+            "lemma_ids": [
+              "pratique-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "удобная",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "campagne",
+            "lemma_ids": [
+              "campagne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сельская местность"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "reposante",
+            "lemma_ids": [
+              "reposant-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "дающая отдых",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Donc обычно ставят после глагола.",
+        "audio": "audio/dialogues/b1-m13-l2/s07.mp3"
+      },
+      {
+        "id": "b1-m13-l2-s08",
+        "translation_ru": "Всё зависит от вашего возраста и работы.",
+        "tokens": [
+          {
+            "token_id": "s08-t1",
+            "surface": "Tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "s08-t2",
+            "surface": "dépend",
+            "lemma_ids": [
+              "dépendre-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "зависит"
+          },
+          {
+            "token_id": "s08-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s08-t4",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "s08-t5",
+            "surface": "âge",
+            "lemma_ids": [
+              "âge-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "возраст"
+          },
+          {
+            "token_id": "s08-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s08-t7",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s08-t8",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "s08-t9",
+            "surface": "travail",
+            "lemma_ids": [
+              "travail-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "работа",
+            "glue_next": true
+          },
+          {
+            "token_id": "s08-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m13-l2/s08.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "vivre-verb",
+        "example_fr": "Vivre à la campagne ou en ville ?",
+        "example_ru": "Жить в деревне или в городе?",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-vivre-verb.mp3"
+      },
+      {
+        "lemma_id": "revanche-noun",
+        "example_fr": "En revanche, les loyers sont élevés et il y a du bruit.",
+        "example_ru": "Зато аренда высокая и шумно.",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-revanche-noun.mp3"
+      },
+      {
+        "lemma_id": "avantage-noun",
+        "example_fr": "Chaque choix a ses avantages et ses inconvénients.",
+        "example_ru": "У каждого выбора свои плюсы и минусы.",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-avantage-noun.mp3"
+      },
+      {
+        "lemma_id": "inconvénient-noun",
+        "example_fr": "Chaque choix a ses avantages et ses inconvénients.",
+        "example_ru": "У каждого выбора свои плюсы и минусы.",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-inconvenient-noun.mp3"
+      },
+      {
+        "lemma_id": "cependant-adv",
+        "example_fr": "Il est tard ; cependant, il travaille.",
+        "example_ru": "Уже поздно, однако он работает.",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-cependant-adv.mp3"
+      },
+      {
+        "lemma_id": "pourtant-adv",
+        "example_fr": "Beaucoup de gens rêvent de partir ; pourtant, ils restent.",
+        "example_ru": "Многие мечтают уехать, и всё же остаются.",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-pourtant-adv.mp3"
+      },
+      {
+        "lemma_id": "donc-conj",
+        "example_fr": "Elle habite à Lyon, donc elle parle français.",
+        "example_ru": "Она живёт в Лионе, поэтому говорит по-французски.",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-donc-conj.mp3"
+      },
+      {
+        "lemma_id": "d-une-part-adv",
+        "example_fr": "D'une part, la campagne offre le calme, l'espace et la nature.",
+        "example_ru": "С одной стороны, деревня даёт покой, простор и природу.",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-d-une-part-adv.mp3"
+      },
+      {
+        "lemma_id": "d-autre-part-adv",
+        "example_fr": "Et d'autre part ?",
+        "example_ru": "А с другой?",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-d-autre-part-adv.mp3"
+      },
+      {
+        "lemma_id": "conclusion-noun",
+        "example_fr": "Quelle est votre conclusion ?",
+        "example_ru": "Каков ваш вывод?",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-conclusion-noun.mp3"
+      },
+      {
+        "lemma_id": "argument-noun",
+        "example_fr": "Voilà un argument… contre la campagne !",
+        "example_ru": "Вот и довод… против деревни!",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-argument-noun.mp3"
+      },
+      {
+        "lemma_id": "comparer-verb",
+        "example_fr": "Il faut comparer les prix.",
+        "example_ru": "Нужно сравнивать цены.",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-comparer-verb.mp3"
+      },
+      {
+        "lemma_id": "loisir-noun",
+        "example_fr": "Quels sont vos loisirs ?",
+        "example_ru": "Чем вы увлекаетесь?",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-loisir-noun.mp3"
+      },
+      {
+        "lemma_id": "nature-noun",
+        "example_fr": "D'une part, la campagne offre le calme, l'espace et la nature.",
+        "example_ru": "С одной стороны, деревня даёт покой, простор и природу.",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-nature-noun.mp3"
+      },
+      {
+        "lemma_id": "dépendre-verb",
+        "example_fr": "Ça dépend de toi.",
+        "example_ru": "Это зависит от тебя.",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-dependre-verb.mp3"
+      },
+      {
+        "lemma_id": "manquer-verb",
+        "example_fr": "Il n'y a pas de serviettes dans la salle de bains et il manque un oreiller.",
+        "example_ru": "В ванной нет полотенец, и не хватает одной подушки.",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-manquer-verb.mp3"
+      },
+      {
+        "lemma_id": "ennui-noun",
+        "example_fr": "Je dors par ennui.",
+        "example_ru": "Я сплю от скуки.",
+        "example_audio": "audio/dialogues/b1-m13-l2/ex-ennui-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "b1-m13-l2-g01",
+        "title_ru": "Слова-связки",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "добавить",
+                "de plus, en plus, d'ailleurs",
+                "кроме того"
+              ],
+              [
+                "противопоставить",
+                "mais, cependant, pourtant",
+                "но, однако"
+              ],
+              [
+                "сопоставить",
+                "en revanche, par contre, alors que",
+                "зато, тогда как"
+              ],
+              [
+                "причина",
+                "parce que, car, comme",
+                "потому что, так как"
+              ],
+              [
+                "следствие",
+                "donc, alors, c'est pourquoi",
+                "значит, поэтому"
+              ],
+              [
+                "итог",
+                "finalement, en conclusion",
+                "в итоге"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Comme в значении «так как» стоит только в начале: Comme il pleut, je reste. Car только в середине."
+          }
+        ]
+      },
+      {
+        "id": "b1-m13-l2-g02",
+        "title_ru": "Pourtant и cependant",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Il est riche, pourtant il n'est pas heureux.",
+                "ru": "Он богат, а всё-таки не счастлив."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b1-m13-l2-g03",
+        "title_ru": "Manquer: всё наоборот",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Tu me manques.",
+                "ru": "Я по тебе скучаю."
+              },
+              {
+                "fr": "Je te manque ?",
+                "ru": "Ты по мне скучаешь?"
+              },
+              {
+                "fr": "Il manque deux chaises.",
+                "ru": "Не хватает двух стульев."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Город или деревня?",
+    "lines": [
+      {
+        "id": "b1-m13-l2-d01",
+        "translation_ru": "Так ты уезжаешь из Парижа?",
+        "speaker": "Леа",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "quittes",
+            "lemma_ids": [
+              "quitter-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "покидаешь"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "Paris",
+            "lemma_ids": [],
+            "gloss_ru": "Париж"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m13-l2/d01.mp3"
+      },
+      {
+        "id": "b1-m13-l2-d02",
+        "translation_ru": "Сомневаюсь. С одной стороны, в деревне воздух лучше…",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "hésite",
+            "lemma_ids": [
+              "hésiter-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "сомневаюсь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "D'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "part",
+            "lemma_ids": [
+              "part-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сторона",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "air",
+            "lemma_ids": [
+              "air-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "воздух"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "meilleur",
+            "lemma_ids": [
+              "meilleur-adj"
+            ],
+            "gloss_ru": "лучший"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t14",
+            "surface": "campagne",
+            "lemma_ids": [
+              "campagne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сельская местность",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t15",
+            "surface": "…",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t12",
+              "d02-t13",
+              "d02-t14"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "le-det",
+              "campagne-noun"
+            ],
+            "gloss_ru": "в деревне"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m13-l2/d02.mp3"
+      },
+      {
+        "id": "b1-m13-l2-d03",
+        "translation_ru": "А с другой?",
+        "speaker": "Леа",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "autre",
+            "lemma_ids": [
+              "autre-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "другая"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "part",
+            "lemma_ids": [
+              "part-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сторона"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m13-l2/d03.mp3"
+      },
+      {
+        "id": "b1-m13-l2-d04",
+        "translation_ru": "Работа здесь. Я бы тратил на дорогу два часа.",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "travail",
+            "lemma_ids": [
+              "travail-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "работа"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "ici",
+            "lemma_ids": [
+              "ici-adv"
+            ],
+            "gloss_ru": "здесь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "mettrais",
+            "lemma_ids": [
+              "mettre-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "тратил бы"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "venir",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "приезжать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m13-l2/d04.mp3"
+      },
+      {
+        "id": "b1-m13-l2-d05",
+        "translation_ru": "Правда, но ты можешь работать из дома.",
+        "speaker": "Леа",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "vrai",
+            "lemma_ids": [
+              "vrai-adj"
+            ],
+            "gloss_ru": "правда",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "peux",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "можешь"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "travailler",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "работать"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "maison",
+            "lemma_ids": [
+              "maison-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дом",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t9",
+              "d05-t10",
+              "d05-t11"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "le-det",
+              "maison-noun"
+            ],
+            "gloss_ru": "дома"
+          },
+          {
+            "unit_id": "d05-u2",
+            "type": "expression",
+            "token_ids": [
+              "d05-t1",
+              "d05-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m13-l2/d05.mp3"
+      },
+      {
+        "id": "b1-m13-l2-d06",
+        "translation_ru": "Да. А вот по друзьям я буду скучать.",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "Par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "contre",
+            "lemma_ids": [
+              "contre-prep"
+            ],
+            "gloss_ru": "против",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "amis",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "друзья"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "vont",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "идут"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "manquer",
+            "lemma_ids": [
+              "manquer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "не хватать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t3",
+              "d06-t4"
+            ],
+            "lemma_ids": [
+              "par-prep",
+              "contre-prep"
+            ],
+            "gloss_ru": "зато, а вот"
+          },
+          {
+            "unit_id": "d06-u2",
+            "type": "near_future",
+            "token_ids": [
+              "d06-t8",
+              "d06-t10"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "manquer-verb"
+            ],
+            "gloss_ru": "будет не хватать"
+          }
+        ],
+        "note_ru": "Manquer наоборот: mes amis me manquent буквально «друзья мне недостают».",
+        "audio": "audio/dialogues/b1-m13-l2/d06.mp3"
+      },
+      {
+        "id": "b1-m13-l2-d07",
+        "translation_ru": "Да нет же! Мы будем приезжать каждые выходные!",
+        "speaker": "Леа",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "viendra",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "futur simple, il",
+            "gloss_ru": "придёт"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "tous",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "все",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "week-ends",
+            "lemma_ids": [
+              "week-end-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "выходные"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m13-l2/d07.mp3"
+      },
+      {
+        "id": "b1-m13-l2-d08",
+        "translation_ru": "Вот и довод… против деревни!",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Voilà",
+            "lemma_ids": [
+              "voilà-prep"
+            ],
+            "gloss_ru": "вот"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "argument",
+            "lemma_ids": [
+              "argument-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "довод",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "…",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "contre",
+            "lemma_ids": [
+              "contre-prep"
+            ],
+            "gloss_ru": "против"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "campagne",
+            "lemma_ids": [
+              "campagne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сельская местность"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m13-l2/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "b1-m13-l2-q001",
+      "b1-m13-l2-q002",
+      "b1-m13-l2-q003",
+      "b1-m13-l2-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "b1-m13-l2-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что хорошего Мыкола видит в деревне?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Воздух"
+        },
+        {
+          "id": "b",
+          "text": "Работу"
+        },
+        {
+          "id": "c",
+          "text": "Друзей"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« L'air est meilleur. »"
+    },
+    {
+      "id": "b1-m13-l2-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько занимала бы дорога?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 часа"
+        },
+        {
+          "id": "b",
+          "text": "1 час"
+        },
+        {
+          "id": "c",
+          "text": "Полчаса"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Deux heures pour venir. »"
+    },
+    {
+      "id": "b1-m13-l2-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что советует Леа?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Работать из дома"
+        },
+        {
+          "id": "b",
+          "text": "Сменить работу"
+        },
+        {
+          "id": "c",
+          "text": "Купить машину"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Tu peux travailler à la maison. »"
+    },
+    {
+      "id": "b1-m13-l2-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Мыкола уже решил уехать.",
+      "answer": false,
+      "explanation_ru": "« J'hésite. »"
+    },
+    {
+      "id": "b1-m13-l2-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il pleut, ___ je prends un parapluie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "donc"
+        },
+        {
+          "id": "b",
+          "text": "pourtant"
+        },
+        {
+          "id": "c",
+          "text": "car"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Следствие: donc."
+    },
+    {
+      "id": "b1-m13-l2-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je reste, ___ il pleut.",
+      "options": [
+        {
+          "id": "a",
+          "text": "car"
+        },
+        {
+          "id": "b",
+          "text": "donc"
+        },
+        {
+          "id": "c",
+          "text": "comme"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Причина в середине: car."
+    },
+    {
+      "id": "b1-m13-l2-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ il pleut, je reste à la maison.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comme"
+        },
+        {
+          "id": "b",
+          "text": "Car"
+        },
+        {
+          "id": "c",
+          "text": "Donc"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Причина в начале: comme."
+    },
+    {
+      "id": "b1-m13-l2-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il a tout, ___ il n'est pas content.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pourtant"
+        },
+        {
+          "id": "b",
+          "text": "donc"
+        },
+        {
+          "id": "c",
+          "text": "car"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Вопреки ожиданию."
+    },
+    {
+      "id": "b1-m13-l2-q015",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините связку с ролью.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "donc",
+          "right": "следствие"
+        },
+        {
+          "id": "p2",
+          "left": "car",
+          "right": "причина"
+        },
+        {
+          "id": "p3",
+          "left": "cependant",
+          "right": "противопоставление"
+        },
+        {
+          "id": "p4",
+          "left": "de plus",
+          "right": "добавление"
+        }
+      ],
+      "explanation_ru": "Четыре роли держат любое рассуждение."
+    },
+    {
+      "id": "b1-m13-l2-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "l'avantage",
+          "right": "преимущество"
+        },
+        {
+          "id": "p2",
+          "left": "l'inconvénient",
+          "right": "недостаток"
+        },
+        {
+          "id": "p3",
+          "left": "l'ennui",
+          "right": "скука"
+        },
+        {
+          "id": "p4",
+          "left": "l'argument",
+          "right": "довод"
+        }
+      ],
+      "explanation_ru": "Ennui: скука, les ennuis: неприятности."
+    },
+    {
+      "id": "b1-m13-l2-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Я скучаю по тебе»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tu me manques."
+        },
+        {
+          "id": "b",
+          "text": "Je te manque."
+        },
+        {
+          "id": "c",
+          "text": "Je manque toi."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Буквально «ты мне недостаёшь»."
+    },
+    {
+      "id": "b1-m13-l2-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "D'une {1}, c'est cher ; d'autre {2}, c'est loin.",
+      "text_ru": "С одной стороны, это дорого, с другой, далеко.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "part"
+        },
+        {
+          "id": "b",
+          "text": "part"
+        },
+        {
+          "id": "c",
+          "text": "partie"
+        },
+        {
+          "id": "d",
+          "text": "côté"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "D'une part… d'autre part…."
+    },
+    {
+      "id": "b1-m13-l2-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Cela {1} {2} votre budget.",
+      "text_ru": "Это зависит от вашего бюджета.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "dépend"
+        },
+        {
+          "id": "b",
+          "text": "du prix et de"
+        },
+        {
+          "id": "c",
+          "text": "dépendre"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Dépendre de."
+    },
+    {
+      "id": "b1-m13-l2-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Vivre может быть подлежащим.",
+      "answer": true,
+      "explanation_ru": "Vivre en ville coûte cher."
+    },
+    {
+      "id": "b1-m13-l2-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "L'appartement est petit ; ___, il est clair. (зато)",
+      "options": [
+        {
+          "id": "a",
+          "text": "en revanche"
+        },
+        {
+          "id": "b",
+          "text": "donc"
+        },
+        {
+          "id": "c",
+          "text": "car"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Плюс против минуса."
+    },
+    {
+      "id": "b1-m13-l2-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "On habite ___ ville.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "dans"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "En ville, но à la campagne."
+    },
+    {
+      "id": "b1-m13-l2-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle est malade ; elle ne viendra ___ pas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "donc"
+        },
+        {
+          "id": "b",
+          "text": "car"
+        },
+        {
+          "id": "c",
+          "text": "comme"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Следствие: donc."
+    },
+    {
+      "id": "b1-m13-l2-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mes enfants me ___. (скучаю по детям)",
+      "options": [
+        {
+          "id": "a",
+          "text": "manquent"
+        },
+        {
+          "id": "b",
+          "text": "manque"
+        },
+        {
+          "id": "c",
+          "text": "manquons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Подлежащее les enfants."
+    },
+    {
+      "id": "b1-m13-l2-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il travaille beaucoup, ___ sa sœur ne fait rien.",
+      "options": [
+        {
+          "id": "a",
+          "text": "alors que"
+        },
+        {
+          "id": "b",
+          "text": "parce que"
+        },
+        {
+          "id": "c",
+          "text": "donc"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Сопоставление."
+    },
+    {
+      "id": "b1-m13-l2-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___, il fait beau ; de plus, c'est gratuit.",
+      "options": [
+        {
+          "id": "a",
+          "text": "D'abord"
+        },
+        {
+          "id": "b",
+          "text": "Pourtant"
+        },
+        {
+          "id": "c",
+          "text": "Car"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Первый довод."
+    },
+    {
+      "id": "b1-m13-l2-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} je n'ai pas de voiture, je {2} le bus.",
+      "text_ru": "Так как у меня нет машины, я езжу на автобусе.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Comme"
+        },
+        {
+          "id": "b",
+          "text": "prends"
+        },
+        {
+          "id": "c",
+          "text": "Car"
+        },
+        {
+          "id": "d",
+          "text": "prend"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Comme в начале."
+    },
+    {
+      "id": "b1-m13-l2-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il {1} une chaise : nous sommes {2}.",
+      "text_ru": "Не хватает стула: нас пятеро.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "manque"
+        },
+        {
+          "id": "b",
+          "text": "cinq"
+        },
+        {
+          "id": "c",
+          "text": "manques"
+        },
+        {
+          "id": "d",
+          "text": "quatre de"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Безличное il manque."
+    },
+    {
+      "id": "b1-m13-l2-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "La ville a des {1}, mais aussi des {2}.",
+      "text_ru": "У города есть преимущества, но есть и недостатки.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "avantages"
+        },
+        {
+          "id": "b",
+          "text": "inconvénients"
+        },
+        {
+          "id": "c",
+          "text": "arguments pour"
+        },
+        {
+          "id": "d",
+          "text": "avantage"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Пара слов для любого спора."
+    },
+    {
+      "id": "b1-m13-l2-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините начало и конец.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Il fait froid,",
+          "right": "donc je mets un manteau."
+        },
+        {
+          "id": "p2",
+          "left": "Je mets un manteau,",
+          "right": "car il fait froid."
+        },
+        {
+          "id": "p3",
+          "left": "Il fait froid,  pourtant",
+          "right": "je sors sans manteau."
+        },
+        {
+          "id": "p4",
+          "left": "Comme il fait froid,",
+          "right": "je mets un manteau et des gants."
+        }
+      ],
+      "explanation_ru": "Одна ситуация, четыре связки."
+    },
+    {
+      "id": "b1-m13-l2-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Car можно поставить в начало фразы.",
+      "answer": false,
+      "explanation_ru": "В начале: comme."
+    },
+    {
+      "id": "b1-m13-l2-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Pourtant означает «поэтому».",
+      "answer": false,
+      "explanation_ru": "«И всё же»."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "b1-m13-l2-q011",
+      "b1-m13-l2-q012",
+      "b1-m13-l2-q013",
+      "b1-m13-l2-q014",
+      "b1-m13-l2-q015",
+      "b1-m13-l2-q016",
+      "b1-m13-l2-q017",
+      "b1-m13-l2-q018",
+      "b1-m13-l2-q019",
+      "b1-m13-l2-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "b1-m13-l2-q031",
+          "b1-m13-l2-q032",
+          "b1-m13-l2-q033",
+          "b1-m13-l2-q034",
+          "b1-m13-l2-q035",
+          "b1-m13-l2-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "b1-m13-l2-q037",
+          "b1-m13-l2-q038",
+          "b1-m13-l2-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "b1-m13-l2-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "b1-m13-l2-q041",
+          "b1-m13-l2-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

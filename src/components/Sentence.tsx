@@ -15,7 +15,7 @@ const POS: Record<Lemma['pos'], string> = {
 };
 const UNIT: Record<Unit['type'], string> = {
   reflexive: 'возвратный глагол', negation: 'отрицание', compound_tense: 'составное время',
-  near_future: 'ближайшее будущее', expression: 'устойчивое выражение',
+  near_future: 'ближайшее будущее', passive: 'пассив', expression: 'устойчивое выражение',
 };
 const GENDER = { m: 'мужской род', f: 'женский род' };
 const NUMBER = { sg: 'единственное число', pl: 'множественное число' };
@@ -25,7 +25,7 @@ export function lemmaFacts(l: Lemma, t?: Token): string {
   if (l.pos === 'noun') {
     // Étudiante в тексте женского рода, хотя словарная форма étudiant мужского.
     const feminine = t && l.feminine && t.surface.toLowerCase() === l.feminine;
-    facts.push(GENDER[feminine ? 'f' : l.gender!]);
+    facts.push(GENDER[t?.gender ?? (feminine ? 'f' : l.gender!)]);
     if (t?.number) facts.push(NUMBER[t.number]);
   }
   if (l.pos === 'verb') facts.push(`инфинитив ${l.lemma}`, `${l.verb_group}-я группа`);
@@ -45,13 +45,8 @@ export function ClickableSentence({ sentence, lessonId }: { sentence: Sentence; 
   tokens.forEach((t, i) => { if (i && tokens[i - 1]!.glue_next) groups.at(-1)!.push(t); else groups.push([t]); });
   const unitOf = (t: Token) => units.find(u => u.token_ids.includes(t.token_id));
 
-  /** Запись диктора есть только у словарной формы: suis или étudiante звучат иначе. */
-  const voiced = (t: Token) => {
-    const unit = unitOf(t), ids = unit?.lemma_ids ?? t.lemma_ids, text = spokenText(sentence, t);
-    return { text, lemmaId: ids.length === 1 && lexicon.get(ids[0]!)!.lemma === text ? ids[0] : undefined };
-  };
   // Файлы нужны заранее: на iPhone звук должен начаться сразу после нажатия, без ожидания сети.
-  useEffect(() => preload(tokens.filter(t => t.gloss_ru).map(t => { const v = voiced(t); return wordFile(v.lemmaId, v.text); })), [sentence]);
+  useEffect(() => preload(tokens.filter(t => t.gloss_ru).map(t => wordFile(spokenText(sentence, t)))), [sentence]);
   const open = (t: Token, el: HTMLElement) => {
     stop(); // текст встаёт на паузу, а слово звучит только по кнопке с динамиком
     opener.current = el;
@@ -75,11 +70,11 @@ export function ClickableSentence({ sentence, lessonId }: { sentence: Sentence; 
       })}</span>
       {gapAfter(group.at(-1)!, tokens[tokens.indexOf(group.at(-1)!) + 1])}
     </Fragment>)}
-    {target && <WordPopover key={target.id} target={target} sentence={sentence} voice={voiced(target.token)} lessonId={lessonId} onClose={close} />}
+    {target && <WordPopover key={target.id} target={target} sentence={sentence} voice={spokenText(sentence, target.token)} lessonId={lessonId} onClose={close} />}
   </span>;
 }
 
-function WordPopover({ target, voice, sentence, lessonId, onClose }: { target: Target; voice: { lemmaId: string | undefined; text: string }; sentence: Sentence; lessonId: string; onClose: (box: HTMLElement) => void }) {
+function WordPopover({ target, voice, sentence, lessonId, onClose }: { target: Target; voice: string; sentence: Sentence; lessonId: string; onClose: (box: HTMLElement) => void }) {
   const { token, unit, rect } = target;
   const profile = useProfile();
   const box = useRef<HTMLDivElement>(null);
@@ -141,12 +136,12 @@ function WordPopover({ target, voice, sentence, lessonId, onClose }: { target: T
     <div class="popover-head">
       <strong lang="fr">{title}</strong>
       {main?.ipa && isLemma && <span class="muted">[{main.ipa}]</span>}
-      <Speak lemmaId={voice.lemmaId} text={voice.text} />
+      <Speak text={voice} />
       <button type="button" class="icon close" aria-label="Закрыть" onClick={() => onClose(box.current!)}>×</button>
     </div>
     <p class="translation">{translation}</p>
     {unit && <p class="muted">{UNIT[unit.type]}</p>}
-    {contraction && <p class="muted">слитная форма: <span lang="fr">{title} = {lemmas.map(l => l.lemma).join(' + ')}</span></p>}
+    {contraction && <p class="muted">{token.surface.includes('-') ? 'из двух слов' : 'слитная форма'}: <span lang="fr">{title} = {lemmas.map(l => l.lemma).join(' + ')}</span></p>}
     {unit?.note_ru && <p>{unit.note_ru}</p>}
     {(unit || contraction) && <ul class="parts">
       {(unit ? parts : lemmas).map(p => {

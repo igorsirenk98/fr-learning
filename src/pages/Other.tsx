@@ -1,7 +1,7 @@
 import { useState } from 'preact/hooks';
 import { ImportButton } from './Profiles';
 import { Empty, Speak } from '../components/ui';
-import { findExercise, lessons, lexicon, sources, wordAudio } from '../content';
+import { findExercise, lessons, sources } from '../content';
 import { deleteProfile, exportProfile, listMistakes, listWords, removeWord, type Profile } from '../db';
 import { ExerciseView } from '../exercises/ExerciseView';
 import { play } from '../motion';
@@ -22,7 +22,7 @@ export function WordsPage() {
   return <main><h1>Мой словарь</h1>
     {!words.length && <Empty>Здесь появятся слова, которые вы добавите. Откройте введение к уроку и нажмите на слово в тексте.</Empty>}
     <ul class="vocabulary">{words.map(w => <li key={w.word_id}>
-      <Speak lemmaId={w.lemma_ids.length === 1 ? w.lemma_ids[0] : undefined} text={w.word} />
+      <Speak text={w.word} />
       <div><p><b lang="fr">{w.word}</b> {w.translation_ru}</p>
         <p class="example"><span><span lang="fr">{w.context}</span><br /><span class="muted">{w.context_ru}</span></span></p>
         <p class="muted small"><a href={`#/lesson/${w.lesson_id}`}>{lessons.get(w.lesson_id)?.title_ru ?? w.lesson_id}</a></p></div>
@@ -54,10 +54,6 @@ export function SourcesPage() {
       <h3><a href={s.url} target="_blank" rel="noreferrer">{s.name}</a></h3><p>{s.author}</p><p>{s.use_ru}</p>
       <p class="muted">Лицензия: <a href={s.license_url} target="_blank" rel="noreferrer">{s.license}</a></p></li>)}</ul>
     <p>Словарные данные и озвучка на этом сайте распространяются на условиях CC BY-SA 4.0.</p>
-    <h2>Записи слов Lingua Libre</h2>
-    <table><thead><tr><th>Слово</th><th>Диктор</th><th>Лицензия</th></tr></thead><tbody>{Object.entries(wordAudio).map(([id, a]) =>
-      <tr key={id}><td lang="fr"><a href={a.source_url} target="_blank" rel="noreferrer">{lexicon.get(id)?.lemma ?? id}</a></td><td>{a.speaker}</td>
-        <td>{a.license_url ? <a href={a.license_url} target="_blank" rel="noreferrer">{a.license}</a> : a.license}</td></tr>)}</tbody></table>
   </main>;
 }
 

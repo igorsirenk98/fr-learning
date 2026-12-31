@@ -1,0 +1,2548 @@
+{
+  "schema_version": 1,
+  "id": "a2-m10-l4",
+  "title_ru": "Я ему звоню",
+  "title_fr": "Je lui téléphone",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m10-l4-s01",
+        "translation_ru": "Мои родители живут во Львове, и я звоню им каждое воскресенье.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "parents",
+            "lemma_ids": [
+              "parents-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "родители"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "habitent",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "живут"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "Lviv",
+            "lemma_ids": [],
+            "gloss_ru": "Львов"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "leur",
+            "lemma_ids": [
+              "leur-pron"
+            ],
+            "gloss_ru": "им"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "téléphone",
+            "lemma_ids": [
+              "téléphone-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "телефон"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "chaque",
+            "lemma_ids": [
+              "chaque-det"
+            ],
+            "gloss_ru": "каждый"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "dimanche",
+            "lemma_ids": [
+              "dimanche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "воскресенье",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Leur «им»: téléphoner à quelqu'un, «звонить кому».",
+        "audio": "audio/dialogues/a2-m10-l4/s01.mp3"
+      },
+      {
+        "id": "a2-m10-l4-s02",
+        "translation_ru": "Маме на следующей неделе исполняется шестьдесят.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "mère",
+            "lemma_ids": [
+              "mère-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мать"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "soixante",
+            "lemma_ids": [
+              "soixante-num"
+            ],
+            "gloss_ru": "шестьдесят"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "semaine",
+            "lemma_ids": [
+              "semaine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "неделя"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "prochaine",
+            "lemma_ids": [
+              "prochain-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "следующая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t3",
+              "s02-t4",
+              "s02-t5"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "soixante-num",
+              "an-noun"
+            ],
+            "gloss_ru": "(возраст) шестьдесят лет"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l4/s02.mp3"
+      },
+      {
+        "id": "a2-m10-l4-s03",
+        "translation_ru": "Я уже отправила ей посылку.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "déjà",
+            "lemma_ids": [
+              "déjà-adv"
+            ],
+            "gloss_ru": "уже"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "envoyé",
+            "lemma_ids": [
+              "envoyer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "отправила"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "colis",
+            "lemma_ids": [
+              "colis-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "посылка",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s03-t3",
+              "s03-t5"
+            ],
+            "lemma_ids": [
+              "envoyer-verb"
+            ],
+            "gloss_ru": "отправила"
+          }
+        ],
+        "note_ru": "Lui это и «ему», и «ей». Кому именно, ясно из разговора.",
+        "audio": "audio/dialogues/a2-m10-l4/s03.mp3"
+      },
+      {
+        "id": "a2-m10-l4-s04",
+        "translation_ru": "Я дарю ей шарф и книгу рецептов.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "offre",
+            "lemma_ids": [
+              "offrir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "дарю"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "écharpe",
+            "lemma_ids": [
+              "écharpe-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "шарф"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "livre",
+            "lemma_ids": [
+              "livre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "книга"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "recettes",
+            "lemma_ids": [
+              "recette-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "рецепты",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l4/s04.mp3"
+      },
+      {
+        "id": "a2-m10-l4-s05",
+        "translation_ru": "Папа? Ему я пишу открытку, потому что он любит письма.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "père",
+            "lemma_ids": [
+              "père-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "отец"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "écris",
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "пишу"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "carte",
+            "lemma_ids": [
+              "carte-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "карта",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "parce",
+            "lemma_ids": [
+              "parce-adv"
+            ],
+            "gloss_ru": "потому (в parce que)"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "aime",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "любит"
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": "lettres",
+            "lemma_ids": [
+              "lettre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "письма",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t10",
+              "s05-t11"
+            ],
+            "lemma_ids": [
+              "parce-adv",
+              "que-pron"
+            ],
+            "gloss_ru": "потому что"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l4/s05.mp3"
+      },
+      {
+        "id": "a2-m10-l4-s06",
+        "translation_ru": "Они всегда отвечают мне по телефону, никогда письмом!",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Ils",
+            "lemma_ids": [
+              "ils-pron"
+            ],
+            "gloss_ru": "они"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "répondent",
+            "lemma_ids": [
+              "répondre-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "отвечают"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "toujours",
+            "lemma_ids": [
+              "toujours-adv"
+            ],
+            "gloss_ru": "всегда"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "téléphone",
+            "lemma_ids": [
+              "téléphone-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "телефон",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "jamais",
+            "lemma_ids": [
+              "jamais-adv"
+            ],
+            "gloss_ru": "никогда"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "lettre",
+            "lemma_ids": [
+              "lettre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "письмо"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l4/s06.mp3"
+      },
+      {
+        "id": "a2-m10-l4-s07",
+        "translation_ru": "А мои дети показывают им свои рисунки на экране.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "leur",
+            "lemma_ids": [
+              "leur-pron"
+            ],
+            "gloss_ru": "им"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "montrent",
+            "lemma_ids": [
+              "montrer-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "показывают"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "leurs",
+            "lemma_ids": [
+              "leur-det"
+            ],
+            "gloss_ru": "их"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "dessins",
+            "lemma_ids": [
+              "dessin-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "рисования"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "écran",
+            "lemma_ids": [
+              "écran-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "экран",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Два разных leur: leur montrent «им показывают», leurs dessins «их рисунки».",
+        "audio": "audio/dialogues/a2-m10-l4/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "donner-verb",
+        "example_fr": "Est-ce que je peux vous donner une autre chambre ?",
+        "example_ru": "Можно дать вам другой номер?",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-donner-verb.mp3"
+      },
+      {
+        "lemma_id": "offrir-verb",
+        "example_fr": "Et nous vous offrons le petit déjeuner.",
+        "example_ru": "И завтрак за наш счёт.",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-offrir-verb.mp3"
+      },
+      {
+        "lemma_id": "envoyer-verb",
+        "example_fr": "Je lui ai déjà envoyé un colis.",
+        "example_ru": "Я уже отправила ей посылку.",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-envoyer-verb.mp3"
+      },
+      {
+        "lemma_id": "montrer-verb",
+        "example_fr": "Venez, je vous montre l'endroit où on garde les vélos.",
+        "example_ru": "Пойдёмте, покажу вам место, где держат велосипеды.",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-montrer-verb.mp3"
+      },
+      {
+        "lemma_id": "répondre-verb",
+        "example_fr": "Ils me répondent toujours par téléphone, jamais par lettre !",
+        "example_ru": "Они всегда отвечают мне по телефону, никогда письмом!",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-repondre-verb.mp3"
+      },
+      {
+        "lemma_id": "demander-verb",
+        "example_fr": "Et surtout, soyez patient : la santé demande du temps.",
+        "example_ru": "И главное, будьте терпеливы: здоровье требует времени.",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-demander-verb.mp3"
+      },
+      {
+        "lemma_id": "téléphoner-verb",
+        "example_fr": "D'habitude, je téléphone à ma mère tous les jours.",
+        "example_ru": "Обычно я звоню маме каждый день.",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-telephoner-verb.mp3"
+      },
+      {
+        "lemma_id": "écrire-verb",
+        "example_fr": "Marc écrit un message à Oksana.",
+        "example_ru": "Марк пишет Оксане сообщение.",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-ecrire-verb.mp3"
+      },
+      {
+        "lemma_id": "prêter-verb",
+        "example_fr": "Tu peux me prêter ton vélo ?",
+        "example_ru": "Можешь одолжить мне велосипед?",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-preter-verb.mp3"
+      },
+      {
+        "lemma_id": "rendre-verb",
+        "example_fr": "Alors, rends-lui son vélo !",
+        "example_ru": "Так верни ей велосипед!",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-rendre-verb.mp3"
+      },
+      {
+        "lemma_id": "plaire-verb",
+        "example_fr": "Ce cadeau lui plaît.",
+        "example_ru": "Этот подарок ему нравится.",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-plaire-verb.mp3"
+      },
+      {
+        "lemma_id": "cadeau-noun",
+        "example_fr": "C'est un cadeau.",
+        "example_ru": "Это подарок.",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-cadeau-noun.mp3"
+      },
+      {
+        "lemma_id": "colis-noun",
+        "example_fr": "Je lui ai déjà envoyé un colis.",
+        "example_ru": "Я уже отправила ей посылку.",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-colis-noun.mp3"
+      },
+      {
+        "lemma_id": "anniversaire-noun",
+        "example_fr": "Alors, bon anniversaire, Lucas !",
+        "example_ru": "Тогда с днём рождения, Люка!",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-anniversaire-noun.mp3"
+      },
+      {
+        "lemma_id": "mot-noun",
+        "example_fr": "J'ai commencé avec des mots faciles : bonjour, merci, un café.",
+        "example_ru": "Я начала с простых слов: здравствуйте, спасибо, кофе.",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-mot-noun.mp3"
+      },
+      {
+        "lemma_id": "remercier-verb",
+        "example_fr": "Et il ne m'a pas remercié !",
+        "example_ru": "И он меня не поблагодарил!",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-remercier-verb.mp3"
+      },
+      {
+        "lemma_id": "conseiller-verb",
+        "example_fr": "Elle va te conseiller.",
+        "example_ru": "Она тебе посоветует.",
+        "example_audio": "audio/dialogues/a2-m10-l4/ex-conseiller-verb.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m10-l4-g01",
+        "title_ru": "Lui и leur: кому?",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "Je parle à Paul.",
+                "Je lui parle.",
+                "Я с ним говорю."
+              ],
+              [
+                "Je parle à Marie.",
+                "Je lui parle.",
+                "Я с ней говорю."
+              ],
+              [
+                "Je parle à mes amis.",
+                "Je leur parle.",
+                "Я с ними говорю."
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Me, te, nous, vous одинаковы для «меня» и «мне»: il me voit, il me parle."
+          }
+        ]
+      },
+      {
+        "id": "a2-m10-l4-g02",
+        "title_ru": "Le или lui? Смотрите на предлог",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "téléphoner à, parler à, écrire à",
+                "lui, leur",
+                "Je lui téléphone."
+              ],
+              [
+                "regarder, écouter, aider, attendre, remercier",
+                "le, la, les",
+                "Je l'aide."
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Ловушки для нас: aider (помогать кому) и remercier требуют le, la, les, а téléphoner требует lui."
+          }
+        ]
+      },
+      {
+        "id": "a2-m10-l4-g03",
+        "title_ru": "Два местоимения вместе",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Il me le donne.",
+                "ru": "Он мне его даёт."
+              },
+              {
+                "fr": "Je le lui donne.",
+                "ru": "Я ему его даю."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Сначала me, te, nous, vous, потом le, la, les, потом lui, leur."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Подарок и письмо",
+    "lines": [
+      {
+        "id": "a2-m10-l4-d01",
+        "translation_ru": "Скоро день рождения Мыколы. Что мы ему подарим?",
+        "speaker": "Леа",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "bientôt",
+            "lemma_ids": [
+              "bientôt-adv"
+            ],
+            "gloss_ru": "скоро"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "anniversaire",
+            "lemma_ids": [
+              "anniversaire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день рождения"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "Mykola",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "Qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d01-t13",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "d01-t14",
+            "surface": "offre",
+            "lemma_ids": [
+              "offrir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "дарит"
+          },
+          {
+            "token_id": "d01-t15",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t9",
+              "d01-t10",
+              "d01-t11"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "что"
+          },
+          {
+            "unit_id": "d01-u2",
+            "type": "expression",
+            "token_ids": [
+              "d01-t1",
+              "d01-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l4/d01.mp3"
+      },
+      {
+        "id": "a2-m10-l4-d02",
+        "translation_ru": "Можно подарить ему книгу.",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "peut",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "может"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "offrir",
+            "lemma_ids": [
+              "offrir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "дарить"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "livre",
+            "lemma_ids": [
+              "livre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "книга",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l4/d02.mp3"
+      },
+      {
+        "id": "a2-m10-l4-d03",
+        "translation_ru": "Ты уже дарил ему книгу в прошлом году.",
+        "speaker": "Леа",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "as",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "имеешь"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "déjà",
+            "lemma_ids": [
+              "déjà-adv"
+            ],
+            "gloss_ru": "уже"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "offert",
+            "lemma_ids": [
+              "offrir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "подарил"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "livre",
+            "lemma_ids": [
+              "livre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "книга"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "année",
+            "lemma_ids": [
+              "année-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "год"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "dernière",
+            "lemma_ids": [
+              "dernier-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "последняя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d03-t3",
+              "d03-t5"
+            ],
+            "lemma_ids": [
+              "offrir-verb"
+            ],
+            "gloss_ru": "подарил"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l4/d03.mp3"
+      },
+      {
+        "id": "a2-m10-l4-d04",
+        "translation_ru": "Правда. И он меня не поблагодарил!",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "vrai",
+            "lemma_ids": [
+              "vrai-adj"
+            ],
+            "gloss_ru": "правда",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "remercié",
+            "lemma_ids": [
+              "remercier-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "поблагодарил"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t1",
+              "d04-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          },
+          {
+            "unit_id": "d04-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d04-t7",
+              "d04-t9",
+              "d04-t10",
+              "d04-t11"
+            ],
+            "lemma_ids": [
+              "remercier-verb"
+            ],
+            "gloss_ru": "не поблагодарил"
+          }
+        ],
+        "note_ru": "Remercier quelqu'un: прямое дополнение, поэтому le remercier, а не lui.",
+        "audio": "audio/dialogues/a2-m10-l4/d04.mp3"
+      },
+      {
+        "id": "a2-m10-l4-d05",
+        "translation_ru": "Спроси у его жены. Она тебе посоветует.",
+        "speaker": "Леа",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Demande",
+            "lemma_ids": [
+              "demander-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "требуй"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "sa",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "femme",
+            "lemma_ids": [
+              "femme-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "женщина",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "te",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "тебе, тебя"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "conseiller",
+            "lemma_ids": [
+              "conseiller-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "советовать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "near_future",
+            "token_ids": [
+              "d05-t7",
+              "d05-t9"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "conseiller-verb"
+            ],
+            "gloss_ru": "посоветует"
+          }
+        ],
+        "note_ru": "«Спросить у кого»: demander à quelqu'un.",
+        "audio": "audio/dialogues/a2-m10-l4/d05.mp3"
+      },
+      {
+        "id": "a2-m10-l4-d06",
+        "translation_ru": "Я с ней больше не разговариваю: я не вернул ей велосипед…",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "parle",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "говорю"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "больше"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "rendu",
+            "lemma_ids": [
+              "rendre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "вернул"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": "vélo",
+            "lemma_ids": [
+              "vélo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "велосипед",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t15",
+            "surface": "…",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "negation",
+            "token_ids": [
+              "d06-t2",
+              "d06-t4",
+              "d06-t5"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "parler-verb",
+              "plus-adv"
+            ],
+            "gloss_ru": "больше не говорю"
+          },
+          {
+            "unit_id": "d06-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d06-t8",
+              "d06-t10",
+              "d06-t11",
+              "d06-t12"
+            ],
+            "lemma_ids": [
+              "rendre-verb"
+            ],
+            "gloss_ru": "не вернул"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l4/d06.mp3"
+      },
+      {
+        "id": "a2-m10-l4-d07",
+        "translation_ru": "Так верни ей велосипед! Ей будет приятно.",
+        "speaker": "Леа",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "rends-lui",
+            "lemma_ids": [
+              "rendre-verb",
+              "lui-pron"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "возвращай",
+            "note_ru": "Повелительная форма: местоимение стоит после глагола, через дефис."
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "vélo",
+            "lemma_ids": [
+              "vélo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "велосипед"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "Ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "fera",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "futur simple, il",
+            "gloss_ru": "доставит"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "plaisir",
+            "lemma_ids": [
+              "plaisir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "удовольствие",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l4/d07.mp3"
+      },
+      {
+        "id": "a2-m10-l4-d08",
+        "translation_ru": "Хорошая идея. Подарок для всей семьи!",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "idée",
+            "lemma_ids": [
+              "idée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "идея",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "cadeau",
+            "lemma_ids": [
+              "cadeau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "подарок"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "toute",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "вся",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "famille",
+            "lemma_ids": [
+              "famille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "семья"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t4",
+              "d08-t5"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l4/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m10-l4-q001",
+      "a2-m10-l4-q002",
+      "a2-m10-l4-q003",
+      "a2-m10-l4-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m10-l4-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что Андрий предлагает подарить?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Книгу"
+        },
+        {
+          "id": "b",
+          "text": "Велосипед"
+        },
+        {
+          "id": "c",
+          "text": "Духи"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« On peut lui offrir un livre. »"
+    },
+    {
+      "id": "a2-m10-l4-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Почему это плохая идея?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Уже дарил в прошлом году"
+        },
+        {
+          "id": "b",
+          "text": "Мыкола не читает"
+        },
+        {
+          "id": "c",
+          "text": "Это дорого"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Tu lui as déjà offert un livre l'année dernière. »"
+    },
+    {
+      "id": "a2-m10-l4-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Почему он не говорит с женой Мыколы?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Не вернул велосипед"
+        },
+        {
+          "id": "b",
+          "text": "Забыл её имя"
+        },
+        {
+          "id": "c",
+          "text": "Она уехала"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je ne lui ai pas rendu son vélo. »"
+    },
+    {
+      "id": "a2-m10-l4-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Мыкола поблагодарил за прошлый подарок.",
+      "answer": false,
+      "explanation_ru": "« Il ne m'a pas remercié ! »"
+    },
+    {
+      "id": "a2-m10-l4-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je téléphone à ma mère : je ___ téléphone.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lui"
+        },
+        {
+          "id": "b",
+          "text": "la"
+        },
+        {
+          "id": "c",
+          "text": "leur"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Кому: lui."
+    },
+    {
+      "id": "a2-m10-l4-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'écris à mes amis : je ___ écris.",
+      "options": [
+        {
+          "id": "a",
+          "text": "leur"
+        },
+        {
+          "id": "b",
+          "text": "les"
+        },
+        {
+          "id": "c",
+          "text": "lui"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Им: leur."
+    },
+    {
+      "id": "a2-m10-l4-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'aide mon frère : je ___ aide.",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'"
+        },
+        {
+          "id": "b",
+          "text": "lui"
+        },
+        {
+          "id": "c",
+          "text": "le lui"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Aider quelqu'un: прямое дополнение."
+    },
+    {
+      "id": "a2-m10-l4-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'attends Marie : je ___ attends.",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'"
+        },
+        {
+          "id": "b",
+          "text": "lui"
+        },
+        {
+          "id": "c",
+          "text": "leur"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Attendre quelqu'un."
+    },
+    {
+      "id": "a2-m10-l4-q015",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините фразу с заменой.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Je parle à Marc.",
+          "right": "Je lui parle."
+        },
+        {
+          "id": "p2",
+          "left": "Je parle à mes sœurs.",
+          "right": "Je leur parle."
+        },
+        {
+          "id": "p3",
+          "left": "J'écoute Marc.",
+          "right": "Je l'écoute."
+        },
+        {
+          "id": "p4",
+          "left": "J'écoute mes sœurs.",
+          "right": "Je les écoute."
+        }
+      ],
+      "explanation_ru": "À + человек: lui, leur."
+    },
+    {
+      "id": "a2-m10-l4-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Tu {1} as {2} ? — Oui, à Paul.",
+      "text_ru": "Ты ему ответил? — Да, Полю.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "lui"
+        },
+        {
+          "id": "b",
+          "text": "répondu"
+        },
+        {
+          "id": "c",
+          "text": "l'"
+        },
+        {
+          "id": "d",
+          "text": "répondre"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Répondre à."
+    },
+    {
+      "id": "a2-m10-l4-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Rends-___ son livre ! (ему)",
+      "options": [
+        {
+          "id": "a",
+          "text": "lui"
+        },
+        {
+          "id": "b",
+          "text": "le"
+        },
+        {
+          "id": "c",
+          "text": "il"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Приказ: глагол + lui."
+    },
+    {
+      "id": "a2-m10-l4-q018",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le colis",
+          "right": "посылка"
+        },
+        {
+          "id": "p2",
+          "left": "le cadeau",
+          "right": "подарок"
+        },
+        {
+          "id": "p3",
+          "left": "envoyer",
+          "right": "отправлять"
+        },
+        {
+          "id": "p4",
+          "left": "rendre",
+          "right": "возвращать"
+        },
+        {
+          "id": "p5",
+          "left": "prêter",
+          "right": "одалживать"
+        }
+      ],
+      "explanation_ru": "Offrir: дарить, donner: давать."
+    },
+    {
+      "id": "a2-m10-l4-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je ne {1} ai {2} dit.",
+      "text_ru": "Я им ничего не сказал.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "leur"
+        },
+        {
+          "id": "b",
+          "text": "rien"
+        },
+        {
+          "id": "c",
+          "text": "les"
+        },
+        {
+          "id": "d",
+          "text": "jamais de"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Dire à quelqu'un."
+    },
+    {
+      "id": "a2-m10-l4-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Рассказчица отправила маме посылку.",
+      "answer": true,
+      "explanation_ru": "« Je lui ai déjà envoyé un colis. »"
+    },
+    {
+      "id": "a2-m10-l4-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mes voisins ? Je ___ parle souvent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "leur"
+        },
+        {
+          "id": "b",
+          "text": "les"
+        },
+        {
+          "id": "c",
+          "text": "lui"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Parler à: leur."
+    },
+    {
+      "id": "a2-m10-l4-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mon chef ? Je ___ écoute.",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'"
+        },
+        {
+          "id": "b",
+          "text": "lui"
+        },
+        {
+          "id": "c",
+          "text": "leur"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Écouter quelqu'un."
+    },
+    {
+      "id": "a2-m10-l4-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ce film ___ plaît. (им)",
+      "options": [
+        {
+          "id": "a",
+          "text": "leur"
+        },
+        {
+          "id": "b",
+          "text": "les"
+        },
+        {
+          "id": "c",
+          "text": "lui"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Plaire à: leur."
+    },
+    {
+      "id": "a2-m10-l4-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu peux ___ prêter ton vélo ? (мне)",
+      "options": [
+        {
+          "id": "a",
+          "text": "me"
+        },
+        {
+          "id": "b",
+          "text": "moi"
+        },
+        {
+          "id": "c",
+          "text": "m'"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед инфинитивом: me."
+    },
+    {
+      "id": "a2-m10-l4-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il ___ donne. (мне его)",
+      "options": [
+        {
+          "id": "a",
+          "text": "me le"
+        },
+        {
+          "id": "b",
+          "text": "le me"
+        },
+        {
+          "id": "c",
+          "text": "lui me"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Порядок: me, потом le."
+    },
+    {
+      "id": "a2-m10-l4-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ___ remercie beaucoup, madame.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vous"
+        },
+        {
+          "id": "b",
+          "text": "lui"
+        },
+        {
+          "id": "c",
+          "text": "leur"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Je vous remercie."
+    },
+    {
+      "id": "a2-m10-l4-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1}-lui la vérité{правду} et {2}-lui pardon{прощения}.",
+      "text_ru": "Скажи ему правду и попроси у него прощения.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Dis"
+        },
+        {
+          "id": "b",
+          "text": "demande"
+        },
+        {
+          "id": "c",
+          "text": "Dit"
+        },
+        {
+          "id": "d",
+          "text": "demandes"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Форма tu."
+    },
+    {
+      "id": "a2-m10-l4-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} ai envoyé un colis et ils {2} ont remercié.",
+      "text_ru": "Я отправил им посылку, и они меня поблагодарили.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "leur"
+        },
+        {
+          "id": "b",
+          "text": "m'"
+        },
+        {
+          "id": "c",
+          "text": "les"
+        },
+        {
+          "id": "d",
+          "text": "me"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Envoyer à, remercier quelqu'un."
+    },
+    {
+      "id": "a2-m10-l4-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ma sœur ? Je {1} vois samedi et je {2} offre des fleurs.",
+      "text_ru": "Сестра? Я увижу её в субботу и подарю ей цветы.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "la"
+        },
+        {
+          "id": "b",
+          "text": "lui"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        },
+        {
+          "id": "d",
+          "text": "leur"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Voir quelqu'un, offrir à."
+    },
+    {
+      "id": "a2-m10-l4-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините глагол с местоимением.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "aider",
+          "right": "je l'aide"
+        },
+        {
+          "id": "p2",
+          "left": "téléphoner",
+          "right": "je lui téléphone"
+        },
+        {
+          "id": "p3",
+          "left": "attendre",
+          "right": "je l'attends (долго)"
+        },
+        {
+          "id": "p4",
+          "left": "répondre",
+          "right": "je lui réponds"
+        }
+      ],
+      "explanation_ru": "Запоминайте вместе."
+    },
+    {
+      "id": "a2-m10-l4-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Lui значит и «ему», и «ей».",
+      "answer": true,
+      "explanation_ru": "Je lui parle: с ним или с ней."
+    },
+    {
+      "id": "a2-m10-l4-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Je lui aide правильная фраза.",
+      "answer": false,
+      "explanation_ru": "Je l'aide."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m10-l4-q011",
+      "a2-m10-l4-q012",
+      "a2-m10-l4-q013",
+      "a2-m10-l4-q014",
+      "a2-m10-l4-q015",
+      "a2-m10-l4-q016",
+      "a2-m10-l4-q017",
+      "a2-m10-l4-q018",
+      "a2-m10-l4-q019",
+      "a2-m10-l4-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m10-l4-q031",
+          "a2-m10-l4-q032",
+          "a2-m10-l4-q033",
+          "a2-m10-l4-q034",
+          "a2-m10-l4-q035",
+          "a2-m10-l4-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l4-q037",
+          "a2-m10-l4-q038",
+          "a2-m10-l4-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l4-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l4-q041",
+          "a2-m10-l4-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

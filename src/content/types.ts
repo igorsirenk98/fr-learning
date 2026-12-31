@@ -9,6 +9,8 @@ export interface Token {
   gloss_ru?: string;
   /** Число существительного в тексте. */
   number?: 'sg' | 'pl';
+  /** Род, если он виден только из контекста: une collègue. */
+  gender?: 'm' | 'f';
   /** Форма слова: «наст. время, je». */
   form_ru?: string;
   /** Пояснение к употреблению, например почему здесь de, а не une. */
@@ -18,7 +20,7 @@ export interface Token {
 }
 
 export type UnitType =
-  | 'reflexive' | 'negation' | 'compound_tense' | 'near_future' | 'expression';
+  | 'reflexive' | 'negation' | 'compound_tense' | 'near_future' | 'passive' | 'expression';
 
 /** Конструкция из нескольких токенов, не обязательно стоящих подряд. */
 export interface Unit {
@@ -35,6 +37,8 @@ export interface Sentence {
   translation_ru: string;
   tokens: Token[];
   units: Unit[];
+  /** Сноска «Обратите внимание» под текстом. */
+  note_ru?: string;
   audio?: string;
   voice?: Voice;
 }
@@ -44,6 +48,8 @@ export interface DialogueLine extends Sentence { speaker: string }
 
 export type GrammarBlock =
   | { type: 'text'; text_ru: string }
+  /** Короткая заметка «Обратите внимание». */
+  | { type: 'note'; text_ru: string }
   | { type: 'table'; rows: [string, string, string][] }
   | { type: 'examples'; items: { fr: string; ru: string }[] };
 
@@ -108,13 +114,12 @@ export interface Lemma {
   review_status: 'needs_review' | 'reviewed';
 }
 
-export interface WordAudio {
-  file: string; speaker: string; license: string; license_url: string; source_url: string;
-}
-
+/** У ненаписанного урока нет id: он виден в программе, но не открывается. */
+export interface PlannedLesson { id?: string; title_ru: string; topic_ru: string }
+export interface CourseModule { id: string; title_ru: string; topic_ru: string; lessons: PlannedLesson[] }
 export interface Course {
-  schema_version: 1;
-  levels: { id: string; title: string; modules: { id: string; title_ru: string; topic_ru: string; lesson_ids: string[] }[] }[];
+  schema_version: 2;
+  levels: { id: string; title: string; modules: CourseModule[] }[];
 }
 
 export interface Source {

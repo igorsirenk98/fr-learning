@@ -1,0 +1,2657 @@
+{
+  "schema_version": 1,
+  "id": "a1-m1-l4",
+  "title_ru": "Числа и анкета",
+  "title_fr": "Nombres et fiche d'inscription",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m1-l4-s01",
+        "translation_ru": "Олена заполняет анкету на курс французского.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Olena",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "remplit",
+            "lemma_ids": [
+              "remplir-verb"
+            ],
+            "gloss_ru": "заполняет",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "одна, какая-то",
+            "note_ru": "Неопределённый артикль женского рода."
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "fiche",
+            "lemma_ids": [
+              "fiche-noun"
+            ],
+            "gloss_ru": "анкету",
+            "number": "sg"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "на, для"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "один, какой-то",
+            "note_ru": "Неопределённый артикль мужского рода."
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "cours",
+            "lemma_ids": [
+              "cours-noun"
+            ],
+            "gloss_ru": "курс",
+            "number": "sg"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "(чего?)"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "français",
+            "lemma_ids": [
+              "français-noun"
+            ],
+            "gloss_ru": "французского",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l4/s01.mp3"
+      },
+      {
+        "id": "a1-m1-l4-s02",
+        "translation_ru": "Её фамилия Коваленко, её имя Олена.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "её"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "nom",
+            "lemma_ids": [
+              "nom-noun"
+            ],
+            "gloss_ru": "фамилия",
+            "number": "sg"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "Kovalenko",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "её"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "prénom",
+            "lemma_ids": [
+              "prénom-noun"
+            ],
+            "gloss_ru": "имя",
+            "number": "sg"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "Olena",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "В анкете nom это фамилия, а prénom имя. Их легко перепутать.",
+        "audio": "audio/dialogues/a1-m1-l4/s02.mp3"
+      },
+      {
+        "id": "a1-m1-l4-s03",
+        "translation_ru": "Ей сорок два года.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "gloss_ru": "имеет",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "quarante-deux",
+            "lemma_ids": [
+              "quarante-num",
+              "deux-num"
+            ],
+            "gloss_ru": "сорок два"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "gloss_ru": "года",
+            "number": "pl",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t2",
+              "s03-t3",
+              "s03-t4"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "quarante-num",
+              "deux-num",
+              "an-noun"
+            ],
+            "gloss_ru": "(ей) сорок два года"
+          }
+        ],
+        "note_ru": "Слово ans обязательно: «ей сорок два» по-французски без него сказать нельзя.",
+        "audio": "audio/dialogues/a1-m1-l4/s03.mp3"
+      },
+      {
+        "id": "a1-m1-l4-s04",
+        "translation_ru": "Она украинка, по профессии повар.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "ukrainienne",
+            "lemma_ids": [
+              "ukrainien-adj"
+            ],
+            "gloss_ru": "украинка",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "cuisinière",
+            "lemma_ids": [
+              "cuisinier-noun"
+            ],
+            "gloss_ru": "повар",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l4/s04.mp3"
+      },
+      {
+        "id": "a1-m1-l4-s05",
+        "translation_ru": "Её адрес: улица Виктора Гюго, 12, Лион.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "её"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "adresse",
+            "lemma_ids": [
+              "adresse-noun"
+            ],
+            "gloss_ru": "адрес",
+            "number": "sg"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "douze",
+            "lemma_ids": [
+              "douze-num"
+            ],
+            "gloss_ru": "двенадцать",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "rue",
+            "lemma_ids": [
+              "rue-noun"
+            ],
+            "gloss_ru": "улица",
+            "number": "sg"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "Victor-Hugo",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "Lyon",
+            "lemma_ids": [],
+            "gloss_ru": "Лион",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Сначала номер дома, потом улица. Adresse женского рода, но перед гласной говорят son, а не sa.",
+        "audio": "audio/dialogues/a1-m1-l4/s05.mp3"
+      },
+      {
+        "id": "a1-m1-l4-s06",
+        "translation_ru": "Её номер телефона начинается с ноль шесть.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "её"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "numéro",
+            "lemma_ids": [
+              "numéro-noun"
+            ],
+            "gloss_ru": "номер",
+            "number": "sg"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "(чего?)"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "téléphone",
+            "lemma_ids": [
+              "téléphone-noun"
+            ],
+            "gloss_ru": "телефона",
+            "number": "sg"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "commence",
+            "lemma_ids": [
+              "commencer-verb"
+            ],
+            "gloss_ru": "начинается",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "zéro",
+            "lemma_ids": [
+              "zéro-num"
+            ],
+            "gloss_ru": "ноль"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "six",
+            "lemma_ids": [
+              "six-num"
+            ],
+            "gloss_ru": "шесть",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Номера телефонов читают парами цифр: 06 12 15 это zéro six, douze, quinze. Мобильные начинаются с 06 или 07.",
+        "audio": "audio/dialogues/a1-m1-l4/s06.mp3"
+      },
+      {
+        "id": "a1-m1-l4-s07",
+        "translation_ru": "На её курсе пятнадцать студентов.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "на, в"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "её"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "cours",
+            "lemma_ids": [
+              "cours-noun"
+            ],
+            "gloss_ru": "курсе",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "(безличное) оно"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "там"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "quinze",
+            "lemma_ids": [
+              "quinze-num"
+            ],
+            "gloss_ru": "пятнадцать"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "étudiants",
+            "lemma_ids": [
+              "étudiant-noun"
+            ],
+            "gloss_ru": "студентов",
+            "number": "pl",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t5",
+              "s07-t6",
+              "s07-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется",
+            "note_ru": "Не меняется: il y a un étudiant, il y a quinze étudiants."
+          }
+        ],
+        "note_ru": "Il y a одинаково для одного и для многих. В разговоре часто звучит как [ja].",
+        "audio": "audio/dialogues/a1-m1-l4/s07.mp3"
+      },
+      {
+        "id": "a1-m1-l4-s08",
+        "translation_ru": "Преподавателю пятьдесят лет, и он очень приятный.",
+        "tokens": [
+          {
+            "token_id": "s08-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(определённый артикль)",
+            "note_ru": "Определённый артикль мужского рода: речь о чём-то известном."
+          },
+          {
+            "token_id": "s08-t2",
+            "surface": "professeur",
+            "lemma_ids": [
+              "professeur-noun"
+            ],
+            "gloss_ru": "преподаватель",
+            "number": "sg"
+          },
+          {
+            "token_id": "s08-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "gloss_ru": "имеет",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s08-t4",
+            "surface": "cinquante",
+            "lemma_ids": [
+              "cinquante-num"
+            ],
+            "gloss_ru": "пятьдесят"
+          },
+          {
+            "token_id": "s08-t5",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "gloss_ru": "лет",
+            "number": "pl"
+          },
+          {
+            "token_id": "s08-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s08-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s08-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "s08-t9",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "s08-t10",
+            "surface": "sympathique",
+            "lemma_ids": [
+              "sympathique-adj"
+            ],
+            "gloss_ru": "приятный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s08-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s08-u1",
+            "type": "expression",
+            "token_ids": [
+              "s08-t3",
+              "s08-t4",
+              "s08-t5"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "cinquante-num",
+              "an-noun"
+            ],
+            "gloss_ru": "(ему) пятьдесят лет"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l4/s08.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "zéro-num",
+        "example_fr": "Zéro six, douze, quinze.",
+        "example_ru": "Ноль шесть, двенадцать, пятнадцать.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-zero-num.mp3"
+      },
+      {
+        "lemma_id": "deux-num",
+        "example_fr": "J'ai deux frères.",
+        "example_ru": "У меня два брата.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-deux-num.mp3"
+      },
+      {
+        "lemma_id": "trois-num",
+        "example_fr": "J'ai trois sœurs.",
+        "example_ru": "У меня три сестры.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-trois-num.mp3"
+      },
+      {
+        "lemma_id": "quatre-num",
+        "example_fr": "Il a quatre livres.",
+        "example_ru": "У него четыре книги.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-quatre-num.mp3"
+      },
+      {
+        "lemma_id": "cinq-num",
+        "example_fr": "Nous avons cinq amis.",
+        "example_ru": "У нас пять друзей.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-cinq-num.mp3"
+      },
+      {
+        "lemma_id": "six-num",
+        "example_fr": "Mon numéro est le six.",
+        "example_ru": "Мой номер шесть.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-six-num.mp3"
+      },
+      {
+        "lemma_id": "sept-num",
+        "example_fr": "Il a sept ans.",
+        "example_ru": "Ему семь лет.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-sept-num.mp3"
+      },
+      {
+        "lemma_id": "huit-num",
+        "example_fr": "Elle a huit ans.",
+        "example_ru": "Ей восемь лет.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-huit-num.mp3"
+      },
+      {
+        "lemma_id": "neuf-num",
+        "example_fr": "J'ai neuf livres.",
+        "example_ru": "У меня девять книг.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-neuf-num.mp3"
+      },
+      {
+        "lemma_id": "dix-num",
+        "example_fr": "Il a dix ans.",
+        "example_ru": "Ему десять лет.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-dix-num.mp3"
+      },
+      {
+        "lemma_id": "onze-num",
+        "example_fr": "Elle a onze ans.",
+        "example_ru": "Ей одиннадцать лет.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-onze-num.mp3"
+      },
+      {
+        "lemma_id": "douze-num",
+        "example_fr": "J'habite douze, rue Pasteur.",
+        "example_ru": "Я живу на улице Пастера, 12.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-douze-num.mp3"
+      },
+      {
+        "lemma_id": "quinze-num",
+        "example_fr": "Il y a quinze étudiants.",
+        "example_ru": "Есть пятнадцать студентов.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-quinze-num.mp3"
+      },
+      {
+        "lemma_id": "seize-num",
+        "example_fr": "Mon frère a seize ans.",
+        "example_ru": "Моему брату шестнадцать лет.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-seize-num.mp3"
+      },
+      {
+        "lemma_id": "quarante-num",
+        "example_fr": "Elle a quarante ans.",
+        "example_ru": "Ей сорок лет.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-quarante-num.mp3"
+      },
+      {
+        "lemma_id": "cinquante-num",
+        "example_fr": "Il a cinquante ans.",
+        "example_ru": "Ему пятьдесят лет.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-cinquante-num.mp3"
+      },
+      {
+        "lemma_id": "soixante-num",
+        "example_fr": "Ma voisine a soixante ans.",
+        "example_ru": "Моей соседке шестьдесят лет.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-soixante-num.mp3"
+      },
+      {
+        "lemma_id": "fiche-noun",
+        "example_fr": "Elle remplit une fiche.",
+        "example_ru": "Она заполняет анкету.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-fiche-noun.mp3"
+      },
+      {
+        "lemma_id": "cours-noun",
+        "example_fr": "J'ai un cours de français.",
+        "example_ru": "У меня занятие по французскому.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-cours-noun.mp3"
+      },
+      {
+        "lemma_id": "adresse-noun",
+        "example_fr": "Voici mon adresse.",
+        "example_ru": "Вот мой адрес.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-adresse-noun.mp3"
+      },
+      {
+        "lemma_id": "rue-noun",
+        "example_fr": "La rue est petite.",
+        "example_ru": "Улица маленькая.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-rue-noun.mp3"
+      },
+      {
+        "lemma_id": "numéro-noun",
+        "example_fr": "Voici mon numéro de téléphone.",
+        "example_ru": "Вот мой номер телефона.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-numero-noun.mp3"
+      },
+      {
+        "lemma_id": "téléphone-noun",
+        "example_fr": "J'ai un téléphone.",
+        "example_ru": "У меня есть телефон.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-telephone-noun.mp3"
+      },
+      {
+        "lemma_id": "âge-noun",
+        "example_fr": "Quel âge avez-vous ?",
+        "example_ru": "Сколько вам лет?",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-age-noun.mp3"
+      },
+      {
+        "lemma_id": "profession-noun",
+        "example_fr": "Quelle est votre profession ?",
+        "example_ru": "Какая у вас профессия?",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-profession-noun.mp3"
+      },
+      {
+        "lemma_id": "carte-noun",
+        "example_fr": "Voici ma carte.",
+        "example_ru": "Вот моя карточка.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-carte-noun.mp3"
+      },
+      {
+        "lemma_id": "salle-noun",
+        "example_fr": "Le cours est dans la salle douze.",
+        "example_ru": "Занятие в аудитории двенадцать.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-salle-noun.mp3"
+      },
+      {
+        "lemma_id": "remplir-verb",
+        "example_fr": "Je remplis une fiche.",
+        "example_ru": "Я заполняю анкету.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-remplir-verb.mp3"
+      },
+      {
+        "lemma_id": "commencer-verb",
+        "example_fr": "Le cours commence maintenant.",
+        "example_ru": "Занятие начинается сейчас.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-commencer-verb.mp3"
+      },
+      {
+        "lemma_id": "sympathique-adj",
+        "example_fr": "Le professeur est sympathique.",
+        "example_ru": "Преподаватель приятный.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-sympathique-adj.mp3"
+      },
+      {
+        "lemma_id": "quel-det",
+        "example_fr": "Quel est votre nom ?",
+        "example_ru": "Как ваша фамилия?",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-quel-det.mp3"
+      },
+      {
+        "lemma_id": "votre-det",
+        "example_fr": "Quelle est votre adresse ?",
+        "example_ru": "Какой у вас адрес?",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-votre-det.mp3"
+      },
+      {
+        "lemma_id": "son-det",
+        "example_fr": "Son frère est médecin.",
+        "example_ru": "Его (её) брат врач.",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-son-det.mp3"
+      },
+      {
+        "lemma_id": "s-il-vous-plaît-intj",
+        "example_fr": "Votre nom, s'il vous plaît ?",
+        "example_ru": "Вашу фамилию, пожалуйста?",
+        "example_audio": "audio/dialogues/a1-m1-l4/ex-s-il-vous-plait-intj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m1-l4-g01",
+        "title_ru": "Числа до 69",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "zéro, un, deux, trois, quatre, cinq",
+                "ru": "0, 1, 2, 3, 4, 5"
+              },
+              {
+                "fr": "six, sept, huit, neuf, dix",
+                "ru": "6, 7, 8, 9, 10"
+              },
+              {
+                "fr": "onze, douze, treize, quatorze, quinze, seize",
+                "ru": "11, 12, 13, 14, 15, 16"
+              },
+              {
+                "fr": "dix-sept, dix-huit, dix-neuf",
+                "ru": "17, 18, 19"
+              },
+              {
+                "fr": "vingt, trente, quarante, cinquante, soixante",
+                "ru": "20, 30, 40, 50, 60"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text_ru": "Дальше просто складывайте: десятки, дефис, единицы. Только перед un вместо дефиса ставят et."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "vingt et un, vingt-deux",
+                "ru": "21, 22"
+              },
+              {
+                "fr": "quarante-cinq",
+                "ru": "45"
+              },
+              {
+                "fr": "soixante-neuf",
+                "ru": "69"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Не спутайте на слух: deux 2 и douze 12, trois 3 и treize 13, six 6 и seize 16."
+          }
+        ]
+      },
+      {
+        "id": "a1-m1-l4-g02",
+        "title_ru": "Quel: какой",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "м. р.",
+                "quel",
+                "quel âge"
+              ],
+              [
+                "ж. р.",
+                "quelle",
+                "quelle adresse"
+              ],
+              [
+                "м. р., мн. ч.",
+                "quels",
+                "quels livres"
+              ],
+              [
+                "ж. р., мн. ч.",
+                "quelles",
+                "quelles fleurs"
+              ]
+            ]
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Quel est votre nom ?",
+                "ru": "Как ваша фамилия?"
+              },
+              {
+                "fr": "Quelle est votre profession ?",
+                "ru": "Какая у вас профессия?"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Все четыре формы звучат одинаково. Думать о роде нужно, только когда пишете."
+          }
+        ]
+      },
+      {
+        "id": "a1-m1-l4-g03",
+        "title_ru": "Mon, son, votre",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "мой",
+                "mon / ma",
+                "mes"
+              ],
+              [
+                "твой",
+                "ton / ta",
+                "tes"
+              ],
+              [
+                "его, её",
+                "son / sa",
+                "ses"
+              ],
+              [
+                "ваш",
+                "votre",
+                "vos"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text_ru": "Форму выбирают по предмету, а не по хозяину. Son frère это и «его брат», и «её брат»."
+          },
+          {
+            "type": "note",
+            "text_ru": "Перед гласной и немым h вместо ma, ta, sa говорят mon, ton, son: mon adresse, son amie. Так легче произносить."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Запись на курс",
+    "lines": [
+      {
+        "id": "a1-m1-l4-d01",
+        "translation_ru": "Здравствуйте! Как ваша фамилия, скажите, пожалуйста?",
+        "speaker": "Секретарь",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Quel",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какая"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваша"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "nom",
+            "lemma_ids": [
+              "nom-noun"
+            ],
+            "gloss_ru": "фамилия",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "s'",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "il",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "vous",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t8",
+              "d01-t9",
+              "d01-t10",
+              "d01-t11"
+            ],
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          }
+        ],
+        "note_ru": "Quel est votre nom: буквально «какая ваша фамилия». Nom мужского рода, поэтому quel.",
+        "audio": "audio/dialogues/a1-m1-l4/d01.mp3"
+      },
+      {
+        "id": "a1-m1-l4-d02",
+        "translation_ru": "Моя фамилия Бондаренко, а имя Мыкола.",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "nom",
+            "lemma_ids": [
+              "nom-noun"
+            ],
+            "gloss_ru": "фамилия",
+            "number": "sg"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "Bondarenko",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "а"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моё"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "prénom",
+            "lemma_ids": [
+              "prénom-noun"
+            ],
+            "gloss_ru": "имя",
+            "number": "sg"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "Mykola",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l4/d02.mp3"
+      },
+      {
+        "id": "a1-m1-l4-d03",
+        "translation_ru": "Сколько вам лет?",
+        "speaker": "Секретарь",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Quel",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какой"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "âge",
+            "lemma_ids": [
+              "âge-noun"
+            ],
+            "gloss_ru": "возраст",
+            "number": "sg"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "avez-vous",
+            "lemma_ids": [
+              "avoir-verb",
+              "vous-pron"
+            ],
+            "gloss_ru": "вы имеете",
+            "form_ru": "настоящее время, vous",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Вежливый вопрос: глагол стоит перед vous. Буквально «какой возраст вы имеете».",
+        "audio": "audio/dialogues/a1-m1-l4/d03.mp3"
+      },
+      {
+        "id": "a1-m1-l4-d04",
+        "translation_ru": "Мне тридцать пять лет.",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "gloss_ru": "имею",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "trente-cinq",
+            "lemma_ids": [
+              "trente-num",
+              "cinq-num"
+            ],
+            "gloss_ru": "тридцать пять"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "gloss_ru": "лет",
+            "number": "pl",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t2",
+              "d04-t3",
+              "d04-t4"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "trente-num",
+              "cinq-num",
+              "an-noun"
+            ],
+            "gloss_ru": "(мне) тридцать пять лет"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l4/d04.mp3"
+      },
+      {
+        "id": "a1-m1-l4-d05",
+        "translation_ru": "Какой у вас адрес?",
+        "speaker": "Секретарь",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Quelle",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какой",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "adresse",
+            "lemma_ids": [
+              "adresse-noun"
+            ],
+            "gloss_ru": "адрес",
+            "number": "sg"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Quel и quelle звучат одинаково. Разница только на письме: adresse женского рода.",
+        "audio": "audio/dialogues/a1-m1-l4/d05.mp3"
+      },
+      {
+        "id": "a1-m1-l4-d06",
+        "translation_ru": "Улица Пастера, 16, Лион.",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Seize",
+            "lemma_ids": [
+              "seize-num"
+            ],
+            "gloss_ru": "шестнадцать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "rue",
+            "lemma_ids": [
+              "rue-noun"
+            ],
+            "gloss_ru": "улица",
+            "number": "sg"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "Pasteur",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "Lyon",
+            "lemma_ids": [],
+            "gloss_ru": "Лион",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l4/d06.mp3"
+      },
+      {
+        "id": "a1-m1-l4-d07",
+        "translation_ru": "А профессия?",
+        "speaker": "Секретарь",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "а"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваша"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "profession",
+            "lemma_ids": [
+              "profession-noun"
+            ],
+            "gloss_ru": "профессия",
+            "number": "sg"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l4/d07.mp3"
+      },
+      {
+        "id": "a1-m1-l4-d08",
+        "translation_ru": "Я врач. Вот моя карточка.",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "(я) есть",
+            "form_ru": "настоящее время, je"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "médecin",
+            "lemma_ids": [
+              "médecin-noun"
+            ],
+            "gloss_ru": "врач",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "Voici",
+            "lemma_ids": [
+              "voici-prep"
+            ],
+            "gloss_ru": "вот"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "carte",
+            "lemma_ids": [
+              "carte-noun"
+            ],
+            "gloss_ru": "карточка",
+            "number": "sg",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l4/d08.mp3"
+      },
+      {
+        "id": "a1-m1-l4-d09",
+        "translation_ru": "Спасибо! Ваше занятие в аудитории двадцать один.",
+        "speaker": "Секретарь",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "Merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо"
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": "Votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "cours",
+            "lemma_ids": [
+              "cours-noun"
+            ],
+            "gloss_ru": "занятие",
+            "number": "sg"
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "gloss_ru": "есть",
+            "form_ru": "настоящее время, il"
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(определённый артикль)",
+            "note_ru": "Определённый артикль женского рода: речь о чём-то известном."
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "salle",
+            "lemma_ids": [
+              "salle-noun"
+            ],
+            "gloss_ru": "аудитории",
+            "number": "sg"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "vingt",
+            "lemma_ids": [
+              "vingt-num"
+            ],
+            "gloss_ru": "двадцать"
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d09-t11",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "один",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d09-u1",
+            "type": "expression",
+            "token_ids": [
+              "d09-t9",
+              "d09-t10",
+              "d09-t11"
+            ],
+            "lemma_ids": [
+              "vingt-num",
+              "et-conj",
+              "un-det"
+            ],
+            "gloss_ru": "двадцать один"
+          }
+        ],
+        "note_ru": "21, 31, 41, 51, 61 говорят с et: vingt et un. Остальные через дефис: vingt-deux.",
+        "audio": "audio/dialogues/a1-m1-l4/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m1-l4-q001",
+      "a1-m1-l4-q002",
+      "a1-m1-l4-q003",
+      "a1-m1-l4-q004",
+      "a1-m1-l4-q005"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m1-l4-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как фамилия Мыколы?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Бондаренко"
+        },
+        {
+          "id": "b",
+          "text": "Коваленко"
+        },
+        {
+          "id": "c",
+          "text": "Пастер"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Mon nom est Bondarenko. » Pasteur это название улицы."
+    },
+    {
+      "id": "a1-m1-l4-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько ему лет?",
+      "options": [
+        {
+          "id": "a",
+          "text": "35"
+        },
+        {
+          "id": "b",
+          "text": "25"
+        },
+        {
+          "id": "c",
+          "text": "45"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'ai trente-cinq ans. »"
+    },
+    {
+      "id": "a1-m1-l4-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какой у него номер дома?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Seize, rue Pasteur. » Seize значит 16, а six 6."
+    },
+    {
+      "id": "a1-m1-l4-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Мыкола работает преподавателем.",
+      "answer": false,
+      "explanation_ru": "Он говорит: « Je suis médecin. »"
+    },
+    {
+      "id": "a1-m1-l4-q005",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "В какой аудитории занятие?",
+      "options": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "31"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Dans la salle vingt et un. »"
+    },
+    {
+      "id": "a1-m1-l4-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините числа.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "six",
+          "right": "6"
+        },
+        {
+          "id": "p2",
+          "left": "seize",
+          "right": "16"
+        },
+        {
+          "id": "p3",
+          "left": "dix",
+          "right": "10"
+        },
+        {
+          "id": "p4",
+          "left": "douze",
+          "right": "12"
+        },
+        {
+          "id": "p5",
+          "left": "deux",
+          "right": "2"
+        }
+      ],
+      "explanation_ru": "Six и seize, deux и douze легко спутать. Послушайте их ещё раз в списке слов."
+    },
+    {
+      "id": "a1-m1-l4-q012",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините десятки.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "vingt",
+          "right": "20"
+        },
+        {
+          "id": "p2",
+          "left": "trente",
+          "right": "30"
+        },
+        {
+          "id": "p3",
+          "left": "quarante",
+          "right": "40"
+        },
+        {
+          "id": "p4",
+          "left": "cinquante",
+          "right": "50"
+        },
+        {
+          "id": "p5",
+          "left": "soixante",
+          "right": "60"
+        }
+      ],
+      "explanation_ru": "От 30 до 60 десятки оканчиваются на -ante или -ente."
+    },
+    {
+      "id": "a1-m1-l4-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать 41?",
+      "options": [
+        {
+          "id": "a",
+          "text": "quarante et un"
+        },
+        {
+          "id": "b",
+          "text": "quarante-un"
+        },
+        {
+          "id": "c",
+          "text": "quatorze"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С единицей нужен et: quarante et un. Quatorze это 14."
+    },
+    {
+      "id": "a1-m1-l4-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать 54?",
+      "options": [
+        {
+          "id": "a",
+          "text": "cinquante-quatre"
+        },
+        {
+          "id": "b",
+          "text": "quarante-cinq"
+        },
+        {
+          "id": "c",
+          "text": "cinquante et quatre"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Десятки, дефис, единицы. Et бывает только перед un."
+    },
+    {
+      "id": "a1-m1-l4-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "___ est votre profession ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quelle"
+        },
+        {
+          "id": "b",
+          "text": "Quel"
+        },
+        {
+          "id": "c",
+          "text": "Quels"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Profession женского рода: quelle."
+    },
+    {
+      "id": "a1-m1-l4-q016",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "___ âge avez-vous ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quel"
+        },
+        {
+          "id": "b",
+          "text": "Quelle"
+        },
+        {
+          "id": "c",
+          "text": "Quelles"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Âge мужского рода: quel âge."
+    },
+    {
+      "id": "a1-m1-l4-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} nom est Kovalenko et {2} adresse est à Lyon.",
+      "text_ru": "Моя фамилия Коваленко, и мой адрес в Лионе.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Mon"
+        },
+        {
+          "id": "b",
+          "text": "mon"
+        },
+        {
+          "id": "c",
+          "text": "Ma"
+        },
+        {
+          "id": "d",
+          "text": "ma"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Nom мужского рода. Adresse женского, но начинается с гласной, поэтому тоже mon."
+    },
+    {
+      "id": "a1-m1-l4-q018",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините вопрос с ответом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Quel est votre nom ?",
+          "right": "Bondarenko."
+        },
+        {
+          "id": "p2",
+          "left": "Quel âge avez-vous ?",
+          "right": "Trente ans."
+        },
+        {
+          "id": "p3",
+          "left": "Quelle est votre adresse ?",
+          "right": "Douze, rue Pasteur."
+        },
+        {
+          "id": "p4",
+          "left": "Quelle est votre profession ?",
+          "right": "Je suis cuisinier."
+        }
+      ],
+      "explanation_ru": "Эти четыре вопроса есть почти в любой анкете."
+    },
+    {
+      "id": "a1-m1-l4-q019",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как прочитать начало номера 07 15?",
+      "options": [
+        {
+          "id": "a",
+          "text": "zéro sept, quinze"
+        },
+        {
+          "id": "b",
+          "text": "sept cent quinze"
+        },
+        {
+          "id": "c",
+          "text": "zéro sept, cinq"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Телефон читают парами: 07 и 15."
+    },
+    {
+      "id": "a1-m1-l4-q020",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il {1} {2} quinze étudiants.",
+      "text_ru": "Есть пятнадцать студентов.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "y"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "est"
+        },
+        {
+          "id": "d",
+          "text": "ont"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Оборот il y a не меняется, сколько бы ни было людей."
+    },
+    {
+      "id": "a1-m1-l4-q021",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Son frère может значить и «его брат», и «её брат».",
+      "answer": true,
+      "explanation_ru": "Son согласуется с frère, а не с хозяином."
+    },
+    {
+      "id": "a1-m1-l4-q022",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что в анкете пишут в графе « Nom »?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Фамилию"
+        },
+        {
+          "id": "b",
+          "text": "Имя"
+        },
+        {
+          "id": "c",
+          "text": "Адрес"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nom: фамилия. Prénom: имя."
+    },
+    {
+      "id": "a1-m1-l4-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать 13?",
+      "options": [
+        {
+          "id": "a",
+          "text": "treize"
+        },
+        {
+          "id": "b",
+          "text": "trente"
+        },
+        {
+          "id": "c",
+          "text": "trois"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Trois 3, treize 13, trente 30."
+    },
+    {
+      "id": "a1-m1-l4-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать 61?",
+      "options": [
+        {
+          "id": "a",
+          "text": "soixante et un"
+        },
+        {
+          "id": "b",
+          "text": "soixante-un"
+        },
+        {
+          "id": "c",
+          "text": "seize et un"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед un ставят et."
+    },
+    {
+      "id": "a1-m1-l4-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "___ est votre adresse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quelle"
+        },
+        {
+          "id": "b",
+          "text": "Quel"
+        },
+        {
+          "id": "c",
+          "text": "Quels"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Adresse женского рода."
+    },
+    {
+      "id": "a1-m1-l4-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Voici ___ carte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ma"
+        },
+        {
+          "id": "b",
+          "text": "mon"
+        },
+        {
+          "id": "c",
+          "text": "mes"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Carte женского рода и начинается с согласной: ma carte."
+    },
+    {
+      "id": "a1-m1-l4-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящую форму.",
+      "prompt_fr": "Olena est ___ amie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mon"
+        },
+        {
+          "id": "b",
+          "text": "ma"
+        },
+        {
+          "id": "c",
+          "text": "mes"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Amie женского рода, но перед гласной вместо ma говорят mon."
+    },
+    {
+      "id": "a1-m1-l4-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как вежливо спросить, сколько человеку лет?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quel âge avez-vous ?"
+        },
+        {
+          "id": "b",
+          "text": "Quel âge êtes-vous ?"
+        },
+        {
+          "id": "c",
+          "text": "Quelle année avez-vous ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Возраст называют с avoir: avez-vous."
+    },
+    {
+      "id": "a1-m1-l4-q037",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как звучит буква x в словах dix ans?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Как [z]"
+        },
+        {
+          "id": "b",
+          "text": "Как [s]"
+        },
+        {
+          "id": "c",
+          "text": "Не читается"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед гласной x в dix звучит как [z]: [dizɑ̃]. Отдельно dix звучит [dis]."
+    },
+    {
+      "id": "a1-m1-l4-q038",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить фамилию у незнакомого человека?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quel est votre nom, s'il vous plaît ?"
+        },
+        {
+          "id": "b",
+          "text": "Tu es qui ?"
+        },
+        {
+          "id": "c",
+          "text": "Quel est mon nom ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С незнакомыми говорят votre и s'il vous plaît. Mon nom это «моя фамилия»."
+    },
+    {
+      "id": "a1-m1-l4-q041",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} âge {2} ?",
+      "text_ru": "Сколько вам лет?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Quel"
+        },
+        {
+          "id": "b",
+          "text": "avez-vous"
+        },
+        {
+          "id": "c",
+          "text": "Quelle"
+        },
+        {
+          "id": "d",
+          "text": "êtes-vous"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Âge мужского рода, возраст называют с avoir."
+    },
+    {
+      "id": "a1-m1-l4-q042",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'ai {1} {2} et un ans.",
+      "text_ru": "Мне тридцать один год.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "trente"
+        },
+        {
+          "id": "b",
+          "text": "et"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "un"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Trente et un ans."
+    },
+    {
+      "id": "a1-m1-l4-q043",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Voici {1} adresse et {2} carte.",
+      "text_ru": "Вот мой адрес и моя карточка.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "mon"
+        },
+        {
+          "id": "b",
+          "text": "ma"
+        },
+        {
+          "id": "c",
+          "text": "mes"
+        },
+        {
+          "id": "d",
+          "text": "un"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Mon adresse: перед гласной. Ma carte: перед согласной."
+    },
+    {
+      "id": "a1-m1-l4-q044",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} est votre {2}, s'il vous plaît ?",
+      "text_ru": "Какой у вас адрес, скажите, пожалуйста?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Quelle"
+        },
+        {
+          "id": "b",
+          "text": "adresse"
+        },
+        {
+          "id": "c",
+          "text": "Quel"
+        },
+        {
+          "id": "d",
+          "text": "nom"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Adresse женского рода, поэтому quelle."
+    },
+    {
+      "id": "a1-m1-l4-q045",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Dans la salle, il y {1} {2} étudiants.",
+      "text_ru": "В аудитории шестнадцать студентов.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "seize"
+        },
+        {
+          "id": "c",
+          "text": "ont"
+        },
+        {
+          "id": "d",
+          "text": "six"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Il y a. Шестнадцать: seize."
+    },
+    {
+      "id": "a1-m1-l4-q046",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} frère a dix ans et {2} sœur a huit ans.",
+      "text_ru": "Её брату десять лет, а её сестре восемь.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Son"
+        },
+        {
+          "id": "b",
+          "text": "sa"
+        },
+        {
+          "id": "c",
+          "text": "Sa"
+        },
+        {
+          "id": "d",
+          "text": "son"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Frère мужского рода: son. Sœur женского: sa."
+    },
+    {
+      "id": "a1-m1-l4-q051",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините числа.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "onze",
+          "right": "11"
+        },
+        {
+          "id": "p2",
+          "left": "quinze",
+          "right": "15"
+        },
+        {
+          "id": "p3",
+          "left": "cinq",
+          "right": "5"
+        },
+        {
+          "id": "p4",
+          "left": "cinquante",
+          "right": "50"
+        },
+        {
+          "id": "p5",
+          "left": "quarante-deux",
+          "right": "42"
+        }
+      ],
+      "explanation_ru": "Cinq, quinze и cinquante родственники: пять, пятнадцать, пятьдесят."
+    },
+    {
+      "id": "a1-m1-l4-q052",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините графы анкеты с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "nom",
+          "right": "фамилия"
+        },
+        {
+          "id": "p2",
+          "left": "prénom",
+          "right": "имя"
+        },
+        {
+          "id": "p3",
+          "left": "âge",
+          "right": "возраст"
+        },
+        {
+          "id": "p4",
+          "left": "profession",
+          "right": "профессия"
+        },
+        {
+          "id": "p5",
+          "left": "adresse",
+          "right": "адрес"
+        }
+      ],
+      "explanation_ru": "Nom и prénom самая частая путаница в анкетах."
+    },
+    {
+      "id": "a1-m1-l4-q061",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Quel и quelle звучат одинаково.",
+      "answer": true,
+      "explanation_ru": "Все четыре формы произносятся [kɛl]."
+    },
+    {
+      "id": "a1-m1-l4-q062",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "25 по-французски: vingt et cinq.",
+      "answer": false,
+      "explanation_ru": "Et ставят только перед un. Правильно: vingt-cinq."
+    },
+    {
+      "id": "a1-m1-l4-q063",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Фраза « Ma adresse est à Lyon » правильная.",
+      "answer": false,
+      "explanation_ru": "Перед гласной вместо ma ставят mon: mon adresse."
+    },
+    {
+      "id": "a1-m1-l4-q064",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В адресе номер дома стоит перед улицей.",
+      "answer": true,
+      "explanation_ru": "Например: douze, rue Pasteur."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m1-l4-q011",
+      "a1-m1-l4-q012",
+      "a1-m1-l4-q013",
+      "a1-m1-l4-q014",
+      "a1-m1-l4-q015",
+      "a1-m1-l4-q016",
+      "a1-m1-l4-q017",
+      "a1-m1-l4-q018",
+      "a1-m1-l4-q019",
+      "a1-m1-l4-q020",
+      "a1-m1-l4-q021",
+      "a1-m1-l4-q022"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m1-l4-q031",
+          "a1-m1-l4-q032",
+          "a1-m1-l4-q033",
+          "a1-m1-l4-q034",
+          "a1-m1-l4-q035",
+          "a1-m1-l4-q036",
+          "a1-m1-l4-q037",
+          "a1-m1-l4-q038"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l4-q041",
+          "a1-m1-l4-q042",
+          "a1-m1-l4-q043",
+          "a1-m1-l4-q044",
+          "a1-m1-l4-q045",
+          "a1-m1-l4-q046"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l4-q051",
+          "a1-m1-l4-q052"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l4-q061",
+          "a1-m1-l4-q062",
+          "a1-m1-l4-q063",
+          "a1-m1-l4-q064"
+        ],
+        "pick": 2
+      }
+    ]
+  }
+}

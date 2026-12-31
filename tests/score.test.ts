@@ -15,6 +15,11 @@ describe('оценка', () => {
     expect(isComplete(tf, false)).toBe(true);
     expect(fraction(tf, undefined)).toBe(0);
   });
+  it('одинаковые слова в банке взаимозаменяемы', () => {
+    const twins: Exercise = { ...base, id: 'w2', type: 'word_bank', text: '{1} {2}', text_ru: '', bank: [{ id: 'a', text: 'x' }, { id: 'b', text: 'x' }, { id: 'c', text: 'y' }], answer: { 1: 'a', 2: 'b' } };
+    expect(fraction(twins, { 1: 'b', 2: 'a' })).toBe(1);
+    expect(fraction(twins, { 1: 'b', 2: 'c' })).toBe(0.5);
+  });
   it('части задания засчитываются отдельно', () => {
     expect(fraction(bank, { 1: 'a', 2: 'a' })).toBe(0.5);
     expect(fraction(match, { p1: 'p1', p2: 'p2' })).toBe(1);

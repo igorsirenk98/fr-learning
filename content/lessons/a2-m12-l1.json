@@ -1,0 +1,2237 @@
+{
+  "schema_version": 1,
+  "id": "a2-m12-l1",
+  "title_ru": "Не могли бы вы…",
+  "title_fr": "Pourriez-vous… ?",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m12-l1-s01",
+        "translation_ru": "В мэрии нужно быть терпеливым и вежливым.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "mairie",
+            "lemma_ids": [
+              "mairie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мэрия",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "être",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "быть"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "patient",
+            "lemma_ids": [
+              "patient-adj"
+            ],
+            "gloss_ru": "терпеливый"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "poli",
+            "lemma_ids": [
+              "poli-adj"
+            ],
+            "gloss_ru": "вежливый",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t5",
+              "s01-t6"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l1/s01.mp3"
+      },
+      {
+        "id": "a2-m12-l1-s02",
+        "translation_ru": "Берёшь номер и ждёшь.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "prend",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "берёт"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "numéro",
+            "lemma_ids": [
+              "numéro-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "номер"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "attend",
+            "lemma_ids": [
+              "attendre-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "ждёт",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "On здесь «все, любой человек».",
+        "audio": "audio/dialogues/a2-m12-l1/s02.mp3"
+      },
+      {
+        "id": "a2-m12-l1-s03",
+        "translation_ru": "Мне нужна справка, пожалуйста.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "voudrais",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "хотела бы"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "renseignement",
+            "lemma_ids": [
+              "renseignement-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "справка",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t6",
+              "s03-t7",
+              "s03-t8",
+              "s03-t9"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "vous-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          },
+          {
+            "unit_id": "s03-u2",
+            "type": "expression",
+            "token_ids": [
+              "s03-t1",
+              "s03-t2"
+            ],
+            "lemma_ids": [
+              "je-pron",
+              "vouloir-verb"
+            ],
+            "gloss_ru": "я хотел бы"
+          }
+        ],
+        "note_ru": "Je voudrais: conditionnel от vouloir. Je veux прозвучало бы как требование.",
+        "audio": "audio/dialogues/a2-m12-l1/s03.mp3"
+      },
+      {
+        "id": "a2-m12-l1-s04",
+        "translation_ru": "Не могли бы вы помочь мне заполнить этот бланк?",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Pourriez-vous",
+            "lemma_ids": [
+              "pouvoir-verb",
+              "vous-pron"
+            ],
+            "form_ru": "conditionnel, vous",
+            "gloss_ru": "смогли бы",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "aider",
+            "lemma_ids": [
+              "aider-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "помогать"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "remplir",
+            "lemma_ids": [
+              "remplir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "заполнять"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "formulaire",
+            "lemma_ids": [
+              "formulaire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бланк"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Pourriez-vous…? «Не могли бы вы…?» самая полезная вежливая просьба.",
+        "audio": "audio/dialogues/a2-m12-l1/s04.mp3"
+      },
+      {
+        "id": "a2-m12-l1-s05",
+        "translation_ru": "Не найдётся ли у вас ручки?",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Auriez-vous",
+            "lemma_ids": [
+              "avoir-verb",
+              "vous-pron"
+            ],
+            "form_ru": "conditionnel, vous",
+            "gloss_ru": "имели бы",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "stylo",
+            "lemma_ids": [
+              "stylo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ручка"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Conditionnel от avoir: auriez-vous «не найдётся ли у вас».",
+        "audio": "audio/dialogues/a2-m12-l1/s05.mp3"
+      },
+      {
+        "id": "a2-m12-l1-s06",
+        "translation_ru": "Можно ли было бы получить копию?",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "serait",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "conditionnel, il",
+            "gloss_ru": "был бы"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "possible",
+            "lemma_ids": [
+              "possible-adj"
+            ],
+            "gloss_ru": "возможный"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "avoir",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "иметь"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "copie",
+            "lemma_ids": [
+              "copie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "копия"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t1",
+              "s06-t2"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          }
+        ],
+        "note_ru": "Il serait possible de + инфинитив: ещё мягче.",
+        "audio": "audio/dialogues/a2-m12-l1/s06.mp3"
+      },
+      {
+        "id": "a2-m12-l1-s07",
+        "translation_ru": "Сотрудник улыбнулся: вежливость всегда помогает!",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "employé",
+            "lemma_ids": [
+              "employé-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сотрудник"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "souri",
+            "lemma_ids": [
+              "sourire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "улыбнулся"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "politesse",
+            "lemma_ids": [
+              "politesse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вежливость",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "marche",
+            "lemma_ids": [
+              "marcher-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "работает"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "toujours",
+            "lemma_ids": [
+              "toujours-adv"
+            ],
+            "gloss_ru": "всегда"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t9",
+              "s07-t10"
+            ],
+            "lemma_ids": [
+              "ça-pron",
+              "marcher-verb"
+            ],
+            "gloss_ru": "это работает"
+          },
+          {
+            "unit_id": "s07-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s07-t3",
+              "s07-t4"
+            ],
+            "lemma_ids": [
+              "sourire-verb"
+            ],
+            "gloss_ru": "улыбнулся"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l1/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "demande-noun",
+        "example_fr": "Je voudrais faire une demande de carte de séjour.",
+        "example_ru": "Я хотела бы подать заявление на вид на жительство.",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-demande-noun.mp3"
+      },
+      {
+        "lemma_id": "service-noun",
+        "example_fr": "Tu peux me rendre un service ?",
+        "example_ru": "Можешь оказать мне услугу?",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-service-noun.mp3"
+      },
+      {
+        "lemma_id": "renseignement-noun",
+        "example_fr": "Je voudrais un renseignement, s'il vous plaît.",
+        "example_ru": "Мне нужна справка, пожалуйста.",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-renseignement-noun.mp3"
+      },
+      {
+        "lemma_id": "formulaire-noun",
+        "example_fr": "Vous avez rempli le formulaire ?",
+        "example_ru": "Вы заполнили бланк?",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-formulaire-noun.mp3"
+      },
+      {
+        "lemma_id": "remplir-verb",
+        "example_fr": "Je remplis une fiche.",
+        "example_ru": "Я заполняю анкету.",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-remplir-verb.mp3"
+      },
+      {
+        "lemma_id": "signature-noun",
+        "example_fr": "Votre adresse, ici, et votre signature, là.",
+        "example_ru": "Ваш адрес здесь, а подпись вот там.",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-signature-noun.mp3"
+      },
+      {
+        "lemma_id": "mairie-noun",
+        "example_fr": "À la mairie, il faut être patient et poli.",
+        "example_ru": "В мэрии нужно быть терпеливым и вежливым.",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-mairie-noun.mp3"
+      },
+      {
+        "lemma_id": "document-noun",
+        "example_fr": "Signez ce document, s'il vous plaît.",
+        "example_ru": "Подпишите этот документ, пожалуйста.",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-document-noun.mp3"
+      },
+      {
+        "lemma_id": "copie-noun",
+        "example_fr": "Est-ce qu'il serait possible d'avoir une copie ?",
+        "example_ru": "Можно ли было бы получить копию?",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-copie-noun.mp3"
+      },
+      {
+        "lemma_id": "attendre-verb",
+        "example_fr": "Après, j'ai attendu le bus vingt minutes.",
+        "example_ru": "Потом я двадцать минут ждала автобус.",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-attendre-verb.mp3"
+      },
+      {
+        "lemma_id": "poli-adj",
+        "example_fr": "À la mairie, il faut être patient et poli.",
+        "example_ru": "В мэрии нужно быть терпеливым и вежливым.",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-poli-adj.mp3"
+      },
+      {
+        "lemma_id": "déranger-verb",
+        "example_fr": "Excusez-moi de vous déranger.",
+        "example_ru": "Извините за беспокойство.",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-deranger-verb.mp3"
+      },
+      {
+        "lemma_id": "gêner-verb",
+        "example_fr": "Le bruit me gêne.",
+        "example_ru": "Шум мне мешает.",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-gener-verb.mp3"
+      },
+      {
+        "lemma_id": "aimable-adj",
+        "example_fr": "Merci beaucoup, vous êtes très aimable.",
+        "example_ru": "Большое спасибо, вы очень любезны.",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-aimable-adj.mp3"
+      },
+      {
+        "lemma_id": "possible-adj",
+        "example_fr": "Les visites sont possibles de quatorze heures à vingt heures.",
+        "example_ru": "Посещения возможны с четырнадцати до двадцати часов.",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-possible-adj.mp3"
+      },
+      {
+        "lemma_id": "merci-intj",
+        "example_fr": "Merci, Thomas !",
+        "example_ru": "Спасибо, Тома!",
+        "example_audio": "audio/dialogues/a2-m12-l1/ex-merci-intj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m12-l1-g01",
+        "title_ru": "Вежливые формы",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "хотел бы",
+                "je voudrais, nous voudrions",
+                "Je voudrais un café."
+              ],
+              [
+                "не могли бы вы",
+                "pourriez-vous, pourrais-tu",
+                "Pourrais-tu fermer la porte ?"
+              ],
+              [
+                "нет ли у вас",
+                "auriez-vous, aurais-tu",
+                "Auriez-vous l'heure ?"
+              ],
+              [
+                "нужно бы",
+                "vous devriez",
+                "Vous devriez attendre."
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Это conditionnel: основа будущего времени + окончания imparfait. Подробно он будет в B1, а пока учите готовые формы."
+          }
+        ]
+      },
+      {
+        "id": "a2-m12-l1-g02",
+        "title_ru": "От грубого к вежливому",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Fermez la porte !",
+                "ru": "приказ"
+              },
+              {
+                "fr": "Fermez la porte, s'il vous plaît.",
+                "ru": "просьба"
+              },
+              {
+                "fr": "Pourriez-vous fermer la porte ?",
+                "ru": "вежливая просьба"
+              },
+              {
+                "fr": "Ça vous dérangerait de fermer la porte ?",
+                "ru": "очень вежливая"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Любой разговор начинают с bonjour. Вопрос без приветствия звучит невежливо, каким бы мягким он ни был."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Просьба в учреждении",
+    "lines": [
+      {
+        "id": "a2-m12-l1-d01",
+        "translation_ru": "Здравствуйте, мадам. Чем могу помочь?",
+        "speaker": "Сотрудник",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "peux",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "могу"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "renseigner",
+            "lemma_ids": [
+              "renseigner-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "даёте справку"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l1/d01.mp3"
+      },
+      {
+        "id": "a2-m12-l1-d02",
+        "translation_ru": "Здравствуйте. Я хотела бы подать заявление на вид на жительство.",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "voudrais",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "хотела бы"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "faire",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "делать"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "demande",
+            "lemma_ids": [
+              "demande-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "просьба"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "carte",
+            "lemma_ids": [
+              "carte-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "карта"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "séjour",
+            "lemma_ids": [
+              "séjour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пребывание",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t3",
+              "d02-t4"
+            ],
+            "lemma_ids": [
+              "je-pron",
+              "vouloir-verb"
+            ],
+            "gloss_ru": "я хотел бы"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l1/d02.mp3"
+      },
+      {
+        "id": "a2-m12-l1-d03",
+        "translation_ru": "Вы заполнили бланк?",
+        "speaker": "Сотрудник",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "avez",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "rempli",
+            "lemma_ids": [
+              "remplir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "заполнили"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "formulaire",
+            "lemma_ids": [
+              "formulaire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бланк"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d03-t2",
+              "d03-t3"
+            ],
+            "lemma_ids": [
+              "remplir-verb"
+            ],
+            "gloss_ru": "заполнили"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l1/d03.mp3"
+      },
+      {
+        "id": "a2-m12-l1-d04",
+        "translation_ru": "Ещё нет. Не могли бы вы объяснить мне этот вопрос?",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "encore",
+            "lemma_ids": [
+              "encore-adv"
+            ],
+            "gloss_ru": "ещё",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "Pourriez-vous",
+            "lemma_ids": [
+              "pouvoir-verb",
+              "vous-pron"
+            ],
+            "form_ru": "conditionnel, vous",
+            "gloss_ru": "смогли бы",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "expliquer",
+            "lemma_ids": [
+              "expliquer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "объяснять"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "cette",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "эта",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "question",
+            "lemma_ids": [
+              "question-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вопрос"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l1/d04.mp3"
+      },
+      {
+        "id": "a2-m12-l1-d05",
+        "translation_ru": "Конечно. Сюда нужно вписать ваш адрес во Франции.",
+        "speaker": "Сотрудник",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "sûr",
+            "lemma_ids": [
+              "sûr-adj"
+            ],
+            "gloss_ru": "уверенный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "Ici",
+            "lemma_ids": [
+              "ici-adv"
+            ],
+            "gloss_ru": "здесь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "écrire",
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "писать"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "adresse",
+            "lemma_ids": [
+              "adresse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "адрес"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "France",
+            "lemma_ids": [],
+            "gloss_ru": "Франция",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t1",
+              "d05-t2"
+            ],
+            "lemma_ids": [
+              "bien-adv",
+              "sûr-adj"
+            ],
+            "gloss_ru": "конечно"
+          },
+          {
+            "unit_id": "d05-u2",
+            "type": "expression",
+            "token_ids": [
+              "d05-t6",
+              "d05-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l1/d05.mp3"
+      },
+      {
+        "id": "a2-m12-l1-d06",
+        "translation_ru": "Извините, не могли бы вы говорить медленнее?",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Excusez-moi",
+            "lemma_ids": [
+              "excuser-verb",
+              "moi-pron"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "извиняйте",
+            "note_ru": "Повелительная форма: местоимение стоит после глагола, через дефис.",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "pourriez-vous",
+            "lemma_ids": [
+              "pouvoir-verb",
+              "vous-pron"
+            ],
+            "form_ru": "conditionnel, vous",
+            "gloss_ru": "смогли бы",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "parler",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "говорить"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "lentement",
+            "lemma_ids": [
+              "lentement-adv"
+            ],
+            "gloss_ru": "медленно"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l1/d06.mp3"
+      },
+      {
+        "id": "a2-m12-l1-d07",
+        "translation_ru": "С удовольствием. Ваш адрес здесь, а подпись вот там.",
+        "speaker": "Сотрудник",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "plaisir",
+            "lemma_ids": [
+              "plaisir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "удовольствие",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "Votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "adresse",
+            "lemma_ids": [
+              "adresse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "адрес",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "ici",
+            "lemma_ids": [
+              "ici-adv"
+            ],
+            "gloss_ru": "здесь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "signature",
+            "lemma_ids": [
+              "signature-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "подпись",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t13",
+            "surface": "là",
+            "lemma_ids": [
+              "là-adv"
+            ],
+            "gloss_ru": "там",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l1/d07.mp3"
+      },
+      {
+        "id": "a2-m12-l1-d08",
+        "translation_ru": "Большое спасибо, вы очень любезны.",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "aimable",
+            "lemma_ids": [
+              "aimable-adj"
+            ],
+            "gloss_ru": "любезный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l1/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m12-l1-q001",
+      "a2-m12-l1-q002",
+      "a2-m12-l1-q003",
+      "a2-m12-l1-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m12-l1-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Зачем Галина пришла?",
+      "options": [
+        {
+          "id": "a",
+          "text": "За видом на жительство"
+        },
+        {
+          "id": "b",
+          "text": "За паспортом"
+        },
+        {
+          "id": "c",
+          "text": "За справкой о браке"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Une demande de carte de séjour. »"
+    },
+    {
+      "id": "a2-m12-l1-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "О чём она просит дважды?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Объяснить вопрос и говорить медленнее"
+        },
+        {
+          "id": "b",
+          "text": "Дать ручку"
+        },
+        {
+          "id": "c",
+          "text": "Перевести бланк"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Pourriez-vous m'expliquer… parler plus lentement ? »"
+    },
+    {
+      "id": "a2-m12-l1-q003",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Она уже заполнила бланк.",
+      "answer": false,
+      "explanation_ru": "« Pas encore. »"
+    },
+    {
+      "id": "a2-m12-l1-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что нужно поставить в конце?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Подпись"
+        },
+        {
+          "id": "b",
+          "text": "Дату"
+        },
+        {
+          "id": "c",
+          "text": "Печать"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Votre signature, là. »"
+    },
+    {
+      "id": "a2-m12-l1-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___-vous m'aider ? (вежливо)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pourriez"
+        },
+        {
+          "id": "b",
+          "text": "Pouvez bien"
+        },
+        {
+          "id": "c",
+          "text": "Pourrez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Pourriez-vous."
+    },
+    {
+      "id": "a2-m12-l1-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ___ un renseignement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "voudrais"
+        },
+        {
+          "id": "b",
+          "text": "voudrai"
+        },
+        {
+          "id": "c",
+          "text": "voulais bien que"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Voudrais без s в futur: voudrai «захочу»."
+    },
+    {
+      "id": "a2-m12-l1-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___-vous un stylo ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Auriez"
+        },
+        {
+          "id": "b",
+          "text": "Aurez eu"
+        },
+        {
+          "id": "c",
+          "text": "Seriez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Auriez-vous."
+    },
+    {
+      "id": "a2-m12-l1-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что вежливее всего?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pourriez-vous fermer la fenêtre ?"
+        },
+        {
+          "id": "b",
+          "text": "Fermez la fenêtre !"
+        },
+        {
+          "id": "c",
+          "text": "Vous fermez la fenêtre ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Conditionnel смягчает."
+    },
+    {
+      "id": "a2-m12-l1-q015",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le formulaire",
+          "right": "бланк"
+        },
+        {
+          "id": "p2",
+          "left": "la signature",
+          "right": "подпись"
+        },
+        {
+          "id": "p3",
+          "left": "la mairie",
+          "right": "мэрия"
+        },
+        {
+          "id": "p4",
+          "left": "le renseignement",
+          "right": "справка"
+        },
+        {
+          "id": "p5",
+          "left": "remplir",
+          "right": "заполнять"
+        }
+      ],
+      "explanation_ru": "Remplir от plein: «делать полным»."
+    },
+    {
+      "id": "a2-m12-l1-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1}-tu me {2} un service ?",
+      "text_ru": "Не мог бы ты оказать мне услугу?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Pourrais"
+        },
+        {
+          "id": "b",
+          "text": "rendre"
+        },
+        {
+          "id": "c",
+          "text": "Pourriez"
+        },
+        {
+          "id": "d",
+          "text": "faire"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Rendre un service."
+    },
+    {
+      "id": "a2-m12-l1-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "С чего начинают разговор во французском учреждении?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bonjour"
+        },
+        {
+          "id": "b",
+          "text": "Je voudrais"
+        },
+        {
+          "id": "c",
+          "text": "Dites-moi"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Сначала здороваются."
+    },
+    {
+      "id": "a2-m12-l1-q018",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините просьбу с ситуацией.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Pourriez-vous répéter ?",
+          "right": "Вы не расслышали"
+        },
+        {
+          "id": "p2",
+          "left": "Pourriez-vous parler plus lentement ?",
+          "right": "Говорят слишком быстро"
+        },
+        {
+          "id": "p3",
+          "left": "Auriez-vous l'heure ?",
+          "right": "Хотите узнать время"
+        },
+        {
+          "id": "p4",
+          "left": "Pourriez-vous me l'écrire ?",
+          "right": "Просите записать"
+        }
+      ],
+      "explanation_ru": "Эти фразы пригодятся в первый же день."
+    },
+    {
+      "id": "a2-m12-l1-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Est-ce qu'il {1} possible {2} payer par carte ?",
+      "text_ru": "Можно ли заплатить картой?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "serait"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "sera"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Il serait possible de."
+    },
+    {
+      "id": "a2-m12-l1-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "On prend un numéro: это правило для всех.",
+      "answer": true,
+      "explanation_ru": "On: любой человек."
+    },
+    {
+      "id": "a2-m12-l1-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___-tu fermer la porte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pourrais"
+        },
+        {
+          "id": "b",
+          "text": "Pourriez"
+        },
+        {
+          "id": "c",
+          "text": "Pourrait"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tu: -ais."
+    },
+    {
+      "id": "a2-m12-l1-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ une chambre calme.",
+      "options": [
+        {
+          "id": "a",
+          "text": "voudrions"
+        },
+        {
+          "id": "b",
+          "text": "voudrons bien"
+        },
+        {
+          "id": "c",
+          "text": "voudriez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous: -ions."
+    },
+    {
+      "id": "a2-m12-l1-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous ___ remplir ce formulaire. (вам следовало бы)",
+      "options": [
+        {
+          "id": "a",
+          "text": "devriez"
+        },
+        {
+          "id": "b",
+          "text": "devrez bien"
+        },
+        {
+          "id": "c",
+          "text": "devez être"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vous devriez."
+    },
+    {
+      "id": "a2-m12-l1-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Je veux ça звучит:",
+      "options": [
+        {
+          "id": "a",
+          "text": "как требование"
+        },
+        {
+          "id": "b",
+          "text": "вежливо"
+        },
+        {
+          "id": "c",
+          "text": "как вопрос"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Лучше je voudrais."
+    },
+    {
+      "id": "a2-m12-l1-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Excusez-moi de vous ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "déranger"
+        },
+        {
+          "id": "b",
+          "text": "dérangez"
+        },
+        {
+          "id": "c",
+          "text": "dérangé"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "De + инфинитив."
+    },
+    {
+      "id": "a2-m12-l1-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Merci ___ votre aide.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pour"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "de la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Merci pour + существительное."
+    },
+    {
+      "id": "a2-m12-l1-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Pourriez-vous {1} votre {2} ?",
+      "text_ru": "Не могли бы вы повторить ваш вопрос?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "répéter"
+        },
+        {
+          "id": "b",
+          "text": "question"
+        },
+        {
+          "id": "c",
+          "text": "répétez"
+        },
+        {
+          "id": "d",
+          "text": "réponse"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "После pourriez-vous инфинитив."
+    },
+    {
+      "id": "a2-m12-l1-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} faire une {2} de carte.",
+      "text_ru": "Я хотел бы подать заявление на карту.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "voudrais"
+        },
+        {
+          "id": "b",
+          "text": "demande"
+        },
+        {
+          "id": "c",
+          "text": "voudrai"
+        },
+        {
+          "id": "d",
+          "text": "réponse"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Faire une demande."
+    },
+    {
+      "id": "a2-m12-l1-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1}-vous une {2} de ce document ?",
+      "text_ru": "Нет ли у вас копии этого документа?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Auriez"
+        },
+        {
+          "id": "b",
+          "text": "copie"
+        },
+        {
+          "id": "c",
+          "text": "Aurions"
+        },
+        {
+          "id": "d",
+          "text": "signature"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Auriez-vous."
+    },
+    {
+      "id": "a2-m12-l1-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините инфинитив с вежливой формой.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "vouloir",
+          "right": "je voudrais"
+        },
+        {
+          "id": "p2",
+          "left": "pouvoir",
+          "right": "je pourrais"
+        },
+        {
+          "id": "p3",
+          "left": "avoir",
+          "right": "j'aurais"
+        },
+        {
+          "id": "p4",
+          "left": "devoir",
+          "right": "je devrais"
+        },
+        {
+          "id": "p5",
+          "left": "être",
+          "right": "je serais"
+        }
+      ],
+      "explanation_ru": "Основа как в futur, окончание -ais."
+    },
+    {
+      "id": "a2-m12-l1-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Je voudrai и je voudrais значат одно и то же.",
+      "answer": false,
+      "explanation_ru": "Voudrai «захочу», voudrais «хотел бы»."
+    },
+    {
+      "id": "a2-m12-l1-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Pourriez-vous + инфинитив.",
+      "answer": true,
+      "explanation_ru": "Pourriez-vous m'aider ?"
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m12-l1-q011",
+      "a2-m12-l1-q012",
+      "a2-m12-l1-q013",
+      "a2-m12-l1-q014",
+      "a2-m12-l1-q015",
+      "a2-m12-l1-q016",
+      "a2-m12-l1-q017",
+      "a2-m12-l1-q018",
+      "a2-m12-l1-q019",
+      "a2-m12-l1-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m12-l1-q031",
+          "a2-m12-l1-q032",
+          "a2-m12-l1-q033",
+          "a2-m12-l1-q034",
+          "a2-m12-l1-q035",
+          "a2-m12-l1-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m12-l1-q037",
+          "a2-m12-l1-q038",
+          "a2-m12-l1-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a2-m12-l1-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m12-l1-q041",
+          "a2-m12-l1-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

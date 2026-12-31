@@ -1,0 +1,2572 @@
+{
+  "schema_version": 1,
+  "id": "b1-m15-l2",
+  "title_ru": "Чувства и желания",
+  "title_fr": "Je veux que tu sois heureux",
+  "intro": {
+    "sentences": [
+      {
+        "id": "b1-m15-l2-s01",
+        "translation_ru": "Моей дочери восемнадцать, и она едет учиться за границу.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дочь"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "dix-huit",
+            "lemma_ids": [
+              "dix-num",
+              "huit-num"
+            ],
+            "gloss_ru": "десять восемь"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "étudier",
+            "lemma_ids": [
+              "étudier-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "учиться"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "étranger",
+            "lemma_ids": [
+              "étranger-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "заграница",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t3",
+              "s01-t4",
+              "s01-t5"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "dix-num",
+              "huit-num",
+              "an-noun"
+            ],
+            "gloss_ru": "(возраст) десять восемь лет"
+          },
+          {
+            "unit_id": "s01-u2",
+            "type": "near_future",
+            "token_ids": [
+              "s01-t8",
+              "s01-t9"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "étudier-verb"
+            ],
+            "gloss_ru": "будет учиться"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l2/s01.mp3"
+      },
+      {
+        "id": "b1-m15-l2-s02",
+        "translation_ru": "Я горжусь, что она выбрала трудную профессию.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "fière",
+            "lemma_ids": [
+              "fier-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "гордая"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "ait",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "иметь"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "choisi",
+            "lemma_ids": [
+              "choisir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "выбрала"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "métier",
+            "lemma_ids": [
+              "métier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "профессия"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "difficile",
+            "lemma_ids": [
+              "difficile-adj"
+            ],
+            "gloss_ru": "трудный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s02-t6",
+              "s02-t7"
+            ],
+            "lemma_ids": [
+              "choisir-verb"
+            ],
+            "gloss_ru": "выбрала"
+          }
+        ],
+        "note_ru": "После чувства subjonctif, хотя это факт. Ait choisi: прошедшее, avoir в subjonctif + причастие.",
+        "audio": "audio/dialogues/b1-m15-l2/s02.mp3"
+      },
+      {
+        "id": "b1-m15-l2-s03",
+        "translation_ru": "Но мне грустно, что она уезжает так далеко.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "triste",
+            "lemma_ids": [
+              "triste-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "грустная"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "parte",
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "уходить"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "si",
+            "lemma_ids": [
+              "si-conj"
+            ],
+            "gloss_ru": "если"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "loin",
+            "lemma_ids": [
+              "loin-adv"
+            ],
+            "gloss_ru": "далеко",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Partir: qu'elle parte. По-русски здесь просто «что».",
+        "audio": "audio/dialogues/b1-m15-l2/s03.mp3"
+      },
+      {
+        "id": "b1-m15-l2-s04",
+        "translation_ru": "Я боюсь, что она будет одна.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "peur",
+            "lemma_ids": [
+              "peur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "страх"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "soit",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "быть"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "seule",
+            "lemma_ids": [
+              "seul-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "одна",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t2",
+              "s04-t3"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "peur-noun"
+            ],
+            "gloss_ru": "страшно"
+          }
+        ],
+        "note_ru": "Avoir peur que. О будущем тоже subjonctif: формы будущего у него нет.",
+        "audio": "audio/dialogues/b1-m15-l2/s04.mp3"
+      },
+      {
+        "id": "b1-m15-l2-s05",
+        "translation_ru": "Она хочет, чтобы я ей доверяла.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "veut",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "хочет"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "fasse",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "subjonctif, je",
+            "gloss_ru": "делать"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "confiance",
+            "lemma_ids": [
+              "confiance-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "доверие",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "«Хочу, чтобы ты…»: je veux que tu + subjonctif. Инфинитив «je veux tu venir» невозможен.",
+        "audio": "audio/dialogues/b1-m15-l2/s05.mp3"
+      },
+      {
+        "id": "b1-m15-l2-s06",
+        "translation_ru": "А муж рад, что она научится готовить!",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "content",
+            "lemma_ids": [
+              "content-adj"
+            ],
+            "gloss_ru": "довольный"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "apprenne",
+            "lemma_ids": [
+              "apprendre-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "учить"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "cuisiner",
+            "lemma_ids": [
+              "cuisiner-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "готовить (еду)"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m15-l2/s06.mp3"
+      },
+      {
+        "id": "b1-m15-l2-s07",
+        "translation_ru": "В глубине души я хочу только, чтобы она была счастлива.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "fond",
+            "lemma_ids": [
+              "fond-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "глубина",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "veux",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "хочу"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "seulement",
+            "lemma_ids": [
+              "seulement-adv"
+            ],
+            "gloss_ru": "только"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "soit",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "быть"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "heureuse",
+            "lemma_ids": [
+              "heureux-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "счастливая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m15-l2/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "vouloir-verb",
+        "example_fr": "Je veux un café.",
+        "example_ru": "Я хочу кофе.",
+        "example_audio": "audio/dialogues/b1-m15-l2/ex-vouloir-verb.mp3"
+      },
+      {
+        "lemma_id": "souhaiter-verb",
+        "example_fr": "Souhaitez-moi bonne chance !",
+        "example_ru": "Пожелайте мне удачи!",
+        "example_audio": "audio/dialogues/b1-m15-l2/ex-souhaiter-verb.mp3"
+      },
+      {
+        "lemma_id": "préférer-verb",
+        "example_fr": "Tu préfères ce café ou cette terrasse ?",
+        "example_ru": "Тебе больше нравится это кафе или эта терраса?",
+        "example_audio": "audio/dialogues/b1-m15-l2/ex-preferer-verb.mp3"
+      },
+      {
+        "lemma_id": "content-adj",
+        "example_fr": "Elle est contente.",
+        "example_ru": "Она довольна.",
+        "example_audio": "audio/dialogues/b1-m15-l2/ex-content-adj.mp3"
+      },
+      {
+        "lemma_id": "triste-adj",
+        "example_fr": "Mais je suis triste qu'elle parte si loin.",
+        "example_ru": "Но мне грустно, что она уезжает так далеко.",
+        "example_audio": "audio/dialogues/b1-m15-l2/ex-triste-adj.mp3"
+      },
+      {
+        "lemma_id": "fier-adj",
+        "example_fr": "Je suis fier de toi.",
+        "example_ru": "Я горжусь тобой.",
+        "example_audio": "audio/dialogues/b1-m15-l2/ex-fier-adj.mp3"
+      },
+      {
+        "lemma_id": "peur-noun",
+        "example_fr": "J'ai un peu peur !",
+        "example_ru": "Мне немного страшно!",
+        "example_audio": "audio/dialogues/b1-m15-l2/ex-peur-noun.mp3"
+      },
+      {
+        "lemma_id": "surprendre-verb",
+        "example_fr": "C'est une surprise ?",
+        "example_ru": "Это сюрприз?",
+        "example_audio": "audio/dialogues/b1-m15-l2/ex-surprendre-verb.mp3"
+      },
+      {
+        "lemma_id": "déçu-adj",
+        "example_fr": "Je suis un peu déçu.",
+        "example_ru": "Я немного разочарован.",
+        "example_audio": "audio/dialogues/b1-m15-l2/ex-decu-adj.mp3"
+      },
+      {
+        "lemma_id": "heureux-adj",
+        "example_fr": "C'était une enfance heureuse.",
+        "example_ru": "Это было счастливое детство.",
+        "example_audio": "audio/dialogues/b1-m15-l2/ex-heureux-adj.mp3"
+      },
+      {
+        "lemma_id": "regretter-verb",
+        "example_fr": "Je ne regrette rien.",
+        "example_ru": "Я ни о чём не жалею.",
+        "example_audio": "audio/dialogues/b1-m15-l2/ex-regretter-verb.mp3"
+      },
+      {
+        "lemma_id": "ravi-adj",
+        "example_fr": "Il m'a dit : « Je suis ravi que vous organisiez une fête pour moi.",
+        "example_ru": "Он сказал мне: «Я так рад, что вы устраиваете для меня праздник».",
+        "example_audio": "audio/dialogues/b1-m15-l2/ex-ravi-adj.mp3"
+      },
+      {
+        "lemma_id": "dommage-intj",
+        "example_fr": "Elle refuse gentiment : « C'est dommage, je suis occupée samedi.",
+        "example_ru": "Она вежливо отказывается: «Жаль, в субботу я занята».",
+        "example_audio": "audio/dialogues/b1-m15-l2/ex-dommage-intj.mp3"
+      },
+      {
+        "lemma_id": "sentiment-noun",
+        "example_fr": "Il cache ses sentiments.",
+        "example_ru": "Он скрывает свои чувства.",
+        "example_audio": "audio/dialogues/b1-m15-l2/ex-sentiment-noun.mp3"
+      },
+      {
+        "lemma_id": "douter-verb",
+        "example_fr": "Je doute de sa réponse.",
+        "example_ru": "Я сомневаюсь в его ответе.",
+        "example_audio": "audio/dialogues/b1-m15-l2/ex-douter-verb.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "b1-m15-l2-g01",
+        "title_ru": "После чего нужен subjonctif",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "воля",
+                "je veux que, je souhaite que",
+                "хочу, чтобы"
+              ],
+              [
+                "чувство",
+                "je suis content que, j'ai peur que",
+                "рад, что; боюсь, что"
+              ],
+              [
+                "оценка",
+                "c'est dommage que, c'est bien que",
+                "жаль, что; хорошо, что"
+              ],
+              [
+                "сомнение",
+                "je doute que, je ne pense pas que",
+                "сомневаюсь, что"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b1-m15-l2-g02",
+        "title_ru": "После чего он не нужен",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "уверенность",
+                "je suis sûr que, je sais que",
+                "знаю, что"
+              ],
+              [
+                "мнение",
+                "je pense que, je crois que",
+                "думаю, что"
+              ],
+              [
+                "надежда",
+                "j'espère que",
+                "надеюсь, что"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Espérer исключение: j'espère qu'il viendra, обычное будущее."
+          }
+        ]
+      },
+      {
+        "id": "b1-m15-l2-g03",
+        "title_ru": "Одно лицо: инфинитив",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je veux partir.",
+                "ru": "Я хочу уехать. (я сам)"
+              },
+              {
+                "fr": "Je veux que tu partes.",
+                "ru": "Я хочу, чтобы ты уехал."
+              },
+              {
+                "fr": "Je suis content de venir.",
+                "ru": "Я рад, что приду."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b1-m15-l2-g04",
+        "title_ru": "О прошлом",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je suis content que tu sois venu.",
+                "ru": "Я рад, что ты пришёл."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Сюрприз не удался",
+    "lines": [
+      {
+        "id": "b1-m15-l2-d01",
+        "translation_ru": "Эмма, я хочу, чтобы ты пришла в субботу, только ничего не говори Тарасу!",
+        "speaker": "Лукас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Emma",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "veux",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "хочу"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "viennes",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "subjonctif, tu",
+            "gloss_ru": "приезжать"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "samedi",
+            "lemma_ids": [
+              "samedi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суббота",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": "dis",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "говорю"
+          },
+          {
+            "token_id": "d01-t13",
+            "surface": "rien",
+            "lemma_ids": [
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего"
+          },
+          {
+            "token_id": "d01-t14",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d01-t15",
+            "surface": "Taras",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t16",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "negation",
+            "token_ids": [
+              "d01-t11",
+              "d01-t12",
+              "d01-t13"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "dire-verb",
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего не говорю"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l2/d01.mp3"
+      },
+      {
+        "id": "b1-m15-l2-d02",
+        "translation_ru": "Это сюрприз? Боюсь, он уже в курсе.",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "surprise",
+            "lemma_ids": [
+              "surprise-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сюрприз"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "peur",
+            "lemma_ids": [
+              "peur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "страх"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "soit",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "быть"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "déjà",
+            "lemma_ids": [
+              "déjà-adv"
+            ],
+            "gloss_ru": "уже"
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d02-t14",
+            "surface": "courant",
+            "lemma_ids": [
+              "courant-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "течение",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t1",
+              "d02-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          },
+          {
+            "unit_id": "d02-u2",
+            "type": "expression",
+            "token_ids": [
+              "d02-t7",
+              "d02-t8"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "peur-noun"
+            ],
+            "gloss_ru": "страшно"
+          }
+        ],
+        "note_ru": "Être au courant: «быть в курсе».",
+        "audio": "audio/dialogues/b1-m15-l2/d02.mp3"
+      },
+      {
+        "id": "b1-m15-l2-d03",
+        "translation_ru": "Не может быть! Я уверен, что он ничего не знает.",
+        "speaker": "Лукас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Impossible",
+            "lemma_ids": [
+              "impossible-adj"
+            ],
+            "gloss_ru": "невозможный"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "sûr",
+            "lemma_ids": [
+              "sûr-adj"
+            ],
+            "gloss_ru": "уверенный"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "sait",
+            "lemma_ids": [
+              "savoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "знает"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "rien",
+            "lemma_ids": [
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "negation",
+            "token_ids": [
+              "d03-t8",
+              "d03-t9",
+              "d03-t10"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "savoir-verb",
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего не знает"
+          }
+        ],
+        "note_ru": "Уверенность, être sûr que: обычный глагол, без subjonctif.",
+        "audio": "audio/dialogues/b1-m15-l2/d03.mp3"
+      },
+      {
+        "id": "b1-m15-l2-d04",
+        "translation_ru": "Он сказал мне: «Я так рад, что вы устраиваете для меня праздник».",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "dit",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "сказал"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "ravi",
+            "lemma_ids": [
+              "ravi-adj"
+            ],
+            "gloss_ru": "очень рад"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "organisiez",
+            "lemma_ids": [
+              "organiser-verb"
+            ],
+            "form_ru": "imparfait, vous",
+            "gloss_ru": "устраивали"
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": "fête",
+            "lemma_ids": [
+              "fête-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "праздник"
+          },
+          {
+            "token_id": "d04-t15",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d04-t16",
+            "surface": "moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t17",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t18",
+            "surface": "»",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d04-t3",
+              "d04-t4"
+            ],
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "gloss_ru": "сказал"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l2/d04.mp3"
+      },
+      {
+        "id": "b1-m15-l2-d05",
+        "translation_ru": "О нет! Кто проболтался?",
+        "speaker": "Лукас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Oh",
+            "lemma_ids": [
+              "oh-intj"
+            ],
+            "gloss_ru": "о"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "Qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "parlé",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "говорил"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d05-t5",
+              "d05-t6"
+            ],
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "gloss_ru": "говорил"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l2/d05.mp3"
+      },
+      {
+        "id": "b1-m15-l2-d06",
+        "translation_ru": "Твоя мама. Она хотела, чтобы он выбрал торт!",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Ta",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твоя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "mère",
+            "lemma_ids": [
+              "mère-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "voulait",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "хотела"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "choisisse",
+            "lemma_ids": [
+              "choisir-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "выбирать"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "gâteau",
+            "lemma_ids": [
+              "gâteau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "торт"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m15-l2/d06.mp3"
+      },
+      {
+        "id": "b1-m15-l2-d07",
+        "translation_ru": "Жаль, что она не умеет хранить секреты.",
+        "speaker": "Лукас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "dommage",
+            "lemma_ids": [
+              "dommage-intj"
+            ],
+            "gloss_ru": "жаль"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "неё, ней"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "sache",
+            "lemma_ids": [
+              "savoir-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "знать"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "garder",
+            "lemma_ids": [
+              "garder-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "хранить"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "secret",
+            "lemma_ids": [
+              "secret-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "секрет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t1",
+              "d07-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          },
+          {
+            "unit_id": "d07-u2",
+            "type": "negation",
+            "token_ids": [
+              "d07-t6",
+              "d07-t7",
+              "d07-t8"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "savoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не знать"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l2/d07.mp3"
+      },
+      {
+        "id": "b1-m15-l2-d08",
+        "translation_ru": "По крайней мере, торт будет вкусным!",
+        "speaker": "Эмма",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "moins",
+            "lemma_ids": [
+              "moins-adv"
+            ],
+            "gloss_ru": "меньше",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "gâteau",
+            "lemma_ids": [
+              "gâteau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "торт"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "sera",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "futur simple, il",
+            "gloss_ru": "будет"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "bon",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "gloss_ru": "хороший"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t1",
+              "d08-t2"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "le-det",
+              "moins-adv"
+            ],
+            "gloss_ru": "по крайней мере"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l2/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "b1-m15-l2-q001",
+      "b1-m15-l2-q002",
+      "b1-m15-l2-q003",
+      "b1-m15-l2-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "b1-m15-l2-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Когда праздник?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В субботу"
+        },
+        {
+          "id": "b",
+          "text": "В воскресенье"
+        },
+        {
+          "id": "c",
+          "text": "В пятницу"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Tu viennes samedi. »"
+    },
+    {
+      "id": "b1-m15-l2-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто рассказал Тарасу?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Мать Лукаса"
+        },
+        {
+          "id": "b",
+          "text": "Эмма"
+        },
+        {
+          "id": "c",
+          "text": "Сам Лукас"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Ta mère. »"
+    },
+    {
+      "id": "b1-m15-l2-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Почему она это сделала?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Чтобы он выбрал торт"
+        },
+        {
+          "id": "b",
+          "text": "Случайно"
+        },
+        {
+          "id": "c",
+          "text": "Он сам спросил"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Elle voulait qu'il choisisse le gâteau ! »"
+    },
+    {
+      "id": "b1-m15-l2-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Тарас не рад празднику.",
+      "answer": false,
+      "explanation_ru": "« Je suis ravi… »"
+    },
+    {
+      "id": "b1-m15-l2-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je veux que tu ___ la vérité.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dises"
+        },
+        {
+          "id": "b",
+          "text": "dis"
+        },
+        {
+          "id": "c",
+          "text": "diras"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils disent → que tu dises."
+    },
+    {
+      "id": "b1-m15-l2-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je suis sûr qu'il ___ là.",
+      "options": [
+        {
+          "id": "a",
+          "text": "est"
+        },
+        {
+          "id": "b",
+          "text": "soit"
+        },
+        {
+          "id": "c",
+          "text": "ait"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Уверенность: обычный глагол."
+    },
+    {
+      "id": "b1-m15-l2-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai peur qu'il ___ malade.",
+      "options": [
+        {
+          "id": "a",
+          "text": "soit"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "sera"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Чувство: subjonctif."
+    },
+    {
+      "id": "b1-m15-l2-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'espère que tu ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "viendras"
+        },
+        {
+          "id": "b",
+          "text": "viennes"
+        },
+        {
+          "id": "c",
+          "text": "venir"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Espérer que + futur."
+    },
+    {
+      "id": "b1-m15-l2-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Я сам хочу уехать:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je veux partir."
+        },
+        {
+          "id": "b",
+          "text": "Je veux que je parte."
+        },
+        {
+          "id": "c",
+          "text": "Je veux de partir."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Одно лицо: инфинитив."
+    },
+    {
+      "id": "b1-m15-l2-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините начало и глагол.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Je veux qu'il",
+          "right": "vienne."
+        },
+        {
+          "id": "p2",
+          "left": "Je sais qu'il",
+          "right": "vient."
+        },
+        {
+          "id": "p3",
+          "left": "J'espère qu'il",
+          "right": "viendra."
+        },
+        {
+          "id": "p4",
+          "left": "Je suis content qu'il",
+          "right": "soit venu."
+        }
+      ],
+      "explanation_ru": "Воля, знание, надежда, чувство о прошлом."
+    },
+    {
+      "id": "b1-m15-l2-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "déçu",
+          "right": "разочарованный"
+        },
+        {
+          "id": "p2",
+          "left": "fier",
+          "right": "гордый"
+        },
+        {
+          "id": "p3",
+          "left": "ravi",
+          "right": "очень рад"
+        },
+        {
+          "id": "p4",
+          "left": "triste",
+          "right": "грустный"
+        },
+        {
+          "id": "p5",
+          "left": "surpris",
+          "right": "удивлённый"
+        }
+      ],
+      "explanation_ru": "Наречий не нужно: ravi уже значит «очень рад»."
+    },
+    {
+      "id": "b1-m15-l2-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "C'est {1} que tu ne {2} pas venir.",
+      "text_ru": "Жаль, что ты не можешь прийти.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "dommage"
+        },
+        {
+          "id": "b",
+          "text": "puisses"
+        },
+        {
+          "id": "c",
+          "text": "triste de"
+        },
+        {
+          "id": "d",
+          "text": "peux"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Pouvoir: que tu puisses."
+    },
+    {
+      "id": "b1-m15-l2-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle est {1} que son fils {2} réussi.",
+      "text_ru": "Она гордится, что её сын сдал.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "fière"
+        },
+        {
+          "id": "b",
+          "text": "ait"
+        },
+        {
+          "id": "c",
+          "text": "fier"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Прошедшее: ait réussi."
+    },
+    {
+      "id": "b1-m15-l2-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Дочь рассказчицы едет учиться за границу.",
+      "answer": true,
+      "explanation_ru": "« Étudier à l'étranger. »"
+    },
+    {
+      "id": "b1-m15-l2-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je préfère que nous ___ à pied.",
+      "options": [
+        {
+          "id": "a",
+          "text": "allions"
+        },
+        {
+          "id": "b",
+          "text": "allons"
+        },
+        {
+          "id": "c",
+          "text": "irons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Воля: subjonctif."
+    },
+    {
+      "id": "b1-m15-l2-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je pense qu'elle ___ raison.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "ait"
+        },
+        {
+          "id": "c",
+          "text": "aie"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Penser que: обычный глагол."
+    },
+    {
+      "id": "b1-m15-l2-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ne pense pas qu'elle ___ raison.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ait"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "aura"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Отрицание: subjonctif."
+    },
+    {
+      "id": "b1-m15-l2-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il est triste que tu ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "partes"
+        },
+        {
+          "id": "b",
+          "text": "pars"
+        },
+        {
+          "id": "c",
+          "text": "partiras"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Que tu partes."
+    },
+    {
+      "id": "b1-m15-l2-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous sommes contents ___ vous voir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "à"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Одно лицо: de + инфинитив."
+    },
+    {
+      "id": "b1-m15-l2-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je doute qu'il ___ la réponse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sache"
+        },
+        {
+          "id": "b",
+          "text": "sait"
+        },
+        {
+          "id": "c",
+          "text": "saura"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Сомнение: subjonctif."
+    },
+    {
+      "id": "b1-m15-l2-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ma mère {1} que je {2} médecin.",
+      "text_ru": "Мама хочет, чтобы я был врачом.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "veut"
+        },
+        {
+          "id": "b",
+          "text": "sois"
+        },
+        {
+          "id": "c",
+          "text": "veux"
+        },
+        {
+          "id": "d",
+          "text": "suis"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Vouloir que."
+    },
+    {
+      "id": "b1-m15-l2-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} que tu ne m'{2} pas appelé.",
+      "text_ru": "Мне жаль, что ты мне не позвонил.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "regrette"
+        },
+        {
+          "id": "b",
+          "text": "aies"
+        },
+        {
+          "id": "c",
+          "text": "regretter"
+        },
+        {
+          "id": "d",
+          "text": "as"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Regretter que + subjonctif прошедшего."
+    },
+    {
+      "id": "b1-m15-l2-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je suis {1} que vous {2} de bonnes vacances.",
+      "text_ru": "Я рад, что вы проводите хороший отпуск.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "content"
+        },
+        {
+          "id": "b",
+          "text": "passiez"
+        },
+        {
+          "id": "c",
+          "text": "contente que"
+        },
+        {
+          "id": "d",
+          "text": "passez"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Que vous passiez."
+    },
+    {
+      "id": "b1-m15-l2-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините фразу с причиной выбора.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Je veux que…",
+          "right": "воля"
+        },
+        {
+          "id": "p2",
+          "left": "J'ai peur que…",
+          "right": "чувство"
+        },
+        {
+          "id": "p3",
+          "left": "Je doute que…",
+          "right": "сомнение"
+        },
+        {
+          "id": "p4",
+          "left": "Je sais que…",
+          "right": "факт, без subjonctif"
+        }
+      ],
+      "explanation_ru": "Факт единственный без особой формы."
+    },
+    {
+      "id": "b1-m15-l2-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После j'espère que ставят subjonctif.",
+      "answer": false,
+      "explanation_ru": "J'espère qu'il viendra."
+    },
+    {
+      "id": "b1-m15-l2-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После être content que ставят subjonctif, хотя это факт.",
+      "answer": true,
+      "explanation_ru": "Решает чувство, а не реальность."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "b1-m15-l2-q011",
+      "b1-m15-l2-q012",
+      "b1-m15-l2-q013",
+      "b1-m15-l2-q014",
+      "b1-m15-l2-q015",
+      "b1-m15-l2-q016",
+      "b1-m15-l2-q017",
+      "b1-m15-l2-q018",
+      "b1-m15-l2-q019",
+      "b1-m15-l2-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "b1-m15-l2-q031",
+          "b1-m15-l2-q032",
+          "b1-m15-l2-q033",
+          "b1-m15-l2-q034",
+          "b1-m15-l2-q035",
+          "b1-m15-l2-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "b1-m15-l2-q037",
+          "b1-m15-l2-q038",
+          "b1-m15-l2-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "b1-m15-l2-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "b1-m15-l2-q041",
+          "b1-m15-l2-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

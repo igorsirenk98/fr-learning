@@ -1,0 +1,2468 @@
+{
+  "schema_version": 1,
+  "id": "b1-m16-l3",
+  "title_ru": "Мечты и планы",
+  "title_fr": "Rêves et projets",
+  "intro": {
+    "sentences": [
+      {
+        "id": "b1-m16-l3-s01",
+        "translation_ru": "В новогодний вечер каждый вслух сказал своё желание.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "Nouvel",
+            "lemma_ids": [
+              "nouvel-adj"
+            ],
+            "gloss_ru": "новый"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "An",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "chacun",
+            "lemma_ids": [
+              "chacun-pron"
+            ],
+            "gloss_ru": "каждый"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "dit",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "сказал"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "vœu",
+            "lemma_ids": [
+              "vœu-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пожелание"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "voix",
+            "lemma_ids": [
+              "voix-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "голос"
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": "haute",
+            "lemma_ids": [
+              "haut-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "высокая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t12",
+              "s01-t13",
+              "s01-t14"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "voix-noun",
+              "haut-adj"
+            ],
+            "gloss_ru": "вслух"
+          },
+          {
+            "unit_id": "s01-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s01-t8",
+              "s01-t9"
+            ],
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "gloss_ru": "сказал"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l3/s01.mp3"
+      },
+      {
+        "id": "b1-m16-l3-s02",
+        "translation_ru": "Галина мечтает написать книгу о родном городе.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Halyna",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "rêve",
+            "lemma_ids": [
+              "rêve-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мечта"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "écrire",
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "писать"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "livre",
+            "lemma_ids": [
+              "livre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "книга"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "sa",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "ville",
+            "lemma_ids": [
+              "ville-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "город"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "natale",
+            "lemma_ids": [
+              "natal-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "родная",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Rêver de + инфинитив.",
+        "audio": "audio/dialogues/b1-m16-l3/s02.mp3"
+      },
+      {
+        "id": "b1-m16-l3-s03",
+        "translation_ru": "Её муж надеется, что внуки приедут этим летом.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "espère",
+            "lemma_ids": [
+              "espérer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "надеется"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "leurs",
+            "lemma_ids": [
+              "leur-det"
+            ],
+            "gloss_ru": "их"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "petits-enfants",
+            "lemma_ids": [
+              "petit-enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "внуки"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "viendront",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "futur simple, ils",
+            "gloss_ru": "придут"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "cet",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "été",
+            "lemma_ids": [
+              "été-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лето",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Espérer que + будущее, без subjonctif: надежда считается почти уверенностью.",
+        "audio": "audio/dialogues/b1-m16-l3/s03.mp3"
+      },
+      {
+        "id": "b1-m16-l3-s04",
+        "translation_ru": "Их дочь желает всем здоровья.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Leur",
+            "lemma_ids": [
+              "leur-det"
+            ],
+            "gloss_ru": "их"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дочь"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "souhaite",
+            "lemma_ids": [
+              "souhaiter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "желает"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "monde",
+            "lemma_ids": [
+              "monde-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мир"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "soit",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "быть"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "santé",
+            "lemma_ids": [
+              "santé-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "здоровье",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t5",
+              "s04-t6",
+              "s04-t7"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "le-det",
+              "monde-noun"
+            ],
+            "gloss_ru": "все"
+          }
+        ],
+        "note_ru": "Souhaiter que + subjonctif: пожелание.",
+        "audio": "audio/dialogues/b1-m16-l3/s04.mp3"
+      },
+      {
+        "id": "b1-m16-l3-s05",
+        "translation_ru": "Тарас намерен научиться играть на пианино, в пятьдесят лет!",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Taras",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "intention",
+            "lemma_ids": [
+              "intention-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "намерение"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "apprendre",
+            "lemma_ids": [
+              "apprendre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "учить"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "piano",
+            "lemma_ids": [
+              "piano-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пианино",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "cinquante",
+            "lemma_ids": [
+              "cinquante-num"
+            ],
+            "gloss_ru": "пятьдесят"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m16-l3/s05.mp3"
+      },
+      {
+        "id": "b1-m16-l3-s06",
+        "translation_ru": "А маленькая Эмма? Она хотела бы, чтобы её кот говорил.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "petite",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "маленькая"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "Emma",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "aimerait",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "conditionnel, il",
+            "gloss_ru": "любила бы"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "chat",
+            "lemma_ids": [
+              "chat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кошка"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "parle",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "говорит",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "J'aimerais que + subjonctif: «я хотел бы, чтобы».",
+        "audio": "audio/dialogues/b1-m16-l3/s06.mp3"
+      },
+      {
+        "id": "b1-m16-l3-s07",
+        "translation_ru": "В конце мы все пожелали одного и того же: мира.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "avons",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "имеем"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "tous",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "все",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "souhaité",
+            "lemma_ids": [
+              "souhaiter-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "желали"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "même",
+            "lemma_ids": [
+              "même-adj"
+            ],
+            "gloss_ru": "тот же"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "chose",
+            "lemma_ids": [
+              "chose-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вещь"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "fin",
+            "lemma_ids": [
+              "fin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "конец"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "paix",
+            "lemma_ids": [
+              "paix-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мир",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t8",
+              "s07-t9",
+              "s07-t10"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "le-det",
+              "fin-noun"
+            ],
+            "gloss_ru": "в конце"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l3/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "espérer-verb",
+        "example_fr": "Moi, j'espère me reposer dans mon jardin !",
+        "example_ru": "А я надеюсь отдохнуть у себя в саду!",
+        "example_audio": "audio/dialogues/b1-m16-l3/ex-esperer-verb.mp3"
+      },
+      {
+        "lemma_id": "souhaiter-verb",
+        "example_fr": "Souhaitez-moi bonne chance !",
+        "example_ru": "Пожелайте мне удачи!",
+        "example_audio": "audio/dialogues/b1-m16-l3/ex-souhaiter-verb.mp3"
+      },
+      {
+        "lemma_id": "rêver-verb",
+        "example_fr": "Je rêve de voyager.",
+        "example_ru": "Я мечтаю путешествовать.",
+        "example_audio": "audio/dialogues/b1-m16-l3/ex-rever-verb.mp3"
+      },
+      {
+        "lemma_id": "vœu-noun",
+        "example_fr": "Meilleurs vœux !",
+        "example_ru": "С наилучшими пожеланиями!",
+        "example_audio": "audio/dialogues/b1-m16-l3/ex-voeu-noun.mp3"
+      },
+      {
+        "lemma_id": "projet-noun",
+        "example_fr": "Quels sont tes projets ?",
+        "example_ru": "Какие у тебя планы?",
+        "example_audio": "audio/dialogues/b1-m16-l3/ex-projet-noun.mp3"
+      },
+      {
+        "lemma_id": "but-noun",
+        "example_fr": "Mon but est de parler français.",
+        "example_ru": "Моя цель говорить по-французски.",
+        "example_audio": "audio/dialogues/b1-m16-l3/ex-but-noun.mp3"
+      },
+      {
+        "lemma_id": "ambition-noun",
+        "example_fr": "Il a de grandes ambitions.",
+        "example_ru": "У него большие стремления.",
+        "example_audio": "audio/dialogues/b1-m16-l3/ex-ambition-noun.mp3"
+      },
+      {
+        "lemma_id": "réussite-noun",
+        "example_fr": "Félicitations pour ta réussite !",
+        "example_ru": "Поздравляю с успехом!",
+        "example_audio": "audio/dialogues/b1-m16-l3/ex-reussite-noun.mp3"
+      },
+      {
+        "lemma_id": "compter-verb",
+        "example_fr": "Ce sont de petits gestes, mais ils comptent.",
+        "example_ru": "Это мелочи, но они важны.",
+        "example_audio": "audio/dialogues/b1-m16-l3/ex-compter-verb.mp3"
+      },
+      {
+        "lemma_id": "avoir-envie-verb",
+        "example_fr": "J'ai envie de partir.",
+        "example_ru": "Мне хочется уехать.",
+        "example_audio": "audio/dialogues/b1-m16-l3/ex-avoir-envie-verb.mp3"
+      },
+      {
+        "lemma_id": "avoir-l-intention-verb",
+        "example_fr": "J'ai l'intention de rester.",
+        "example_ru": "Я намерен остаться.",
+        "example_audio": "audio/dialogues/b1-m16-l3/ex-avoir-l-intention-verb.mp3"
+      },
+      {
+        "lemma_id": "se-réaliser-verb",
+        "example_fr": "Vous voyez, madame, votre rêve va se réaliser !",
+        "example_ru": "Видите, мадам, ваша мечта сбудется!",
+        "example_audio": "audio/dialogues/b1-m16-l3/ex-se-realiser-verb.mp3"
+      },
+      {
+        "lemma_id": "étoile-noun",
+        "example_fr": "Il y a beaucoup d'étoiles ce soir.",
+        "example_ru": "Сегодня вечером много звёзд.",
+        "example_audio": "audio/dialogues/b1-m16-l3/ex-etoile-noun.mp3"
+      },
+      {
+        "lemma_id": "retraite-noun",
+        "example_fr": "Il est à la retraite.",
+        "example_ru": "Он на пенсии.",
+        "example_audio": "audio/dialogues/b1-m16-l3/ex-retraite-noun.mp3"
+      },
+      {
+        "lemma_id": "paix-noun",
+        "example_fr": "Nous avons tous souhaité la même chose à la fin : la paix.",
+        "example_ru": "В конце мы все пожелали одного и того же: мира.",
+        "example_audio": "audio/dialogues/b1-m16-l3/ex-paix-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "b1-m16-l3-g01",
+        "title_ru": "Глаголы мечты: что после них",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "rêver de",
+                "+ инфинитив",
+                "Je rêve de voyager."
+              ],
+              [
+                "avoir envie de",
+                "+ инфинитив",
+                "J'ai envie de danser."
+              ],
+              [
+                "avoir l'intention de",
+                "+ инфинитив",
+                "J'ai l'intention de partir."
+              ],
+              [
+                "espérer, compter",
+                "+ инфинитив, без предлога",
+                "J'espère réussir."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b1-m16-l3-g02",
+        "title_ru": "С другим человеком",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "espérer que",
+                "+ будущее",
+                "J'espère qu'il viendra."
+              ],
+              [
+                "souhaiter que",
+                "+ subjonctif",
+                "Je souhaite qu'il vienne."
+              ],
+              [
+                "j'aimerais que",
+                "+ subjonctif",
+                "J'aimerais qu'il vienne."
+              ],
+              [
+                "rêver que",
+                "+ обычный глагол",
+                "Je rêve que je vole."
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Espérer и souhaiter по-русски близки, а формы после них разные."
+          }
+        ]
+      },
+      {
+        "id": "b1-m16-l3-g03",
+        "title_ru": "Пожелания",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je te souhaite une bonne année.",
+                "ru": "Желаю тебе счастливого года."
+              },
+              {
+                "fr": "Bonne chance ! Bon courage !",
+                "ru": "Удачи! Держись!"
+              },
+              {
+                "fr": "Pourvu qu'il fasse beau !",
+                "ru": "Лишь бы была хорошая погода!"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Pourvu que + subjonctif: «лишь бы, только бы»."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Что вы загадали?",
+    "lines": [
+      {
+        "id": "b1-m16-l3-d01",
+        "translation_ru": "Здравствуйте! Какие у вас планы на пенсию?",
+        "speaker": "Журналистка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Quels",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какие",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "vos",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваши",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "projets",
+            "lemma_ids": [
+              "projet-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "планы"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "retraite",
+            "lemma_ids": [
+              "retraite-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пенсия"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m16-l3/d01.mp3"
+      },
+      {
+        "id": "b1-m16-l3-d02",
+        "translation_ru": "Собираюсь путешествовать. Хотела бы увидеть Исландию.",
+        "speaker": "Мадам Дюваль",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "compte",
+            "lemma_ids": [
+              "compter-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "считаю"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "voyager",
+            "lemma_ids": [
+              "voyager-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "путешествовать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "aimerais",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "любила бы"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "voir",
+            "lemma_ids": [
+              "voir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "видеть"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "Islande",
+            "lemma_ids": [],
+            "gloss_ru": "Исландия",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t5",
+              "d02-t6"
+            ],
+            "lemma_ids": [
+              "je-pron",
+              "aimer-verb"
+            ],
+            "gloss_ru": "я хотел бы"
+          }
+        ],
+        "note_ru": "Compter + инфинитив: «собираться, рассчитывать».",
+        "audio": "audio/dialogues/b1-m16-l3/d02.mp3"
+      },
+      {
+        "id": "b1-m16-l3-d03",
+        "translation_ru": "А вы, месье?",
+        "speaker": "Журналистка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "monsieur",
+            "lemma_ids": [
+              "monsieur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месье"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m16-l3/d03.mp3"
+      },
+      {
+        "id": "b1-m16-l3-d04",
+        "translation_ru": "А я надеюсь отдохнуть у себя в саду!",
+        "speaker": "Месье Дюваль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "espère",
+            "lemma_ids": [
+              "espérer-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "надеюсь"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "reposer",
+            "lemma_ids": [
+              "se-reposer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "отдыхать"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "jardin",
+            "lemma_ids": [
+              "jardin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сад"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d04-t5",
+              "d04-t6"
+            ],
+            "lemma_ids": [
+              "se-reposer-verb"
+            ],
+            "gloss_ru": "отдыхать"
+          }
+        ],
+        "note_ru": "Espérer + инфинитив без предлога.",
+        "audio": "audio/dialogues/b1-m16-l3/d04.mp3"
+      },
+      {
+        "id": "b1-m16-l3-d05",
+        "translation_ru": "Я хотела бы, чтобы он поехал со мной, но он боится самолётов.",
+        "speaker": "Мадам Дюваль",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "voudrais",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "хотела бы"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "vienne",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "приезжать"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "peur",
+            "lemma_ids": [
+              "peur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "страх"
+          },
+          {
+            "token_id": "d05-t13",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d05-t14",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t15",
+            "surface": "avion",
+            "lemma_ids": [
+              "avion-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "самолёт",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t1",
+              "d05-t2"
+            ],
+            "lemma_ids": [
+              "je-pron",
+              "vouloir-verb"
+            ],
+            "gloss_ru": "я хотел бы"
+          },
+          {
+            "unit_id": "d05-u2",
+            "type": "expression",
+            "token_ids": [
+              "d05-t11",
+              "d05-t12"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "peur-noun"
+            ],
+            "gloss_ru": "страшно"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l3/d05.mp3"
+      },
+      {
+        "id": "b1-m16-l3-d06",
+        "translation_ru": "Если бы мы поплыли на корабле, я бы поехал.",
+        "speaker": "Месье Дюваль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Si",
+            "lemma_ids": [
+              "si-conj"
+            ],
+            "gloss_ru": "если"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "allait",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "шёл"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "bateau",
+            "lemma_ids": [
+              "bateau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "корабль",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "viendrais",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "пришёл бы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m16-l3/d06.mp3"
+      },
+      {
+        "id": "b1-m16-l3-d07",
+        "translation_ru": "Видите, мадам, ваша мечта сбудется!",
+        "speaker": "Журналистка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "voyez",
+            "lemma_ids": [
+              "voir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "видите",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "rêve",
+            "lemma_ids": [
+              "rêve-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мечта"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "se",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "réaliser",
+            "lemma_ids": [
+              "se-réaliser-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "сбываться"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "near_future",
+            "token_ids": [
+              "d07-t8",
+              "d07-t9",
+              "d07-t10"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "se-réaliser-verb"
+            ],
+            "gloss_ru": "сбудется"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m16-l3/d07.mp3"
+      },
+      {
+        "id": "b1-m16-l3-d08",
+        "translation_ru": "Надеюсь. Всех с Новым годом!",
+        "speaker": "Мадам Дюваль",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его, её",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "espère",
+            "lemma_ids": [
+              "espérer-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "надеюсь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "Bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "année",
+            "lemma_ids": [
+              "année-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "год"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "tous",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "все",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m16-l3/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "b1-m16-l3-q001",
+      "b1-m16-l3-q002",
+      "b1-m16-l3-q003",
+      "b1-m16-l3-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "b1-m16-l3-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Куда хочет поехать мадам Дюваль?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В Исландию"
+        },
+        {
+          "id": "b",
+          "text": "В Италию"
+        },
+        {
+          "id": "c",
+          "text": "В Ирландию"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'aimerais voir l'Islande. »"
+    },
+    {
+      "id": "b1-m16-l3-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что собирается делать её муж?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Отдыхать в саду"
+        },
+        {
+          "id": "b",
+          "text": "Путешествовать"
+        },
+        {
+          "id": "c",
+          "text": "Писать книгу"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Me reposer dans mon jardin. »"
+    },
+    {
+      "id": "b1-m16-l3-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Чего он боится?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Самолётов"
+        },
+        {
+          "id": "b",
+          "text": "Моря"
+        },
+        {
+          "id": "c",
+          "text": "Холода"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Il a peur de l'avion. »"
+    },
+    {
+      "id": "b1-m16-l3-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "На корабле он бы поехал.",
+      "answer": true,
+      "explanation_ru": "« Je viendrais. »"
+    },
+    {
+      "id": "b1-m16-l3-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je rêve ___ voir la mer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Rêver de."
+    },
+    {
+      "id": "b1-m16-l3-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'espère ___ bientôt.",
+      "options": [
+        {
+          "id": "a",
+          "text": "te voir"
+        },
+        {
+          "id": "b",
+          "text": "de te voir"
+        },
+        {
+          "id": "c",
+          "text": "que te voir"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Espérer + инфинитив."
+    },
+    {
+      "id": "b1-m16-l3-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'espère qu'il ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "réussira"
+        },
+        {
+          "id": "b",
+          "text": "réussisse"
+        },
+        {
+          "id": "c",
+          "text": "réussir"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Espérer que + будущее."
+    },
+    {
+      "id": "b1-m16-l3-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je souhaite que tu ___ heureux.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sois"
+        },
+        {
+          "id": "b",
+          "text": "seras"
+        },
+        {
+          "id": "c",
+          "text": "es"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Souhaiter que + subjonctif."
+    },
+    {
+      "id": "b1-m16-l3-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai envie ___ dormir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "—"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Avoir envie de."
+    },
+    {
+      "id": "b1-m16-l3-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le vœu",
+          "right": "желание"
+        },
+        {
+          "id": "p2",
+          "left": "le but",
+          "right": "цель"
+        },
+        {
+          "id": "p3",
+          "left": "l'étoile",
+          "right": "звезда"
+        },
+        {
+          "id": "p4",
+          "left": "la paix",
+          "right": "мир"
+        },
+        {
+          "id": "p5",
+          "left": "la retraite",
+          "right": "пенсия"
+        }
+      ],
+      "explanation_ru": "Le monde мир (все люди), la paix мир (без войны)."
+    },
+    {
+      "id": "b1-m16-l3-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините начало и конец.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "J'espère qu'il",
+          "right": "viendra."
+        },
+        {
+          "id": "p2",
+          "left": "J'aimerais qu'il",
+          "right": "vienne."
+        },
+        {
+          "id": "p3",
+          "left": "S'il pouvait, il",
+          "right": "viendrait."
+        },
+        {
+          "id": "p4",
+          "left": "Hier, il",
+          "right": "est venu."
+        }
+      ],
+      "explanation_ru": "Четыре формы одного глагола."
+    },
+    {
+      "id": "b1-m16-l3-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} partir en mai et j'ai {2} d'apprendre l'italien.",
+      "text_ru": "Я собираюсь уехать в мае и намерен учить итальянский.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "compte"
+        },
+        {
+          "id": "b",
+          "text": "l'intention"
+        },
+        {
+          "id": "c",
+          "text": "compter"
+        },
+        {
+          "id": "d",
+          "text": "envie que"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Avoir l'intention de."
+    },
+    {
+      "id": "b1-m16-l3-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Pourvu qu'il {1} {2} demain !",
+      "text_ru": "Лишь бы завтра была хорошая погода!",
+      "bank": [
+        {
+          "id": "a",
+          "text": "fasse"
+        },
+        {
+          "id": "b",
+          "text": "beau"
+        },
+        {
+          "id": "c",
+          "text": "fait"
+        },
+        {
+          "id": "d",
+          "text": "bon chaud"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Pourvu que + subjonctif."
+    },
+    {
+      "id": "b1-m16-l3-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Тарас хочет научиться играть на гитаре.",
+      "answer": false,
+      "explanation_ru": "« Apprendre le piano. »"
+    },
+    {
+      "id": "b1-m16-l3-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle ___ devenir médecin. (мечтает, без предлога нельзя)",
+      "options": [
+        {
+          "id": "a",
+          "text": "rêve de"
+        },
+        {
+          "id": "b",
+          "text": "rêve"
+        },
+        {
+          "id": "c",
+          "text": "espère de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Rêver de."
+    },
+    {
+      "id": "b1-m16-l3-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'aimerais que vous ___ avec nous.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dîniez"
+        },
+        {
+          "id": "b",
+          "text": "dînez"
+        },
+        {
+          "id": "c",
+          "text": "dînerez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Subjonctif: que vous dîniez."
+    },
+    {
+      "id": "b1-m16-l3-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous comptons ___ à Kyiv en juin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aller"
+        },
+        {
+          "id": "b",
+          "text": "d'aller"
+        },
+        {
+          "id": "c",
+          "text": "allons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Compter + инфинитив."
+    },
+    {
+      "id": "b1-m16-l3-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je te souhaite ___ chance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "bonne"
+        },
+        {
+          "id": "b",
+          "text": "bon"
+        },
+        {
+          "id": "c",
+          "text": "la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Bonne chance."
+    },
+    {
+      "id": "b1-m16-l3-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'espère que vous ___ bien.",
+      "options": [
+        {
+          "id": "a",
+          "text": "allez"
+        },
+        {
+          "id": "b",
+          "text": "alliez"
+        },
+        {
+          "id": "c",
+          "text": "ailliez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Обычный глагол."
+    },
+    {
+      "id": "b1-m16-l3-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Я намерен»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "J'ai l'intention de…"
+        },
+        {
+          "id": "b",
+          "text": "J'ai intention…"
+        },
+        {
+          "id": "c",
+          "text": "Je suis l'intention de…"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С артиклем и de."
+    },
+    {
+      "id": "b1-m16-l3-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Mon rêve s'est {1} : je {2} au bord de la mer.",
+      "text_ru": "Моя мечта сбылась: я живу у моря.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "réalisé"
+        },
+        {
+          "id": "b",
+          "text": "vis"
+        },
+        {
+          "id": "c",
+          "text": "réaliser"
+        },
+        {
+          "id": "d",
+          "text": "vit"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Se réaliser."
+    },
+    {
+      "id": "b1-m16-l3-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle {1} que son fils lui {2} plus souvent.",
+      "text_ru": "Она хотела бы, чтобы сын звонил ей чаще.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "aimerait"
+        },
+        {
+          "id": "b",
+          "text": "téléphone"
+        },
+        {
+          "id": "c",
+          "text": "aimera"
+        },
+        {
+          "id": "d",
+          "text": "téléphonera"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "J'aimerais que + subjonctif."
+    },
+    {
+      "id": "b1-m16-l3-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Meilleurs {1} de bonheur et de {2} !",
+      "text_ru": "Наилучшие пожелания счастья и здоровья!",
+      "bank": [
+        {
+          "id": "a",
+          "text": "vœux"
+        },
+        {
+          "id": "b",
+          "text": "santé"
+        },
+        {
+          "id": "c",
+          "text": "vœu"
+        },
+        {
+          "id": "d",
+          "text": "maladie"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Так подписывают открытки."
+    },
+    {
+      "id": "b1-m16-l3-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините повод и пожелание.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "экзамен",
+          "right": "Bonne chance !"
+        },
+        {
+          "id": "p2",
+          "left": "трудное дело",
+          "right": "Bon courage !"
+        },
+        {
+          "id": "p3",
+          "left": "Новый год",
+          "right": "Bonne année !"
+        },
+        {
+          "id": "p4",
+          "left": "праздничный стол",
+          "right": "Bon appétit !"
+        }
+      ],
+      "explanation_ru": "Короткие формулы на все случаи."
+    },
+    {
+      "id": "b1-m16-l3-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После espérer que ставят будущее время.",
+      "answer": true,
+      "explanation_ru": "J'espère qu'il viendra."
+    },
+    {
+      "id": "b1-m16-l3-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Rêver строится с предлогом à.",
+      "answer": false,
+      "explanation_ru": "Rêver de."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "b1-m16-l3-q011",
+      "b1-m16-l3-q012",
+      "b1-m16-l3-q013",
+      "b1-m16-l3-q014",
+      "b1-m16-l3-q015",
+      "b1-m16-l3-q016",
+      "b1-m16-l3-q017",
+      "b1-m16-l3-q018",
+      "b1-m16-l3-q019",
+      "b1-m16-l3-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "b1-m16-l3-q031",
+          "b1-m16-l3-q032",
+          "b1-m16-l3-q033",
+          "b1-m16-l3-q034",
+          "b1-m16-l3-q035",
+          "b1-m16-l3-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "b1-m16-l3-q037",
+          "b1-m16-l3-q038",
+          "b1-m16-l3-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "b1-m16-l3-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "b1-m16-l3-q041",
+          "b1-m16-l3-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

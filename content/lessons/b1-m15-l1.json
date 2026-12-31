@@ -1,0 +1,2485 @@
+{
+  "schema_version": 1,
+  "id": "b1-m15-l1",
+  "title_ru": "Нужно, чтобы…",
+  "title_fr": "Il faut que…",
+  "intro": {
+    "sentences": [
+      {
+        "id": "b1-m15-l1-s01",
+        "translation_ru": "Мы уезжаем через неделю, и мне нужно сделать тысячу дел.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "partons",
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "уходим"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "semaine",
+            "lemma_ids": [
+              "semaine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "неделя"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "fasse",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "subjonctif, je",
+            "gloss_ru": "делать"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "mille",
+            "lemma_ids": [
+              "mille-num"
+            ],
+            "gloss_ru": "тысяча"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "choses",
+            "lemma_ids": [
+              "chose-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "вещи",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t7",
+              "s01-t8"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "note_ru": "Il faut que + кто + subjonctif. Fasse это форма от faire. По-русски «нужно, чтобы я сделала».",
+        "audio": "audio/dialogues/b1-m15-l1/s01.mp3"
+      },
+      {
+        "id": "b1-m15-l1-s02",
+        "translation_ru": "Мне нужно продлить страховку до первого июня.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "renouvelle",
+            "lemma_ids": [
+              "renouveler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "продлеваю"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "assurance",
+            "lemma_ids": [
+              "assurance-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "страховка"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "avant",
+            "lemma_ids": [
+              "avant-adv"
+            ],
+            "gloss_ru": "до"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "premier",
+            "lemma_ids": [
+              "premier-adj"
+            ],
+            "gloss_ru": "первый"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "juin",
+            "lemma_ids": [
+              "juin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "июнь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t1",
+              "s02-t2"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "note_ru": "У глаголов на -er форма je такая же, как в обычном настоящем: разницы не слышно.",
+        "audio": "audio/dialogues/b1-m15-l1/s02.mp3"
+      },
+      {
+        "id": "b1-m15-l1-s03",
+        "translation_ru": "Важно, чтобы у детей были паспорта.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "important",
+            "lemma_ids": [
+              "important-adj"
+            ],
+            "gloss_ru": "важный"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "aient",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "subjonctif, ils",
+            "gloss_ru": "иметь"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "leur",
+            "lemma_ids": [
+              "leur-det"
+            ],
+            "gloss_ru": "их"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "passeport",
+            "lemma_ids": [
+              "passeport-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "паспорт",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Avoir: que j'aie, qu'ils aient. Все эти формы звучат как [ɛ].",
+        "audio": "audio/dialogues/b1-m15-l1/s03.mp3"
+      },
+      {
+        "id": "b1-m15-l1-s04",
+        "translation_ru": "Нужно, чтобы муж сходил в банк.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "aille",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "идти"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "banque",
+            "lemma_ids": [
+              "banque-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "банк",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t1",
+              "s04-t2"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "note_ru": "Aller: que j'aille, qu'il aille.",
+        "audio": "audio/dialogues/b1-m15-l1/s04.mp3"
+      },
+      {
+        "id": "b1-m15-l1-s05",
+        "translation_ru": "Необходимо, чтобы мы закончили с документами на этой неделе.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "nécessaire",
+            "lemma_ids": [
+              "nécessaire-adj"
+            ],
+            "gloss_ru": "необходимый"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "finissions",
+            "lemma_ids": [
+              "finir-verb"
+            ],
+            "form_ru": "imparfait, nous",
+            "gloss_ru": "заканчивали"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "papiers",
+            "lemma_ids": [
+              "papier-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "бумаги"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "cette",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "эта",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "semaine",
+            "lemma_ids": [
+              "semaine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "неделя",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m15-l1/s05.mp3"
+      },
+      {
+        "id": "b1-m15-l1-s06",
+        "translation_ru": "И нужно, чтобы кто-нибудь позаботился о коте!",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "quelqu'un",
+            "lemma_ids": [
+              "quelqu-un-pron"
+            ],
+            "gloss_ru": "кто-то"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "prenne",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "брать"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "soin",
+            "lemma_ids": [
+              "soin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "забота"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(о чём?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "chat",
+            "lemma_ids": [
+              "chat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кошка"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t2",
+              "s06-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l1/s06.mp3"
+      },
+      {
+        "id": "b1-m15-l1-s07",
+        "translation_ru": "К счастью, наша соседка ангел.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Heureusement",
+            "lemma_ids": [
+              "heureusement-adv"
+            ],
+            "gloss_ru": "к счастью",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "notre",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наш"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "voisine",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "соседка"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "ange",
+            "lemma_ids": [
+              "ange-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ангел",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m15-l1/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "falloir-verb",
+        "example_fr": "Il faut boire de l'eau.",
+        "example_ru": "Нужно пить воду.",
+        "example_audio": "audio/dialogues/b1-m15-l1/ex-falloir-verb.mp3"
+      },
+      {
+        "lemma_id": "nécessaire-adj",
+        "example_fr": "Ce n'est pas nécessaire.",
+        "example_ru": "Это необязательно.",
+        "example_audio": "audio/dialogues/b1-m15-l1/ex-necessaire-adj.mp3"
+      },
+      {
+        "lemma_id": "important-adj",
+        "example_fr": "C'est la tâche la plus importante !",
+        "example_ru": "Это самая важная задача!",
+        "example_audio": "audio/dialogues/b1-m15-l1/ex-important-adj.mp3"
+      },
+      {
+        "lemma_id": "indispensable-adj",
+        "example_fr": "Il est indispensable que tu viennes.",
+        "example_ru": "Крайне важно, чтобы ты пришёл.",
+        "example_audio": "audio/dialogues/b1-m15-l1/ex-indispensable-adj.mp3"
+      },
+      {
+        "lemma_id": "démarche-noun",
+        "example_fr": "C'est une longue démarche.",
+        "example_ru": "Это долгая процедура.",
+        "example_audio": "audio/dialogues/b1-m15-l1/ex-demarche-noun.mp3"
+      },
+      {
+        "lemma_id": "impôt-noun",
+        "example_fr": "Il faut payer les impôts.",
+        "example_ru": "Нужно платить налоги.",
+        "example_audio": "audio/dialogues/b1-m15-l1/ex-impot-noun.mp3"
+      },
+      {
+        "lemma_id": "déclaration-noun",
+        "example_fr": "J'ai envoyé ma déclaration.",
+        "example_ru": "Я отправил декларацию.",
+        "example_audio": "audio/dialogues/b1-m15-l1/ex-declaration-noun.mp3"
+      },
+      {
+        "lemma_id": "délai-noun",
+        "example_fr": "Le délai est court.",
+        "example_ru": "Срок короткий.",
+        "example_audio": "audio/dialogues/b1-m15-l1/ex-delai-noun.mp3"
+      },
+      {
+        "lemma_id": "dossier-noun",
+        "example_fr": "Tu leur envoies les dossiers.",
+        "example_ru": "Будешь отправлять им документы.",
+        "example_audio": "audio/dialogues/b1-m15-l1/ex-dossier-noun.mp3"
+      },
+      {
+        "lemma_id": "assurance-noun",
+        "example_fr": "Il faut que je renouvelle mon assurance avant le premier juin.",
+        "example_ru": "Мне нужно продлить страховку до первого июня.",
+        "example_audio": "audio/dialogues/b1-m15-l1/ex-assurance-noun.mp3"
+      },
+      {
+        "lemma_id": "vérifier-verb",
+        "example_fr": "Vérifiez votre adresse.",
+        "example_ru": "Проверьте ваш адрес.",
+        "example_audio": "audio/dialogues/b1-m15-l1/ex-verifier-verb.mp3"
+      },
+      {
+        "lemma_id": "renouveler-verb",
+        "example_fr": "Il faut que je renouvelle mon assurance avant le premier juin.",
+        "example_ru": "Мне нужно продлить страховку до первого июня.",
+        "example_audio": "audio/dialogues/b1-m15-l1/ex-renouveler-verb.mp3"
+      },
+      {
+        "lemma_id": "prévenir-verb",
+        "example_fr": "On prévient Taras ?",
+        "example_ru": "Предупредим Тараса?",
+        "example_audio": "audio/dialogues/b1-m15-l1/ex-prevenir-verb.mp3"
+      },
+      {
+        "lemma_id": "urgent-adj",
+        "example_fr": "C'est très urgent.",
+        "example_ru": "Это очень срочно.",
+        "example_audio": "audio/dialogues/b1-m15-l1/ex-urgent-adj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "b1-m15-l1-g01",
+        "title_ru": "Зачем нужен subjonctif",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Он стоит после que, когда речь не о факте, а о том, что нужно, желательно, возможно. По-русски ему часто соответствует «чтобы»."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Il faut que tu viennes.",
+                "ru": "Нужно, чтобы ты пришёл."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b1-m15-l1-g02",
+        "title_ru": "Как образовать",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Форма ils в настоящем без -ent, плюс -e, -es, -e, -ions, -iez, -ent."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "ils finissent",
+                "ru": "que je finisse"
+              },
+              {
+                "fr": "ils prennent",
+                "ru": "que je prenne, que nous prenions"
+              },
+              {
+                "fr": "ils viennent",
+                "ru": "que je vienne, que nous venions"
+              },
+              {
+                "fr": "ils parlent",
+                "ru": "que je parle"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Nous и vous совпадают с imparfait: que nous parlions, que vous veniez."
+          }
+        ]
+      },
+      {
+        "id": "b1-m15-l1-g03",
+        "title_ru": "Неправильные",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "être",
+                "ru": "que je sois, qu'il soit, que nous soyons"
+              },
+              {
+                "fr": "avoir",
+                "ru": "que j'aie, qu'il ait, que nous ayons"
+              },
+              {
+                "fr": "aller",
+                "ru": "que j'aille, que nous allions"
+              },
+              {
+                "fr": "faire",
+                "ru": "que je fasse"
+              },
+              {
+                "fr": "pouvoir",
+                "ru": "que je puisse"
+              },
+              {
+                "fr": "savoir",
+                "ru": "que je sache"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b1-m15-l1-g04",
+        "title_ru": "Кому нужно?",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "всем",
+                "Il faut partir.",
+                "инфинитив"
+              ],
+              [
+                "кому-то",
+                "Il faut que je parte.",
+                "subjonctif"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Семья собирается в дорогу",
+    "lines": [
+      {
+        "id": "b1-m15-l1-d01",
+        "translation_ru": "Оксана, завтра нам нужно выехать в шесть.",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Oksana",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "partions",
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "form_ru": "imparfait, nous",
+            "gloss_ru": "уходили"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "six",
+            "lemma_ids": [
+              "six-num"
+            ],
+            "gloss_ru": "шесть"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "demain",
+            "lemma_ids": [
+              "demain-adv"
+            ],
+            "gloss_ru": "завтра",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t3",
+              "d01-t4"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l1/d01.mp3"
+      },
+      {
+        "id": "b1-m15-l1-d02",
+        "translation_ru": "Тогда тебе нужно собрать чемодан сегодня вечером.",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "fasses",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "subjonctif, tu",
+            "gloss_ru": "делать"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "ta",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твоя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "valise",
+            "lemma_ids": [
+              "valise-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "чемодан"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t3",
+              "d02-t4"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l1/d02.mp3"
+      },
+      {
+        "id": "b1-m15-l1-d03",
+        "translation_ru": "Он почти готов. Мне взять лекарства?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "presque",
+            "lemma_ids": [
+              "presque-adv"
+            ],
+            "gloss_ru": "почти"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "prête",
+            "lemma_ids": [
+              "prêt-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "готовая",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "prenne",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "subjonctif, je",
+            "gloss_ru": "брать"
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t12",
+            "surface": "médicaments",
+            "lemma_ids": [
+              "médicament-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "лекарства"
+          },
+          {
+            "token_id": "d03-t13",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t6",
+              "d03-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l1/d03.mp3"
+      },
+      {
+        "id": "b1-m15-l1-d04",
+        "translation_ru": "Да, и тебе нужно знать, где билеты.",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "saches",
+            "lemma_ids": [
+              "savoir-verb"
+            ],
+            "form_ru": "subjonctif, tu",
+            "gloss_ru": "знать"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "billets",
+            "lemma_ids": [
+              "billet-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "билеты",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t4",
+              "d04-t5"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l1/d04.mp3"
+      },
+      {
+        "id": "b1-m15-l1-d05",
+        "translation_ru": "В твоей сумке, разве нет?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "ton",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твой"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "sac",
+            "lemma_ids": [
+              "sac-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сумка",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m15-l1/d05.mp3"
+      },
+      {
+        "id": "b1-m15-l1-d06",
+        "translation_ru": "Нет! Нам обязательно нужно их найти!",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "absolument",
+            "lemma_ids": [
+              "absolument-adv"
+            ],
+            "gloss_ru": "обязательно"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "нас, нами"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "les",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "их"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "trouvions",
+            "lemma_ids": [
+              "trouver-verb"
+            ],
+            "form_ru": "subjonctif, nous",
+            "gloss_ru": "найти"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t3",
+              "d06-t4"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l1/d06.mp3"
+      },
+      {
+        "id": "b1-m15-l1-d07",
+        "translation_ru": "Спокойно. Они у меня в телефоне.",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "calme",
+            "lemma_ids": [
+              "calme-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "покой",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "Ils",
+            "lemma_ids": [
+              "ils-pron"
+            ],
+            "gloss_ru": "они"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "téléphone",
+            "lemma_ids": [
+              "téléphone-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "телефон",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m15-l1/d07.mp3"
+      },
+      {
+        "id": "b1-m15-l1-d08",
+        "translation_ru": "Уф! Тогда будь добр, свари кофе.",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Ouf",
+            "lemma_ids": [],
+            "gloss_ru": "уф"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "Alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "sois",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "subjonctif, tu",
+            "gloss_ru": "быть"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "gentil",
+            "lemma_ids": [
+              "gentil-adj"
+            ],
+            "gloss_ru": "добрый"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d08-t14",
+            "surface": "fasses",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "subjonctif, tu",
+            "gloss_ru": "делать"
+          },
+          {
+            "token_id": "d08-t15",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "d08-t16",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кофе",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t5",
+              "d08-t6"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l1/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "b1-m15-l1-q001",
+      "b1-m15-l1-q002",
+      "b1-m15-l1-q003",
+      "b1-m15-l1-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "b1-m15-l1-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Во сколько нужно выехать?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В 6"
+        },
+        {
+          "id": "b",
+          "text": "В 7"
+        },
+        {
+          "id": "c",
+          "text": "В 5"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« À six heures demain. »"
+    },
+    {
+      "id": "b1-m15-l1-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что Марку нужно сделать вечером?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Собрать чемодан"
+        },
+        {
+          "id": "b",
+          "text": "Купить билеты"
+        },
+        {
+          "id": "c",
+          "text": "Помыть машину"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Que tu fasses ta valise ce soir. »"
+    },
+    {
+      "id": "b1-m15-l1-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где билеты?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В телефоне Марка"
+        },
+        {
+          "id": "b",
+          "text": "В сумке Оксаны"
+        },
+        {
+          "id": "c",
+          "text": "На столе"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Ils sont sur mon téléphone. »"
+    },
+    {
+      "id": "b1-m15-l1-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Оксана просит Марка сварить кофе.",
+      "answer": true,
+      "explanation_ru": "« Que tu fasses du café. »"
+    },
+    {
+      "id": "b1-m15-l1-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut que tu ___ patient.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sois"
+        },
+        {
+          "id": "b",
+          "text": "es"
+        },
+        {
+          "id": "c",
+          "text": "seras"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Être: sois."
+    },
+    {
+      "id": "b1-m15-l1-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut que je ___ les courses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fasse"
+        },
+        {
+          "id": "b",
+          "text": "fais"
+        },
+        {
+          "id": "c",
+          "text": "ferai"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Faire: fasse."
+    },
+    {
+      "id": "b1-m15-l1-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut que nous ___ à la mairie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "allions"
+        },
+        {
+          "id": "b",
+          "text": "allons"
+        },
+        {
+          "id": "c",
+          "text": "aillions"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Aller: que nous allions."
+    },
+    {
+      "id": "b1-m15-l1-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut qu'il ___ son passeport.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ait"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "aie"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Avoir: qu'il ait."
+    },
+    {
+      "id": "b1-m15-l1-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut ___ maintenant. (всем)",
+      "options": [
+        {
+          "id": "a",
+          "text": "partir"
+        },
+        {
+          "id": "b",
+          "text": "que partir"
+        },
+        {
+          "id": "c",
+          "text": "parte"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Без лица: инфинитив."
+    },
+    {
+      "id": "b1-m15-l1-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините инфинитив и subjonctif.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "être",
+          "right": "que je sois"
+        },
+        {
+          "id": "p2",
+          "left": "avoir",
+          "right": "que j'aie"
+        },
+        {
+          "id": "p3",
+          "left": "aller",
+          "right": "que j'aille"
+        },
+        {
+          "id": "p4",
+          "left": "faire",
+          "right": "que je fasse"
+        },
+        {
+          "id": "p5",
+          "left": "savoir",
+          "right": "que je sache"
+        },
+        {
+          "id": "p6",
+          "left": "pouvoir",
+          "right": "que je puisse"
+        }
+      ],
+      "explanation_ru": "Шесть неправильных, которые нужны всегда."
+    },
+    {
+      "id": "b1-m15-l1-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il est important que vous {1} et que vous {2} à l'heure.",
+      "text_ru": "Важно, чтобы вы пришли и чтобы вы были вовремя.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "veniez"
+        },
+        {
+          "id": "b",
+          "text": "soyez"
+        },
+        {
+          "id": "c",
+          "text": "venez"
+        },
+        {
+          "id": "d",
+          "text": "êtes"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Que vous veniez, que vous soyez."
+    },
+    {
+      "id": "b1-m15-l1-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut que je ___ le train de midi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prenne"
+        },
+        {
+          "id": "b",
+          "text": "prends"
+        },
+        {
+          "id": "c",
+          "text": "prendre"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils prennent → que je prenne."
+    },
+    {
+      "id": "b1-m15-l1-q019",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "l'impôt",
+          "right": "налог"
+        },
+        {
+          "id": "p2",
+          "left": "le délai",
+          "right": "срок"
+        },
+        {
+          "id": "p3",
+          "left": "l'assurance",
+          "right": "страховка"
+        },
+        {
+          "id": "p4",
+          "left": "vérifier",
+          "right": "проверять"
+        },
+        {
+          "id": "p5",
+          "left": "urgent",
+          "right": "срочный"
+        }
+      ],
+      "explanation_ru": "Délai: срок, а не «задержка»."
+    },
+    {
+      "id": "b1-m15-l1-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Паспорта детей в тексте не упоминаются.",
+      "answer": false,
+      "explanation_ru": "« Que les enfants aient leur passeport. »"
+    },
+    {
+      "id": "b1-m15-l1-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut que vous ___ ce formulaire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "remplissiez"
+        },
+        {
+          "id": "b",
+          "text": "remplissez"
+        },
+        {
+          "id": "c",
+          "text": "remplir"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Que vous remplissiez."
+    },
+    {
+      "id": "b1-m15-l1-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il est nécessaire qu'elle ___ la vérité. (знала)",
+      "options": [
+        {
+          "id": "a",
+          "text": "sache"
+        },
+        {
+          "id": "b",
+          "text": "sait"
+        },
+        {
+          "id": "c",
+          "text": "saura"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Savoir: sache."
+    },
+    {
+      "id": "b1-m15-l1-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut que je ___ réfléchir. (мог)",
+      "options": [
+        {
+          "id": "a",
+          "text": "puisse"
+        },
+        {
+          "id": "b",
+          "text": "peux"
+        },
+        {
+          "id": "c",
+          "text": "pourrai"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Pouvoir: puisse."
+    },
+    {
+      "id": "b1-m15-l1-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut qu'ils ___ demain.",
+      "options": [
+        {
+          "id": "a",
+          "text": "viennent"
+        },
+        {
+          "id": "b",
+          "text": "viendront"
+        },
+        {
+          "id": "c",
+          "text": "venir"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils viennent."
+    },
+    {
+      "id": "b1-m15-l1-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il est important que tu ___ confiance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aies"
+        },
+        {
+          "id": "b",
+          "text": "as"
+        },
+        {
+          "id": "c",
+          "text": "ais"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Que tu aies."
+    },
+    {
+      "id": "b1-m15-l1-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut que nous ___ prêts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "soyons"
+        },
+        {
+          "id": "b",
+          "text": "sommes"
+        },
+        {
+          "id": "c",
+          "text": "serons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Que nous soyons."
+    },
+    {
+      "id": "b1-m15-l1-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il faut {1} je {2} au médecin.",
+      "text_ru": "Мне нужно поговорить с врачом.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "parle"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "parler"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Que + subjonctif."
+    },
+    {
+      "id": "b1-m15-l1-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il est {1} que tu {2} ton dossier avant lundi.",
+      "text_ru": "Срочно нужно, чтобы ты закончил документы до понедельника.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "urgent"
+        },
+        {
+          "id": "b",
+          "text": "finisses"
+        },
+        {
+          "id": "c",
+          "text": "urgence"
+        },
+        {
+          "id": "d",
+          "text": "finis"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Que tu finisses."
+    },
+    {
+      "id": "b1-m15-l1-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il faut {1} la date et il faut que tu le {2} aujourd'hui.",
+      "text_ru": "Нужно проверить дату, и нужно, чтобы ты сделал это сегодня.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "vérifier"
+        },
+        {
+          "id": "b",
+          "text": "fasses"
+        },
+        {
+          "id": "c",
+          "text": "vérifie"
+        },
+        {
+          "id": "d",
+          "text": "fais"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Инфинитив и subjonctif."
+    },
+    {
+      "id": "b1-m15-l1-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините лицо и форму.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "que je",
+          "right": "vienne"
+        },
+        {
+          "id": "p2",
+          "left": "que nous",
+          "right": "venions"
+        },
+        {
+          "id": "p3",
+          "left": "que vous",
+          "right": "veniez"
+        },
+        {
+          "id": "p4",
+          "left": "qu'ils",
+          "right": "viennent"
+        }
+      ],
+      "explanation_ru": "У nous и vous другая основа."
+    },
+    {
+      "id": "b1-m15-l1-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После il faut que ставят subjonctif.",
+      "answer": true,
+      "explanation_ru": "Il faut que tu viennes."
+    },
+    {
+      "id": "b1-m15-l1-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Il faut que je pars правильная фраза.",
+      "answer": false,
+      "explanation_ru": "Que je parte."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "b1-m15-l1-q011",
+      "b1-m15-l1-q012",
+      "b1-m15-l1-q013",
+      "b1-m15-l1-q014",
+      "b1-m15-l1-q015",
+      "b1-m15-l1-q016",
+      "b1-m15-l1-q017",
+      "b1-m15-l1-q018",
+      "b1-m15-l1-q019",
+      "b1-m15-l1-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "b1-m15-l1-q031",
+          "b1-m15-l1-q032",
+          "b1-m15-l1-q033",
+          "b1-m15-l1-q034",
+          "b1-m15-l1-q035",
+          "b1-m15-l1-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "b1-m15-l1-q037",
+          "b1-m15-l1-q038",
+          "b1-m15-l1-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "b1-m15-l1-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "b1-m15-l1-q041",
+          "b1-m15-l1-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

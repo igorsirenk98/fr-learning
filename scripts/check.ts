@@ -18,24 +18,17 @@ export function checkContent(c: ContentSet): string[] {
     if (l.pos === 'verb' && !l.verb_group) err(l.id, 'у глагола не указана группа');
     for (const s of l.source_ids) if (!sources.has(s)) err(l.id, `неизвестный источник ${s}`);
   }
-  for (const [id, a] of Object.entries(c.wordAudio)) {
-    if (!lemmas.has(id)) err(`word-audio ${id}`, 'нет такого слова в словаре');
-    if (!a.speaker || !a.license || !a.source_url) err(`word-audio ${id}`, 'нет автора, лицензии или ссылки');
-    if (!c.fileExists(a.file)) err(`word-audio ${id}`, `нет файла ${a.file}`);
-  }
-
   // Любое слово должно звучать и без французского голоса на устройстве.
-  const recorded = new Set(c.lexicon.filter(l => c.wordAudio[l.id]).map(l => l.lemma.toLowerCase()));
   const voiced = (where: string, text: string) => {
     const path = c.formAudio[text];
-    if (!path) { if (!recorded.has(text)) err(where, `нет озвучки для «${text}», запустите build_audio.py`); }
+    if (!path) err(where, `нет озвучки для «${text}», запустите build_audio.py`);
     else if (!c.fileExists(path)) err(where, `нет файла ${path}`);
     else if (c.audioManifest[path] !== audioHash('jessica', text)) err(where, `аудио ${path} устарело, переозвучьте`);
   };
   for (const l of c.lexicon) voiced(l.id, l.lemma.toLowerCase());
 
   const lessonIds = new Set(c.lessons.map(l => l.lesson.id));
-  const listed = c.course.levels.flatMap(l => l.modules.flatMap(m => m.lesson_ids));
+  const listed = c.course.levels.flatMap(l => l.modules.flatMap(m => m.lessons.flatMap(x => x.id ?? [])));
   for (const id of listed) if (!lessonIds.has(id)) err('course.json', `нет файла урока ${id}`);
   for (const id of lessonIds) if (!listed.includes(id)) err('course.json', `урок ${id} не добавлен в программу`);
 

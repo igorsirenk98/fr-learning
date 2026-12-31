@@ -1,4 +1,4 @@
-import { formAudio, wordAudio } from './content';
+import { formAudio } from './content';
 
 /** Файл загружается целиком: Safari не проигрывает из кэша Service Worker ответы на частичные запросы. */
 const cache = new Map<string, Promise<string>>();
@@ -92,13 +92,12 @@ export function speak(text: string): boolean {
   return true;
 }
 
-/** Файл слова: запись Lingua Libre, а если её нет, озвучка Piper. */
-export const wordFile = (lemmaId: string | undefined, text: string): string | undefined =>
-  (lemmaId && wordAudio[lemmaId]?.file) || formAudio[text.toLowerCase()];
+/** Озвучка слова или формы: тот же голос Piper, что и у фраз. */
+export const wordFile = (text: string): string | undefined => formAudio[text.toLowerCase()];
 
 /** Синтез речи устройства остаётся на случай, если файла нет или он не загрузился. */
-export async function pronounce(lemmaId: string | undefined, text: string) {
-  const file = wordFile(lemmaId, text);
+export async function pronounce(text: string) {
+  const file = wordFile(text);
   if (file) {
     try { return await playFiles([file]); } catch { /* ниже запасной вариант */ }
   }

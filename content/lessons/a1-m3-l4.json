@@ -1,0 +1,2381 @@
+{
+  "schema_version": 1,
+  "id": "a1-m3-l4",
+  "title_ru": "Транспорт",
+  "title_fr": "Les transports",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m3-l4-s01",
+        "translation_ru": "Я живу далеко от центра, поэтому езжу на поезде.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "habite",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "живу"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "loin",
+            "lemma_ids": [
+              "loin-adv"
+            ],
+            "gloss_ru": "далеко"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "centre",
+            "lemma_ids": [
+              "centre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "центр",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "prends",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "беру"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "train",
+            "lemma_ids": [
+              "train-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "поезд",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t3",
+              "s01-t4"
+            ],
+            "lemma_ids": [
+              "loin-adv",
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "далеко от"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l4/s01.mp3"
+      },
+      {
+        "id": "a1-m3-l4-s02",
+        "translation_ru": "Поезд приходит на вокзал в восемь часов.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "train",
+            "lemma_ids": [
+              "train-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "поезд"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "arrive",
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "приезжает"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "gare",
+            "lemma_ids": [
+              "gare-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вокзал"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "huit",
+            "lemma_ids": [
+              "huit-num"
+            ],
+            "gloss_ru": "восемь"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l4/s02.mp3"
+      },
+      {
+        "id": "a1-m3-l4-s03",
+        "translation_ru": "Потом я еду на метро, линия четыре.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Après",
+            "lemma_ids": [
+              "après-prep"
+            ],
+            "gloss_ru": "после",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "prends",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "беру"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "métro",
+            "lemma_ids": [
+              "métro-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "метро",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "ligne",
+            "lemma_ids": [
+              "ligne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "линия"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "quatre",
+            "lemma_ids": [
+              "quatre-num"
+            ],
+            "gloss_ru": "четыре",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l4/s03.mp3"
+      },
+      {
+        "id": "a1-m3-l4-s04",
+        "translation_ru": "Я выхожу на станции «Одеон» и иду в офис пешком.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "descends",
+            "lemma_ids": [
+              "descendre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "выхожу"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "station",
+            "lemma_ids": [
+              "station-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "станция метро"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "Odéon",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "bureau",
+            "lemma_ids": [
+              "bureau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "офис"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "pied",
+            "lemma_ids": [
+              "pied-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "нога",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t12",
+              "s04-t13"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "pied-noun"
+            ],
+            "gloss_ru": "пешком"
+          }
+        ],
+        "note_ru": "Descendre «спускаться», но о транспорте: «выходить».",
+        "audio": "audio/dialogues/a1-m3-l4/s04.mp3"
+      },
+      {
+        "id": "a1-m3-l4-s05",
+        "translation_ru": "Муж ездит на работу на машине, а дочь ездит в школу на велосипеде.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "travail",
+            "lemma_ids": [
+              "travail-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "работа"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "voiture",
+            "lemma_ids": [
+              "voiture-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "машина"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "notre",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наш"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дочь"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "école",
+            "lemma_ids": [
+              "école-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "школа"
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s05-t16",
+            "surface": "vélo",
+            "lemma_ids": [
+              "vélo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "велосипед",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "En для закрытого транспорта (en voiture, en bus), à для открытого (à vélo, à pied).",
+        "audio": "audio/dialogues/a1-m3-l4/s05.mp3"
+      },
+      {
+        "id": "a1-m3-l4-s06",
+        "translation_ru": "На самолёте Париж недалеко от Ниццы, но это дорого.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "avion",
+            "lemma_ids": [
+              "avion-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "самолёт",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "Paris",
+            "lemma_ids": [],
+            "gloss_ru": "Париж"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "является"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "loin",
+            "lemma_ids": [
+              "loin-adv"
+            ],
+            "gloss_ru": "далеко"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "Nice",
+            "lemma_ids": [],
+            "gloss_ru": "Ницца",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t15",
+            "surface": "cher",
+            "lemma_ids": [
+              "cher-adj"
+            ],
+            "gloss_ru": "дорогой",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t8",
+              "s06-t9"
+            ],
+            "lemma_ids": [
+              "loin-adv",
+              "de-prep"
+            ],
+            "gloss_ru": "далеко от"
+          },
+          {
+            "unit_id": "s06-u2",
+            "type": "expression",
+            "token_ids": [
+              "s06-t13",
+              "s06-t14"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          },
+          {
+            "unit_id": "s06-u3",
+            "type": "negation",
+            "token_ids": [
+              "s06-t5",
+              "s06-t6",
+              "s06-t7"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "être-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не является"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l4/s06.mp3"
+      },
+      {
+        "id": "a1-m3-l4-s07",
+        "translation_ru": "А я люблю велосипед: это быстро и удобно!",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "aime",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "люблю"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "vélo",
+            "lemma_ids": [
+              "vélo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "велосипед"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "rapide",
+            "lemma_ids": [
+              "rapide-adj"
+            ],
+            "gloss_ru": "быстрый"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "pratique",
+            "lemma_ids": [
+              "pratique-adj"
+            ],
+            "gloss_ru": "удобный"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t8",
+              "s07-t9"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "После c'est прилагательное всегда в мужском роде.",
+        "audio": "audio/dialogues/a1-m3-l4/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "bus-noun",
+        "example_fr": "Et pour le bus ?",
+        "example_ru": "А как с автобусом?",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-bus-noun.mp3"
+      },
+      {
+        "lemma_id": "métro-noun",
+        "example_fr": "Le métro est plus rapide.",
+        "example_ru": "Метро быстрее.",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-metro-noun.mp3"
+      },
+      {
+        "lemma_id": "train-noun",
+        "example_fr": "Le train arrive à la gare à huit heures.",
+        "example_ru": "Поезд приходит на вокзал в восемь часов.",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-train-noun.mp3"
+      },
+      {
+        "lemma_id": "voiture-noun",
+        "example_fr": "Mon mari va au travail en voiture et notre fille va à l'école à vélo.",
+        "example_ru": "Муж ездит на работу на машине, а дочь ездит в школу на велосипеде.",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-voiture-noun.mp3"
+      },
+      {
+        "lemma_id": "vélo-noun",
+        "example_fr": "Moi, j'aime le vélo : c'est rapide et pratique !",
+        "example_ru": "А я люблю велосипед: это быстро и удобно!",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-velo-noun.mp3"
+      },
+      {
+        "lemma_id": "avion-noun",
+        "example_fr": "En avion, Paris n'est pas loin de Nice, mais c'est cher.",
+        "example_ru": "На самолёте Париж недалеко от Ниццы, но это дорого.",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-avion-noun.mp3"
+      },
+      {
+        "lemma_id": "ticket-noun",
+        "example_fr": "Avez-vous un ticket ?",
+        "example_ru": "У вас есть билет?",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-ticket-noun.mp3"
+      },
+      {
+        "lemma_id": "station-noun",
+        "example_fr": "Vous descendez à la cinquième station.",
+        "example_ru": "Выходите на пятой станции.",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-station-noun.mp3"
+      },
+      {
+        "lemma_id": "arrêt-noun",
+        "example_fr": "L'arrêt de bus est en face.",
+        "example_ru": "Остановка автобуса напротив.",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-arret-noun.mp3"
+      },
+      {
+        "lemma_id": "ligne-noun",
+        "example_fr": "Est-ce que je change de ligne ?",
+        "example_ru": "Нужно ли пересаживаться?",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-ligne-noun.mp3"
+      },
+      {
+        "lemma_id": "direction-noun",
+        "example_fr": "Dans quelle direction ?",
+        "example_ru": "В каком направлении?",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-direction-noun.mp3"
+      },
+      {
+        "lemma_id": "rapide-adj",
+        "example_fr": "Le métro est plus rapide.",
+        "example_ru": "Метро быстрее.",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-rapide-adj.mp3"
+      },
+      {
+        "lemma_id": "cher-adj",
+        "example_fr": "En avion, Paris n'est pas loin de Nice, mais c'est cher.",
+        "example_ru": "На самолёте Париж недалеко от Ниццы, но это дорого.",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-cher-adj.mp3"
+      },
+      {
+        "lemma_id": "heure-noun",
+        "example_fr": "Le train arrive à la gare à huit heures.",
+        "example_ru": "Поезд приходит на вокзал в восемь часов.",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-heure-noun.mp3"
+      },
+      {
+        "lemma_id": "descendre-verb",
+        "example_fr": "Vous descendez à la cinquième station.",
+        "example_ru": "Выходите на пятой станции.",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-descendre-verb.mp3"
+      },
+      {
+        "lemma_id": "changer-verb",
+        "example_fr": "Est-ce que je change de ligne ?",
+        "example_ru": "Нужно ли пересаживаться?",
+        "example_audio": "audio/dialogues/a1-m3-l4/ex-changer-verb.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m3-l4-g01",
+        "title_ru": "На чём ехать",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "en",
+                "en bus, en métro, en train",
+                "на автобусе, метро, поезде"
+              ],
+              [
+                "en",
+                "en voiture, en avion",
+                "на машине, самолёте"
+              ],
+              [
+                "à",
+                "à vélo, à pied",
+                "на велосипеде, пешком"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Внутрь садитесь: en. Сверху или сами: à."
+          }
+        ]
+      },
+      {
+        "id": "a1-m3-l4-g02",
+        "title_ru": "Prendre или aller",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je prends le bus.",
+                "ru": "Я сажусь на автобус, еду автобусом."
+              },
+              {
+                "fr": "Je vais au bureau en bus.",
+                "ru": "Я езжу в офис на автобусе."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text_ru": "После prendre нужен артикль, после en его нет."
+          }
+        ]
+      },
+      {
+        "id": "a1-m3-l4-g03",
+        "title_ru": "Глаголы на -dre",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je descends",
+                "tu descends",
+                "il descend"
+              ],
+              [
+                "nous descendons",
+                "vous descendez",
+                "ils descendent"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "В il descend конечная d молчит, в ils descendent слышна. Так на слух отличают «он» от «они»."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Как доехать до работы",
+    "lines": [
+      {
+        "id": "a1-m3-l4-d01",
+        "translation_ru": "Простите, мадам, как доехать до «Бастилии»?",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Pardon",
+            "lemma_ids": [
+              "pardon-intj"
+            ],
+            "gloss_ru": "извините",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "aller",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "идти"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "Bastille",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l4/d01.mp3"
+      },
+      {
+        "id": "a1-m3-l4-d02",
+        "translation_ru": "На метро без пересадок. Садитесь на линию один.",
+        "speaker": "Жюли",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "métro",
+            "lemma_ids": [
+              "métro-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "метро",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "direct",
+            "lemma_ids": [],
+            "gloss_ru": "прямой",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "prenez",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "берёте"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "ligne",
+            "lemma_ids": [
+              "ligne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "линия"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t4",
+              "d02-t5"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l4/d02.mp3"
+      },
+      {
+        "id": "a1-m3-l4-d03",
+        "translation_ru": "В каком направлении?",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "quelle",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какая",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "direction",
+            "lemma_ids": [
+              "direction-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "направление"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Направление называют по конечной станции.",
+        "audio": "audio/dialogues/a1-m3-l4/d03.mp3"
+      },
+      {
+        "id": "a1-m3-l4-d04",
+        "translation_ru": "Венсен. Выходите на пятой станции.",
+        "speaker": "Жюли",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Vincennes",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "descendez",
+            "lemma_ids": [
+              "descendre-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "выходите"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "cinquième",
+            "lemma_ids": [
+              "cinquième-adj"
+            ],
+            "gloss_ru": "пятый"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "station",
+            "lemma_ids": [
+              "station-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "станция метро",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l4/d04.mp3"
+      },
+      {
+        "id": "a1-m3-l4-d05",
+        "translation_ru": "Нужно ли пересаживаться?",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "change",
+            "lemma_ids": [
+              "changer-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "пересаживаюсь"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "ligne",
+            "lemma_ids": [
+              "ligne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "линия"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t1",
+              "d05-t2"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          }
+        ],
+        "note_ru": "Changer de: «сменить что-то», без артикля. Changer de ligne, changer de train.",
+        "audio": "audio/dialogues/a1-m3-l4/d05.mp3"
+      },
+      {
+        "id": "a1-m3-l4-d06",
+        "translation_ru": "Нет. У вас есть билет?",
+        "speaker": "Жюли",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "Avez-vous",
+            "lemma_ids": [
+              "avoir-verb",
+              "vous-pron"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "ticket",
+            "lemma_ids": [
+              "ticket-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "билет (на транспорт)"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l4/d06.mp3"
+      },
+      {
+        "id": "a1-m3-l4-d07",
+        "translation_ru": "Да. А на автобусе долго?",
+        "speaker": "Мыкола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "bus",
+            "lemma_ids": [
+              "bus-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "автобус",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "long",
+            "lemma_ids": [
+              "long-adj"
+            ],
+            "gloss_ru": "длинный"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t7",
+              "d07-t8"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l4/d07.mp3"
+      },
+      {
+        "id": "a1-m3-l4-d08",
+        "translation_ru": "Очень долго! Метро быстрее.",
+        "speaker": "Жюли",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "long",
+            "lemma_ids": [
+              "long-adj"
+            ],
+            "gloss_ru": "длинный"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "métro",
+            "lemma_ids": [
+              "métro-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "метро"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "rapide",
+            "lemma_ids": [
+              "rapide-adj"
+            ],
+            "gloss_ru": "быстрый",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l4/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m3-l4-q001",
+      "a1-m3-l4-q002",
+      "a1-m3-l4-q003",
+      "a1-m3-l4-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m3-l4-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "На какую линию сесть?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На первую"
+        },
+        {
+          "id": "b",
+          "text": "На четвёртую"
+        },
+        {
+          "id": "c",
+          "text": "На пятую"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« La ligne un. »"
+    },
+    {
+      "id": "a1-m3-l4-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "На какой станции выходить?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На пятой"
+        },
+        {
+          "id": "b",
+          "text": "На первой"
+        },
+        {
+          "id": "c",
+          "text": "На второй"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« À la cinquième station. »"
+    },
+    {
+      "id": "a1-m3-l4-q003",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Мыколе нужна пересадка.",
+      "answer": false,
+      "explanation_ru": "На вопрос о пересадке ему отвечают non."
+    },
+    {
+      "id": "a1-m3-l4-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что быстрее?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Метро"
+        },
+        {
+          "id": "b",
+          "text": "Автобус"
+        },
+        {
+          "id": "c",
+          "text": "Одинаково"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Le métro est plus rapide. »"
+    },
+    {
+      "id": "a1-m3-l4-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le train",
+          "right": "поезд"
+        },
+        {
+          "id": "p2",
+          "left": "la voiture",
+          "right": "машина"
+        },
+        {
+          "id": "p3",
+          "left": "l'avion",
+          "right": "самолёт"
+        },
+        {
+          "id": "p4",
+          "left": "le vélo",
+          "right": "велосипед"
+        },
+        {
+          "id": "p5",
+          "left": "l'arrêt",
+          "right": "остановка"
+        }
+      ],
+      "explanation_ru": "Voiture единственное слово женского рода в этом списке."
+    },
+    {
+      "id": "a1-m3-l4-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je vais à l'école ___ bus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "au"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Закрытый транспорт: en."
+    },
+    {
+      "id": "a1-m3-l4-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle va au bureau ___ pied.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "au"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "À pied."
+    },
+    {
+      "id": "a1-m3-l4-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ le métro.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prenons"
+        },
+        {
+          "id": "b",
+          "text": "prennent"
+        },
+        {
+          "id": "c",
+          "text": "prenez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous prenons, с одной n."
+    },
+    {
+      "id": "a1-m3-l4-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous ___ à la prochaine station ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "descendez"
+        },
+        {
+          "id": "b",
+          "text": "descendent"
+        },
+        {
+          "id": "c",
+          "text": "descends"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vous: -ez."
+    },
+    {
+      "id": "a1-m3-l4-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Mon frère {1} le train et moi, je vais à Lyon en {2}.",
+      "text_ru": "Брат едет поездом, а я еду в Лион на машине.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "prend"
+        },
+        {
+          "id": "b",
+          "text": "voiture"
+        },
+        {
+          "id": "c",
+          "text": "prends"
+        },
+        {
+          "id": "d",
+          "text": "la voiture"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Il prend. После en нет артикля."
+    },
+    {
+      "id": "a1-m3-l4-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «пересесть на другую линию»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "changer de ligne"
+        },
+        {
+          "id": "b",
+          "text": "changer la ligne de"
+        },
+        {
+          "id": "c",
+          "text": "prendre de ligne"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Changer de + слово без артикля."
+    },
+    {
+      "id": "a1-m3-l4-q018",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "aller",
+          "right": "à pied"
+        },
+        {
+          "id": "p2",
+          "left": "prendre",
+          "right": "le bus"
+        },
+        {
+          "id": "p3",
+          "left": "descendre",
+          "right": "à la station"
+        },
+        {
+          "id": "p4",
+          "left": "changer",
+          "right": "de ligne"
+        }
+      ],
+      "explanation_ru": "Запоминайте глагол сразу с предлогом."
+    },
+    {
+      "id": "a1-m3-l4-q019",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "L'avion est rapide, mais c'est ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cher"
+        },
+        {
+          "id": "b",
+          "text": "chère"
+        },
+        {
+          "id": "c",
+          "text": "chers"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После c'est мужской род."
+    },
+    {
+      "id": "a1-m3-l4-q020",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le train arrive à neuf {1}. Il est très {2}.",
+      "text_ru": "Поезд приходит в девять часов. Он очень быстрый.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "heures"
+        },
+        {
+          "id": "b",
+          "text": "rapide"
+        },
+        {
+          "id": "c",
+          "text": "heure"
+        },
+        {
+          "id": "d",
+          "text": "rapides"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Девять часов: neuf heures."
+    },
+    {
+      "id": "a1-m3-l4-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu vas à Marseille ___ train ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "par le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "En train."
+    },
+    {
+      "id": "a1-m3-l4-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils ___ le bus à l'arrêt « Opéra ».",
+      "options": [
+        {
+          "id": "a",
+          "text": "prennent"
+        },
+        {
+          "id": "b",
+          "text": "prend"
+        },
+        {
+          "id": "c",
+          "text": "prenons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils prennent."
+    },
+    {
+      "id": "a1-m3-l4-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ma fille va à l'école ___ vélo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "dans"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "À vélo."
+    },
+    {
+      "id": "a1-m3-l4-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где садятся в метро?",
+      "options": [
+        {
+          "id": "a",
+          "text": "à la station"
+        },
+        {
+          "id": "b",
+          "text": "à l'arrêt"
+        },
+        {
+          "id": "c",
+          "text": "à la gare"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Метро: station. Автобус: arrêt. Поезд: gare."
+    },
+    {
+      "id": "a1-m3-l4-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ___ à la gare.",
+      "options": [
+        {
+          "id": "a",
+          "text": "descends"
+        },
+        {
+          "id": "b",
+          "text": "descend"
+        },
+        {
+          "id": "c",
+          "text": "descendez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Je descends, с -s."
+    },
+    {
+      "id": "a1-m3-l4-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Les voitures sont ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "chères"
+        },
+        {
+          "id": "b",
+          "text": "cher"
+        },
+        {
+          "id": "c",
+          "text": "chère"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Женский род, множественное число."
+    },
+    {
+      "id": "a1-m3-l4-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Vous {1} la ligne deux, {2} Nation.",
+      "text_ru": "Садитесь на вторую линию, направление «Насьон».",
+      "bank": [
+        {
+          "id": "a",
+          "text": "prenez"
+        },
+        {
+          "id": "b",
+          "text": "direction"
+        },
+        {
+          "id": "c",
+          "text": "prennent"
+        },
+        {
+          "id": "d",
+          "text": "station"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Направление: direction."
+    },
+    {
+      "id": "a1-m3-l4-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Est-ce que je {1} de {2} ?",
+      "text_ru": "Мне нужно пересесть на другой поезд?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "change"
+        },
+        {
+          "id": "b",
+          "text": "train"
+        },
+        {
+          "id": "c",
+          "text": "changes"
+        },
+        {
+          "id": "d",
+          "text": "le train"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Changer de train, без артикля."
+    },
+    {
+      "id": "a1-m3-l4-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Nous {1} au bureau {2} voiture.",
+      "text_ru": "Мы ездим в офис на машине.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "allons"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "prenons"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Aller en voiture."
+    },
+    {
+      "id": "a1-m3-l4-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "en",
+          "right": "bus"
+        },
+        {
+          "id": "p2",
+          "left": "à",
+          "right": "vélo"
+        },
+        {
+          "id": "p3",
+          "left": "prendre",
+          "right": "le métro"
+        },
+        {
+          "id": "p4",
+          "left": "changer de",
+          "right": "ligne"
+        }
+      ],
+      "explanation_ru": "En и de без артикля, prendre с артиклем."
+    },
+    {
+      "id": "a1-m3-l4-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После en перед транспортом ставят артикль.",
+      "answer": false,
+      "explanation_ru": "En bus, en train: без артикля."
+    },
+    {
+      "id": "a1-m3-l4-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Station говорят о метро, а gare о поездах.",
+      "answer": true,
+      "explanation_ru": "Автобус останавливается à l'arrêt."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m3-l4-q011",
+      "a1-m3-l4-q012",
+      "a1-m3-l4-q013",
+      "a1-m3-l4-q014",
+      "a1-m3-l4-q015",
+      "a1-m3-l4-q016",
+      "a1-m3-l4-q017",
+      "a1-m3-l4-q018",
+      "a1-m3-l4-q019",
+      "a1-m3-l4-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m3-l4-q031",
+          "a1-m3-l4-q032",
+          "a1-m3-l4-q033",
+          "a1-m3-l4-q034",
+          "a1-m3-l4-q035",
+          "a1-m3-l4-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m3-l4-q037",
+          "a1-m3-l4-q038",
+          "a1-m3-l4-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m3-l4-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m3-l4-q041",
+          "a1-m3-l4-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

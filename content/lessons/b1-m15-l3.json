@@ -1,0 +1,2674 @@
+{
+  "schema_version": 1,
+  "id": "b1-m15-l3",
+  "title_ru": "Экология",
+  "title_fr": "Écologie : chacun peut agir",
+  "intro": {
+    "sentences": [
+      {
+        "id": "b1-m15-l3-s01",
+        "translation_ru": "В нашем доме уже год сортируют мусор.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "notre",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наш"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "immeuble",
+            "lemma_ids": [
+              "immeuble-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "многоквартирный дом",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "trie",
+            "lemma_ids": [
+              "trier-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "сортирует"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "déchets",
+            "lemma_ids": [
+              "déchet-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "отходы"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "an",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "год",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m15-l3/s01.mp3"
+      },
+      {
+        "id": "b1-m15-l3-s02",
+        "translation_ru": "Хотя это просто, некоторые соседи бросают всё вместе.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "soit",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "быть"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "simple",
+            "lemma_ids": [
+              "simple-adj"
+            ],
+            "gloss_ru": "простой",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "certains",
+            "lemma_ids": [
+              "certain-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "некоторые"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "voisins",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "соседи"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "mettent",
+            "lemma_ids": [
+              "mettre-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "надевают"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "ensemble",
+            "lemma_ids": [
+              "ensemble-adv"
+            ],
+            "gloss_ru": "вместе",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t1",
+              "s02-t2"
+            ],
+            "lemma_ids": [
+              "bien-adv",
+              "que-pron"
+            ],
+            "gloss_ru": "хотя"
+          }
+        ],
+        "note_ru": "Bien que + subjonctif. В русском после «хотя» обычный глагол.",
+        "audio": "audio/dialogues/b1-m15-l3/s02.mp3"
+      },
+      {
+        "id": "b1-m15-l3-s03",
+        "translation_ru": "Мы повесили список, чтобы все поняли.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "avons",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "имеем"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "affiché",
+            "lemma_ids": [
+              "afficher-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "вывесили"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "liste",
+            "lemma_ids": [
+              "liste-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "список"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "monde",
+            "lemma_ids": [
+              "monde-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мир"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "comprenne",
+            "lemma_ids": [
+              "comprendre-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "понимать",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t8",
+              "s03-t9",
+              "s03-t10"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "le-det",
+              "monde-noun"
+            ],
+            "gloss_ru": "все"
+          },
+          {
+            "unit_id": "s03-u2",
+            "type": "expression",
+            "token_ids": [
+              "s03-t6",
+              "s03-t7"
+            ],
+            "lemma_ids": [
+              "pour-prep",
+              "que-pron"
+            ],
+            "gloss_ru": "чтобы"
+          },
+          {
+            "unit_id": "s03-u3",
+            "type": "compound_tense",
+            "token_ids": [
+              "s03-t2",
+              "s03-t3"
+            ],
+            "lemma_ids": [
+              "afficher-verb"
+            ],
+            "gloss_ru": "вывесили"
+          }
+        ],
+        "note_ru": "Pour que: лица разные (мы повесили, они поняли). Одно лицо: pour + инфинитив.",
+        "audio": "audio/dialogues/b1-m15-l3/s03.mp3"
+      },
+      {
+        "id": "b1-m15-l3-s04",
+        "translation_ru": "Стекло в зелёный бак, пластик в жёлтый.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "verre",
+            "lemma_ids": [
+              "verre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "стакан"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "bac",
+            "lemma_ids": [
+              "bac-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бак"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "vert",
+            "lemma_ids": [
+              "vert-adj"
+            ],
+            "gloss_ru": "зелёный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "plastique",
+            "lemma_ids": [
+              "plastique-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пластик"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "bac",
+            "lemma_ids": [
+              "bac-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бак"
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": "jaune",
+            "lemma_ids": [
+              "jaune-adj"
+            ],
+            "gloss_ru": "жёлтый",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m15-l3/s04.mp3"
+      },
+      {
+        "id": "b1-m15-l3-s05",
+        "translation_ru": "Дома мы выключаем свет и закрываем кран.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "maison",
+            "lemma_ids": [
+              "maison-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дом",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "éteignons",
+            "lemma_ids": [
+              "éteindre-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "выключаем"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "lumière",
+            "lemma_ids": [
+              "lumière-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "свет"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "fermons",
+            "lemma_ids": [
+              "fermer-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "закрываем"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "robinet",
+            "lemma_ids": [
+              "robinet-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кран",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t1",
+              "s05-t2",
+              "s05-t3"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "le-det",
+              "maison-noun"
+            ],
+            "gloss_ru": "дома"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l3/s05.mp3"
+      },
+      {
+        "id": "b1-m15-l3-s06",
+        "translation_ru": "Это мелочи, но они важны.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "petits",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "маленькие"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "gestes",
+            "lemma_ids": [
+              "geste-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "жесты",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "ils",
+            "lemma_ids": [
+              "ils-pron"
+            ],
+            "gloss_ru": "они"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "comptent",
+            "lemma_ids": [
+              "compter-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "считают",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Compter: «считать», но и «иметь значение».",
+        "audio": "audio/dialogues/b1-m15-l3/s06.mp3"
+      },
+      {
+        "id": "b1-m15-l3-s07",
+        "translation_ru": "Нужно действовать, пока не поздно.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "agir",
+            "lemma_ids": [
+              "agir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "действовать"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "avant",
+            "lemma_ids": [
+              "avant-adv"
+            ],
+            "gloss_ru": "до"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "soit",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "быть"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "trop",
+            "lemma_ids": [
+              "trop-adv"
+            ],
+            "gloss_ru": "слишком"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "tard",
+            "lemma_ids": [
+              "tard-adv"
+            ],
+            "gloss_ru": "поздно",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t1",
+              "s07-t2"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "note_ru": "Avant que + subjonctif, а после après que обычный глагол.",
+        "audio": "audio/dialogues/b1-m15-l3/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "environnement-noun",
+        "example_fr": "Il faut protéger l'environnement.",
+        "example_ru": "Нужно защищать окружающую среду.",
+        "example_audio": "audio/dialogues/b1-m15-l3/ex-environnement-noun.mp3"
+      },
+      {
+        "lemma_id": "pollution-noun",
+        "example_fr": "Le quartier est plus bruyant et il y a plus de pollution.",
+        "example_ru": "Район стал шумнее, и загрязнения больше.",
+        "example_audio": "audio/dialogues/b1-m15-l3/ex-pollution-noun.mp3"
+      },
+      {
+        "lemma_id": "déchet-noun",
+        "example_fr": "Dans notre immeuble, on trie les déchets depuis un an.",
+        "example_ru": "В нашем доме уже год сортируют мусор.",
+        "example_audio": "audio/dialogues/b1-m15-l3/ex-dechet-noun.mp3"
+      },
+      {
+        "lemma_id": "recycler-verb",
+        "example_fr": "Il faut la mettre dans la jaune pour qu'on la recycle.",
+        "example_ru": "Её надо класть в жёлтое, чтобы её переработали.",
+        "example_audio": "audio/dialogues/b1-m15-l3/ex-recycler-verb.mp3"
+      },
+      {
+        "lemma_id": "trier-verb",
+        "example_fr": "Dans notre immeuble, on trie les déchets depuis un an.",
+        "example_ru": "В нашем доме уже год сортируют мусор.",
+        "example_audio": "audio/dialogues/b1-m15-l3/ex-trier-verb.mp3"
+      },
+      {
+        "lemma_id": "gaspiller-verb",
+        "example_fr": "Ne gaspille pas l'eau !",
+        "example_ru": "Не трать воду впустую!",
+        "example_audio": "audio/dialogues/b1-m15-l3/ex-gaspiller-verb.mp3"
+      },
+      {
+        "lemma_id": "protéger-verb",
+        "example_fr": "La loi protège les enfants.",
+        "example_ru": "Закон защищает детей.",
+        "example_audio": "audio/dialogues/b1-m15-l3/ex-proteger-verb.mp3"
+      },
+      {
+        "lemma_id": "planète-noun",
+        "example_fr": "Nous n'avons qu'une planète.",
+        "example_ru": "У нас только одна планета.",
+        "example_audio": "audio/dialogues/b1-m15-l3/ex-planete-noun.mp3"
+      },
+      {
+        "lemma_id": "énergie-noun",
+        "example_fr": "Cette lampe utilise peu d'énergie.",
+        "example_ru": "Эта лампа тратит мало энергии.",
+        "example_audio": "audio/dialogues/b1-m15-l3/ex-energie-noun.mp3"
+      },
+      {
+        "lemma_id": "réduire-verb",
+        "example_fr": "Il faut réduire les déchets.",
+        "example_ru": "Нужно сокращать отходы.",
+        "example_audio": "audio/dialogues/b1-m15-l3/ex-reduire-verb.mp3"
+      },
+      {
+        "lemma_id": "réchauffement-noun",
+        "example_fr": "On parle beaucoup du réchauffement.",
+        "example_ru": "О потеплении много говорят.",
+        "example_audio": "audio/dialogues/b1-m15-l3/ex-rechauffement-noun.mp3"
+      },
+      {
+        "lemma_id": "emballage-noun",
+        "example_fr": "Tu pourrais acheter moins d'emballages.",
+        "example_ru": "Ты мог бы покупать меньше упаковки.",
+        "example_audio": "audio/dialogues/b1-m15-l3/ex-emballage-noun.mp3"
+      },
+      {
+        "lemma_id": "bien-que-conj",
+        "example_fr": "Bien qu'il pleuve, je sors.",
+        "example_ru": "Хотя идёт дождь, я выхожу.",
+        "example_audio": "audio/dialogues/b1-m15-l3/ex-bien-que-conj.mp3"
+      },
+      {
+        "lemma_id": "pour-que-conj",
+        "example_fr": "Je parle lentement pour que tu comprennes.",
+        "example_ru": "Я говорю медленно, чтобы ты понял.",
+        "example_audio": "audio/dialogues/b1-m15-l3/ex-pour-que-conj.mp3"
+      },
+      {
+        "lemma_id": "avant-que-conj",
+        "example_fr": "Rentre avant qu'il pleuve.",
+        "example_ru": "Возвращайся, пока не пошёл дождь.",
+        "example_audio": "audio/dialogues/b1-m15-l3/ex-avant-que-conj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "b1-m15-l3-g01",
+        "title_ru": "Союзы с subjonctif",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "чтобы",
+                "pour que, afin que",
+                "Je t'aide pour que tu réussisses."
+              ],
+              [
+                "хотя",
+                "bien que",
+                "Bien qu'il soit riche, il est triste."
+              ],
+              [
+                "прежде чем",
+                "avant que",
+                "Pars avant qu'il arrive."
+              ],
+              [
+                "если только не",
+                "à moins que",
+                "Je viens, à moins que je sois malade."
+              ],
+              [
+                "при условии что",
+                "à condition que",
+                "À condition que tu m'aides."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b1-m15-l3-g02",
+        "title_ru": "Союзы без него",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "parce que, puisque",
+                "ru": "потому что, раз"
+              },
+              {
+                "fr": "pendant que, après que",
+                "ru": "пока, после того как"
+              },
+              {
+                "fr": "même si",
+                "ru": "даже если, хотя"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Bien que и même si близки по смыслу, но глагол разный: bien qu'il pleuve, même s'il pleut."
+          }
+        ]
+      },
+      {
+        "id": "b1-m15-l3-g03",
+        "title_ru": "Одно лицо",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je travaille pour gagner ma vie.",
+                "ru": "pour + инфинитив"
+              },
+              {
+                "fr": "Je travaille pour que mes enfants étudient.",
+                "ru": "pour que + subjonctif"
+              },
+              {
+                "fr": "Avant de partir, ferme la porte.",
+                "ru": "Перед уходом закрой дверь."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Мусор в нашем дворе",
+    "lines": [
+      {
+        "id": "b1-m15-l3-d01",
+        "translation_ru": "Поль, почему ты бросаешь бутылку в зелёное ведро?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Paul",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "pourquoi",
+            "lemma_ids": [
+              "pourquoi-adv"
+            ],
+            "gloss_ru": "почему"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "jettes",
+            "lemma_ids": [
+              "jeter-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "выбрасываешь"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "cette",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "эта",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "bouteille",
+            "lemma_ids": [
+              "bouteille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бутылка"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "poubelle",
+            "lemma_ids": [
+              "poubelle-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мусорное ведро"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "verte",
+            "lemma_ids": [
+              "vert-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "зелёная"
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m15-l3/d01.mp3"
+      },
+      {
+        "id": "b1-m15-l3-d02",
+        "translation_ru": "Потому что она пустая!",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Parce",
+            "lemma_ids": [
+              "parce-adv"
+            ],
+            "gloss_ru": "потому (в parce que)"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "vide",
+            "lemma_ids": [
+              "vide-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "пустая"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t1",
+              "d02-t2"
+            ],
+            "lemma_ids": [
+              "parce-adv",
+              "que-pron"
+            ],
+            "gloss_ru": "потому что"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l3/d02.mp3"
+      },
+      {
+        "id": "b1-m15-l3-d03",
+        "translation_ru": "Это пластик. Её надо класть в жёлтое, чтобы её переработали.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(частичный артикль)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "plastique",
+            "lemma_ids": [
+              "plastique-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пластик",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "её"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "mettre",
+            "lemma_ids": [
+              "mettre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "надевать"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t12",
+            "surface": "jaune",
+            "lemma_ids": [
+              "jaune-adj"
+            ],
+            "gloss_ru": "жёлтый"
+          },
+          {
+            "token_id": "d03-t13",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d03-t14",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t15",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d03-t16",
+            "surface": "la",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "её"
+          },
+          {
+            "token_id": "d03-t17",
+            "surface": "recycle",
+            "lemma_ids": [
+              "recycler-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "перерабатывает",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t18",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t6",
+              "d03-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          },
+          {
+            "unit_id": "d03-u2",
+            "type": "expression",
+            "token_ids": [
+              "d03-t1",
+              "d03-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l3/d03.mp3"
+      },
+      {
+        "id": "b1-m15-l3-d04",
+        "translation_ru": "Хоть я и читаю плакаты, всё равно всегда ошибаюсь.",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "lise",
+            "lemma_ids": [
+              "lire-verb"
+            ],
+            "form_ru": "subjonctif, je",
+            "gloss_ru": "читать"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "affiches",
+            "lemma_ids": [
+              "affiche-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "плакаты",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "trompe",
+            "lemma_ids": [
+              "se-tromper-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "ошибаюсь"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "toujours",
+            "lemma_ids": [
+              "toujours-adv"
+            ],
+            "gloss_ru": "всегда",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t1",
+              "d04-t2"
+            ],
+            "lemma_ids": [
+              "bien-adv",
+              "que-pron"
+            ],
+            "gloss_ru": "хотя"
+          },
+          {
+            "unit_id": "d04-u2",
+            "type": "reflexive",
+            "token_ids": [
+              "d04-t9",
+              "d04-t10"
+            ],
+            "lemma_ids": [
+              "se-tromper-verb"
+            ],
+            "gloss_ru": "ошибаюсь"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l3/d04.mp3"
+      },
+      {
+        "id": "b1-m15-l3-d05",
+        "translation_ru": "Ты мог бы покупать меньше упаковки.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "pourrais",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "conditionnel, tu",
+            "gloss_ru": "смог бы"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "acheter",
+            "lemma_ids": [
+              "acheter-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "покупать"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "moins",
+            "lemma_ids": [
+              "moins-adv"
+            ],
+            "gloss_ru": "меньше"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "emballages",
+            "lemma_ids": [
+              "emballage-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "упаковки",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m15-l3/d05.mp3"
+      },
+      {
+        "id": "b1-m15-l3-d06",
+        "translation_ru": "Ты права. С завтрашнего дня беру на рынок свою сумку.",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "as",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "имеешь"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "raison",
+            "lemma_ids": [
+              "raison-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "разум",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "Dès",
+            "lemma_ids": [
+              "dès-prep"
+            ],
+            "gloss_ru": "начиная с"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "demain",
+            "lemma_ids": [
+              "demain-adv"
+            ],
+            "gloss_ru": "завтра",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "prends",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "беру"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "sac",
+            "lemma_ids": [
+              "sac-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сумка"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "marché",
+            "lemma_ids": [
+              "marché-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рынок",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t2",
+              "d06-t3"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "raison-noun"
+            ],
+            "gloss_ru": "прав(а)"
+          }
+        ],
+        "audio": "audio/dialogues/b1-m15-l3/d06.mp3"
+      },
+      {
+        "id": "b1-m15-l3-d07",
+        "translation_ru": "А машина? До рынка пять минут!",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "voiture",
+            "lemma_ids": [
+              "voiture-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "машина"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "marché",
+            "lemma_ids": [
+              "marché-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рынок"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "cinq",
+            "lemma_ids": [
+              "cinq-num"
+            ],
+            "gloss_ru": "пять"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "minutes",
+            "lemma_ids": [
+              "minute-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "минуты"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/b1-m15-l3/d07.mp3"
+      },
+      {
+        "id": "b1-m15-l3-d08",
+        "translation_ru": "Ладно, ладно… пойду пешком, если только не будет дождя!",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "D'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "accord",
+            "lemma_ids": [
+              "accord-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "согласие",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "accord",
+            "lemma_ids": [
+              "accord-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "согласие",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "…",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "irai",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "futur simple, je",
+            "gloss_ru": "съезжу"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "pied",
+            "lemma_ids": [
+              "pied-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "нога",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": "moins",
+            "lemma_ids": [
+              "moins-adv"
+            ],
+            "gloss_ru": "меньше"
+          },
+          {
+            "token_id": "d08-t14",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t15",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d08-t16",
+            "surface": "pleuve",
+            "lemma_ids": [
+              "pleuvoir-verb"
+            ],
+            "form_ru": "subjonctif, il",
+            "gloss_ru": "идёт дождь"
+          },
+          {
+            "token_id": "d08-t17",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t12",
+              "d08-t13",
+              "d08-t14"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "moins-adv",
+              "que-pron"
+            ],
+            "gloss_ru": "если только не"
+          },
+          {
+            "unit_id": "d08-u2",
+            "type": "expression",
+            "token_ids": [
+              "d08-t1",
+              "d08-t2"
+            ],
+            "lemma_ids": [
+              "de-prep",
+              "accord-noun"
+            ],
+            "gloss_ru": "хорошо, согласен"
+          },
+          {
+            "unit_id": "d08-u3",
+            "type": "expression",
+            "token_ids": [
+              "d08-t4",
+              "d08-t5"
+            ],
+            "lemma_ids": [
+              "de-prep",
+              "accord-noun"
+            ],
+            "gloss_ru": "хорошо, согласен"
+          },
+          {
+            "unit_id": "d08-u4",
+            "type": "expression",
+            "token_ids": [
+              "d08-t9",
+              "d08-t10"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "pied-noun"
+            ],
+            "gloss_ru": "пешком"
+          }
+        ],
+        "note_ru": "À moins que + subjonctif: «если только не».",
+        "audio": "audio/dialogues/b1-m15-l3/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "b1-m15-l3-q001",
+      "b1-m15-l3-q002",
+      "b1-m15-l3-q003",
+      "b1-m15-l3-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "b1-m15-l3-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что бросает Поль?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Пластиковую бутылку"
+        },
+        {
+          "id": "b",
+          "text": "Газету"
+        },
+        {
+          "id": "c",
+          "text": "Стекло"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« C'est du plastique. »"
+    },
+    {
+      "id": "b1-m15-l3-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Куда её нужно класть?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В жёлтый бак"
+        },
+        {
+          "id": "b",
+          "text": "В зелёный бак"
+        },
+        {
+          "id": "c",
+          "text": "В синий бак"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Dans la jaune. »"
+    },
+    {
+      "id": "b1-m15-l3-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что Поль обещает брать на рынок?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Свою сумку"
+        },
+        {
+          "id": "b",
+          "text": "Машину"
+        },
+        {
+          "id": "c",
+          "text": "Список"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je prends mon sac au marché. »"
+    },
+    {
+      "id": "b1-m15-l3-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Он пойдёт на рынок пешком в любую погоду.",
+      "answer": false,
+      "explanation_ru": "« À moins qu'il pleuve ! »"
+    },
+    {
+      "id": "b1-m15-l3-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je parle fort pour que tu m'___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "entendes"
+        },
+        {
+          "id": "b",
+          "text": "entends"
+        },
+        {
+          "id": "c",
+          "text": "entendras"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Pour que + subjonctif."
+    },
+    {
+      "id": "b1-m15-l3-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Bien qu'il ___ froid, elle sort sans manteau.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fasse"
+        },
+        {
+          "id": "b",
+          "text": "fait"
+        },
+        {
+          "id": "c",
+          "text": "fera"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Bien que + subjonctif."
+    },
+    {
+      "id": "b1-m15-l3-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Même s'il ___ froid, elle sort.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fait"
+        },
+        {
+          "id": "b",
+          "text": "fasse"
+        },
+        {
+          "id": "c",
+          "text": "ferait"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Même si: обычный глагол."
+    },
+    {
+      "id": "b1-m15-l3-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je t'appelle ___ te dire bonjour.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pour"
+        },
+        {
+          "id": "b",
+          "text": "pour que"
+        },
+        {
+          "id": "c",
+          "text": "afin que"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Одно лицо: pour + инфинитив."
+    },
+    {
+      "id": "b1-m15-l3-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Rentrons avant qu'il ___ .",
+      "options": [
+        {
+          "id": "a",
+          "text": "pleuve"
+        },
+        {
+          "id": "b",
+          "text": "pleut"
+        },
+        {
+          "id": "c",
+          "text": "pleuvra"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Avant que + subjonctif."
+    },
+    {
+      "id": "b1-m15-l3-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le déchet",
+          "right": "мусор"
+        },
+        {
+          "id": "p2",
+          "left": "trier",
+          "right": "сортировать"
+        },
+        {
+          "id": "p3",
+          "left": "gaspiller",
+          "right": "тратить впустую"
+        },
+        {
+          "id": "p4",
+          "left": "protéger",
+          "right": "защищать"
+        },
+        {
+          "id": "p5",
+          "left": "l'emballage",
+          "right": "упаковка"
+        }
+      ],
+      "explanation_ru": "Trier les déchets: сортировать мусор."
+    },
+    {
+      "id": "b1-m15-l3-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините союз с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "pour que",
+          "right": "чтобы"
+        },
+        {
+          "id": "p2",
+          "left": "bien que",
+          "right": "хотя"
+        },
+        {
+          "id": "p3",
+          "left": "avant que",
+          "right": "прежде чем"
+        },
+        {
+          "id": "p4",
+          "left": "à moins que",
+          "right": "если только не"
+        }
+      ],
+      "explanation_ru": "Все четыре требуют subjonctif."
+    },
+    {
+      "id": "b1-m15-l3-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} le verre et {2} la lumière !",
+      "text_ru": "Сортируй стекло и выключай свет! (tu)",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Trie"
+        },
+        {
+          "id": "b",
+          "text": "éteins"
+        },
+        {
+          "id": "c",
+          "text": "Tries"
+        },
+        {
+          "id": "d",
+          "text": "éteint"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Приказ, tu."
+    },
+    {
+      "id": "b1-m15-l3-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Avant {1} partir, {2} le robinet.",
+      "text_ru": "Перед уходом закрой кран. (tu)",
+      "bank": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "ferme"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        },
+        {
+          "id": "d",
+          "text": "fermes"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Одно лицо: avant de."
+    },
+    {
+      "id": "b1-m15-l3-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Стекло кладут в зелёный бак.",
+      "answer": true,
+      "explanation_ru": "« Le verre va dans le bac vert. »"
+    },
+    {
+      "id": "b1-m15-l3-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je t'explique afin que tu ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "comprennes"
+        },
+        {
+          "id": "b",
+          "text": "comprends"
+        },
+        {
+          "id": "c",
+          "text": "comprendras"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Afin que + subjonctif."
+    },
+    {
+      "id": "b1-m15-l3-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il réussit parce qu'il ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "travaille"
+        },
+        {
+          "id": "b",
+          "text": "travaillât"
+        },
+        {
+          "id": "c",
+          "text": "travailler"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Parce que: обычный глагол."
+    },
+    {
+      "id": "b1-m15-l3-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Bien que nous ___ fatigués, nous continuons.",
+      "options": [
+        {
+          "id": "a",
+          "text": "soyons"
+        },
+        {
+          "id": "b",
+          "text": "sommes"
+        },
+        {
+          "id": "c",
+          "text": "serons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Être: soyons."
+    },
+    {
+      "id": "b1-m15-l3-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je viendrai à condition que tu ___ là.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sois"
+        },
+        {
+          "id": "b",
+          "text": "es"
+        },
+        {
+          "id": "c",
+          "text": "seras"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "À condition que."
+    },
+    {
+      "id": "b1-m15-l3-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Pendant que je ___, il dort.",
+      "options": [
+        {
+          "id": "a",
+          "text": "travaille"
+        },
+        {
+          "id": "b",
+          "text": "travaillions"
+        },
+        {
+          "id": "c",
+          "text": "travailler"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Pendant que: обычный глагол."
+    },
+    {
+      "id": "b1-m15-l3-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut ___ la consommation d'eau. (сокращать)",
+      "options": [
+        {
+          "id": "a",
+          "text": "réduire"
+        },
+        {
+          "id": "b",
+          "text": "réduit"
+        },
+        {
+          "id": "c",
+          "text": "réduise"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Il faut + инфинитив."
+    },
+    {
+      "id": "b1-m15-l3-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il est parti {1} que je {2} dire au revoir.",
+      "text_ru": "Он ушёл прежде, чем я смог попрощаться.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "avant"
+        },
+        {
+          "id": "b",
+          "text": "puisse"
+        },
+        {
+          "id": "c",
+          "text": "après"
+        },
+        {
+          "id": "d",
+          "text": "peux"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Avant que + puisse."
+    },
+    {
+      "id": "b1-m15-l3-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "On ferme la porte pour {1} pas {2} l'énergie.",
+      "text_ru": "Мы закрываем дверь, чтобы не тратить энергию впустую.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ne"
+        },
+        {
+          "id": "b",
+          "text": "gaspiller"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        },
+        {
+          "id": "d",
+          "text": "gaspille"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Pour ne pas + инфинитив."
+    },
+    {
+      "id": "b1-m15-l3-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Bien {1} ce ne {2} pas facile, il faut essayer.",
+      "text_ru": "Хотя это нелегко, нужно пробовать.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "soit"
+        },
+        {
+          "id": "c",
+          "text": "si"
+        },
+        {
+          "id": "d",
+          "text": "est"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Bien que ce ne soit pas."
+    },
+    {
+      "id": "b1-m15-l3-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините начало и конец.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Je ferme la fenêtre pour que",
+          "right": "tu n'aies pas froid."
+        },
+        {
+          "id": "p2",
+          "left": "Je ferme la fenêtre parce que",
+          "right": "tu as froid."
+        },
+        {
+          "id": "p3",
+          "left": "Je ferme la fenêtre même si",
+          "right": "tu as chaud."
+        },
+        {
+          "id": "p4",
+          "left": "Je ferme la fenêtre avant de",
+          "right": "partir."
+        }
+      ],
+      "explanation_ru": "Союз решает форму."
+    },
+    {
+      "id": "b1-m15-l3-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Pour que ставят, когда лица одинаковые.",
+      "answer": false,
+      "explanation_ru": "Одинаковые: pour + инфинитив."
+    },
+    {
+      "id": "b1-m15-l3-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Après que требует subjonctif по правилам.",
+      "answer": false,
+      "explanation_ru": "После après que обычный глагол."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "b1-m15-l3-q011",
+      "b1-m15-l3-q012",
+      "b1-m15-l3-q013",
+      "b1-m15-l3-q014",
+      "b1-m15-l3-q015",
+      "b1-m15-l3-q016",
+      "b1-m15-l3-q017",
+      "b1-m15-l3-q018",
+      "b1-m15-l3-q019",
+      "b1-m15-l3-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "b1-m15-l3-q031",
+          "b1-m15-l3-q032",
+          "b1-m15-l3-q033",
+          "b1-m15-l3-q034",
+          "b1-m15-l3-q035",
+          "b1-m15-l3-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "b1-m15-l3-q037",
+          "b1-m15-l3-q038",
+          "b1-m15-l3-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "b1-m15-l3-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "b1-m15-l3-q041",
+          "b1-m15-l3-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

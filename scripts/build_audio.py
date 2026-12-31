@@ -1,10 +1,11 @@
-"""Озвучивает голосом Piper предложения уроков (public/audio/dialogues) и отдельные слова, у которых нет записи
-Lingua Libre (public/audio/forms, список в content/form-audio.json).
+"""Озвучивает голосом Piper предложения уроков (public/audio/dialogues), слова и их формы
+(public/audio/forms, список в content/form-audio.json).
 
 Запуск: python scripts/build_audio.py --voice путь/к/fr_FR-upmc-medium.onnx
 Нужны пакеты piper-tts и imageio-ffmpeg. Готовые файлы пропускаются, если текст не менялся.
 """
 import argparse, hashlib, json, re, subprocess, tempfile, unicodedata, wave
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import imageio_ffmpeg
@@ -50,26 +51,32 @@ def main():
     voice = PiperVoice.load(args.voice)
     ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
     made = 0
+    used = set()
+
+    pool, jobs, work = ThreadPoolExecutor(3), [], tempfile.mkdtemp()
+
+    def encode(wav, target):
+        subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-18:TP=-2",
+                        "-ar", "22050", "-ac", "1", "-b:a", "40k", str(target)], check=True)
+        Path(wav).unlink()
 
     def render(path, speaker, text):
         nonlocal made
+        used.add(path)
         digest = hashlib.sha256(f"{speaker}|{text}".encode()).hexdigest()[:16]
         target = ROOT / "public" / path
         if manifest.get(path) == digest and target.exists():
             return
         target.parent.mkdir(parents=True, exist_ok=True)
-        with tempfile.TemporaryDirectory() as tmp:
-            wav = str(Path(tmp) / "a.wav")
-            with wave.open(wav, "wb") as f:
-                voice.synthesize_wav(text.replace("\u202f", " "), f,
-                                     syn_config=SynthesisConfig(speaker_id=SPEAKERS[speaker], length_scale=1.15))
-            subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-18:TP=-2",
-                            "-ar", "22050", "-ac", "1", "-b:a", "56k", str(target)], check=True)
+        wav = str(Path(work) / f"{made}.wav")
+        with wave.open(wav, "wb") as f:
+            voice.synthesize_wav(text.replace("\u202f", " "), f,
+                                 syn_config=SynthesisConfig(speaker_id=SPEAKERS[speaker], length_scale=1.15))
+        jobs.append(pool.submit(encode, wav, target))
         manifest[path] = digest
         made += 1
 
     lexicon = json.loads((ROOT / "content/lexicon.json").read_text("utf-8"))
-    recorded = json.loads((ROOT / "content/word-audio.json").read_text("utf-8"))
     forms = {l["lemma"].lower() for l in lexicon}
     for file in sorted((ROOT / "content/lessons").glob("*.json")):
         lesson = json.loads(file.read_text("utf-8"))
@@ -83,11 +90,19 @@ def main():
             render(v["example_audio"], "jessica", v["example_fr"])
         file.write_text(json.dumps(lesson, ensure_ascii=False, indent=2) + "\n", "utf-8", newline="\n")
     form_audio = {}
-    for text in sorted(forms - {l["lemma"].lower() for l in lexicon if l["id"] in recorded}):
+    for text in sorted(forms):
         # Хеш в имени различает a и à.
         slug = re.sub(r"[^a-z]+", "-", ascii_name(text)).strip("-")
         form_audio[text] = f"audio/forms/{slug}-{hashlib.sha256(text.encode()).hexdigest()[:4]}.mp3"
         render(form_audio[text], "jessica", text)
+    # Ошибка кодирования прервёт работу до записи списка готовых файлов.
+    for job in jobs:
+        job.result()
+    Path(work).rmdir()
+    # Озвучка, на которую больше никто не ссылается.
+    for path in set(manifest) - used:
+        (ROOT / "public" / path).unlink(missing_ok=True)
+        del manifest[path]
     (ROOT / "content/form-audio.json").write_text(json.dumps(form_audio, ensure_ascii=False, indent=2) + "\n", "utf-8", newline="\n")
     manifest_path.write_text(json.dumps(dict(sorted(manifest.items())), indent=2) + "\n", "utf-8", newline="\n")
     print(f"Озвучено новых файлов: {made}")

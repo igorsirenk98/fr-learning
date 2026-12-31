@@ -1,0 +1,2187 @@
+{
+  "schema_version": 1,
+  "id": "a1-m5-l4",
+  "title_ru": "Как часто?",
+  "title_fr": "Avec quelle fréquence ?",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m5-l4-s01",
+        "translation_ru": "Обычно я звоню маме каждый день.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "D'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "habitude",
+            "lemma_ids": [
+              "habitude-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "привычка",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "téléphone",
+            "lemma_ids": [
+              "téléphoner-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "звоню"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "mère",
+            "lemma_ids": [
+              "mère-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мать"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "tous",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "все",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "jours",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дни",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t9",
+              "s01-t10",
+              "s01-t11"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "le-det",
+              "jour-noun"
+            ],
+            "gloss_ru": "каждый день"
+          }
+        ],
+        "note_ru": "Téléphoner à: французы «звонят к кому-то». Tous les jours: «каждый день».",
+        "audio": "audio/dialogues/a1-m5-l4/s01.mp3"
+      },
+      {
+        "id": "a1-m5-l4-s02",
+        "translation_ru": "По воскресеньям мы часто едим вместе.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "mangeons",
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "едим"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "souvent",
+            "lemma_ids": [
+              "souvent-adv"
+            ],
+            "gloss_ru": "часто"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "ensemble",
+            "lemma_ids": [
+              "ensemble-adv"
+            ],
+            "gloss_ru": "вместе"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "dimanche",
+            "lemma_ids": [
+              "dimanche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "воскресенье",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Souvent, toujours, parfois стоят сразу после глагола, а не перед ним, как в русском.",
+        "audio": "audio/dialogues/a1-m5-l4/s02.mp3"
+      },
+      {
+        "id": "a1-m5-l4-s03",
+        "translation_ru": "Муж всегда моет посуду, но никогда не убирает свои книги.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "делает"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "toujours",
+            "lemma_ids": [
+              "toujours-adv"
+            ],
+            "gloss_ru": "всегда"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "vaisselle",
+            "lemma_ids": [
+              "vaisselle-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "посуда",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "range",
+            "lemma_ids": [
+              "ranger-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "убирает"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "jamais",
+            "lemma_ids": [
+              "jamais-adv"
+            ],
+            "gloss_ru": "никогда"
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": "ses",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": "livres",
+            "lemma_ids": [
+              "livre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "книги",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "negation",
+            "token_ids": [
+              "s03-t10",
+              "s03-t11",
+              "s03-t12"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "ranger-verb",
+              "jamais-adv"
+            ],
+            "gloss_ru": "никогда не убирает"
+          }
+        ],
+        "note_ru": "Jamais занимает место pas: ne … jamais. Pas при этом не нужно.",
+        "audio": "audio/dialogues/a1-m5-l4/s03.mp3"
+      },
+      {
+        "id": "a1-m5-l4-s04",
+        "translation_ru": "Я делаю уборку раз в неделю.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "fais",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "делаю"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "ménage",
+            "lemma_ids": [
+              "ménage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "уборка"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "fois",
+            "lemma_ids": [
+              "fois-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "раз"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "semaine",
+            "lemma_ids": [
+              "semaine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "неделя",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "«В неделю, в месяц»: par semaine, par mois.",
+        "audio": "audio/dialogues/a1-m5-l4/s04.mp3"
+      },
+      {
+        "id": "a1-m5-l4-s05",
+        "translation_ru": "Иногда мы слушаем радио на улице, в саду.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Parfois",
+            "lemma_ids": [
+              "parfois-adv"
+            ],
+            "gloss_ru": "иногда",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "écoutons",
+            "lemma_ids": [
+              "écouter-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "слушаем"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "radio",
+            "lemma_ids": [
+              "radio-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "радио"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "dehors",
+            "lemma_ids": [
+              "dehors-adv"
+            ],
+            "gloss_ru": "на улице",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "jardin",
+            "lemma_ids": [
+              "jardin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сад",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Écouter без предлога: écouter la radio.",
+        "audio": "audio/dialogues/a1-m5-l4/s05.mp3"
+      },
+      {
+        "id": "a1-m5-l4-s06",
+        "translation_ru": "Вечером мы редко куда-то ходим и больше не смотрим телевизор.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "sortons",
+            "lemma_ids": [
+              "sortir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "выходим"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "rarement",
+            "lemma_ids": [
+              "rarement-adv"
+            ],
+            "gloss_ru": "редко"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "regardons",
+            "lemma_ids": [
+              "regarder-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "смотрим"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "больше"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "télévision",
+            "lemma_ids": [
+              "télévision-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "телевизор",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "negation",
+            "token_ids": [
+              "s06-t8",
+              "s06-t9",
+              "s06-t10"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "regarder-verb",
+              "plus-adv"
+            ],
+            "gloss_ru": "больше не смотрим"
+          }
+        ],
+        "note_ru": "Ne … plus: «больше не». В этом значении конечную s не читают.",
+        "audio": "audio/dialogues/a1-m5-l4/s06.mp3"
+      },
+      {
+        "id": "a1-m5-l4-s07",
+        "translation_ru": "Каждый год в августе мы ездим на море.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Chaque",
+            "lemma_ids": [
+              "chaque-det"
+            ],
+            "gloss_ru": "каждый"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "année",
+            "lemma_ids": [
+              "année-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "год",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "août",
+            "lemma_ids": [
+              "août-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "август",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "allons",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "идём"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "plage",
+            "lemma_ids": [
+              "plage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пляж",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l4/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "toujours-adv",
+        "example_fr": "Elle est toujours gentille.",
+        "example_ru": "Она всегда добрая.",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-toujours-adv.mp3"
+      },
+      {
+        "lemma_id": "souvent-adv",
+        "example_fr": "Vous faites souvent du sport ?",
+        "example_ru": "Вы часто занимаетесь спортом?",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-souvent-adv.mp3"
+      },
+      {
+        "lemma_id": "parfois-adv",
+        "example_fr": "Et vous mangez parfois au restaurant ?",
+        "example_ru": "А в ресторане иногда едите?",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-parfois-adv.mp3"
+      },
+      {
+        "lemma_id": "jamais-adv",
+        "example_fr": "Toujours le matin, jamais le soir.",
+        "example_ru": "Утром всегда, вечером никогда.",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-jamais-adv.mp3"
+      },
+      {
+        "lemma_id": "rarement-adv",
+        "example_fr": "Rarement.",
+        "example_ru": "Редко.",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-rarement-adv.mp3"
+      },
+      {
+        "lemma_id": "d-habitude-adv",
+        "example_fr": "D'habitude, je me lève tôt.",
+        "example_ru": "Обычно я встаю рано.",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-d-habitude-adv.mp3"
+      },
+      {
+        "lemma_id": "fois-noun",
+        "example_fr": "Oui, trois fois par semaine.",
+        "example_ru": "Да, три раза в неделю.",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-fois-noun.mp3"
+      },
+      {
+        "lemma_id": "chaque-det",
+        "example_fr": "Chaque année, en août, nous allons à la plage.",
+        "example_ru": "Каждый год в августе мы ездим на море.",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-chaque-det.mp3"
+      },
+      {
+        "lemma_id": "habitude-noun",
+        "example_fr": "D'habitude, je téléphone à ma mère tous les jours.",
+        "example_ru": "Обычно я звоню маме каждый день.",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-habitude-noun.mp3"
+      },
+      {
+        "lemma_id": "téléphoner-verb",
+        "example_fr": "D'habitude, je téléphone à ma mère tous les jours.",
+        "example_ru": "Обычно я звоню маме каждый день.",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-telephoner-verb.mp3"
+      },
+      {
+        "lemma_id": "écouter-verb",
+        "example_fr": "Parfois, nous écoutons la radio dehors, dans le jardin.",
+        "example_ru": "Иногда мы слушаем радио на улице, в саду.",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-ecouter-verb.mp3"
+      },
+      {
+        "lemma_id": "radio-noun",
+        "example_fr": "Parfois, nous écoutons la radio dehors, dans le jardin.",
+        "example_ru": "Иногда мы слушаем радио на улице, в саду.",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-radio-noun.mp3"
+      },
+      {
+        "lemma_id": "ranger-verb",
+        "example_fr": "Mon mari fait toujours la vaisselle, mais il ne range jamais ses livres.",
+        "example_ru": "Муж всегда моет посуду, но никогда не убирает свои книги.",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-ranger-verb.mp3"
+      },
+      {
+        "lemma_id": "ménage-noun",
+        "example_fr": "Je fais le ménage une fois par semaine.",
+        "example_ru": "Я делаю уборку раз в неделю.",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-menage-noun.mp3"
+      },
+      {
+        "lemma_id": "dehors-adv",
+        "example_fr": "Parfois, nous écoutons la radio dehors, dans le jardin.",
+        "example_ru": "Иногда мы слушаем радио на улице, в саду.",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-dehors-adv.mp3"
+      },
+      {
+        "lemma_id": "plus-adv",
+        "example_fr": "C'est plus rapide.",
+        "example_ru": "Это быстрее.",
+        "example_audio": "audio/dialogues/a1-m5-l4/ex-plus-adv.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m5-l4-g01",
+        "title_ru": "Как часто",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "всегда",
+                "toujours",
+                "Il est toujours en retard."
+              ],
+              [
+                "обычно",
+                "d'habitude",
+                "D'habitude, je me lève tôt."
+              ],
+              [
+                "часто",
+                "souvent",
+                "Elle lit souvent."
+              ],
+              [
+                "иногда",
+                "parfois",
+                "Il chante parfois."
+              ],
+              [
+                "редко",
+                "rarement",
+                "Je sors rarement."
+              ],
+              [
+                "никогда",
+                "ne … jamais",
+                "Je ne danse jamais."
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Короткое наречие ставят сразу после глагола: je mange souvent, а не «je souvent mange»."
+          }
+        ]
+      },
+      {
+        "id": "a1-m5-l4-g02",
+        "title_ru": "Другие отрицания",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je ne fume jamais.",
+                "ru": "Я никогда не курю."
+              },
+              {
+                "fr": "Il n'habite plus ici.",
+                "ru": "Он здесь больше не живёт."
+              },
+              {
+                "fr": "Elle ne mange rien.",
+                "ru": "Она ничего не ест."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Одного отрицания достаточно: jamais, plus и rien стоят вместо pas."
+          }
+        ]
+      },
+      {
+        "id": "a1-m5-l4-g03",
+        "title_ru": "Каждый день и раз в неделю",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "tous les jours, toutes les semaines",
+                "ru": "каждый день, каждую неделю"
+              },
+              {
+                "fr": "deux fois par mois",
+                "ru": "два раза в месяц"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Опрос о привычках",
+    "lines": [
+      {
+        "id": "a1-m5-l4-d01",
+        "translation_ru": "Здравствуйте! Вы часто занимаетесь спортом?",
+        "speaker": "Журналистка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "faites",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "делаете"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "souvent",
+            "lemma_ids": [
+              "souvent-adv"
+            ],
+            "gloss_ru": "часто"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "sport",
+            "lemma_ids": [
+              "sport-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "спорт"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l4/d01.mp3"
+      },
+      {
+        "id": "a1-m5-l4-d02",
+        "translation_ru": "Да, три раза в неделю.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "fois",
+            "lemma_ids": [
+              "fois-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "разы"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "semaine",
+            "lemma_ids": [
+              "semaine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "неделя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l4/d02.mp3"
+      },
+      {
+        "id": "a1-m5-l4-d03",
+        "translation_ru": "А в ресторане иногда едите?",
+        "speaker": "Журналистка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "mangez",
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "едите"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "parfois",
+            "lemma_ids": [
+              "parfois-adv"
+            ],
+            "gloss_ru": "иногда"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "restaurant",
+            "lemma_ids": [
+              "restaurant-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ресторан"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l4/d03.mp3"
+      },
+      {
+        "id": "a1-m5-l4-d04",
+        "translation_ru": "Редко. Раз в месяц.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Rarement",
+            "lemma_ids": [
+              "rarement-adv"
+            ],
+            "gloss_ru": "редко",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "Une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "fois",
+            "lemma_ids": [
+              "fois-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "раз"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "mois",
+            "lemma_ids": [
+              "mois-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месяц",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l4/d04.mp3"
+      },
+      {
+        "id": "a1-m5-l4-d05",
+        "translation_ru": "Вы пьёте кофе?",
+        "speaker": "Журналистка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "buvez",
+            "lemma_ids": [
+              "boire-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "пьёте"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кофе"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t1",
+              "d05-t2"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l4/d05.mp3"
+      },
+      {
+        "id": "a1-m5-l4-d06",
+        "translation_ru": "Утром всегда, вечером никогда.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Toujours",
+            "lemma_ids": [
+              "toujours-adv"
+            ],
+            "gloss_ru": "всегда"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "jamais",
+            "lemma_ids": [
+              "jamais-adv"
+            ],
+            "gloss_ru": "никогда"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l4/d06.mp3"
+      },
+      {
+        "id": "a1-m5-l4-d07",
+        "translation_ru": "А спите хорошо?",
+        "speaker": "Журналистка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "dormez",
+            "lemma_ids": [
+              "dormir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "спите"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l4/d07.mp3"
+      },
+      {
+        "id": "a1-m5-l4-d08",
+        "translation_ru": "Нет! Сосед каждую ночь играет на гитаре!",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "voisin",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сосед"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "joue",
+            "lemma_ids": [
+              "jouer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "играет"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(чего?)"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "guitare",
+            "lemma_ids": [
+              "guitare-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "гитара"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "toutes",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "все",
+            "form_ru": "женский род, множественное число"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "nuits",
+            "lemma_ids": [
+              "nuit-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ночи"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l4/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m5-l4-q001",
+      "a1-m5-l4-q002",
+      "a1-m5-l4-q003",
+      "a1-m5-l4-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m5-l4-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как часто Тарас занимается спортом?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Три раза в неделю"
+        },
+        {
+          "id": "b",
+          "text": "Раз в неделю"
+        },
+        {
+          "id": "c",
+          "text": "Каждый день"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Trois fois par semaine. »"
+    },
+    {
+      "id": "a1-m5-l4-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как часто он ест в ресторане?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Раз в месяц"
+        },
+        {
+          "id": "b",
+          "text": "Раз в неделю"
+        },
+        {
+          "id": "c",
+          "text": "Никогда"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Une fois par mois. »"
+    },
+    {
+      "id": "a1-m5-l4-q003",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Вечером Тарас пьёт кофе.",
+      "answer": false,
+      "explanation_ru": "« Jamais le soir. »"
+    },
+    {
+      "id": "a1-m5-l4-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Почему он плохо спит?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сосед играет на гитаре"
+        },
+        {
+          "id": "b",
+          "text": "Он пьёт кофе"
+        },
+        {
+          "id": "c",
+          "text": "Работает ночью"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Mon voisin joue de la guitare toutes les nuits ! »"
+    },
+    {
+      "id": "a1-m5-l4-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "toujours",
+          "right": "всегда"
+        },
+        {
+          "id": "p2",
+          "left": "souvent",
+          "right": "часто"
+        },
+        {
+          "id": "p3",
+          "left": "parfois",
+          "right": "иногда"
+        },
+        {
+          "id": "p4",
+          "left": "rarement",
+          "right": "редко"
+        },
+        {
+          "id": "p5",
+          "left": "jamais",
+          "right": "никогда"
+        }
+      ],
+      "explanation_ru": "От самого частого к самому редкому."
+    },
+    {
+      "id": "a1-m5-l4-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где правильный порядок слов?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je mange souvent ici."
+        },
+        {
+          "id": "b",
+          "text": "Je souvent mange ici."
+        },
+        {
+          "id": "c",
+          "text": "Souvent mange je ici."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Наречие после глагола."
+    },
+    {
+      "id": "a1-m5-l4-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il ne boit ___ de vin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "jamais"
+        },
+        {
+          "id": "b",
+          "text": "pas jamais"
+        },
+        {
+          "id": "c",
+          "text": "toujours"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Jamais стоит вместо pas."
+    },
+    {
+      "id": "a1-m5-l4-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Deux fois ___ semaine.",
+      "options": [
+        {
+          "id": "a",
+          "text": "par"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "dans"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Par semaine: в неделю."
+    },
+    {
+      "id": "a1-m5-l4-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle n'habite ___ à Paris, elle habite à Nice maintenant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "plus"
+        },
+        {
+          "id": "b",
+          "text": "jamais"
+        },
+        {
+          "id": "c",
+          "text": "encore"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Больше не: ne … plus."
+    },
+    {
+      "id": "a1-m5-l4-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je téléphone {1} mon père {2} les jours.",
+      "text_ru": "Я звоню папе каждый день.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "tous"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "chaque"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Téléphoner à. Tous les jours."
+    },
+    {
+      "id": "a1-m5-l4-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "faire",
+          "right": "le ménage"
+        },
+        {
+          "id": "p2",
+          "left": "écouter",
+          "right": "la radio"
+        },
+        {
+          "id": "p3",
+          "left": "ranger",
+          "right": "la chambre"
+        },
+        {
+          "id": "p4",
+          "left": "téléphoner",
+          "right": "à un ami"
+        }
+      ],
+      "explanation_ru": "Только téléphoner требует à."
+    },
+    {
+      "id": "a1-m5-l4-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ année, nous allons en Ukraine.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque"
+        },
+        {
+          "id": "b",
+          "text": "Tous"
+        },
+        {
+          "id": "c",
+          "text": "Toutes"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Chaque + единственное число без артикля."
+    },
+    {
+      "id": "a1-m5-l4-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il {1} mange {2} : il n'a pas faim.",
+      "text_ru": "Он ничего не ест: он не голоден.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ne"
+        },
+        {
+          "id": "b",
+          "text": "rien"
+        },
+        {
+          "id": "c",
+          "text": "pas"
+        },
+        {
+          "id": "d",
+          "text": "plus de"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ne … rien: ничего не."
+    },
+    {
+      "id": "a1-m5-l4-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Муж рассказчицы никогда не моет посуду.",
+      "answer": false,
+      "explanation_ru": "« Mon mari fait toujours la vaisselle. »"
+    },
+    {
+      "id": "a1-m5-l4-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous allez ___ au cinéma ? — Oui, tous les samedis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "souvent"
+        },
+        {
+          "id": "b",
+          "text": "jamais"
+        },
+        {
+          "id": "c",
+          "text": "rarement"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Каждую субботу: часто."
+    },
+    {
+      "id": "a1-m5-l4-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ne danse ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "jamais"
+        },
+        {
+          "id": "b",
+          "text": "souvent"
+        },
+        {
+          "id": "c",
+          "text": "toujours"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С ne: jamais."
+    },
+    {
+      "id": "a1-m5-l4-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ les semaines, il va au marché.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Toutes"
+        },
+        {
+          "id": "b",
+          "text": "Tous"
+        },
+        {
+          "id": "c",
+          "text": "Chaque"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Semaine женского рода."
+    },
+    {
+      "id": "a1-m5-l4-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'écoute ___ musique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la"
+        },
+        {
+          "id": "b",
+          "text": "à la"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Écouter без предлога."
+    },
+    {
+      "id": "a1-m5-l4-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Une fois ___ an.",
+      "options": [
+        {
+          "id": "a",
+          "text": "par"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "à"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Par an: в год."
+    },
+    {
+      "id": "a1-m5-l4-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Я больше не работаю»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je ne travaille plus."
+        },
+        {
+          "id": "b",
+          "text": "Je ne travaille pas plus que."
+        },
+        {
+          "id": "c",
+          "text": "Je plus travaille."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ne … plus."
+    },
+    {
+      "id": "a1-m5-l4-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Nous {1} regardons {2} la télévision : nous n'aimons pas ça.",
+      "text_ru": "Мы никогда не смотрим телевизор: нам не нравится.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ne"
+        },
+        {
+          "id": "b",
+          "text": "jamais"
+        },
+        {
+          "id": "c",
+          "text": "pas"
+        },
+        {
+          "id": "d",
+          "text": "toujours"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ne … jamais."
+    },
+    {
+      "id": "a1-m5-l4-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "D'{1}, elle se lève {2}, à six heures.",
+      "text_ru": "Обычно она встаёт рано, в шесть.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "habitude"
+        },
+        {
+          "id": "b",
+          "text": "tôt"
+        },
+        {
+          "id": "c",
+          "text": "habitudes"
+        },
+        {
+          "id": "d",
+          "text": "tard"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "D'habitude."
+    },
+    {
+      "id": "a1-m5-l4-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} la vaisselle et tu {2} ta chambre.",
+      "text_ru": "Я мою посуду, а ты убираешь свою комнату.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "fais"
+        },
+        {
+          "id": "b",
+          "text": "ranges"
+        },
+        {
+          "id": "c",
+          "text": "fait"
+        },
+        {
+          "id": "d",
+          "text": "range"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Faire la vaisselle, ranger la chambre."
+    },
+    {
+      "id": "a1-m5-l4-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините отрицания с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "ne … pas",
+          "right": "не"
+        },
+        {
+          "id": "p2",
+          "left": "ne … jamais",
+          "right": "никогда не"
+        },
+        {
+          "id": "p3",
+          "left": "ne … plus",
+          "right": "больше не"
+        },
+        {
+          "id": "p4",
+          "left": "ne … rien",
+          "right": "ничего не"
+        }
+      ],
+      "explanation_ru": "Второй элемент меняет смысл."
+    },
+    {
+      "id": "a1-m5-l4-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Je ne mange pas jamais правильная фраза.",
+      "answer": false,
+      "explanation_ru": "Лишнее pas: je ne mange jamais."
+    },
+    {
+      "id": "a1-m5-l4-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Наречие souvent обычно стоит после глагола.",
+      "answer": true,
+      "explanation_ru": "Elle lit souvent."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m5-l4-q011",
+      "a1-m5-l4-q012",
+      "a1-m5-l4-q013",
+      "a1-m5-l4-q014",
+      "a1-m5-l4-q015",
+      "a1-m5-l4-q016",
+      "a1-m5-l4-q017",
+      "a1-m5-l4-q018",
+      "a1-m5-l4-q019",
+      "a1-m5-l4-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m5-l4-q031",
+          "a1-m5-l4-q032",
+          "a1-m5-l4-q033",
+          "a1-m5-l4-q034",
+          "a1-m5-l4-q035",
+          "a1-m5-l4-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m5-l4-q037",
+          "a1-m5-l4-q038",
+          "a1-m5-l4-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m5-l4-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m5-l4-q041",
+          "a1-m5-l4-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,2324 @@
+{
+  "schema_version": 1,
+  "id": "a1-m4-l1",
+  "title_ru": "Завтрак",
+  "title_fr": "Le petit déjeuner",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m4-l1-s01",
+        "translation_ru": "Утром я ем хлеб с маслом и вареньем.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "mange",
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "ем"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "pain",
+            "lemma_ids": [
+              "pain-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "хлеб"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "beurre",
+            "lemma_ids": [
+              "beurre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "масло сливочное"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(немного)"
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": "confiture",
+            "lemma_ids": [
+              "confiture-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "варенье",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Du и de la здесь значат «какое-то количество». По-русски это просто «хлеб», «варенье».",
+        "audio": "audio/dialogues/a1-m4-l1/s01.mp3"
+      },
+      {
+        "id": "a1-m4-l1-s02",
+        "translation_ru": "Я пью кофе с молоком, но без сахара.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "bois",
+            "lemma_ids": [
+              "boire-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "пью"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кофе"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "lait",
+            "lemma_ids": [
+              "lait-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "молоко",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "sans",
+            "lemma_ids": [
+              "sans-prep"
+            ],
+            "gloss_ru": "без"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "sucre",
+            "lemma_ids": [
+              "sucre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сахар",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "После sans артикля нет: sans sucre.",
+        "audio": "audio/dialogues/a1-m4-l1/s02.mp3"
+      },
+      {
+        "id": "a1-m4-l1-s03",
+        "translation_ru": "Мой муж ест яйца и сыр.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "mange",
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "ест"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "œufs",
+            "lemma_ids": [
+              "œuf-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "яйца"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "fromage",
+            "lemma_ids": [
+              "fromage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сыр",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l1/s03.mp3"
+      },
+      {
+        "id": "a1-m4-l1-s04",
+        "translation_ru": "Он не пьёт кофе, он пьёт чай.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "boit",
+            "lemma_ids": [
+              "boire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "пьёт"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кофе",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "boit",
+            "lemma_ids": [
+              "boire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "пьёт"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "thé",
+            "lemma_ids": [
+              "thé-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "чай",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "negation",
+            "token_ids": [
+              "s04-t2",
+              "s04-t3",
+              "s04-t4"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "boire-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не пьёт"
+          }
+        ],
+        "note_ru": "После отрицания du, de la, des превращаются в de.",
+        "audio": "audio/dialogues/a1-m4-l1/s04.mp3"
+      },
+      {
+        "id": "a1-m4-l1-s05",
+        "translation_ru": "Дети едят фрукты и пьют апельсиновый сок.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "mangent",
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "едят"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "fruits",
+            "lemma_ids": [
+              "fruit-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "фрукты"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "ils",
+            "lemma_ids": [
+              "ils-pron"
+            ],
+            "gloss_ru": "они"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "boivent",
+            "lemma_ids": [
+              "boire-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "пьют"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "jus",
+            "lemma_ids": [
+              "jus-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сок"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "orange",
+            "lemma_ids": [
+              "orange-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "апельсин",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l1/s05.mp3"
+      },
+      {
+        "id": "a1-m4-l1-s06",
+        "translation_ru": "По воскресеньям мы едим вместе.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "dimanche",
+            "lemma_ids": [
+              "dimanche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "воскресенье",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "mangeons",
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "едим"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "ensemble",
+            "lemma_ids": [
+              "ensemble-adv"
+            ],
+            "gloss_ru": "вместе",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "В nous mangeons остаётся e, чтобы g читалось мягко.",
+        "audio": "audio/dialogues/a1-m4-l1/s06.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "petit-déjeuner-noun",
+        "example_fr": "Le petit déjeuner est prêt.",
+        "example_ru": "Завтрак готов.",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-petit-dejeuner-noun.mp3"
+      },
+      {
+        "lemma_id": "manger-verb",
+        "example_fr": "Le dimanche, nous mangeons ensemble.",
+        "example_ru": "По воскресеньям мы едим вместе.",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-manger-verb.mp3"
+      },
+      {
+        "lemma_id": "boire-verb",
+        "example_fr": "Il ne boit pas de café, il boit du thé.",
+        "example_ru": "Он не пьёт кофе, он пьёт чай.",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-boire-verb.mp3"
+      },
+      {
+        "lemma_id": "café-noun",
+        "example_fr": "Ces cafés ont de belles terrasses.",
+        "example_ru": "У этих кафе красивые террасы.",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-cafe-noun.mp3"
+      },
+      {
+        "lemma_id": "thé-noun",
+        "example_fr": "Il ne boit pas de café, il boit du thé.",
+        "example_ru": "Он не пьёт кофе, он пьёт чай.",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-the-noun.mp3"
+      },
+      {
+        "lemma_id": "lait-noun",
+        "example_fr": "Oui, avec du sucre, mais sans lait.",
+        "example_ru": "Да, с сахаром, но без молока.",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-lait-noun.mp3"
+      },
+      {
+        "lemma_id": "jus-noun",
+        "example_fr": "Les enfants mangent des fruits et ils boivent du jus d'orange.",
+        "example_ru": "Дети едят фрукты и пьют апельсиновый сок.",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-jus-noun.mp3"
+      },
+      {
+        "lemma_id": "eau-noun",
+        "example_fr": "Il y a de l'eau.",
+        "example_ru": "Есть вода.",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-eau-noun.mp3"
+      },
+      {
+        "lemma_id": "beurre-noun",
+        "example_fr": "Le matin, je mange du pain avec du beurre et de la confiture.",
+        "example_ru": "Утром я ем хлеб с маслом и вареньем.",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-beurre-noun.mp3"
+      },
+      {
+        "lemma_id": "confiture-noun",
+        "example_fr": "Il y a du pain, du fromage et de la confiture.",
+        "example_ru": "Есть хлеб, сыр и варенье.",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-confiture-noun.mp3"
+      },
+      {
+        "lemma_id": "fromage-noun",
+        "example_fr": "Mon mari mange des œufs et du fromage.",
+        "example_ru": "Мой муж ест яйца и сыр.",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-fromage-noun.mp3"
+      },
+      {
+        "lemma_id": "œuf-noun",
+        "example_fr": "Je mange un œuf.",
+        "example_ru": "Я ем яйцо.",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-oeuf-noun.mp3"
+      },
+      {
+        "lemma_id": "fruit-noun",
+        "example_fr": "Les enfants mangent des fruits et ils boivent du jus d'orange.",
+        "example_ru": "Дети едят фрукты и пьют апельсиновый сок.",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-fruit-noun.mp3"
+      },
+      {
+        "lemma_id": "sucre-noun",
+        "example_fr": "Oui, avec du sucre, mais sans lait.",
+        "example_ru": "Да, с сахаром, но без молока.",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-sucre-noun.mp3"
+      },
+      {
+        "lemma_id": "faim-noun",
+        "example_fr": "Oui, j'ai très faim !",
+        "example_ru": "Да, очень голодный!",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-faim-noun.mp3"
+      },
+      {
+        "lemma_id": "soif-noun",
+        "example_fr": "Oui, merci, j'ai soif.",
+        "example_ru": "Да, спасибо, хочу пить.",
+        "example_audio": "audio/dialogues/a1-m4-l1/ex-soif-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m4-l1-g01",
+        "title_ru": "Сколько-то: du, de la, de l', des",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Если говорят о еде «сколько-то», без точного количества, ставят частичный артикль."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "м. р.",
+                "du",
+                "du pain"
+              ],
+              [
+                "ж. р.",
+                "de la",
+                "de la confiture"
+              ],
+              [
+                "гласная",
+                "de l'",
+                "de l'eau"
+              ],
+              [
+                "мн. ч.",
+                "des",
+                "des fruits"
+              ]
+            ]
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je mange du pain.",
+                "ru": "Я ем хлеб."
+              },
+              {
+                "fr": "Je ne mange pas de pain.",
+                "ru": "Я не ем хлеба."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "После ne … pas остаётся только de или d'. Исключение: после être ничего не меняется, ce n'est pas du lait."
+          }
+        ]
+      },
+      {
+        "id": "a1-m4-l1-g02",
+        "title_ru": "Manger и boire",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je mange",
+                "je bois",
+                "я ем, пью"
+              ],
+              [
+                "tu manges",
+                "tu bois",
+                "ты"
+              ],
+              [
+                "il mange",
+                "il boit",
+                "он"
+              ],
+              [
+                "nous mangeons",
+                "nous buvons",
+                "мы"
+              ],
+              [
+                "vous mangez",
+                "vous buvez",
+                "вы"
+              ],
+              [
+                "ils mangent",
+                "ils boivent",
+                "они"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Завтрак вдвоём",
+    "lines": [
+      {
+        "id": "a1-m4-l1-d01",
+        "translation_ru": "Доброе утро! Ты голодный?",
+        "speaker": "Клэр",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "as",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "имеешь"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "faim",
+            "lemma_ids": [
+              "faim-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "голод"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t4",
+              "d01-t5"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "faim-noun"
+            ],
+            "gloss_ru": "хочется есть"
+          }
+        ],
+        "note_ru": "«Голоден» по-французски «имею голод»: avoir faim. Так же avoir soif.",
+        "audio": "audio/dialogues/a1-m4-l1/d01.mp3"
+      },
+      {
+        "id": "a1-m4-l1-d02",
+        "translation_ru": "Да, очень голодный! Что есть?",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "faim",
+            "lemma_ids": [
+              "faim-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "голод"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "Qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d02-t14",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t8",
+              "d02-t9",
+              "d02-t10"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "что"
+          },
+          {
+            "unit_id": "d02-u2",
+            "type": "expression",
+            "token_ids": [
+              "d02-t11",
+              "d02-t12",
+              "d02-t13"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          },
+          {
+            "unit_id": "d02-u3",
+            "type": "expression",
+            "token_ids": [
+              "d02-t4",
+              "d02-t5",
+              "d02-t6"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "très-adv",
+              "faim-noun"
+            ],
+            "gloss_ru": "хочется есть"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l1/d02.mp3"
+      },
+      {
+        "id": "a1-m4-l1-d03",
+        "translation_ru": "Есть хлеб, сыр и варенье.",
+        "speaker": "Клэр",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "pain",
+            "lemma_ids": [
+              "pain-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "хлеб",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "fromage",
+            "lemma_ids": [
+              "fromage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сыр"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(немного)"
+          },
+          {
+            "token_id": "d03-t12",
+            "surface": "confiture",
+            "lemma_ids": [
+              "confiture-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "варенье",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t1",
+              "d03-t2",
+              "d03-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l1/d03.mp3"
+      },
+      {
+        "id": "a1-m4-l1-d04",
+        "translation_ru": "А яйца есть?",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "œufs",
+            "lemma_ids": [
+              "œuf-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "яйца"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t1",
+              "d04-t2"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          },
+          {
+            "unit_id": "d04-u2",
+            "type": "expression",
+            "token_ids": [
+              "d04-t3",
+              "d04-t4",
+              "d04-t5"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l1/d04.mp3"
+      },
+      {
+        "id": "a1-m4-l1-d05",
+        "translation_ru": "Нет, яиц нет. Кофе пьёшь?",
+        "speaker": "Клэр",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "œufs",
+            "lemma_ids": [
+              "œuf-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "яйца",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "bois",
+            "lemma_ids": [
+              "boire-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "пьёшь"
+          },
+          {
+            "token_id": "d05-t13",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "d05-t14",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кофе"
+          },
+          {
+            "token_id": "d05-t15",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t3",
+              "d05-t4",
+              "d05-t5",
+              "d05-t6",
+              "d05-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "ne-particle",
+              "y-pron",
+              "avoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "нет"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l1/d05.mp3"
+      },
+      {
+        "id": "a1-m4-l1-d06",
+        "translation_ru": "Да, с сахаром, но без молока.",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "sucre",
+            "lemma_ids": [
+              "sucre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сахар",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "sans",
+            "lemma_ids": [
+              "sans-prep"
+            ],
+            "gloss_ru": "без"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "lait",
+            "lemma_ids": [
+              "lait-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "молоко",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l1/d06.mp3"
+      },
+      {
+        "id": "a1-m4-l1-d07",
+        "translation_ru": "А воды?",
+        "speaker": "Клэр",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "eau",
+            "lemma_ids": [
+              "eau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вода"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l1/d07.mp3"
+      },
+      {
+        "id": "a1-m4-l1-d08",
+        "translation_ru": "Да, спасибо, хочу пить.",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "soif",
+            "lemma_ids": [
+              "soif-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "жажда",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t6",
+              "d08-t7"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "soif-noun"
+            ],
+            "gloss_ru": "хочется пить"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l1/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m4-l1-q001",
+      "a1-m4-l1-q002",
+      "a1-m4-l1-q003",
+      "a1-m4-l1-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m4-l1-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что есть на завтрак?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Хлеб, сыр и варенье"
+        },
+        {
+          "id": "b",
+          "text": "Яйца и фрукты"
+        },
+        {
+          "id": "c",
+          "text": "Хлеб, масло и яйца"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Du pain, du fromage et de la confiture. »"
+    },
+    {
+      "id": "a1-m4-l1-q002",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Яиц нет.",
+      "answer": true,
+      "explanation_ru": "« Il n'y a pas d'œufs. »"
+    },
+    {
+      "id": "a1-m4-l1-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какой кофе пьёт Андрий?",
+      "options": [
+        {
+          "id": "a",
+          "text": "С сахаром, без молока"
+        },
+        {
+          "id": "b",
+          "text": "С молоком, без сахара"
+        },
+        {
+          "id": "c",
+          "text": "Без всего"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Avec du sucre, mais sans lait. »"
+    },
+    {
+      "id": "a1-m4-l1-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Почему он пьёт воду?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Хочет пить"
+        },
+        {
+          "id": "b",
+          "text": "Хочет есть"
+        },
+        {
+          "id": "c",
+          "text": "Не любит кофе"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'ai soif. »"
+    },
+    {
+      "id": "a1-m4-l1-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le lait",
+          "right": "молоко"
+        },
+        {
+          "id": "p2",
+          "left": "le beurre",
+          "right": "масло"
+        },
+        {
+          "id": "p3",
+          "left": "le fromage",
+          "right": "сыр"
+        },
+        {
+          "id": "p4",
+          "left": "l'eau",
+          "right": "вода"
+        },
+        {
+          "id": "p5",
+          "left": "le jus",
+          "right": "сок"
+        }
+      ],
+      "explanation_ru": "Почти вся еда из этого списка мужского рода, кроме eau."
+    },
+    {
+      "id": "a1-m4-l1-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je mange ___ pain.",
+      "options": [
+        {
+          "id": "a",
+          "text": "du"
+        },
+        {
+          "id": "b",
+          "text": "de la"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Pain мужского рода: du pain."
+    },
+    {
+      "id": "a1-m4-l1-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle boit ___ eau.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de l'"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "de la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед гласной: de l'eau."
+    },
+    {
+      "id": "a1-m4-l1-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ne bois pas ___ lait.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После отрицания: de."
+    },
+    {
+      "id": "a1-m4-l1-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ du thé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "buvons"
+        },
+        {
+          "id": "b",
+          "text": "boivons"
+        },
+        {
+          "id": "c",
+          "text": "boivent"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous buvons: корень меняется."
+    },
+    {
+      "id": "a1-m4-l1-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Tu {1} soif ? — Oui, je bois {2} jus.",
+      "text_ru": "Хочешь пить? — Да, я пью сок.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "as"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "es"
+        },
+        {
+          "id": "d",
+          "text": "de la"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Avoir soif. Jus мужского рода."
+    },
+    {
+      "id": "a1-m4-l1-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il mange ___ confiture.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de la"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Confiture женского рода."
+    },
+    {
+      "id": "a1-m4-l1-q018",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "du",
+          "right": "beurre"
+        },
+        {
+          "id": "p2",
+          "left": "de la",
+          "right": "confiture"
+        },
+        {
+          "id": "p3",
+          "left": "de l'",
+          "right": "eau"
+        },
+        {
+          "id": "p4",
+          "left": "des",
+          "right": "œufs"
+        }
+      ],
+      "explanation_ru": "Выбирайте по роду, числу и первой букве."
+    },
+    {
+      "id": "a1-m4-l1-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je bois du café {1} lait, mais {2} sucre.",
+      "text_ru": "Я пью кофе с молоком, но без сахара.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "avec du"
+        },
+        {
+          "id": "b",
+          "text": "sans"
+        },
+        {
+          "id": "c",
+          "text": "avec"
+        },
+        {
+          "id": "d",
+          "text": "sans du"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "После avec артикль остаётся, после sans исчезает."
+    },
+    {
+      "id": "a1-m4-l1-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Муж рассказчицы пьёт кофе.",
+      "answer": false,
+      "explanation_ru": "« Il ne boit pas de café, il boit du thé. »"
+    },
+    {
+      "id": "a1-m4-l1-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ des fruits.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mangeons"
+        },
+        {
+          "id": "b",
+          "text": "mangons"
+        },
+        {
+          "id": "c",
+          "text": "mangez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Буква e сохраняет мягкую g."
+    },
+    {
+      "id": "a1-m4-l1-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il n'y a pas ___ œufs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "d'"
+        },
+        {
+          "id": "b",
+          "text": "des"
+        },
+        {
+          "id": "c",
+          "text": "de l'"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После отрицания, перед гласной: d'."
+    },
+    {
+      "id": "a1-m4-l1-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Les enfants ___ du lait.",
+      "options": [
+        {
+          "id": "a",
+          "text": "boivent"
+        },
+        {
+          "id": "b",
+          "text": "buvent"
+        },
+        {
+          "id": "c",
+          "text": "boit"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils boivent."
+    },
+    {
+      "id": "a1-m4-l1-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Я голоден»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "J'ai faim."
+        },
+        {
+          "id": "b",
+          "text": "Je suis faim."
+        },
+        {
+          "id": "c",
+          "text": "J'ai soif."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Avoir faim: быть голодным."
+    },
+    {
+      "id": "a1-m4-l1-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je prends mon thé sans ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sucre"
+        },
+        {
+          "id": "b",
+          "text": "du sucre"
+        },
+        {
+          "id": "c",
+          "text": "de sucre"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После sans нет артикля."
+    },
+    {
+      "id": "a1-m4-l1-q036",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le matin, je mange {1} fromage et {2} fruits.",
+      "text_ru": "Утром я ем сыр и фрукты.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "du"
+        },
+        {
+          "id": "b",
+          "text": "des"
+        },
+        {
+          "id": "c",
+          "text": "de la"
+        },
+        {
+          "id": "d",
+          "text": "de"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Fromage м. р., fruits мн. ч."
+    },
+    {
+      "id": "a1-m4-l1-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle ne mange pas {1} beurre, elle mange {2} confiture.",
+      "text_ru": "Она не ест масло, она ест варенье.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "de la"
+        },
+        {
+          "id": "c",
+          "text": "du"
+        },
+        {
+          "id": "d",
+          "text": "des"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "После отрицания de."
+    },
+    {
+      "id": "a1-m4-l1-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Vous {1} du café ou vous {2} de l'eau ?",
+      "text_ru": "Вы пьёте кофе или воду?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "buvez"
+        },
+        {
+          "id": "b",
+          "text": "prenez"
+        },
+        {
+          "id": "c",
+          "text": "boivez"
+        },
+        {
+          "id": "d",
+          "text": "prennent"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Prendre тоже говорят о напитках."
+    },
+    {
+      "id": "a1-m4-l1-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините местоимение с формой boire.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "je",
+          "right": "bois"
+        },
+        {
+          "id": "p2",
+          "left": "il",
+          "right": "boit"
+        },
+        {
+          "id": "p3",
+          "left": "nous",
+          "right": "buvons"
+        },
+        {
+          "id": "p4",
+          "left": "vous",
+          "right": "buvez"
+        },
+        {
+          "id": "p5",
+          "left": "ils",
+          "right": "boivent"
+        }
+      ],
+      "explanation_ru": "Nous и vous: корень buv-."
+    },
+    {
+      "id": "a1-m4-l1-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Ce n'est pas du lait » правильная фраза.",
+      "answer": true,
+      "explanation_ru": "После être артикль в отрицании не меняется."
+    },
+    {
+      "id": "a1-m4-l1-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В слове œufs (мн. ч.) слышна f.",
+      "answer": false,
+      "explanation_ru": "Un œuf [œf], но des œufs [ø]."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m4-l1-q011",
+      "a1-m4-l1-q012",
+      "a1-m4-l1-q013",
+      "a1-m4-l1-q014",
+      "a1-m4-l1-q015",
+      "a1-m4-l1-q016",
+      "a1-m4-l1-q017",
+      "a1-m4-l1-q018",
+      "a1-m4-l1-q019",
+      "a1-m4-l1-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m4-l1-q031",
+          "a1-m4-l1-q032",
+          "a1-m4-l1-q033",
+          "a1-m4-l1-q034",
+          "a1-m4-l1-q035"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l1-q036",
+          "a1-m4-l1-q037",
+          "a1-m4-l1-q038"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l1-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l1-q040",
+          "a1-m4-l1-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

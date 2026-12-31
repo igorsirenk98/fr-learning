@@ -2,14 +2,15 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { preload, stop } from '../audio';
 import { ClickableSentence, lemmaFacts } from '../components/Sentence';
 import { Coaster, Percent, PlayAll, Sign, Speak } from '../components/ui';
-import { exercisesByIds, lexicon } from '../content';
+import { exercisesByIds, lexicon, nextLesson } from '../content';
 import { sentenceText } from '../content/text';
-import type { Exercise, GrammarBlock, Lesson } from '../content/types';
+import type { Exercise, GrammarBlock, Lesson, Sentence } from '../content/types';
 import { listAttempts, saveAttempt, type Section } from '../db';
 import { ExerciseView } from '../exercises/ExerciseView';
 import { fraction, isComplete, percent, type Responses } from '../exercises/score';
 import { drawTest } from '../exercises/shuffle';
 import { confetti } from '../motion';
+import { lessonAudio, saveAudio } from '../offline';
 import { go, useLoad, useProfile } from '../state';
 
 const SECTIONS: { id: Section; title: string; hint: string }[] = [
@@ -33,6 +34,12 @@ function useSave(lesson: Lesson, section: Section) {
 
 export function LessonPage({ lesson, section }: { lesson: Lesson; section: string | undefined }) {
   useEffect(() => stop, [section]);
+  // Открытый урок целиком работает без интернета.
+  useEffect(() => {
+    let left = false;
+    void saveAudio(lessonAudio(lesson), undefined, () => left);
+    return () => { left = true; };
+  }, [lesson]);
   const current = SECTIONS.find(s => s.id === section);
   if (!current) return <Overview lesson={lesson} />;
   const View = { intro: Intro, listening: Listening, practice: Practice, test: Test }[current.id];
@@ -66,9 +73,21 @@ function Overview({ lesson }: { lesson: Lesson }) {
 
 function Block({ block }: { block: GrammarBlock }) {
   if (block.type === 'text') return <p>{block.text_ru}</p>;
-  if (block.type === 'table') return <table><tbody>{block.rows.map(([p, f, ru]) =>
+  if (block.type === 'note') return <p class="note"><b>Обратите внимание.</b> {block.text_ru}</p>;
+  if (block.type === 'table') return <table class={block.rows.some(r => r[0].length > 11 || r[0].length + r[1].length + r[2].length > 38) ? 'stack' : ''}><tbody>{block.rows.map(([p, f, ru]) =>
     <tr key={p}><td lang="fr">{p}</td><td lang="fr"><b>{f}</b></td><td class="muted">{ru}</td></tr>)}</tbody></table>;
   return <ul class="examples">{block.items.map(x => <li key={x.fr}><span lang="fr">{x.fr}</span><span class="muted">{x.ru}</span></li>)}</ul>;
+}
+
+/** Номер сноски у предложения; сами пояснения стоят под текстом. */
+const noteNumber = (all: Sentence[], s: Sentence) => s.note_ru && all.filter(x => x.note_ru).indexOf(s) + 1;
+const NoteMark = ({ all, of }: { all: Sentence[]; of: Sentence }) => {
+  const n = noteNumber(all, of);
+  return n ? <sup class="mark" aria-label={`сноска ${n}`}>{n}</sup> : null;
+};
+function Notes({ of }: { of: Sentence[] }) {
+  const notes = of.filter(s => s.note_ru);
+  return notes.length ? <aside class="notes"><h3>Обратите внимание</h3><ol>{notes.map(s => <li key={s.id}>{s.note_ru}</li>)}</ol></aside> : null;
 }
 
 function Intro({ lesson }: { lesson: Lesson }) {
@@ -83,19 +102,21 @@ function Intro({ lesson }: { lesson: Lesson }) {
       <p class="muted">Нажмите на любое слово, чтобы увидеть перевод.</p>
       <PlayAll files={sentences.map(s => s.audio!)} onStep={setPlaying} />
       <div class="reading">{sentences.map((s, i) => <p key={s.id} class={playing === i ? 'playing' : ''}>
-        <ClickableSentence sentence={s} lessonId={lesson.id} />
+        <ClickableSentence sentence={s} lessonId={lesson.id} /><NoteMark all={sentences} of={s} />
         {translated && <span class="muted">{s.translation_ru}</span>}
       </p>)}</div>
       <button type="button" onClick={() => setTranslated(!translated)}>{translated ? 'Скрыть перевод' : 'Показать перевод'}</button>
+      <Notes of={sentences} />
     </section>
     <section>
       <h2>Слова урока</h2>
       <ul class="vocabulary">{vocabulary.map(v => {
         const l = lexicon.get(v.lemma_id)!;
         return <li key={v.lemma_id}>
-          <Speak lemmaId={l.id} text={l.lemma} />
+          <Speak text={l.lemma} />
           <div><p><b lang="fr">{l.lemma}</b>{l.feminine && l.feminine !== l.lemma && <span lang="fr">, {l.feminine}</span>} {l.translations_ru.join(', ')}</p>
             {(l.pos === 'noun' || l.pos === 'verb') && <p class="muted small">{lemmaFacts(l)}</p>}
+            {l.note_ru && <p class="small word-note">{l.note_ru}</p>}
             <p class="example"><Speak file={v.example_audio} text={v.example_fr} /><span><span lang="fr">{v.example_fr}</span><br /><span class="muted">{v.example_ru}</span></span></p></div>
         </li>;
       })}</ul>
@@ -131,8 +152,9 @@ function Listening({ lesson }: { lesson: Lesson }) {
         <h2 ref={result} tabIndex={-1}>Результат: {percent(exercises, responses)}%</h2>
         <div class="reading dialogue">{lines.map((l, i) => <p key={l.id} class={playing === i ? 'playing' : ''}>
           <b class="speaker">{l.speaker}</b><Speak file={l.audio} text={sentenceText(l)} />
-          <span><ClickableSentence sentence={l} lessonId={lesson.id} /><span class="muted">{l.translation_ru}</span></span>
-        </p>)}</div></>}
+          <span><ClickableSentence sentence={l} lessonId={lesson.id} /><NoteMark all={lines} of={l} /><span class="muted">{l.translation_ru}</span></span>
+        </p>)}</div>
+        <Notes of={lines} /></>}
     </section>
     {exercises.map(e => <ExerciseView key={`${round}${e.id}`} exercise={e} response={responses[e.id]} revealed={done}
       onChange={r => setResponses(x => ({ ...x, [e.id]: r }))} />)}
@@ -188,8 +210,10 @@ function Test({ lesson }: { lesson: Lesson }) {
   </section>;
   if (!e) {
     const passed = percent(exercises, responses) >= pass_percent;
+    const following = nextLesson(lesson.id);
     return <Result exercises={exercises} responses={responses} notice={notice} party={passed}
       verdict={passed ? 'Тест сдан.' : `Пока не сдан: нужно ${pass_percent}%. Посмотрите объяснения и попробуйте ещё раз.`}>
+      {passed && following && <a class="button primary big" href={`#/lesson/${following.id}`}>Следующий урок: {following.title_ru}</a>}
       <button type="button" class={passed ? 'big' : 'primary big'} onClick={restart}>Пересдать</button>
       <a class="button big" href={`#/lesson/${lesson.id}`}>К уроку</a>
     </Result>;

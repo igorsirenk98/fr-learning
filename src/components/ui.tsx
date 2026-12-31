@@ -10,14 +10,14 @@ export function SpeakerIcon() {
 }
 
 /** Кнопка произношения: файл предложения или отдельное слово. */
-export function Speak({ file, lemmaId, text }: { file?: string | undefined; lemmaId?: string | undefined; text: string }) {
+export function Speak({ file, text }: { file?: string | undefined; text: string }) {
   const play = (e: MouseEvent) => {
     e.stopPropagation();
     // Волны у динамика расходятся.
     const waves = (e.currentTarget as Element).querySelector('path:last-child');
     void animate(waves, [{ opacity: 1 }, { opacity: .1, offset: .3 }, { opacity: 1, offset: .5 }, { opacity: .1, offset: .7 }, { opacity: 1 }], 900);
-    if (file) playFiles([file]).catch(() => pronounce(undefined, text));
-    else void pronounce(lemmaId, text);
+    if (file) playFiles([file]).catch(() => pronounce(text));
+    else void pronounce(text);
   };
   return <button type="button" class="icon" aria-label={`Послушать: ${text}`} onClick={play}><SpeakerIcon /></button>;
 }

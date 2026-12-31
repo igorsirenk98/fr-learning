@@ -1,0 +1,2553 @@
+{
+  "schema_version": 1,
+  "id": "a1-m3-l3",
+  "title_ru": "Что есть рядом?",
+  "title_fr": "Dans mon quartier",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m3-l3-s01",
+        "translation_ru": "Олена живёт в тихом районе Лиона.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Olena",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "habite",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "живёт"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "quartier",
+            "lemma_ids": [
+              "quartier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "район"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "calme",
+            "lemma_ids": [
+              "calme-adj"
+            ],
+            "gloss_ru": "спокойный"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "Lyon",
+            "lemma_ids": [],
+            "gloss_ru": "Лион",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l3/s01.mp3"
+      },
+      {
+        "id": "a1-m3-l3-s02",
+        "translation_ru": "Её дом между банком и аптекой.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "immeuble",
+            "lemma_ids": [
+              "immeuble-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "многоквартирный дом"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "entre",
+            "lemma_ids": [
+              "entre-prep"
+            ],
+            "gloss_ru": "между"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "banque",
+            "lemma_ids": [
+              "banque-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "банк"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "pharmacie",
+            "lemma_ids": [
+              "pharmacie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "аптека",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Immeuble это многоквартирный дом. Отдельный дом: maison.",
+        "audio": "audio/dialogues/a1-m3-l3/s02.mp3"
+      },
+      {
+        "id": "a1-m3-l3-s03",
+        "translation_ru": "Она живёт на четвёртом этаже.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "habite",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "живёт"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "troisième",
+            "lemma_ids": [
+              "troisième-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "третья"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "étage",
+            "lemma_ids": [
+              "étage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "этаж",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Первый этаж по-французски rez-de-chaussée, а premier étage это уже наш второй. Поэтому troisième étage наш четвёртый.",
+        "audio": "audio/dialogues/a1-m3-l3/s03.mp3"
+      },
+      {
+        "id": "a1-m3-l3-s04",
+        "translation_ru": "Напротив дома есть булочная.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "face",
+            "lemma_ids": [
+              "face-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лицо"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "immeuble",
+            "lemma_ids": [
+              "immeuble-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "многоквартирный дом",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "boulangerie",
+            "lemma_ids": [
+              "boulangerie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "булочная",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t1",
+              "s04-t2",
+              "s04-t3"
+            ],
+            "lemma_ids": [
+              "en-prep",
+              "face-noun",
+              "de-prep"
+            ],
+            "gloss_ru": "напротив"
+          },
+          {
+            "unit_id": "s04-u2",
+            "type": "expression",
+            "token_ids": [
+              "s04-t7",
+              "s04-t8",
+              "s04-t9"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "En face de + le = en face du: en face du parc.",
+        "audio": "audio/dialogues/a1-m3-l3/s04.mp3"
+      },
+      {
+        "id": "a1-m3-l3-s05",
+        "translation_ru": "Рядом с булочной старая церковь.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "côté",
+            "lemma_ids": [
+              "côté-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сторона"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "boulangerie",
+            "lemma_ids": [
+              "boulangerie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "булочная",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "vieille",
+            "lemma_ids": [
+              "vieux-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "старая"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "église",
+            "lemma_ids": [
+              "église-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "церковь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t1",
+              "s05-t2",
+              "s05-t3"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "côté-noun",
+              "de-prep"
+            ],
+            "gloss_ru": "рядом с"
+          },
+          {
+            "unit_id": "s05-u2",
+            "type": "expression",
+            "token_ids": [
+              "s05-t7",
+              "s05-t8",
+              "s05-t9"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l3/s05.mp3"
+      },
+      {
+        "id": "a1-m3-l3-s06",
+        "translation_ru": "Около парка есть супермаркет и магазины.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Près",
+            "lemma_ids": [
+              "près-adv"
+            ],
+            "gloss_ru": "близко"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "parc",
+            "lemma_ids": [
+              "parc-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "парк",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "supermarché",
+            "lemma_ids": [
+              "supermarché-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "супермаркет"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "magasins",
+            "lemma_ids": [
+              "magasin-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "магазины",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t1",
+              "s06-t2"
+            ],
+            "lemma_ids": [
+              "près-adv",
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "около"
+          },
+          {
+            "unit_id": "s06-u2",
+            "type": "expression",
+            "token_ids": [
+              "s06-t5",
+              "s06-t6",
+              "s06-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l3/s06.mp3"
+      },
+      {
+        "id": "a1-m3-l3-s07",
+        "translation_ru": "Много деревьев, но нет кинотеатра.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "arbres",
+            "lemma_ids": [
+              "arbre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "деревья",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s07-t15",
+            "surface": "cinéma",
+            "lemma_ids": [
+              "cinéma-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кино",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t9",
+              "s07-t10",
+              "s07-t11",
+              "s07-t12",
+              "s07-t13"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "ne-particle",
+              "y-pron",
+              "avoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "нет"
+          },
+          {
+            "unit_id": "s07-u2",
+            "type": "expression",
+            "token_ids": [
+              "s07-t4",
+              "s07-t5"
+            ],
+            "lemma_ids": [
+              "beaucoup-adv",
+              "de-prep"
+            ],
+            "gloss_ru": "много"
+          },
+          {
+            "unit_id": "s07-u3",
+            "type": "expression",
+            "token_ids": [
+              "s07-t1",
+              "s07-t2",
+              "s07-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "После beaucoup стоит de или d', без артикля.",
+        "audio": "audio/dialogues/a1-m3-l3/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "quartier-noun",
+        "example_fr": "Alors, ton nouveau quartier est bien ?",
+        "example_ru": "Ну как, хороший у тебя новый район?",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-quartier-noun.mp3"
+      },
+      {
+        "lemma_id": "boulangerie-noun",
+        "example_fr": "Il y a une boulangerie ?",
+        "example_ru": "А булочная есть?",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-boulangerie-noun.mp3"
+      },
+      {
+        "lemma_id": "pain-noun",
+        "example_fr": "J'achète mon pain là le matin.",
+        "example_ru": "Утром я покупаю там хлеб.",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-pain-noun.mp3"
+      },
+      {
+        "lemma_id": "magasin-noun",
+        "example_fr": "Près du parc, il y a un supermarché et des magasins.",
+        "example_ru": "Около парка есть супермаркет и магазины.",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-magasin-noun.mp3"
+      },
+      {
+        "lemma_id": "supermarché-noun",
+        "example_fr": "Près du parc, il y a un supermarché et des magasins.",
+        "example_ru": "Около парка есть супермаркет и магазины.",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-supermarche-noun.mp3"
+      },
+      {
+        "lemma_id": "banque-noun",
+        "example_fr": "Son immeuble est entre la banque et la pharmacie.",
+        "example_ru": "Её дом между банком и аптекой.",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-banque-noun.mp3"
+      },
+      {
+        "lemma_id": "église-noun",
+        "example_fr": "À côté de la boulangerie, il y a une vieille église.",
+        "example_ru": "Рядом с булочной старая церковь.",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-eglise-noun.mp3"
+      },
+      {
+        "lemma_id": "arbre-noun",
+        "example_fr": "Il y a beaucoup d'arbres, mais il n'y a pas de cinéma.",
+        "example_ru": "Много деревьев, но нет кинотеатра.",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-arbre-noun.mp3"
+      },
+      {
+        "lemma_id": "immeuble-noun",
+        "example_fr": "Oui, en face de mon immeuble.",
+        "example_ru": "Да, напротив моего дома.",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-immeuble-noun.mp3"
+      },
+      {
+        "lemma_id": "étage-noun",
+        "example_fr": "Elle habite au troisième étage.",
+        "example_ru": "Она живёт на четвёртом этаже.",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-etage-noun.mp3"
+      },
+      {
+        "lemma_id": "calme-adj",
+        "example_fr": "Olena habite dans un quartier calme de Lyon.",
+        "example_ru": "Олена живёт в тихом районе Лиона.",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-calme-adj.mp3"
+      },
+      {
+        "lemma_id": "pratique-adj",
+        "example_fr": "Oui, très pratique !",
+        "example_ru": "Да, очень удобный!",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-pratique-adj.mp3"
+      },
+      {
+        "lemma_id": "entre-prep",
+        "example_fr": "C'est entre la poste et l'école, à deux minutes.",
+        "example_ru": "Это между почтой и школой, в двух минутах.",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-entre-prep.mp3"
+      },
+      {
+        "lemma_id": "côté-noun",
+        "example_fr": "C'est à côté.",
+        "example_ru": "Это рядом.",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-cote-noun.mp3"
+      },
+      {
+        "lemma_id": "face-noun",
+        "example_fr": "Oui, en face de mon immeuble.",
+        "example_ru": "Да, напротив моего дома.",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-face-noun.mp3"
+      },
+      {
+        "lemma_id": "près-adv",
+        "example_fr": "Il y a tout près de chez moi.",
+        "example_ru": "Всё есть рядом с домом.",
+        "example_audio": "audio/dialogues/a1-m3-l3/ex-pres-adv.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m3-l3-g01",
+        "title_ru": "Предлоги места с de",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "à côté de",
+                "à côté de la poste",
+                "рядом с"
+              ],
+              [
+                "en face de",
+                "en face de l'école",
+                "напротив"
+              ],
+              [
+                "près de",
+                "près de la gare",
+                "около"
+              ],
+              [
+                "loin de",
+                "loin du centre",
+                "далеко от"
+              ],
+              [
+                "à droite de",
+                "à droite du parc",
+                "справа от"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "De сливается с le и les: de + le = du, de + les = des. Поэтому en face du parc, près des magasins."
+          }
+        ]
+      },
+      {
+        "id": "a1-m3-l3-g02",
+        "title_ru": "Предлоги без de",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "entre",
+                "entre la banque et l'école",
+                "между"
+              ],
+              [
+                "dans",
+                "dans la rue",
+                "в, на улице"
+              ],
+              [
+                "sur",
+                "sur la place",
+                "на площади"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "«На улице Пастера» по-французски dans la rue: улица для французов это «внутри», а площадь «на»."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Новый район",
+    "lines": [
+      {
+        "id": "a1-m3-l3-d01",
+        "translation_ru": "Ну как, хороший у тебя новый район?",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "ton",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твой"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "nouveau",
+            "lemma_ids": [
+              "nouveau-adj"
+            ],
+            "gloss_ru": "новый"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "quartier",
+            "lemma_ids": [
+              "quartier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "район"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l3/d01.mp3"
+      },
+      {
+        "id": "a1-m3-l3-d02",
+        "translation_ru": "Да, очень удобный! Всё есть рядом с домом.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "pratique",
+            "lemma_ids": [
+              "pratique-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "удобная"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "près",
+            "lemma_ids": [
+              "près-adv"
+            ],
+            "gloss_ru": "близко"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "chez",
+            "lemma_ids": [
+              "chez-prep"
+            ],
+            "gloss_ru": "у, к"
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": "moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t12",
+              "d02-t13"
+            ],
+            "lemma_ids": [
+              "chez-prep",
+              "moi-pron"
+            ],
+            "gloss_ru": "у меня дома"
+          },
+          {
+            "unit_id": "d02-u2",
+            "type": "expression",
+            "token_ids": [
+              "d02-t10",
+              "d02-t11"
+            ],
+            "lemma_ids": [
+              "près-adv",
+              "de-prep"
+            ],
+            "gloss_ru": "около"
+          },
+          {
+            "unit_id": "d02-u3",
+            "type": "expression",
+            "token_ids": [
+              "d02-t6",
+              "d02-t7",
+              "d02-t8"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Près de chez moi: «рядом с моим домом».",
+        "audio": "audio/dialogues/a1-m3-l3/d02.mp3"
+      },
+      {
+        "id": "a1-m3-l3-d03",
+        "translation_ru": "А булочная есть?",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "boulangerie",
+            "lemma_ids": [
+              "boulangerie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "булочная"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t1",
+              "d03-t2",
+              "d03-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l3/d03.mp3"
+      },
+      {
+        "id": "a1-m3-l3-d04",
+        "translation_ru": "Да, напротив моего дома. Утром я покупаю там хлеб.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "face",
+            "lemma_ids": [
+              "face-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лицо"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "immeuble",
+            "lemma_ids": [
+              "immeuble-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "многоквартирный дом",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "achète",
+            "lemma_ids": [
+              "acheter-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "покупаю"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "pain",
+            "lemma_ids": [
+              "pain-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "хлеб"
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "là",
+            "lemma_ids": [],
+            "gloss_ru": "там"
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t15",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t3",
+              "d04-t4",
+              "d04-t5"
+            ],
+            "lemma_ids": [
+              "en-prep",
+              "face-noun",
+              "de-prep"
+            ],
+            "gloss_ru": "напротив"
+          }
+        ],
+        "note_ru": "Acheter: в j'achète появляется è, а в nous achetons его нет.",
+        "audio": "audio/dialogues/a1-m3-l3/d04.mp3"
+      },
+      {
+        "id": "a1-m3-l3-d05",
+        "translation_ru": "А как с автобусом?",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "bus",
+            "lemma_ids": [
+              "bus-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "автобус"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m3-l3/d05.mp3"
+      },
+      {
+        "id": "a1-m3-l3-d06",
+        "translation_ru": "Это между почтой и школой, в двух минутах.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "entre",
+            "lemma_ids": [
+              "entre-prep"
+            ],
+            "gloss_ru": "между"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "poste",
+            "lemma_ids": [
+              "poste-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "почта"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "école",
+            "lemma_ids": [
+              "école-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "школа",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "minutes",
+            "lemma_ids": [
+              "minute-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "минуты",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t1",
+              "d06-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l3/d06.mp3"
+      },
+      {
+        "id": "a1-m3-l3-d07",
+        "translation_ru": "А шумно?",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(частичный артикль)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "bruit",
+            "lemma_ids": [
+              "bruit-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "шум"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t1",
+              "d07-t2"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          },
+          {
+            "unit_id": "d07-u2",
+            "type": "expression",
+            "token_ids": [
+              "d07-t3",
+              "d07-t4",
+              "d07-t5"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l3/d07.mp3"
+      },
+      {
+        "id": "a1-m3-l3-d08",
+        "translation_ru": "Нет, тихо: дом рядом с парком.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "calme",
+            "lemma_ids": [
+              "calme-adj"
+            ],
+            "gloss_ru": "спокойный"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "immeuble",
+            "lemma_ids": [
+              "immeuble-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "многоквартирный дом"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "côté",
+            "lemma_ids": [
+              "côté-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сторона"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": "parc",
+            "lemma_ids": [
+              "parc-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "парк",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t10",
+              "d08-t11",
+              "d08-t12"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "côté-noun",
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "рядом с"
+          },
+          {
+            "unit_id": "d08-u2",
+            "type": "expression",
+            "token_ids": [
+              "d08-t3",
+              "d08-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m3-l3/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m3-l3-q001",
+      "a1-m3-l3-q002",
+      "a1-m3-l3-q003",
+      "a1-m3-l3-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m3-l3-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где булочная?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Напротив дома Нины"
+        },
+        {
+          "id": "b",
+          "text": "Рядом с почтой"
+        },
+        {
+          "id": "c",
+          "text": "Около школы"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« En face de mon immeuble. »"
+    },
+    {
+      "id": "a1-m3-l3-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что Нина покупает утром?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Хлеб"
+        },
+        {
+          "id": "b",
+          "text": "Цветы"
+        },
+        {
+          "id": "c",
+          "text": "Газету"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'achète mon pain. »"
+    },
+    {
+      "id": "a1-m3-l3-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где останавливается автобус?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Между почтой и школой"
+        },
+        {
+          "id": "b",
+          "text": "Перед парком"
+        },
+        {
+          "id": "c",
+          "text": "Напротив банка"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Entre la poste et l'école. »"
+    },
+    {
+      "id": "a1-m3-l3-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В районе Нины шумно.",
+      "answer": false,
+      "explanation_ru": "« Non, c'est calme. »"
+    },
+    {
+      "id": "a1-m3-l3-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините предлоги с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "à côté de",
+          "right": "рядом с"
+        },
+        {
+          "id": "p2",
+          "left": "en face de",
+          "right": "напротив"
+        },
+        {
+          "id": "p3",
+          "left": "entre",
+          "right": "между"
+        },
+        {
+          "id": "p4",
+          "left": "loin de",
+          "right": "далеко от"
+        },
+        {
+          "id": "p5",
+          "left": "près de",
+          "right": "около"
+        }
+      ],
+      "explanation_ru": "Все, кроме entre, требуют de."
+    },
+    {
+      "id": "a1-m3-l3-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La banque est en face ___ parc.",
+      "options": [
+        {
+          "id": "a",
+          "text": "du"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "de la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "De + le = du."
+    },
+    {
+      "id": "a1-m3-l3-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "L'église est près ___ gare.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de la"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Gare женского рода: de la gare."
+    },
+    {
+      "id": "a1-m3-l3-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mon immeuble est ___ la poste et la banque.",
+      "options": [
+        {
+          "id": "a",
+          "text": "entre"
+        },
+        {
+          "id": "b",
+          "text": "près"
+        },
+        {
+          "id": "c",
+          "text": "en face"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Между двумя местами: entre."
+    },
+    {
+      "id": "a1-m3-l3-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il y a beaucoup ___ magasins.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "des"
+        },
+        {
+          "id": "c",
+          "text": "les"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После beaucoup всегда de."
+    },
+    {
+      "id": "a1-m3-l3-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "La pharmacie est à {1} de {2} école.",
+      "text_ru": "Аптека рядом со школой.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "côté"
+        },
+        {
+          "id": "b",
+          "text": "l'"
+        },
+        {
+          "id": "c",
+          "text": "près"
+        },
+        {
+          "id": "d",
+          "text": "la"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "À côté de l'école."
+    },
+    {
+      "id": "a1-m3-l3-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la boulangerie",
+          "right": "булочная"
+        },
+        {
+          "id": "p2",
+          "left": "le pain",
+          "right": "хлеб"
+        },
+        {
+          "id": "p3",
+          "left": "l'arbre",
+          "right": "дерево"
+        },
+        {
+          "id": "p4",
+          "left": "l'église",
+          "right": "церковь"
+        },
+        {
+          "id": "p5",
+          "left": "l'étage",
+          "right": "этаж"
+        }
+      ],
+      "explanation_ru": "Boulangerie: место, где пекут и продают хлеб."
+    },
+    {
+      "id": "a1-m3-l3-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какой это этаж по-нашему: le premier étage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "второй"
+        },
+        {
+          "id": "b",
+          "text": "первый"
+        },
+        {
+          "id": "c",
+          "text": "третий"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Первый у французов называется rez-de-chaussée."
+    },
+    {
+      "id": "a1-m3-l3-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'{1} mon pain {2} la rue Pasteur.",
+      "text_ru": "Я покупаю хлеб на улице Пастера.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "achète"
+        },
+        {
+          "id": "b",
+          "text": "dans"
+        },
+        {
+          "id": "c",
+          "text": "achètes"
+        },
+        {
+          "id": "d",
+          "text": "sur"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "J'achète. На улице: dans la rue."
+    },
+    {
+      "id": "a1-m3-l3-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Рядом с домом Олены есть кинотеатр.",
+      "answer": false,
+      "explanation_ru": "« Il n'y a pas de cinéma. »"
+    },
+    {
+      "id": "a1-m3-l3-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le musée est loin ___ centre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "du"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "de la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Centre мужского рода: du centre."
+    },
+    {
+      "id": "a1-m3-l3-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il y a un arbre ___ la place.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sur"
+        },
+        {
+          "id": "b",
+          "text": "dans"
+        },
+        {
+          "id": "c",
+          "text": "entre"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Sur la place: на площади."
+    },
+    {
+      "id": "a1-m3-l3-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le supermarché est à côté ___ hôpital.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de l'"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "de la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед немым h: de l'hôpital."
+    },
+    {
+      "id": "a1-m3-l3-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mon quartier est très ___ : il y a tout !",
+      "options": [
+        {
+          "id": "a",
+          "text": "pratique"
+        },
+        {
+          "id": "b",
+          "text": "loin"
+        },
+        {
+          "id": "c",
+          "text": "vieux"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Pratique: удобный."
+    },
+    {
+      "id": "a1-m3-l3-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous habitons près ___ magasins.",
+      "options": [
+        {
+          "id": "a",
+          "text": "des"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "de la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "De + les = des."
+    },
+    {
+      "id": "a1-m3-l3-q036",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il y a {1} d'arbres, mais il n'y a pas {2} église.",
+      "text_ru": "Много деревьев, но нет церкви.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "beaucoup"
+        },
+        {
+          "id": "b",
+          "text": "d'"
+        },
+        {
+          "id": "c",
+          "text": "très"
+        },
+        {
+          "id": "d",
+          "text": "une"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Beaucoup de и отрицание требуют de или d'."
+    },
+    {
+      "id": "a1-m3-l3-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "L'école est en {1} {2} musée.",
+      "text_ru": "Школа напротив музея.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "face"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "côté"
+        },
+        {
+          "id": "d",
+          "text": "de la"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "En face de + le musée."
+    },
+    {
+      "id": "a1-m3-l3-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle habite au {1} {2}.",
+      "text_ru": "Она живёт на третьем (по-французски) этаже.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "troisième"
+        },
+        {
+          "id": "b",
+          "text": "étage"
+        },
+        {
+          "id": "c",
+          "text": "trois"
+        },
+        {
+          "id": "d",
+          "text": "immeuble"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Au troisième étage."
+    },
+    {
+      "id": "a1-m3-l3-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "à côté",
+          "right": "du parc"
+        },
+        {
+          "id": "p2",
+          "left": "près",
+          "right": "de la gare"
+        },
+        {
+          "id": "p3",
+          "left": "en face",
+          "right": "de l'école"
+        },
+        {
+          "id": "p4",
+          "left": "loin",
+          "right": "des magasins"
+        }
+      ],
+      "explanation_ru": "Смотрите на род и число следующего слова."
+    },
+    {
+      "id": "a1-m3-l3-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После entre ставят de.",
+      "answer": false,
+      "explanation_ru": "Entre la banque et la poste: без de."
+    },
+    {
+      "id": "a1-m3-l3-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Dans la rue » значит «на улице».",
+      "answer": true,
+      "explanation_ru": "Так говорят о любой улице."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m3-l3-q011",
+      "a1-m3-l3-q012",
+      "a1-m3-l3-q013",
+      "a1-m3-l3-q014",
+      "a1-m3-l3-q015",
+      "a1-m3-l3-q016",
+      "a1-m3-l3-q017",
+      "a1-m3-l3-q018",
+      "a1-m3-l3-q019",
+      "a1-m3-l3-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m3-l3-q031",
+          "a1-m3-l3-q032",
+          "a1-m3-l3-q033",
+          "a1-m3-l3-q034",
+          "a1-m3-l3-q035"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m3-l3-q036",
+          "a1-m3-l3-q037",
+          "a1-m3-l3-q038"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m3-l3-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m3-l3-q040",
+          "a1-m3-l3-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

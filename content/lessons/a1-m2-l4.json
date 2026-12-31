@@ -1,0 +1,2340 @@
+{
+  "schema_version": 1,
+  "id": "a1-m2-l4",
+  "title_ru": "Возраст и даты",
+  "title_fr": "Bon anniversaire !",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m2-l4-s01",
+        "translation_ru": "Сегодня суббота, первое марта.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Aujourd'hui",
+            "lemma_ids": [
+              "aujourd-hui-adv"
+            ],
+            "gloss_ru": "сегодня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "samedi",
+            "lemma_ids": [
+              "samedi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суббота",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "premier",
+            "lemma_ids": [
+              "premier-adj"
+            ],
+            "gloss_ru": "первый"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "mars",
+            "lemma_ids": [
+              "mars-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "март",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t3",
+              "s01-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "Только первое число называют порядковым: le premier. Дальше просто le deux, le trois.",
+        "audio": "audio/dialogues/a1-m2-l4/s01.mp3"
+      },
+      {
+        "id": "a1-m2-l4-s02",
+        "translation_ru": "Сегодня день рождения моей дочери Софии: ей четыре года.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "anniversaire",
+            "lemma_ids": [
+              "anniversaire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день рождения"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дочь"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "Sofia",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "quatre",
+            "lemma_ids": [
+              "quatre-num"
+            ],
+            "gloss_ru": "четыре"
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t1",
+              "s02-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          },
+          {
+            "unit_id": "s02-u2",
+            "type": "expression",
+            "token_ids": [
+              "s02-t11",
+              "s02-t12",
+              "s02-t13"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "quatre-num",
+              "an-noun"
+            ],
+            "gloss_ru": "(возраст) четыре года"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l4/s02.mp3"
+      },
+      {
+        "id": "a1-m2-l4-s03",
+        "translation_ru": "Мой день рождения пятнадцатого августа.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "anniversaire",
+            "lemma_ids": [
+              "anniversaire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день рождения"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "quinze",
+            "lemma_ids": [
+              "quinze-num"
+            ],
+            "gloss_ru": "пятнадцать"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "août",
+            "lemma_ids": [
+              "août-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "август",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Перед числом ставят le: le quinze août. Месяцы пишут с маленькой буквы.",
+        "audio": "audio/dialogues/a1-m2-l4/s03.mp3"
+      },
+      {
+        "id": "a1-m2-l4-s04",
+        "translation_ru": "День рождения моего мужа в октябре.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "anniversaire",
+            "lemma_ids": [
+              "anniversaire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день рождения"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "octobre",
+            "lemma_ids": [
+              "octobre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "октябрь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Перед месяцем en: en octobre.",
+        "audio": "audio/dialogues/a1-m2-l4/s04.mp3"
+      },
+      {
+        "id": "a1-m2-l4-s05",
+        "translation_ru": "В неделе семь дней, и моя мама работает с понедельника по четверг.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "semaine",
+            "lemma_ids": [
+              "semaine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "неделя",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "sept",
+            "lemma_ids": [
+              "sept-num"
+            ],
+            "gloss_ru": "семь"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "jours",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дни",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "mère",
+            "lemma_ids": [
+              "mère-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мать"
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "travaille",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "работает"
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "с",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s05-t16",
+            "surface": "lundi",
+            "lemma_ids": [
+              "lundi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "понедельник"
+          },
+          {
+            "token_id": "s05-t17",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "до",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s05-t18",
+            "surface": "jeudi",
+            "lemma_ids": [
+              "jeudi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "четверг",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t19",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t5",
+              "s05-t6",
+              "s05-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Du… au…: «с… по…».",
+        "audio": "audio/dialogues/a1-m2-l4/s05.mp3"
+      },
+      {
+        "id": "a1-m2-l4-s06",
+        "translation_ru": "По воскресеньям мы дома.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "dimanche",
+            "lemma_ids": [
+              "dimanche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "воскресенье",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "sommes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "maison",
+            "lemma_ids": [
+              "maison-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дом",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t6",
+              "s06-t7",
+              "s06-t8"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "le-det",
+              "maison-noun"
+            ],
+            "gloss_ru": "дома"
+          }
+        ],
+        "note_ru": "Le dimanche: каждое воскресенье. Dimanche без артикля: в это воскресенье.",
+        "audio": "audio/dialogues/a1-m2-l4/s06.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "anniversaire-noun",
+        "example_fr": "Alors, bon anniversaire, Lucas !",
+        "example_ru": "Тогда с днём рождения, Люка!",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-anniversaire-noun.mp3"
+      },
+      {
+        "lemma_id": "date-noun",
+        "example_fr": "Quelle est la date ?",
+        "example_ru": "Какое число?",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-date-noun.mp3"
+      },
+      {
+        "lemma_id": "jour-noun",
+        "example_fr": "Dans une semaine, il y a sept jours, et ma mère travaille du lundi au jeudi.",
+        "example_ru": "В неделе семь дней, и моя мама работает с понедельника по четверг.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-jour-noun.mp3"
+      },
+      {
+        "lemma_id": "semaine-noun",
+        "example_fr": "Dans une semaine, il y a sept jours, et ma mère travaille du lundi au jeudi.",
+        "example_ru": "В неделе семь дней, и моя мама работает с понедельника по четверг.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-semaine-noun.mp3"
+      },
+      {
+        "lemma_id": "mois-noun",
+        "example_fr": "Un mois, c'est quatre semaines.",
+        "example_ru": "Месяц это четыре недели.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-mois-noun.mp3"
+      },
+      {
+        "lemma_id": "lundi-noun",
+        "example_fr": "Dans une semaine, il y a sept jours, et ma mère travaille du lundi au jeudi.",
+        "example_ru": "В неделе семь дней, и моя мама работает с понедельника по четверг.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-lundi-noun.mp3"
+      },
+      {
+        "lemma_id": "mardi-noun",
+        "example_fr": "Mardi, je travaille.",
+        "example_ru": "Во вторник я работаю.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-mardi-noun.mp3"
+      },
+      {
+        "lemma_id": "mercredi-noun",
+        "example_fr": "Mercredi, les enfants sont à la maison.",
+        "example_ru": "В среду дети дома.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-mercredi-noun.mp3"
+      },
+      {
+        "lemma_id": "jeudi-noun",
+        "example_fr": "Il vient jeudi.",
+        "example_ru": "Он приходит в четверг.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-jeudi-noun.mp3"
+      },
+      {
+        "lemma_id": "vendredi-noun",
+        "example_fr": "Vendredi, c'est mon anniversaire.",
+        "example_ru": "В пятницу у меня день рождения.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-vendredi-noun.mp3"
+      },
+      {
+        "lemma_id": "samedi-noun",
+        "example_fr": "Il y a une fête samedi chez moi.",
+        "example_ru": "В субботу у меня дома праздник.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-samedi-noun.mp3"
+      },
+      {
+        "lemma_id": "dimanche-noun",
+        "example_fr": "Le dimanche, nous sommes à la maison.",
+        "example_ru": "По воскресеньям мы дома.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-dimanche-noun.mp3"
+      },
+      {
+        "lemma_id": "janvier-noun",
+        "example_fr": "Moi, c'est demain, le quatorze janvier !",
+        "example_ru": "А у меня завтра, четырнадцатого января!",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-janvier-noun.mp3"
+      },
+      {
+        "lemma_id": "mars-noun",
+        "example_fr": "Aujourd'hui, c'est samedi, le premier mars.",
+        "example_ru": "Сегодня суббота, первое марта.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-mars-noun.mp3"
+      },
+      {
+        "lemma_id": "mai-noun",
+        "example_fr": "Il vient en mai.",
+        "example_ru": "Он приезжает в мае.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-mai-noun.mp3"
+      },
+      {
+        "lemma_id": "juin-noun",
+        "example_fr": "C'est le six juin.",
+        "example_ru": "Шестого июня.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-juin-noun.mp3"
+      },
+      {
+        "lemma_id": "août-noun",
+        "example_fr": "En août, il est à Odessa.",
+        "example_ru": "В августе он в Одессе.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-aout-noun.mp3"
+      },
+      {
+        "lemma_id": "octobre-noun",
+        "example_fr": "L'anniversaire de mon mari est en octobre.",
+        "example_ru": "День рождения моего мужа в октябре.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-octobre-noun.mp3"
+      },
+      {
+        "lemma_id": "fête-noun",
+        "example_fr": "Il y a une fête samedi chez moi.",
+        "example_ru": "В субботу у меня дома праздник.",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-fete-noun.mp3"
+      },
+      {
+        "lemma_id": "gâteau-noun",
+        "example_fr": "Il y a un gâteau ?",
+        "example_ru": "А торт есть?",
+        "example_audio": "audio/dialogues/a1-m2-l4/ex-gateau-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m2-l4-g01",
+        "title_ru": "Дни и месяцы",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche",
+                "ru": "от понедельника до воскресенья"
+              },
+              {
+                "fr": "janvier, février, mars, avril, mai, juin",
+                "ru": "январь — июнь"
+              },
+              {
+                "fr": "juillet, août, septembre, octobre, novembre, décembre",
+                "ru": "июль — декабрь"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Дни и месяцы пишут с маленькой буквы, все дни мужского рода."
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l4-g02",
+        "title_ru": "Как назвать дату",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Le + число + месяц. Предлога нет: «пятого мая» просто le cinq mai."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "C'est le premier mai.",
+                "ru": "Сегодня первое мая."
+              },
+              {
+                "fr": "le vingt et un mars",
+                "ru": "двадцать первое марта"
+              },
+              {
+                "fr": "en mai, en 2025",
+                "ru": "в мае, в 2025 году"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l4-g03",
+        "title_ru": "Однажды или каждую неделю",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "lundi",
+                "Lundi, je travaille.",
+                "в этот понедельник"
+              ],
+              [
+                "le lundi",
+                "Le lundi, je travaille.",
+                "по понедельникам"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Одно маленькое le меняет смысл: «в понедельник» превращается в «каждый понедельник»."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Когда у тебя день рождения?",
+    "lines": [
+      {
+        "id": "a1-m2-l4-d01",
+        "translation_ru": "Когда у тебя день рождения?",
+        "speaker": "Люка",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "quand",
+            "lemma_ids": [
+              "quand-adv"
+            ],
+            "gloss_ru": "когда",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "ton",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твой"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "anniversaire",
+            "lemma_ids": [
+              "anniversaire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день рождения"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t1",
+              "d01-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l4/d01.mp3"
+      },
+      {
+        "id": "a1-m2-l4-d02",
+        "translation_ru": "Шестого июня. А у тебя?",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "six",
+            "lemma_ids": [
+              "six-num"
+            ],
+            "gloss_ru": "шесть"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "juin",
+            "lemma_ids": [
+              "juin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "июнь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "toi",
+            "lemma_ids": [
+              "toi-pron"
+            ],
+            "gloss_ru": "ты, тебя"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t1",
+              "d02-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l4/d02.mp3"
+      },
+      {
+        "id": "a1-m2-l4-d03",
+        "translation_ru": "А у меня завтра, четырнадцатого января!",
+        "speaker": "Люка",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "demain",
+            "lemma_ids": [
+              "demain-adv"
+            ],
+            "gloss_ru": "завтра",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "quatorze",
+            "lemma_ids": [
+              "quatorze-num"
+            ],
+            "gloss_ru": "четырнадцать"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "janvier",
+            "lemma_ids": [
+              "janvier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "январь"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t3",
+              "d03-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l4/d03.mp3"
+      },
+      {
+        "id": "a1-m2-l4-d04",
+        "translation_ru": "Завтра? Это пятница! Сколько тебе лет?",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Demain",
+            "lemma_ids": [
+              "demain-adv"
+            ],
+            "gloss_ru": "завтра"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "vendredi",
+            "lemma_ids": [
+              "vendredi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пятница"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "as",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "имеешь"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "quel",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какой"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "âge",
+            "lemma_ids": [
+              "âge-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "возраст"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t3",
+              "d04-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l4/d04.mp3"
+      },
+      {
+        "id": "a1-m2-l4-d05",
+        "translation_ru": "Завтра мне тридцать. В субботу у меня дома праздник.",
+        "speaker": "Люка",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "trente",
+            "lemma_ids": [
+              "trente-num"
+            ],
+            "gloss_ru": "тридцать"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "demain",
+            "lemma_ids": [
+              "demain-adv"
+            ],
+            "gloss_ru": "завтра",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "fête",
+            "lemma_ids": [
+              "fête-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "праздник"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "samedi",
+            "lemma_ids": [
+              "samedi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суббота"
+          },
+          {
+            "token_id": "d05-t13",
+            "surface": "chez",
+            "lemma_ids": [
+              "chez-prep"
+            ],
+            "gloss_ru": "у, к"
+          },
+          {
+            "token_id": "d05-t14",
+            "surface": "moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t13",
+              "d05-t14"
+            ],
+            "lemma_ids": [
+              "chez-prep",
+              "moi-pron"
+            ],
+            "gloss_ru": "у меня дома"
+          },
+          {
+            "unit_id": "d05-u2",
+            "type": "expression",
+            "token_ids": [
+              "d05-t7",
+              "d05-t8",
+              "d05-t9"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          },
+          {
+            "unit_id": "d05-u3",
+            "type": "expression",
+            "token_ids": [
+              "d05-t2",
+              "d05-t3",
+              "d05-t4"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "trente-num",
+              "an-noun"
+            ],
+            "gloss_ru": "(возраст) тридцать лет"
+          }
+        ],
+        "note_ru": "Chez moi: «у меня дома». Chez ставят перед людьми.",
+        "audio": "audio/dialogues/a1-m2-l4/d05.mp3"
+      },
+      {
+        "id": "a1-m2-l4-d06",
+        "translation_ru": "А торт есть?",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "gâteau",
+            "lemma_ids": [
+              "gâteau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "торт"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t1",
+              "d06-t2",
+              "d06-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l4/d06.mp3"
+      },
+      {
+        "id": "a1-m2-l4-d07",
+        "translation_ru": "Конечно! Большой торт.",
+        "speaker": "Люка",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "sûr",
+            "lemma_ids": [
+              "sûr-adj"
+            ],
+            "gloss_ru": "уверенный"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "Un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "grand",
+            "lemma_ids": [
+              "grand-adj"
+            ],
+            "gloss_ru": "большой"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "gâteau",
+            "lemma_ids": [
+              "gâteau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "торт",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t1",
+              "d07-t2"
+            ],
+            "lemma_ids": [
+              "bien-adv",
+              "sûr-adj"
+            ],
+            "gloss_ru": "конечно"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l4/d07.mp3"
+      },
+      {
+        "id": "a1-m2-l4-d08",
+        "translation_ru": "Тогда с днём рождения, Люка!",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "bon",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "gloss_ru": "хороший"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "anniversaire",
+            "lemma_ids": [
+              "anniversaire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день рождения",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "Lucas",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l4/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m2-l4-q001",
+      "a1-m2-l4-q002",
+      "a1-m2-l4-q003",
+      "a1-m2-l4-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m2-l4-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Когда день рождения Оксаны?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 июня"
+        },
+        {
+          "id": "b",
+          "text": "6 июля"
+        },
+        {
+          "id": "c",
+          "text": "16 июня"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« C'est le six juin. » Juin июнь, juillet июль."
+    },
+    {
+      "id": "a1-m2-l4-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Когда день рождения Люка?",
+      "options": [
+        {
+          "id": "a",
+          "text": "14 января"
+        },
+        {
+          "id": "b",
+          "text": "4 января"
+        },
+        {
+          "id": "c",
+          "text": "14 июня"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Le quatorze janvier. »"
+    },
+    {
+      "id": "a1-m2-l4-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Когда праздник?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В субботу"
+        },
+        {
+          "id": "b",
+          "text": "В пятницу"
+        },
+        {
+          "id": "c",
+          "text": "В воскресенье"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Il y a une fête samedi chez moi. »"
+    },
+    {
+      "id": "a1-m2-l4-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Люка исполняется сорок лет.",
+      "answer": false,
+      "explanation_ru": "« J'ai trente ans demain. »"
+    },
+    {
+      "id": "a1-m2-l4-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините дни с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "lundi",
+          "right": "понедельник"
+        },
+        {
+          "id": "p2",
+          "left": "mercredi",
+          "right": "среда"
+        },
+        {
+          "id": "p3",
+          "left": "vendredi",
+          "right": "пятница"
+        },
+        {
+          "id": "p4",
+          "left": "samedi",
+          "right": "суббота"
+        },
+        {
+          "id": "p5",
+          "left": "dimanche",
+          "right": "воскресенье"
+        }
+      ],
+      "explanation_ru": "Почти все дни кончаются на -di, а воскресенье с di начинается."
+    },
+    {
+      "id": "a1-m2-l4-q012",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините месяцы с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "janvier",
+          "right": "январь"
+        },
+        {
+          "id": "p2",
+          "left": "mai",
+          "right": "май"
+        },
+        {
+          "id": "p3",
+          "left": "juin",
+          "right": "июнь"
+        },
+        {
+          "id": "p4",
+          "left": "juillet",
+          "right": "июль"
+        },
+        {
+          "id": "p5",
+          "left": "août",
+          "right": "август"
+        }
+      ],
+      "explanation_ru": "Juin и juillet легко перепутать."
+    },
+    {
+      "id": "a1-m2-l4-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «первого мая»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le premier mai"
+        },
+        {
+          "id": "b",
+          "text": "le un mai"
+        },
+        {
+          "id": "c",
+          "text": "premier de mai"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Только 1-е число порядковое: premier."
+    },
+    {
+      "id": "a1-m2-l4-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mon anniversaire est ___ mai.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед месяцем ставят en."
+    },
+    {
+      "id": "a1-m2-l4-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est ___ dix octobre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "le"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "à"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед числом артикль le."
+    },
+    {
+      "id": "a1-m2-l4-q016",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «по субботам»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le samedi"
+        },
+        {
+          "id": "b",
+          "text": "samedi"
+        },
+        {
+          "id": "c",
+          "text": "en samedi"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С артиклем: каждую субботу."
+    },
+    {
+      "id": "a1-m2-l4-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je travaille {1} lundi {2} vendredi.",
+      "text_ru": "Я работаю с понедельника по пятницу.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "du"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Du… au…: с… по…."
+    },
+    {
+      "id": "a1-m2-l4-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какой день после jeudi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vendredi"
+        },
+        {
+          "id": "b",
+          "text": "mercredi"
+        },
+        {
+          "id": "c",
+          "text": "mardi"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Mercredi, jeudi, vendredi."
+    },
+    {
+      "id": "a1-m2-l4-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} anniversaire, Marc ! Tu as {2} âge ?",
+      "text_ru": "С днём рождения, Марк! Сколько тебе лет?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Bon"
+        },
+        {
+          "id": "b",
+          "text": "quel"
+        },
+        {
+          "id": "c",
+          "text": "Bien"
+        },
+        {
+          "id": "d",
+          "text": "quelle"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Anniversaire мужского рода: bon. Âge тоже: quel."
+    },
+    {
+      "id": "a1-m2-l4-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Dimanche и le dimanche значат одно и то же.",
+      "answer": false,
+      "explanation_ru": "Dimanche: в это воскресенье. Le dimanche: по воскресеньям."
+    },
+    {
+      "id": "a1-m2-l4-q021",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La fête est ___ moi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "chez"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "en"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Chez moi: у меня дома."
+    },
+    {
+      "id": "a1-m2-l4-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous sommes ___ lundi trois mars.",
+      "options": [
+        {
+          "id": "a",
+          "text": "le"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "au"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "В дате стоит le."
+    },
+    {
+      "id": "a1-m2-l4-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить «Какое сегодня число?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "On est le combien ?"
+        },
+        {
+          "id": "b",
+          "text": "On est quand ?"
+        },
+        {
+          "id": "c",
+          "text": "On a quel jour ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Дословно «мы которого?». Так говорят каждый день."
+    },
+    {
+      "id": "a1-m2-l4-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "L'anniversaire de Nina est ___ août.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "le"
+        },
+        {
+          "id": "c",
+          "text": "à"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "En + месяц."
+    },
+    {
+      "id": "a1-m2-l4-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какой месяц после juin?",
+      "options": [
+        {
+          "id": "a",
+          "text": "juillet"
+        },
+        {
+          "id": "b",
+          "text": "janvier"
+        },
+        {
+          "id": "c",
+          "text": "mai"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Juin, juillet, août."
+    },
+    {
+      "id": "a1-m2-l4-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ mercredi, les enfants sont chez leur grand-mère. (каждую среду)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le"
+        },
+        {
+          "id": "b",
+          "text": "En"
+        },
+        {
+          "id": "c",
+          "text": "Au"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Le mercredi: по средам."
+    },
+    {
+      "id": "a1-m2-l4-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько дней dans une semaine?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sept"
+        },
+        {
+          "id": "b",
+          "text": "six"
+        },
+        {
+          "id": "c",
+          "text": "dix"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Il y a sept jours dans une semaine."
+    },
+    {
+      "id": "a1-m2-l4-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "C'est {1} vingt {2} octobre.",
+      "text_ru": "Сегодня двадцать первое октября.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "le"
+        },
+        {
+          "id": "b",
+          "text": "et un"
+        },
+        {
+          "id": "c",
+          "text": "en"
+        },
+        {
+          "id": "d",
+          "text": "un"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "21: vingt et un. Premier говорят только о первом числе."
+    },
+    {
+      "id": "a1-m2-l4-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} fête est samedi ou {2} ?",
+      "text_ru": "Праздник в субботу или в воскресенье?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "La"
+        },
+        {
+          "id": "b",
+          "text": "dimanche"
+        },
+        {
+          "id": "c",
+          "text": "Le"
+        },
+        {
+          "id": "d",
+          "text": "janvier"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Fête женского рода."
+    },
+    {
+      "id": "a1-m2-l4-q039",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ma sœur est née {1} mai, {2} douze mai.",
+      "text_ru": "Моя сестра родилась в мае, двенадцатого мая.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "le"
+        },
+        {
+          "id": "c",
+          "text": "à"
+        },
+        {
+          "id": "d",
+          "text": "la"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "En + месяц, le + число."
+    },
+    {
+      "id": "a1-m2-l4-q040",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le jour",
+          "right": "день"
+        },
+        {
+          "id": "p2",
+          "left": "la semaine",
+          "right": "неделя"
+        },
+        {
+          "id": "p3",
+          "left": "le mois",
+          "right": "месяц"
+        },
+        {
+          "id": "p4",
+          "left": "la fête",
+          "right": "праздник"
+        },
+        {
+          "id": "p5",
+          "left": "la date",
+          "right": "дата"
+        }
+      ],
+      "explanation_ru": "Mois читается [mwa]."
+    },
+    {
+      "id": "a1-m2-l4-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Названия месяцев пишут с большой буквы.",
+      "answer": false,
+      "explanation_ru": "Месяцы и дни пишут с маленькой."
+    },
+    {
+      "id": "a1-m2-l4-q042",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Bon anniversaire ! » говорят в день рождения.",
+      "answer": true,
+      "explanation_ru": "Так поздравляют и на «ты», и на «вы»."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m2-l4-q011",
+      "a1-m2-l4-q012",
+      "a1-m2-l4-q013",
+      "a1-m2-l4-q014",
+      "a1-m2-l4-q015",
+      "a1-m2-l4-q016",
+      "a1-m2-l4-q017",
+      "a1-m2-l4-q018",
+      "a1-m2-l4-q019",
+      "a1-m2-l4-q020",
+      "a1-m2-l4-q021"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m2-l4-q031",
+          "a1-m2-l4-q032",
+          "a1-m2-l4-q033",
+          "a1-m2-l4-q034",
+          "a1-m2-l4-q035",
+          "a1-m2-l4-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l4-q037",
+          "a1-m2-l4-q038",
+          "a1-m2-l4-q039"
+        ],
+        "pick": 2
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l4-q040"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l4-q041",
+          "a1-m2-l4-q042"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}
