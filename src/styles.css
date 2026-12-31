@@ -3,7 +3,7 @@
   color-scheme: light;
   --stripe: #0f6a50; --stripe-2: #fff; --wall: #ffd66b; --wall-text: #12382c;
   --bg: #e6f2eb; --surface: #fff; --text: #12382c; --muted: #4b6a5e; --line: #cfe3d8;
-  --link: #0f6a50; --tint: #d5ecdf; --button: #c4244f; --button-text: #fff; --coaster: #fff; --coaster-text: #12382c; --title: #0f5a44;
+  --link: #0f6a50; --tint: #d5ecdf; --button: #c4244f; --button-text: #fff; --coaster: #fff; --coaster-text: #12382c; --title: #0f5a44; --edge: #0f6a50;
   --right: #17633f; --right-bg: #d9f2e2; --wrong: #ad1f36; --wrong-bg: #fde4e8;
 }
 /* Чёрная тема: кафе ночью. Атрибут ставит src/theme.ts. */
@@ -11,7 +11,7 @@
   color-scheme: dark;
   --stripe: #17785c; --stripe-2: #dcdcdc; --wall: #2e2509; --wall-text: #ffd66b;
   --bg: #000; --surface: #171717; --text: #f0f0f0; --muted: #b0b0b0; --line: #363636;
-  --link: #7fd8b8; --tint: #1d3a30; --button: #ff8fab; --button-text: #3d0717; --coaster: #ffd66b; --coaster-text: #2b2006; --title: #ffd66b;
+  --link: #7fd8b8; --tint: #1d3a30; --button: #ff8fab; --button-text: #3d0717; --coaster: #ffd66b; --coaster-text: #2b2006; --title: #ffd66b; --edge: #ffd66b;
   --right: #8fe0b2; --right-bg: #0f3323; --wrong: #ffa3b0; --wrong-bg: #42151f;
 }
 * { box-sizing: border-box; }
@@ -106,7 +106,7 @@ form .primary { justify-self: start; }
 .word { display: inline; min-height: 0; padding: .1rem .05rem; border: 0; border-radius: 3px; background: none; border-bottom: 1px dotted var(--muted); line-height: 1.2; }
 .word:hover, .word.active { background: var(--tint); border-bottom-color: var(--link); }
 
-.popover { position: fixed; z-index: 10; inset: auto 0 0; max-height: 75vh; overflow: auto; display: grid; gap: .6rem; font-size: 1rem; line-height: 1.45; padding: 1rem 1rem calc(1rem + env(safe-area-inset-bottom)); background: var(--surface); border-radius: 20px 20px 0 0; box-shadow: 0 -8px 40px #0a143340; }
+.popover { position: fixed; z-index: 10; inset: auto 0 0; max-height: 75vh; overflow: auto; display: grid; gap: .6rem; font-size: 1rem; line-height: 1.45; padding: 1rem 1rem calc(1rem + env(safe-area-inset-bottom)); background: var(--surface); border: 3px solid var(--edge); border-bottom: 0; border-radius: 20px 20px 0 0; box-shadow: 0 -8px 40px #0a143340; }
 .popover-head { display: flex; align-items: center; gap: .5rem; }
 .popover-head strong { font-size: 1.35rem; }
 .popover-head .close { margin-left: auto; }
@@ -117,7 +117,7 @@ form .primary { justify-self: start; }
 .parts small { display: block; color: var(--muted); }
 .popover .example { padding-left: .8rem; border-left: 3px solid var(--line); }
 @media (min-width: 700px) {
-  .popover { inset: auto; left: var(--x, 0); top: var(--y, 0); width: 24rem; border: 1px solid var(--line); border-radius: 18px; padding-bottom: 1rem; box-shadow: 0 8px 30px #0a143333; }
+  .popover { inset: auto; left: var(--x, 0); top: var(--y, 0); width: 24rem; border: 3px solid var(--edge); border-radius: 18px; padding-bottom: 1rem; box-shadow: 0 8px 30px #0a143333; }
   nav { position: static; justify-content: center; border-top: 0; border-bottom: 1px solid var(--line); }
   nav a { flex: none; max-width: 12rem; padding-inline: 1.2rem; }
   nav a[aria-current] { box-shadow: inset 0 -3px var(--link); }
