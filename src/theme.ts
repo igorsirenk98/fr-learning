@@ -9,7 +9,7 @@ function apply() {
   const saved = localStorage.getItem(KEY);
   const dark = saved === 'dark' || (saved !== 'light' && system.matches);
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-  document.querySelector('meta[name=theme-color]')?.setAttribute('content', dark ? '#000000' : '#0f6a50');
+  document.querySelector('meta[name=theme-color]')?.setAttribute('content', dark ? '#000000' : '#161616');
 }
 
 export function setDark(dark: boolean) {

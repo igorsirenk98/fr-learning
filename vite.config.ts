@@ -11,7 +11,7 @@ export default defineConfig({
       name: 'Французский A1–B1', short_name: 'Французский', lang: 'ru',
       description: 'Уроки французского, которые работают без интернета',
       start_url: './', scope: './', display: 'standalone',
-      background_color: '#e6f2eb', theme_color: '#0f6a50',
+      background_color: '#f1f1ef', theme_color: '#161616',
       icons: [
         { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
         { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },

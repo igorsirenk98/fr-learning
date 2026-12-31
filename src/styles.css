@@ -1,18 +1,19 @@
-/* Парижское кафе: полосатый навес над входом, под ним вывеска. */
+/* Парижское кафе в жёлтом и чёрном: полосатый навес над входом, под ним вывеска.
+   Зелёный и красный остались только у правильных и неправильных ответов. */
 :root {
   color-scheme: light;
-  --stripe: #0f6a50; --stripe-2: #fff; --wall: #ffd66b; --wall-text: #12382c;
-  --bg: #e6f2eb; --surface: #fff; --text: #12382c; --muted: #4b6a5e; --line: #cfe3d8;
-  --link: #0f6a50; --tint: #d5ecdf; --button: #c4244f; --button-text: #fff; --coaster: #fff; --coaster-text: #12382c; --title: #0f5a44; --edge: #0f6a50;
-  --right: #17633f; --right-bg: #d9f2e2; --wrong: #ad1f36; --wrong-bg: #fde4e8;
+  --stripe: #161616; --stripe-2: #fff; --wall: #ffd21f; --wall-text: #161616;
+  --bg: #f1f1ef; --surface: #fff; --text: #161616; --muted: #5c5c58; --line: #dcdcd8;
+  --link: #161616; --tint: #ffeda3; --button: #161616; --button-text: #ffd21f; --coaster: #fff; --coaster-text: #161616; --title: #161616; --edge: #161616;
+  --right: #17633f; --right-bg: #dcf3e4; --wrong: #b3261e; --wrong-bg: #fde5e2;
 }
 /* Чёрная тема: кафе ночью. Атрибут ставит src/theme.ts. */
 :root[data-theme=dark] {
   color-scheme: dark;
-  --stripe: #17785c; --stripe-2: #dcdcdc; --wall: #2e2509; --wall-text: #ffd66b;
-  --bg: #000; --surface: #171717; --text: #f0f0f0; --muted: #b0b0b0; --line: #363636;
-  --link: #7fd8b8; --tint: #1d3a30; --button: #ff8fab; --button-text: #3d0717; --coaster: #ffd66b; --coaster-text: #2b2006; --title: #ffd66b; --edge: #ffd66b;
-  --right: #8fe0b2; --right-bg: #0f3323; --wrong: #ffa3b0; --wrong-bg: #42151f;
+  --stripe: #2e2e2e; --stripe-2: #fff; --wall: #ffd21f; --wall-text: #161616;
+  --bg: #000; --surface: #181818; --text: #f2f2f0; --muted: #b3b3ae; --line: #383836;
+  --link: #ffd21f; --tint: #453a08; --button: #ffd21f; --button-text: #161616; --coaster: #161616; --coaster-text: #ffd21f; --title: #ffd21f; --edge: #ffd21f;
+  --right: #8fe0b2; --right-bg: #0f3323; --wrong: #ffa39b; --wrong-bg: #451713;
 }
 * { box-sizing: border-box; }
 html { font-size: 112.5%; -webkit-text-size-adjust: 100%; }
@@ -58,8 +59,10 @@ form .primary { justify-self: start; }
 
 .sign { background: var(--wall); color: var(--wall-text); border-radius: 6px 6px 20px 20px; }
 /* Навес: полосы по 40px с полукруглым краем у каждой. */
-.awning { height: 64px; border-radius: 6px 6px 0 0; background: repeating-linear-gradient(90deg, var(--stripe) 0 40px, var(--stripe-2) 40px 80px);
-  mask: linear-gradient(#000 0 0) top / 100% calc(100% - 19px) no-repeat, radial-gradient(circle 20px at 50% 0, #000 97%, #0000) 0 100% / 40px 20px repeat-x; }
+.awning { height: 64px; border-radius: 6px 6px 0 0; background:
+  radial-gradient(circle at 20px 44px, var(--stripe) 19.5px, #0000 20px) 0 0 / 80px 100% repeat-x,
+  radial-gradient(circle at 20px 44px, var(--stripe-2) 19.5px, #0000 20px) 40px 0 / 80px 100% repeat-x,
+  repeating-linear-gradient(90deg, var(--stripe) 0 40px, var(--stripe-2) 40px 80px) top / 100% calc(100% - 19px) no-repeat; }
 .sign-text { display: flex; justify-content: space-between; align-items: center; gap: .6rem; padding: .7rem 1.1rem 1.3rem; }
 .sign-text > div:first-child { min-width: 0; }
 .sign h1 { color: inherit; font-size: clamp(1.65rem, 7vw, 2.6rem); line-height: 1.2; }
