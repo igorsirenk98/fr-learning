@@ -1,0 +1,2821 @@
+{
+  "schema_version": 1,
+  "id": "a2-m8-l5",
+  "title_ru": "Моя биография",
+  "title_fr": "Ma vie en quelques dates",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m8-l5-s01",
+        "translation_ru": "Я родилась в Полтаве в тысяча девятьсот семьдесят восьмом году.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "née",
+            "lemma_ids": [
+              "né-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "рождённая"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "Poltava",
+            "lemma_ids": [],
+            "gloss_ru": "Полтава"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "mille",
+            "lemma_ids": [
+              "mille-num"
+            ],
+            "gloss_ru": "тысяча"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "neuf",
+            "lemma_ids": [
+              "neuf-num"
+            ],
+            "gloss_ru": "девятьсот"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "cent",
+            "lemma_ids": [],
+            "gloss_ru": "сто"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "soixante-dix-huit",
+            "lemma_ids": [
+              "soixante-num",
+              "dix-num",
+              "huit-num"
+            ],
+            "gloss_ru": "семьдесят восемь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t2",
+              "s01-t3"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "né-adj"
+            ],
+            "gloss_ru": "родилась"
+          }
+        ],
+        "note_ru": "Женщина пишет née, мужчина né. Перед годом всегда en.",
+        "audio": "audio/dialogues/a2-m8-l5/s01.mp3"
+      },
+      {
+        "id": "a2-m8-l5-s02",
+        "translation_ru": "Я выросла в маленьком городе с двумя братьями.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "grandi",
+            "lemma_ids": [
+              "grandir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "росла"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "petite",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "маленькая"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "ville",
+            "lemma_ids": [
+              "ville-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "город",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "frères",
+            "lemma_ids": [
+              "frère-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "братья",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t2",
+              "s02-t3"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "grandir-verb"
+            ],
+            "gloss_ru": "выросла"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l5/s02.mp3"
+      },
+      {
+        "id": "a2-m8-l5-s03",
+        "translation_ru": "В восемнадцать лет я уехала учиться в Харьков.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "dix-huit",
+            "lemma_ids": [
+              "dix-num",
+              "huit-num"
+            ],
+            "gloss_ru": "восемнадцать"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "partie",
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "уехала"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "Kharkiv",
+            "lemma_ids": [],
+            "gloss_ru": "Харьков"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "études",
+            "lemma_ids": [
+              "études-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "учёбы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s03-t6",
+              "s03-t7"
+            ],
+            "lemma_ids": [
+              "partir-verb"
+            ],
+            "gloss_ru": "уехала"
+          }
+        ],
+        "note_ru": "Возраст в рассказе: à dix-huit ans.",
+        "audio": "audio/dialogues/a2-m8-l5/s03.mp3"
+      },
+      {
+        "id": "a2-m8-l5-s04",
+        "translation_ru": "В двухтысячном я получила диплом медсестры.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "eu",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "получила"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "diplôme",
+            "lemma_ids": [
+              "diplôme-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "диплом"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "infirmière",
+            "lemma_ids": [
+              "infirmier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "медсестра"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "mille",
+            "lemma_ids": [
+              "mille-num"
+            ],
+            "gloss_ru": "тысяча",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t9",
+              "s04-t10"
+            ],
+            "lemma_ids": [
+              "deux-num",
+              "mille-num"
+            ],
+            "gloss_ru": "две тысячи"
+          },
+          {
+            "unit_id": "s04-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s04-t2",
+              "s04-t3"
+            ],
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "gloss_ru": "получила"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l5/s04.mp3"
+      },
+      {
+        "id": "a2-m8-l5-s05",
+        "translation_ru": "На следующий год я встретила мужа, и мы поженились.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "année",
+            "lemma_ids": [
+              "année-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "год"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "suivante",
+            "lemma_ids": [],
+            "gloss_ru": "следующий",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "rencontré",
+            "lemma_ids": [
+              "rencontrer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "встретила"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "нам, нас"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "sommes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "mariés",
+            "lemma_ids": [
+              "marié-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "женатые",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t12",
+              "s05-t13",
+              "s05-t14"
+            ],
+            "lemma_ids": [
+              "nous-pron",
+              "être-verb",
+              "marié-adj"
+            ],
+            "gloss_ru": "поженились"
+          },
+          {
+            "unit_id": "s05-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s05-t6",
+              "s05-t7"
+            ],
+            "lemma_ids": [
+              "rencontrer-verb"
+            ],
+            "gloss_ru": "встретила"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l5/s05.mp3"
+      },
+      {
+        "id": "a2-m8-l5-s06",
+        "translation_ru": "Наша дочь родилась двадцать лет назад.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Notre",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наш"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дочь"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "née",
+            "lemma_ids": [
+              "né-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "рождённая"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "vingt",
+            "lemma_ids": [
+              "vingt-num"
+            ],
+            "gloss_ru": "двадцать"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "лет",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t3",
+              "s06-t4"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "né-adj"
+            ],
+            "gloss_ru": "родилась"
+          },
+          {
+            "unit_id": "s06-u2",
+            "type": "expression",
+            "token_ids": [
+              "s06-t5",
+              "s06-t6",
+              "s06-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "назад"
+          }
+        ],
+        "note_ru": "Il y a + время значит «столько-то назад».",
+        "audio": "audio/dialogues/a2-m8-l5/s06.mp3"
+      },
+      {
+        "id": "a2-m8-l5-s07",
+        "translation_ru": "В две тысячи двадцать втором из-за войны мы покинули свою страну.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "mille",
+            "lemma_ids": [
+              "mille-num"
+            ],
+            "gloss_ru": "тысяча"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "vingt-deux",
+            "lemma_ids": [
+              "vingt-num",
+              "deux-num"
+            ],
+            "gloss_ru": "двадцать два",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "cause",
+            "lemma_ids": [
+              "cause-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "причина"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "guerre",
+            "lemma_ids": [
+              "guerre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "война",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "avons",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "имеем"
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": "quitté",
+            "lemma_ids": [
+              "quitter-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "покинули"
+          },
+          {
+            "token_id": "s07-t15",
+            "surface": "notre",
+            "lemma_ids": [
+              "notre-det"
+            ],
+            "gloss_ru": "наш"
+          },
+          {
+            "token_id": "s07-t16",
+            "surface": "pays",
+            "lemma_ids": [
+              "pays-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "страна",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t2",
+              "s07-t3"
+            ],
+            "lemma_ids": [
+              "deux-num",
+              "mille-num"
+            ],
+            "gloss_ru": "две тысячи"
+          },
+          {
+            "unit_id": "s07-u2",
+            "type": "expression",
+            "token_ids": [
+              "s07-t6",
+              "s07-t7",
+              "s07-t8"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "cause-noun",
+              "de-prep"
+            ],
+            "gloss_ru": "из-за"
+          },
+          {
+            "unit_id": "s07-u3",
+            "type": "compound_tense",
+            "token_ids": [
+              "s07-t13",
+              "s07-t14"
+            ],
+            "lemma_ids": [
+              "quitter-verb"
+            ],
+            "gloss_ru": "покинули"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l5/s07.mp3"
+      },
+      {
+        "id": "a2-m8-l5-s08",
+        "translation_ru": "Уже три года я работаю в больнице в Лилле.",
+        "tokens": [
+          {
+            "token_id": "s08-t1",
+            "surface": "Depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "уже"
+          },
+          {
+            "token_id": "s08-t2",
+            "surface": "trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "s08-t3",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "года",
+            "glue_next": true
+          },
+          {
+            "token_id": "s08-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s08-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s08-t6",
+            "surface": "travaille",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "работаю"
+          },
+          {
+            "token_id": "s08-t7",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s08-t8",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s08-t9",
+            "surface": "hôpital",
+            "lemma_ids": [
+              "hôpital-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "больница"
+          },
+          {
+            "token_id": "s08-t10",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s08-t11",
+            "surface": "Lille",
+            "lemma_ids": [],
+            "gloss_ru": "Лилль",
+            "glue_next": true
+          },
+          {
+            "token_id": "s08-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l5/s08.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "naître-verb",
+        "example_fr": "L'écrivain Saint-Exupéry est né à Lyon en 1900.",
+        "example_ru": "Писатель Сент-Экзюпери родился в Лионе в 1900 году.",
+        "example_audio": "audio/dialogues/a2-m8-l5/ex-naitre-verb.mp3"
+      },
+      {
+        "lemma_id": "naissance-noun",
+        "example_fr": "Et enfin, une bonne nouvelle : la naissance de deux pandas au zoo.",
+        "example_ru": "И наконец, хорошая новость: в зоопарке родились две панды.",
+        "example_audio": "audio/dialogues/a2-m8-l5/ex-naissance-noun.mp3"
+      },
+      {
+        "lemma_id": "déménager-verb",
+        "example_fr": "Nous allons déménager en juin.",
+        "example_ru": "Мы переезжаем в июне.",
+        "example_audio": "audio/dialogues/a2-m8-l5/ex-demenager-verb.mp3"
+      },
+      {
+        "lemma_id": "études-noun",
+        "example_fr": "À dix-huit ans, je suis partie à Kharkiv pour mes études.",
+        "example_ru": "В восемнадцать лет я уехала учиться в Харьков.",
+        "example_audio": "audio/dialogues/a2-m8-l5/ex-etudes-noun.mp3"
+      },
+      {
+        "lemma_id": "diplôme-noun",
+        "example_fr": "J'ai eu mon diplôme d'infirmière en deux mille.",
+        "example_ru": "В двухтысячном я получила диплом медсестры.",
+        "example_audio": "audio/dialogues/a2-m8-l5/ex-diplome-noun.mp3"
+      },
+      {
+        "lemma_id": "se-marier-verb",
+        "example_fr": "Un an plus tard, nous nous sommes mariés !",
+        "example_ru": "Год спустя мы поженились!",
+        "example_audio": "audio/dialogues/a2-m8-l5/ex-se-marier-verb.mp3"
+      },
+      {
+        "lemma_id": "mariage-noun",
+        "example_fr": "Le mariage est en juin.",
+        "example_ru": "Свадьба в июне.",
+        "example_audio": "audio/dialogues/a2-m8-l5/ex-mariage-noun.mp3"
+      },
+      {
+        "lemma_id": "carrière-noun",
+        "example_fr": "Il parle de sa carrière.",
+        "example_ru": "Он рассказывает о своей карьере.",
+        "example_audio": "audio/dialogues/a2-m8-l5/ex-carriere-noun.mp3"
+      },
+      {
+        "lemma_id": "guerre-noun",
+        "example_fr": "En deux mille vingt-deux, à cause de la guerre, nous avons quitté notre pays.",
+        "example_ru": "В две тысячи двадцать втором из-за войны мы покинули свою страну.",
+        "example_audio": "audio/dialogues/a2-m8-l5/ex-guerre-noun.mp3"
+      },
+      {
+        "lemma_id": "quitter-verb",
+        "example_fr": "En deux mille vingt-deux, à cause de la guerre, nous avons quitté notre pays.",
+        "example_ru": "В две тысячи двадцать втором из-за войны мы покинули свою страну.",
+        "example_audio": "audio/dialogues/a2-m8-l5/ex-quitter-verb.mp3"
+      },
+      {
+        "lemma_id": "s-installer-verb",
+        "example_fr": "Mais je me suis installé près de la mer, comme à Odessa !",
+        "example_ru": "Но я поселился у моря, как в Одессе!",
+        "example_audio": "audio/dialogues/a2-m8-l5/ex-s-installer-verb.mp3"
+      },
+      {
+        "lemma_id": "siècle-noun",
+        "example_fr": "Ce château a été construit au seizième siècle.",
+        "example_ru": "Этот замок был построен в шестнадцатом веке.",
+        "example_audio": "audio/dialogues/a2-m8-l5/ex-siecle-noun.mp3"
+      },
+      {
+        "lemma_id": "année-noun",
+        "example_fr": "L'année suivante, j'ai rencontré mon mari et nous nous sommes mariés.",
+        "example_ru": "На следующий год я встретила мужа, и мы поженились.",
+        "example_audio": "audio/dialogues/a2-m8-l5/ex-annee-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m8-l5-g01",
+        "title_ru": "Когда это было?",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "en 1998",
+                "в 1998 году",
+                "год"
+              ],
+              [
+                "en mai",
+                "в мае",
+                "месяц"
+              ],
+              [
+                "le 5 mai",
+                "5 мая",
+                "число, без предлога"
+              ],
+              [
+                "à 20 ans",
+                "в 20 лет",
+                "возраст"
+              ],
+              [
+                "il y a 10 ans",
+                "10 лет назад",
+                "от сегодня назад"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m8-l5-g02",
+        "title_ru": "Depuis, pendant, il y a",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "depuis",
+                "началось и ещё идёт",
+                "J'habite ici depuis 3 ans."
+              ],
+              [
+                "pendant",
+                "было и закончилось",
+                "J'ai étudié pendant 5 ans."
+              ],
+              [
+                "il y a",
+                "точка в прошлом",
+                "Je suis arrivé il y a 3 ans."
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Проверка: можно сказать «назад»? Тогда il y a. Можно сказать «уже»? Тогда depuis."
+          }
+        ]
+      },
+      {
+        "id": "a2-m8-l5-g03",
+        "title_ru": "Naître и другие глаголы с être",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "je suis né(e)",
+                "ru": "я родился, родилась"
+              },
+              {
+                "fr": "je suis arrivé(e)",
+                "ru": "я приехал(а)"
+              },
+              {
+                "fr": "je suis parti(e)",
+                "ru": "я уехал(а)"
+              },
+              {
+                "fr": "je me suis marié(e)",
+                "ru": "я женился, вышла замуж"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Но grandir, étudier, déménager и quitter идут с avoir: j'ai grandi, j'ai quitté."
+          }
+        ]
+      },
+      {
+        "id": "a2-m8-l5-g04",
+        "title_ru": "Как читать годы",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "1978",
+                "ru": "mille neuf cent soixante-dix-huit"
+              },
+              {
+                "fr": "2000",
+                "ru": "deux mille"
+              },
+              {
+                "fr": "2022",
+                "ru": "deux mille vingt-deux"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Рассказ о себе",
+    "lines": [
+      {
+        "id": "a2-m8-l5-d01",
+        "translation_ru": "Месье Марченко, где вы родились?",
+        "speaker": "Журналистка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Monsieur",
+            "lemma_ids": [
+              "monsieur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месье"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "Marchenko",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "né",
+            "lemma_ids": [
+              "né-adj"
+            ],
+            "gloss_ru": "рождённый"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t8",
+              "d01-t9"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "né-adj"
+            ],
+            "gloss_ru": "родились"
+          },
+          {
+            "unit_id": "d01-u2",
+            "type": "expression",
+            "token_ids": [
+              "d01-t5",
+              "d01-t6"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l5/d01.mp3"
+      },
+      {
+        "id": "a2-m8-l5-d02",
+        "translation_ru": "Я родился в Одессе в тысяча девятьсот шестидесятом.",
+        "speaker": "Марченко",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "né",
+            "lemma_ids": [
+              "né-adj"
+            ],
+            "gloss_ru": "рождённый"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "Odessa",
+            "lemma_ids": [],
+            "gloss_ru": "Одесса",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "mille",
+            "lemma_ids": [
+              "mille-num"
+            ],
+            "gloss_ru": "тысяча"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "neuf",
+            "lemma_ids": [
+              "neuf-num"
+            ],
+            "gloss_ru": "девятьсот"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "cent",
+            "lemma_ids": [],
+            "gloss_ru": "сто"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "soixante",
+            "lemma_ids": [
+              "soixante-num"
+            ],
+            "gloss_ru": "шестьдесят",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t2",
+              "d02-t3"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "né-adj"
+            ],
+            "gloss_ru": "родился"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l5/d02.mp3"
+      },
+      {
+        "id": "a2-m8-l5-d03",
+        "translation_ru": "И учились там?",
+        "speaker": "Журналистка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "avez",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "étudié",
+            "lemma_ids": [
+              "étudier-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "учились"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "là-bas",
+            "lemma_ids": [
+              "là-bas-adv"
+            ],
+            "gloss_ru": "там"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t5"
+            ],
+            "lemma_ids": [
+              "là-bas-adv"
+            ],
+            "gloss_ru": "там"
+          },
+          {
+            "unit_id": "d03-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d03-t3",
+              "d03-t4"
+            ],
+            "lemma_ids": [
+              "étudier-verb"
+            ],
+            "gloss_ru": "учились"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l5/d03.mp3"
+      },
+      {
+        "id": "a2-m8-l5-d04",
+        "translation_ru": "Да, пять лет. Потом работал на корабле.",
+        "speaker": "Марченко",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "pendant",
+            "lemma_ids": [
+              "pendant-prep"
+            ],
+            "gloss_ru": "в течение"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "cinq",
+            "lemma_ids": [
+              "cinq-num"
+            ],
+            "gloss_ru": "пять"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "Puis",
+            "lemma_ids": [
+              "puis-adv"
+            ],
+            "gloss_ru": "затем"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "travaillé",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "работал"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "bateau",
+            "lemma_ids": [
+              "bateau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "корабль",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d04-t9",
+              "d04-t10"
+            ],
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "gloss_ru": "работал"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l5/d04.mp3"
+      },
+      {
+        "id": "a2-m8-l5-d05",
+        "translation_ru": "Когда вы приехали во Францию?",
+        "speaker": "Журналистка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Quand",
+            "lemma_ids": [
+              "quand-adv"
+            ],
+            "gloss_ru": "когда"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "arrivé",
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "приехали"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "France",
+            "lemma_ids": [],
+            "gloss_ru": "Франция"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t2",
+              "d05-t3"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          },
+          {
+            "unit_id": "d05-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "d05-t5",
+              "d05-t6"
+            ],
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "gloss_ru": "приехали"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l5/d05.mp3"
+      },
+      {
+        "id": "a2-m8-l5-d06",
+        "translation_ru": "Десять лет назад. Моя дочь уже жила в Марселе.",
+        "speaker": "Марченко",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "лет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "Ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дочь"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "habitait",
+            "lemma_ids": [
+              "habiter-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "жила"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "déjà",
+            "lemma_ids": [
+              "déjà-adv"
+            ],
+            "gloss_ru": "уже"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "Marseille",
+            "lemma_ids": [],
+            "gloss_ru": "Марсель",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t1",
+              "d06-t2",
+              "d06-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "назад"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l5/d06.mp3"
+      },
+      {
+        "id": "a2-m8-l5-d07",
+        "translation_ru": "Вначале было трудно?",
+        "speaker": "Журналистка",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "difficile",
+            "lemma_ids": [
+              "difficile-adj"
+            ],
+            "gloss_ru": "трудный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "début",
+            "lemma_ids": [
+              "début-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "начало"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m8-l5/d07.mp3"
+      },
+      {
+        "id": "a2-m8-l5-d08",
+        "translation_ru": "Немного. Но я поселился у моря, как в Одессе!",
+        "speaker": "Марченко",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "peu",
+            "lemma_ids": [
+              "peu-adv"
+            ],
+            "gloss_ru": "мало",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "Mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "installé",
+            "lemma_ids": [
+              "s-installer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "располагался"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "près",
+            "lemma_ids": [
+              "près-adv"
+            ],
+            "gloss_ru": "близко"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "mer",
+            "lemma_ids": [
+              "mer-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "море",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t14",
+            "surface": "comme",
+            "lemma_ids": [
+              "comme-conj"
+            ],
+            "gloss_ru": "как"
+          },
+          {
+            "token_id": "d08-t15",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d08-t16",
+            "surface": "Odessa",
+            "lemma_ids": [],
+            "gloss_ru": "Одесса"
+          },
+          {
+            "token_id": "d08-t17",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t6",
+              "d08-t7",
+              "d08-t8"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "être-verb",
+              "s-installer-verb"
+            ],
+            "gloss_ru": "поселился"
+          },
+          {
+            "unit_id": "d08-u2",
+            "type": "expression",
+            "token_ids": [
+              "d08-t9",
+              "d08-t10"
+            ],
+            "lemma_ids": [
+              "près-adv",
+              "de-prep"
+            ],
+            "gloss_ru": "около"
+          },
+          {
+            "unit_id": "d08-u3",
+            "type": "expression",
+            "token_ids": [
+              "d08-t1",
+              "d08-t2"
+            ],
+            "lemma_ids": [
+              "un-det",
+              "peu-adv"
+            ],
+            "gloss_ru": "немного"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m8-l5/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m8-l5-q001",
+      "a2-m8-l5-q002",
+      "a2-m8-l5-q003",
+      "a2-m8-l5-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m8-l5-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где родился Марченко?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В Одессе"
+        },
+        {
+          "id": "b",
+          "text": "В Марселе"
+        },
+        {
+          "id": "c",
+          "text": "В Харькове"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je suis né à Odessa. »"
+    },
+    {
+      "id": "a2-m8-l5-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько лет он учился?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Пять"
+        },
+        {
+          "id": "b",
+          "text": "Десять"
+        },
+        {
+          "id": "c",
+          "text": "Три"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Pendant cinq ans. »"
+    },
+    {
+      "id": "a2-m8-l5-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Когда он приехал во Францию?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Десять лет назад"
+        },
+        {
+          "id": "b",
+          "text": "Пять лет назад"
+        },
+        {
+          "id": "c",
+          "text": "В 1960 году"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Il y a dix ans. »"
+    },
+    {
+      "id": "a2-m8-l5-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Его дочь приехала во Францию позже него.",
+      "answer": false,
+      "explanation_ru": "« Ma fille habitait déjà à Marseille. »"
+    },
+    {
+      "id": "a2-m8-l5-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je suis née ___ 1985.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Год: en."
+    },
+    {
+      "id": "a2-m8-l5-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ vingt ans, il est parti à Paris.",
+      "options": [
+        {
+          "id": "a",
+          "text": "À"
+        },
+        {
+          "id": "b",
+          "text": "En"
+        },
+        {
+          "id": "c",
+          "text": "Dans"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Возраст: à."
+    },
+    {
+      "id": "a2-m8-l5-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il est arrivé ___ cinq ans. (назад)",
+      "options": [
+        {
+          "id": "a",
+          "text": "il y a"
+        },
+        {
+          "id": "b",
+          "text": "depuis"
+        },
+        {
+          "id": "c",
+          "text": "pendant"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Назад: il y a."
+    },
+    {
+      "id": "a2-m8-l5-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'habite ici ___ deux ans. (и сейчас)",
+      "options": [
+        {
+          "id": "a",
+          "text": "depuis"
+        },
+        {
+          "id": "b",
+          "text": "il y a"
+        },
+        {
+          "id": "c",
+          "text": "pendant"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ещё продолжается: depuis."
+    },
+    {
+      "id": "a2-m8-l5-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai travaillé à Lyon ___ trois ans, puis je suis parti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pendant"
+        },
+        {
+          "id": "b",
+          "text": "depuis"
+        },
+        {
+          "id": "c",
+          "text": "il y a"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Закончилось: pendant."
+    },
+    {
+      "id": "a2-m8-l5-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la naissance",
+          "right": "рождение"
+        },
+        {
+          "id": "p2",
+          "left": "les études",
+          "right": "учёба"
+        },
+        {
+          "id": "p3",
+          "left": "le mariage",
+          "right": "свадьба"
+        },
+        {
+          "id": "p4",
+          "left": "le diplôme",
+          "right": "диплом"
+        },
+        {
+          "id": "p5",
+          "left": "le siècle",
+          "right": "век"
+        }
+      ],
+      "explanation_ru": "Études в этом значении всегда во множественном числе."
+    },
+    {
+      "id": "a2-m8-l5-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} né à Lviv et j'{2} grandi à Kyiv.",
+      "text_ru": "Я родился во Львове, а вырос в Киеве.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "suis"
+        },
+        {
+          "id": "b",
+          "text": "ai"
+        },
+        {
+          "id": "c",
+          "text": "es"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Naître с être, grandir с avoir."
+    },
+    {
+      "id": "a2-m8-l5-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Nous nous {1} mariés {2} 2001.",
+      "text_ru": "Мы поженились в 2001 году.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "sommes"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "avons"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Se marier с être."
+    },
+    {
+      "id": "a2-m8-l5-q019",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Le 5 mai » говорят без предлога.",
+      "answer": true,
+      "explanation_ru": "Число: просто le."
+    },
+    {
+      "id": "a2-m8-l5-q020",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Расставьте шаги жизни.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "être né",
+          "right": "родиться"
+        },
+        {
+          "id": "p2",
+          "left": "avoir grandi",
+          "right": "вырасти"
+        },
+        {
+          "id": "p3",
+          "left": "avoir étudié",
+          "right": "выучиться"
+        },
+        {
+          "id": "p4",
+          "left": "s'être marié",
+          "right": "жениться"
+        }
+      ],
+      "explanation_ru": "У naître и возвратных глаголов être."
+    },
+    {
+      "id": "a2-m8-l5-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ma mère est ___ en 1955.",
+      "options": [
+        {
+          "id": "a",
+          "text": "née"
+        },
+        {
+          "id": "b",
+          "text": "né"
+        },
+        {
+          "id": "c",
+          "text": "naît"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Женский род: née."
+    },
+    {
+      "id": "a2-m8-l5-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils ___ quitté leur pays.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ont"
+        },
+        {
+          "id": "b",
+          "text": "sont"
+        },
+        {
+          "id": "c",
+          "text": "avons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Quitter с avoir."
+    },
+    {
+      "id": "a2-m8-l5-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как прочитать 2022?",
+      "options": [
+        {
+          "id": "a",
+          "text": "deux mille vingt-deux"
+        },
+        {
+          "id": "b",
+          "text": "vingt cent vingt-deux"
+        },
+        {
+          "id": "c",
+          "text": "deux cents vingt-deux"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Mille не меняется."
+    },
+    {
+      "id": "a2-m8-l5-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle est née ___ mai.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Месяц: en."
+    },
+    {
+      "id": "a2-m8-l5-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle s'est ___ à Lille.",
+      "options": [
+        {
+          "id": "a",
+          "text": "installée"
+        },
+        {
+          "id": "b",
+          "text": "installé"
+        },
+        {
+          "id": "c",
+          "text": "installer"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С être причастие согласуется."
+    },
+    {
+      "id": "a2-m8-l5-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai étudié ___ quatre ans à Kharkiv.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pendant"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "il y a"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Сколько длилось: pendant."
+    },
+    {
+      "id": "a2-m8-l5-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} dix-huit ans, elle {2} partie à Paris.",
+      "text_ru": "В восемнадцать лет она уехала в Париж.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "À"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "En"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Возраст: à. Partir с être."
+    },
+    {
+      "id": "a2-m8-l5-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il {1} déménagé il y {2} deux ans.",
+      "text_ru": "Он переехал два года назад.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "est"
+        },
+        {
+          "id": "d",
+          "text": "ai"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Déménager с avoir. Il y a: назад."
+    },
+    {
+      "id": "a2-m8-l5-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините выражения.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "depuis 3 ans",
+          "right": "уже три года"
+        },
+        {
+          "id": "p2",
+          "left": "il y a 3 ans",
+          "right": "три года назад"
+        },
+        {
+          "id": "p3",
+          "left": "pendant 3 ans",
+          "right": "в течение трёх лет"
+        },
+        {
+          "id": "p4",
+          "left": "à 3 ans",
+          "right": "в три года"
+        }
+      ],
+      "explanation_ru": "Самая полезная таблица урока."
+    },
+    {
+      "id": "a2-m8-l5-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« J'ai né » правильная форма.",
+      "answer": false,
+      "explanation_ru": "Je suis né(e)."
+    },
+    {
+      "id": "a2-m8-l5-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Il y a deux ans » может значить «два года назад».",
+      "answer": true,
+      "explanation_ru": "Прошлое от сегодняшнего дня."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m8-l5-q011",
+      "a2-m8-l5-q012",
+      "a2-m8-l5-q013",
+      "a2-m8-l5-q014",
+      "a2-m8-l5-q015",
+      "a2-m8-l5-q016",
+      "a2-m8-l5-q017",
+      "a2-m8-l5-q018",
+      "a2-m8-l5-q019",
+      "a2-m8-l5-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m8-l5-q031",
+          "a2-m8-l5-q032",
+          "a2-m8-l5-q033",
+          "a2-m8-l5-q034",
+          "a2-m8-l5-q035",
+          "a2-m8-l5-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m8-l5-q037",
+          "a2-m8-l5-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m8-l5-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m8-l5-q040",
+          "a2-m8-l5-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,2487 @@
+{
+  "schema_version": 1,
+  "id": "a2-m9-l6",
+  "title_ru": "Тело и тренировка",
+  "title_fr": "Bouger et se sentir bien",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m9-l6-s01",
+        "translation_ru": "Чтобы быть в форме, нужно каждый день немного двигаться.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "rester",
+            "lemma_ids": [
+              "rester-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "оставаться"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "forme",
+            "lemma_ids": [],
+            "gloss_ru": "форма",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "bouger",
+            "lemma_ids": [
+              "bouger-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "двигаться"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "peu",
+            "lemma_ids": [
+              "peu-adv"
+            ],
+            "gloss_ru": "мало"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "chaque",
+            "lemma_ids": [
+              "chaque-det"
+            ],
+            "gloss_ru": "каждый"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "jour",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t6",
+              "s01-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          },
+          {
+            "unit_id": "s01-u2",
+            "type": "expression",
+            "token_ids": [
+              "s01-t9",
+              "s01-t10"
+            ],
+            "lemma_ids": [
+              "un-det",
+              "peu-adv"
+            ],
+            "gloss_ru": "немного"
+          }
+        ],
+        "note_ru": "Être en forme: «быть в форме, хорошо себя чувствовать».",
+        "audio": "audio/dialogues/a2-m9-l6/s01.mp3"
+      },
+      {
+        "id": "a2-m9-l6-s02",
+        "translation_ru": "Не любите спорт? Ходите тридцать минут в день!",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "aimez",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "любите"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "sport",
+            "lemma_ids": [
+              "sport-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "спорт"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "Marchez",
+            "lemma_ids": [
+              "marcher-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "ходите"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "trente",
+            "lemma_ids": [
+              "trente-num"
+            ],
+            "gloss_ru": "тридцать"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "minutes",
+            "lemma_ids": [
+              "minute-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "минут"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "jour",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день"
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "negation",
+            "token_ids": [
+              "s02-t2",
+              "s02-t3",
+              "s02-t4"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "aimer-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не любите"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l6/s02.mp3"
+      },
+      {
+        "id": "a2-m9-l6-s03",
+        "translation_ru": "Поднимайтесь по лестнице, а не на лифте.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Prenez",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "идите по"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "escalier",
+            "lemma_ids": [
+              "escalier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лестница"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "ascenseur",
+            "lemma_ids": [
+              "ascenseur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лифт",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l6/s03.mp3"
+      },
+      {
+        "id": "a2-m9-l6-s04",
+        "translation_ru": "Утром поднимите руки и спокойно подышите.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "levez",
+            "lemma_ids": [
+              "lever-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "поднимите"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "bras",
+            "lemma_ids": [
+              "bras-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "руки"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "respirez",
+            "lemma_ids": [
+              "respirer-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "дышите"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "doucement",
+            "lemma_ids": [
+              "doucement-adv"
+            ],
+            "gloss_ru": "осторожно",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l6/s04.mp3"
+      },
+      {
+        "id": "a2-m9-l6-s05",
+        "translation_ru": "Поверните голову направо, потом налево.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Tournez",
+            "lemma_ids": [
+              "tourner-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "поверните"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "tête",
+            "lemma_ids": [
+              "tête-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "голова"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "droite",
+            "lemma_ids": [
+              "droite-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "правая сторона",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "puis",
+            "lemma_ids": [
+              "puis-adv"
+            ],
+            "gloss_ru": "затем"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "gauche",
+            "lemma_ids": [
+              "gauche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "левая сторона",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t4",
+              "s05-t5"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "droite-noun"
+            ],
+            "gloss_ru": "направо, справа"
+          },
+          {
+            "unit_id": "s05-u2",
+            "type": "expression",
+            "token_ids": [
+              "s05-t8",
+              "s05-t9"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "gauche-noun"
+            ],
+            "gloss_ru": "налево, слева"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l6/s05.mp3"
+      },
+      {
+        "id": "a2-m9-l6-s06",
+        "translation_ru": "Сгибайте колени, когда поднимаете тяжёлую сумку: спина скажет вам спасибо.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Pliez",
+            "lemma_ids": [
+              "plier-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "согните"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "genoux",
+            "lemma_ids": [
+              "genou-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "колени"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "prendre",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "поднять"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "sac",
+            "lemma_ids": [
+              "sac-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сумка"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "lourd",
+            "lemma_ids": [
+              "lourd-adj"
+            ],
+            "gloss_ru": "тяжёлый"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "dos",
+            "lemma_ids": [
+              "dos-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "спина"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "dira",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "futur simple, il",
+            "gloss_ru": "скажет"
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": "merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l6/s06.mp3"
+      },
+      {
+        "id": "a2-m9-l6-s07",
+        "translation_ru": "Если от упражнения больно, сразу остановитесь.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Si",
+            "lemma_ids": [
+              "si-conj"
+            ],
+            "gloss_ru": "если"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "exercice",
+            "lemma_ids": [
+              "exercice-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "упражнение"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "делает"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "mal",
+            "lemma_ids": [
+              "mal-adv"
+            ],
+            "gloss_ru": "плохо",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "arrêtez-vous",
+            "lemma_ids": [
+              "arrêter-verb",
+              "vous-pron"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "остановитесь",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "suite",
+            "lemma_ids": [
+              "suite-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "продолжение",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t4",
+              "s07-t5"
+            ],
+            "lemma_ids": [
+              "faire-verb",
+              "mal-adv"
+            ],
+            "gloss_ru": "причиняет боль"
+          },
+          {
+            "unit_id": "s07-u2",
+            "type": "expression",
+            "token_ids": [
+              "s07-t8",
+              "s07-t9",
+              "s07-t10"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "de-prep",
+              "suite-noun"
+            ],
+            "gloss_ru": "сразу, сейчас же"
+          }
+        ],
+        "note_ru": "Faire mal: «причинять боль». Ça fait mal: «больно».",
+        "audio": "audio/dialogues/a2-m9-l6/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "corps-noun",
+        "example_fr": "Le sport est bon pour le corps.",
+        "example_ru": "Спорт полезен для тела.",
+        "example_audio": "audio/dialogues/a2-m9-l6/ex-corps-noun.mp3"
+      },
+      {
+        "lemma_id": "épaule-noun",
+        "example_fr": "Oh, mon épaule !",
+        "example_ru": "Ох, моё плечо!",
+        "example_audio": "audio/dialogues/a2-m9-l6/ex-epaule-noun.mp3"
+      },
+      {
+        "lemma_id": "bras-noun",
+        "example_fr": "Levez le bras droit et tenez dix secondes.",
+        "example_ru": "Поднимите правую руку и держите десять секунд.",
+        "example_audio": "audio/dialogues/a2-m9-l6/ex-bras-noun.mp3"
+      },
+      {
+        "lemma_id": "jambe-noun",
+        "example_fr": "Alors, ne pliez pas trop la jambe.",
+        "example_ru": "Тогда не сгибайте ногу слишком сильно.",
+        "example_audio": "audio/dialogues/a2-m9-l6/ex-jambe-noun.mp3"
+      },
+      {
+        "lemma_id": "genou-noun",
+        "example_fr": "Excusez-moi, j'ai un problème au genou.",
+        "example_ru": "Извините, у меня проблема с коленом.",
+        "example_audio": "audio/dialogues/a2-m9-l6/ex-genou-noun.mp3"
+      },
+      {
+        "lemma_id": "dos-noun",
+        "example_fr": "Pliez les genoux pour prendre un sac lourd : votre dos vous dira merci.",
+        "example_ru": "Сгибайте колени, когда поднимаете тяжёлую сумку: спина скажет вам спасибо.",
+        "example_audio": "audio/dialogues/a2-m9-l6/ex-dos-noun.mp3"
+      },
+      {
+        "lemma_id": "respirer-verb",
+        "example_fr": "Le matin, levez les bras et respirez doucement.",
+        "example_ru": "Утром поднимите руки и спокойно подышите.",
+        "example_audio": "audio/dialogues/a2-m9-l6/ex-respirer-verb.mp3"
+      },
+      {
+        "lemma_id": "lever-verb",
+        "example_fr": "Levez le bras droit et tenez dix secondes.",
+        "example_ru": "Поднимите правую руку и держите десять секунд.",
+        "example_audio": "audio/dialogues/a2-m9-l6/ex-lever-verb.mp3"
+      },
+      {
+        "lemma_id": "baisser-verb",
+        "example_fr": "Soufflez, puis baissez le bras.",
+        "example_ru": "Выдохните, потом опустите руку.",
+        "example_audio": "audio/dialogues/a2-m9-l6/ex-baisser-verb.mp3"
+      },
+      {
+        "lemma_id": "tendre-verb",
+        "example_fr": "Il faut tendre le bras.",
+        "example_ru": "Нужно вытянуть руку.",
+        "example_audio": "audio/dialogues/a2-m9-l6/ex-tendre-verb.mp3"
+      },
+      {
+        "lemma_id": "exercice-noun",
+        "example_fr": "Si un exercice fait mal, arrêtez-vous tout de suite.",
+        "example_ru": "Если от упражнения больно, сразу остановитесь.",
+        "example_audio": "audio/dialogues/a2-m9-l6/ex-exercice-noun.mp3"
+      },
+      {
+        "lemma_id": "muscle-noun",
+        "example_fr": "J'ai mal aux muscles.",
+        "example_ru": "У меня болят мышцы.",
+        "example_audio": "audio/dialogues/a2-m9-l6/ex-muscle-noun.mp3"
+      },
+      {
+        "lemma_id": "se-détendre-verb",
+        "example_fr": "Et après, on se détend !",
+        "example_ru": "А потом расслабляемся!",
+        "example_audio": "audio/dialogues/a2-m9-l6/ex-se-detendre-verb.mp3"
+      },
+      {
+        "lemma_id": "doucement-adv",
+        "example_fr": "Le matin, levez les bras et respirez doucement.",
+        "example_ru": "Утром поднимите руки и спокойно подышите.",
+        "example_audio": "audio/dialogues/a2-m9-l6/ex-doucement-adv.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m9-l6-g01",
+        "title_ru": "Команды: повелительное с vous",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "lever",
+                "Levez les bras !",
+                "Поднимите руки!"
+              ],
+              [
+                "baisser",
+                "Baissez la tête !",
+                "Опустите голову!"
+              ],
+              [
+                "plier",
+                "Pliez les genoux !",
+                "Согните колени!"
+              ],
+              [
+                "tendre",
+                "Tendez la jambe !",
+                "Вытяните ногу!"
+              ],
+              [
+                "tenir",
+                "Tenez dix secondes !",
+                "Держите десять секунд!"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Чтобы смягчить: Essayez de… «попробуйте». Essayez de lever le bras."
+          }
+        ]
+      },
+      {
+        "id": "a2-m9-l6-g02",
+        "title_ru": "Части тела: le, la, les вместо «мой»",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Levez la main.",
+                "ru": "Поднимите руку."
+              },
+              {
+                "fr": "Pliez les jambes.",
+                "ru": "Согните ноги."
+              },
+              {
+                "fr": "Je me lave les mains.",
+                "ru": "Я мою руки."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Чья рука, и так понятно, поэтому votre не нужен."
+          }
+        ]
+      },
+      {
+        "id": "a2-m9-l6-g03",
+        "title_ru": "Больно!",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "J'ai mal au dos.",
+                "ru": "У меня болит спина."
+              },
+              {
+                "fr": "Ça fait mal.",
+                "ru": "Это больно."
+              },
+              {
+                "fr": "Je me suis fait mal.",
+                "ru": "Я ушибся."
+              },
+              {
+                "fr": "Où est-ce que vous avez mal ?",
+                "ru": "Где у вас болит?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m9-l6-g04",
+        "title_ru": "Bras или main, jambe или pied",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "le bras",
+                "ru": "рука от плеча до кисти"
+              },
+              {
+                "fr": "la main",
+                "ru": "кисть"
+              },
+              {
+                "fr": "la jambe",
+                "ru": "нога до стопы"
+              },
+              {
+                "fr": "le pied",
+                "ru": "стопа"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Первая тренировка",
+    "lines": [
+      {
+        "id": "a2-m9-l6-d01",
+        "translation_ru": "Здравствуйте все! Встаньте, стопы на полу.",
+        "speaker": "Тренер",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "tous",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "все",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "Mettez-vous",
+            "lemma_ids": [],
+            "gloss_ru": "встаньте"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "debout",
+            "lemma_ids": [],
+            "gloss_ru": "стоя",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "pieds",
+            "lemma_ids": [
+              "pied-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ноги"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "sol",
+            "lemma_ids": [
+              "sol-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пол",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l6/d01.mp3"
+      },
+      {
+        "id": "a2-m9-l6-d02",
+        "translation_ru": "Извините, у меня проблема с коленом.",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Excusez-moi",
+            "lemma_ids": [],
+            "gloss_ru": "извините",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "problème",
+            "lemma_ids": [
+              "problème-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "проблема"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "genou",
+            "lemma_ids": [
+              "genou-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "колено",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l6/d02.mp3"
+      },
+      {
+        "id": "a2-m9-l6-d03",
+        "translation_ru": "Тогда не сгибайте ногу слишком сильно. Нормально?",
+        "speaker": "Тренер",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "pliez",
+            "lemma_ids": [
+              "plier-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "сгибайте"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "trop",
+            "lemma_ids": [
+              "trop-adv"
+            ],
+            "gloss_ru": "слишком"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "jambe",
+            "lemma_ids": [
+              "jambe-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "нога",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "Ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "d03-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t10",
+              "d03-t11"
+            ],
+            "lemma_ids": [
+              "ça-pron",
+              "aller-verb"
+            ],
+            "gloss_ru": "нормально"
+          },
+          {
+            "unit_id": "d03-u2",
+            "type": "negation",
+            "token_ids": [
+              "d03-t3",
+              "d03-t4",
+              "d03-t5"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "plier-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не сгибайте"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l6/d03.mp3"
+      },
+      {
+        "id": "a2-m9-l6-d04",
+        "translation_ru": "Да, так нормально.",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "comme",
+            "lemma_ids": [
+              "comme-conj"
+            ],
+            "gloss_ru": "как"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нормально",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l6/d04.mp3"
+      },
+      {
+        "id": "a2-m9-l6-d05",
+        "translation_ru": "Отлично. Поднимите правую руку и держите десять секунд.",
+        "speaker": "Тренер",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "Levez",
+            "lemma_ids": [
+              "lever-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "поднимите"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "bras",
+            "lemma_ids": [
+              "bras-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рука (от плеча до кисти)"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "droit",
+            "lemma_ids": [
+              "droit-adv"
+            ],
+            "gloss_ru": "правый"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "tenez",
+            "lemma_ids": [
+              "tenir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "держите"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "secondes",
+            "lemma_ids": [
+              "seconde-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "секунды",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l6/d05.mp3"
+      },
+      {
+        "id": "a2-m9-l6-d06",
+        "translation_ru": "Ох, моё плечо! Тяжело!",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Oh",
+            "lemma_ids": [
+              "oh-intj"
+            ],
+            "gloss_ru": "о",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "épaule",
+            "lemma_ids": [
+              "épaule-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "плечо"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "difficile",
+            "lemma_ids": [
+              "difficile-adj"
+            ],
+            "gloss_ru": "трудный"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t6",
+              "d06-t7"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l6/d06.mp3"
+      },
+      {
+        "id": "a2-m9-l6-d07",
+        "translation_ru": "Осторожно! Выдохните, потом опустите руку.",
+        "speaker": "Тренер",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Doucement",
+            "lemma_ids": [
+              "doucement-adv"
+            ],
+            "gloss_ru": "осторожно"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "Soufflez",
+            "lemma_ids": [
+              "souffler-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "выдохните",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "puis",
+            "lemma_ids": [
+              "puis-adv"
+            ],
+            "gloss_ru": "затем"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "baissez",
+            "lemma_ids": [
+              "baisser-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "опустите"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "bras",
+            "lemma_ids": [
+              "bras-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рука (от плеча до кисти)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l6/d07.mp3"
+      },
+      {
+        "id": "a2-m9-l6-d08",
+        "translation_ru": "Сколько раз делаем?",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "делает"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "combien",
+            "lemma_ids": [
+              "combien-adv"
+            ],
+            "gloss_ru": "сколько"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "fois",
+            "lemma_ids": [
+              "fois-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "раз"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l6/d08.mp3"
+      },
+      {
+        "id": "a2-m9-l6-d09",
+        "translation_ru": "Пять раз с каждой стороны. А потом расслабляемся!",
+        "speaker": "Тренер",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "Cinq",
+            "lemma_ids": [
+              "cinq-num"
+            ],
+            "gloss_ru": "пять"
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "fois",
+            "lemma_ids": [
+              "fois-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "раз"
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "chaque",
+            "lemma_ids": [
+              "chaque-det"
+            ],
+            "gloss_ru": "каждый"
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "côté",
+            "lemma_ids": [
+              "côté-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сторона",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "après",
+            "lemma_ids": [
+              "après-prep"
+            ],
+            "gloss_ru": "после",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d09-t11",
+            "surface": "se",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся"
+          },
+          {
+            "token_id": "d09-t12",
+            "surface": "détend",
+            "lemma_ids": [
+              "se-détendre-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "расслабляется"
+          },
+          {
+            "token_id": "d09-t13",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d09-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d09-t11",
+              "d09-t12"
+            ],
+            "lemma_ids": [
+              "se-détendre-verb"
+            ],
+            "gloss_ru": "расслабляется"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l6/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m9-l6-q001",
+      "a2-m9-l6-q002",
+      "a2-m9-l6-q003",
+      "a2-m9-l6-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m9-l6-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что беспокоит Галину?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Колено"
+        },
+        {
+          "id": "b",
+          "text": "Голова"
+        },
+        {
+          "id": "c",
+          "text": "Стопа"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'ai un problème au genou. »"
+    },
+    {
+      "id": "a2-m9-l6-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какую руку просят поднять?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Правую"
+        },
+        {
+          "id": "b",
+          "text": "Левую"
+        },
+        {
+          "id": "c",
+          "text": "Обе"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Levez le bras droit. »"
+    },
+    {
+      "id": "a2-m9-l6-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько секунд держать?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Десять"
+        },
+        {
+          "id": "b",
+          "text": "Пять"
+        },
+        {
+          "id": "c",
+          "text": "Двадцать"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Tenez dix secondes. »"
+    },
+    {
+      "id": "a2-m9-l6-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Упражнение делают пять раз с каждой стороны.",
+      "answer": true,
+      "explanation_ru": "« Cinq fois de chaque côté. »"
+    },
+    {
+      "id": "a2-m9-l6-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "l'épaule",
+          "right": "плечо"
+        },
+        {
+          "id": "p2",
+          "left": "le genou",
+          "right": "колено"
+        },
+        {
+          "id": "p3",
+          "left": "le dos",
+          "right": "спина"
+        },
+        {
+          "id": "p4",
+          "left": "la jambe",
+          "right": "нога"
+        },
+        {
+          "id": "p5",
+          "left": "le corps",
+          "right": "тело"
+        }
+      ],
+      "explanation_ru": "Bras и main по-русски оба «рука»."
+    },
+    {
+      "id": "a2-m9-l6-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ les bras !",
+      "options": [
+        {
+          "id": "a",
+          "text": "Levez"
+        },
+        {
+          "id": "b",
+          "text": "Lever-vous"
+        },
+        {
+          "id": "c",
+          "text": "Levons-vous"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Levez: поднимите."
+    },
+    {
+      "id": "a2-m9-l6-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Pliez ___ genoux.",
+      "options": [
+        {
+          "id": "a",
+          "text": "les"
+        },
+        {
+          "id": "b",
+          "text": "vos les"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Части тела с les."
+    },
+    {
+      "id": "a2-m9-l6-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Упражнение причиняет боль. Что скажете?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ça fait mal."
+        },
+        {
+          "id": "b",
+          "text": "Ça fait beau."
+        },
+        {
+          "id": "c",
+          "text": "C'est mal."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Faire mal: причинять боль."
+    },
+    {
+      "id": "a2-m9-l6-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ne ___ pas la tête.",
+      "options": [
+        {
+          "id": "a",
+          "text": "baissez"
+        },
+        {
+          "id": "b",
+          "text": "baisser"
+        },
+        {
+          "id": "c",
+          "text": "baissé"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Повелительное с vous."
+    },
+    {
+      "id": "a2-m9-l6-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините противоположные глаголы.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "lever",
+          "right": "baisser"
+        },
+        {
+          "id": "p2",
+          "left": "plier",
+          "right": "tendre"
+        },
+        {
+          "id": "p3",
+          "left": "entrer",
+          "right": "sortir"
+        },
+        {
+          "id": "p4",
+          "left": "s'asseoir",
+          "right": "se lever"
+        }
+      ],
+      "explanation_ru": "S'asseoir: садиться."
+    },
+    {
+      "id": "a2-m9-l6-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} le bras et {2} doucement.",
+      "text_ru": "Вытяните руку и плавно дышите.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Tendez"
+        },
+        {
+          "id": "b",
+          "text": "respirez"
+        },
+        {
+          "id": "c",
+          "text": "Tendre"
+        },
+        {
+          "id": "d",
+          "text": "respirer"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Команды с vous: -ez."
+    },
+    {
+      "id": "a2-m9-l6-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je me lave {1} mains, puis je me brosse {2} dents.",
+      "text_ru": "Я мою руки, потом чищу зубы.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "les"
+        },
+        {
+          "id": "b",
+          "text": "les"
+        },
+        {
+          "id": "c",
+          "text": "mes"
+        },
+        {
+          "id": "d",
+          "text": "ses"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "С возвратным глаголом артикль."
+    },
+    {
+      "id": "a2-m9-l6-q019",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "La main это вся рука от плеча.",
+      "answer": false,
+      "explanation_ru": "Main только кисть. Вся рука: le bras."
+    },
+    {
+      "id": "a2-m9-l6-q020",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что нужно согнуть, поднимая тяжёлое?",
+      "options": [
+        {
+          "id": "a",
+          "text": "les genoux"
+        },
+        {
+          "id": "b",
+          "text": "le dos"
+        },
+        {
+          "id": "c",
+          "text": "la tête"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Pliez les genoux."
+    },
+    {
+      "id": "a2-m9-l6-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tenez cinq ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "secondes"
+        },
+        {
+          "id": "b",
+          "text": "fois de"
+        },
+        {
+          "id": "c",
+          "text": "siècles"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Seconde: секунда."
+    },
+    {
+      "id": "a2-m9-l6-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai mal ___ genou.",
+      "options": [
+        {
+          "id": "a",
+          "text": "au"
+        },
+        {
+          "id": "b",
+          "text": "à la"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Genou мужского рода."
+    },
+    {
+      "id": "a2-m9-l6-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Marchez trente minutes ___ jour.",
+      "options": [
+        {
+          "id": "a",
+          "text": "par"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "dans"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "В день: par jour."
+    },
+    {
+      "id": "a2-m9-l6-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать другу «Дыши!»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Respire !"
+        },
+        {
+          "id": "b",
+          "text": "Respires !"
+        },
+        {
+          "id": "c",
+          "text": "Respirez !"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С tu у глаголов на -er нет s."
+    },
+    {
+      "id": "a2-m9-l6-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Si ça fait mal, ___-vous.",
+      "options": [
+        {
+          "id": "a",
+          "text": "arrêtez"
+        },
+        {
+          "id": "b",
+          "text": "arrêter"
+        },
+        {
+          "id": "c",
+          "text": "arrête"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Arrêtez-vous."
+    },
+    {
+      "id": "a2-m9-l6-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Быть в форме:",
+      "options": [
+        {
+          "id": "a",
+          "text": "être en forme"
+        },
+        {
+          "id": "b",
+          "text": "avoir une forme"
+        },
+        {
+          "id": "c",
+          "text": "faire la forme"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Être en forme."
+    },
+    {
+      "id": "a2-m9-l6-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Tournez la {1} à droite et baissez les {2}.",
+      "text_ru": "Поверните голову направо и опустите плечи.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "tête"
+        },
+        {
+          "id": "b",
+          "text": "épaules"
+        },
+        {
+          "id": "c",
+          "text": "genou"
+        },
+        {
+          "id": "d",
+          "text": "dos"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Tête, épaules."
+    },
+    {
+      "id": "a2-m9-l6-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ne {1} pas, on se {2} !",
+      "text_ru": "Не двигайтесь, расслабляемся!",
+      "bank": [
+        {
+          "id": "a",
+          "text": "bougez"
+        },
+        {
+          "id": "b",
+          "text": "détend"
+        },
+        {
+          "id": "c",
+          "text": "bouger"
+        },
+        {
+          "id": "d",
+          "text": "détendre"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "On: форма как с il."
+    },
+    {
+      "id": "a2-m9-l6-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слово и место.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le pied",
+          "right": "стопа"
+        },
+        {
+          "id": "p2",
+          "left": "la main",
+          "right": "кисть"
+        },
+        {
+          "id": "p3",
+          "left": "le bras",
+          "right": "рука"
+        },
+        {
+          "id": "p4",
+          "left": "la tête",
+          "right": "голова"
+        }
+      ],
+      "explanation_ru": "Le bras droit: правая рука."
+    },
+    {
+      "id": "a2-m9-l6-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Levez votre la main » правильная фраза.",
+      "answer": false,
+      "explanation_ru": "Levez la main."
+    },
+    {
+      "id": "a2-m9-l6-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Souffler на тренировке значит «выдыхать».",
+      "answer": true,
+      "explanation_ru": "Вдыхать: inspirer."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m9-l6-q011",
+      "a2-m9-l6-q012",
+      "a2-m9-l6-q013",
+      "a2-m9-l6-q014",
+      "a2-m9-l6-q015",
+      "a2-m9-l6-q016",
+      "a2-m9-l6-q017",
+      "a2-m9-l6-q018",
+      "a2-m9-l6-q019",
+      "a2-m9-l6-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m9-l6-q031",
+          "a2-m9-l6-q032",
+          "a2-m9-l6-q033",
+          "a2-m9-l6-q034",
+          "a2-m9-l6-q035",
+          "a2-m9-l6-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m9-l6-q037",
+          "a2-m9-l6-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m9-l6-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m9-l6-q040",
+          "a2-m9-l6-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

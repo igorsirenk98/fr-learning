@@ -1,0 +1,2415 @@
+{
+  "schema_version": 1,
+  "id": "a2-m10-l8",
+  "title_ru": "Остановка 4: дом по-французски",
+  "title_fr": "Halte 4 : se loger en France",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m10-l8-s01",
+        "translation_ru": "Французская «двушка» это гостиная, спальня, кухня и ванная.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "France",
+            "lemma_ids": [],
+            "gloss_ru": "Франция",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "deux-pièces",
+            "lemma_ids": [
+              "deux-pièces-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "двухкомнатная квартира"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "salon",
+            "lemma_ids": [
+              "salon-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "гостиная",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "chambre",
+            "lemma_ids": [
+              "chambre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "спальня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": "cuisine",
+            "lemma_ids": [
+              "cuisine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кухня"
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t16",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s01-t17",
+            "surface": "salle",
+            "lemma_ids": [
+              "salle-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "зал"
+          },
+          {
+            "token_id": "s01-t18",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s01-t19",
+            "surface": "bains",
+            "lemma_ids": [
+              "bain-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ванны",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t20",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t17",
+              "s01-t18",
+              "s01-t19"
+            ],
+            "lemma_ids": [
+              "salle-noun",
+              "de-prep",
+              "bain-noun"
+            ],
+            "gloss_ru": "ванная"
+          }
+        ],
+        "note_ru": "Кухню и ванную не считают, как и в Украине.",
+        "audio": "audio/dialogues/a2-m10-l8/s01.mp3"
+      },
+      {
+        "id": "a2-m10-l8-s02",
+        "translation_ru": "Rez-de-chaussée это нулевой этаж, а «первый» находится над ним.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "rez-de-chaussée",
+            "lemma_ids": [
+              "rez-de-chaussée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "первый этаж"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "étage",
+            "lemma_ids": [
+              "étage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "этаж"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "zéro",
+            "lemma_ids": [
+              "zéro-num"
+            ],
+            "gloss_ru": "ноль"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": ";",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "premier",
+            "lemma_ids": [
+              "premier-adj"
+            ],
+            "gloss_ru": "первый"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "étage",
+            "lemma_ids": [
+              "étage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "этаж"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "au-dessus",
+            "lemma_ids": [],
+            "gloss_ru": "выше",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l8/s02.mp3"
+      },
+      {
+        "id": "a2-m10-l8-s03",
+        "translation_ru": "Туалет часто отделён от ванной.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Souvent",
+            "lemma_ids": [
+              "souvent-adv"
+            ],
+            "gloss_ru": "часто",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "toilettes",
+            "lemma_ids": [
+              "toilettes-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "туалеты"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "séparées",
+            "lemma_ids": [
+              "séparé-adj"
+            ],
+            "form_ru": "женский род, множественное число",
+            "gloss_ru": "отдельные"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "salle",
+            "lemma_ids": [
+              "salle-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "зал"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "bains",
+            "lemma_ids": [
+              "bain-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ванны",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t9",
+              "s03-t10",
+              "s03-t11"
+            ],
+            "lemma_ids": [
+              "salle-noun",
+              "de-prep",
+              "bain-noun"
+            ],
+            "gloss_ru": "ванная"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l8/s03.mp3"
+      },
+      {
+        "id": "a2-m10-l8-s04",
+        "translation_ru": "Перед заселением съёмщик платит залог.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Avant",
+            "lemma_ids": [
+              "avant-adv"
+            ],
+            "gloss_ru": "до"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "entrer",
+            "lemma_ids": [
+              "entrer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "входить",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "locataire",
+            "lemma_ids": [
+              "locataire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "съёмщик"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "paie",
+            "lemma_ids": [
+              "payer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "платит"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "caution",
+            "lemma_ids": [
+              "caution-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "залог",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Обычно это один месяц аренды для квартиры без мебели.",
+        "audio": "audio/dialogues/a2-m10-l8/s04.mp3"
+      },
+      {
+        "id": "a2-m10-l8-s05",
+        "translation_ru": "Составляют акт осмотра: проверяют стены, окна и краны.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "составляют"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "état",
+            "lemma_ids": [],
+            "gloss_ru": "состояние"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "lieux",
+            "lemma_ids": [],
+            "gloss_ru": "места"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "vérifie",
+            "lemma_ids": [
+              "vérifier-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "проверяет"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "murs",
+            "lemma_ids": [
+              "mur-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "стены",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "fenêtres",
+            "lemma_ids": [
+              "fenêtre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "окна"
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t16",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t17",
+            "surface": "robinets",
+            "lemma_ids": [
+              "robinet-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "краны",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t18",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t4",
+              "s05-t5",
+              "s05-t6"
+            ],
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "акт осмотра квартиры"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l8/s05.mp3"
+      },
+      {
+        "id": "a2-m10-l8-s06",
+        "translation_ru": "Вечером многие французы закрывают ставни.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "Français",
+            "lemma_ids": [],
+            "gloss_ru": "французы"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "ferment",
+            "lemma_ids": [
+              "fermer-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "закрывают"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "leurs",
+            "lemma_ids": [
+              "leur-det"
+            ],
+            "gloss_ru": "их"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "volets",
+            "lemma_ids": [
+              "volet-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ставни",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t4",
+              "s06-t5"
+            ],
+            "lemma_ids": [
+              "beaucoup-adv",
+              "de-prep"
+            ],
+            "gloss_ru": "много"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l8/s06.mp3"
+      },
+      {
+        "id": "a2-m10-l8-s07",
+        "translation_ru": "В больших городах молодёжь часто снимает жильё вместе.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "grandes",
+            "lemma_ids": [
+              "grand-adj"
+            ],
+            "form_ru": "женский род, множественное число",
+            "gloss_ru": "большие"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "villes",
+            "lemma_ids": [
+              "ville-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "города",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "jeunes",
+            "lemma_ids": [
+              "jeune-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "молодёжь"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "choisissent",
+            "lemma_ids": [
+              "choisir-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "выбирают"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "souvent",
+            "lemma_ids": [
+              "souvent-adv"
+            ],
+            "gloss_ru": "часто"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "colocation",
+            "lemma_ids": [
+              "colocation-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "совместная аренда",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l8/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "loyer-noun",
+        "example_fr": "Le loyer est de combien ?",
+        "example_ru": "Сколько стоит аренда?",
+        "example_audio": "audio/dialogues/a2-m10-l8/ex-loyer-noun.mp3"
+      },
+      {
+        "lemma_id": "charges-noun",
+        "example_fr": "Cinq cent vingt euros par mois, charges comprises.",
+        "example_ru": "Пятьсот двадцать евро в месяц вместе с коммунальными.",
+        "example_audio": "audio/dialogues/a2-m10-l8/ex-charges-noun.mp3"
+      },
+      {
+        "lemma_id": "studio-noun",
+        "example_fr": "Voici le studio : vingt-cinq mètres carrés, meublé.",
+        "example_ru": "Вот студия: двадцать пять квадратных метров, с мебелью.",
+        "example_audio": "audio/dialogues/a2-m10-l8/ex-studio-noun.mp3"
+      },
+      {
+        "lemma_id": "ascenseur-noun",
+        "example_fr": "Au deuxième, avec ascenseur.",
+        "example_ru": "Третий, с лифтом.",
+        "example_audio": "audio/dialogues/a2-m10-l8/ex-ascenseur-noun.mp3"
+      },
+      {
+        "lemma_id": "étage-noun",
+        "example_fr": "C'est à quel étage ?",
+        "example_ru": "Какой это этаж?",
+        "example_audio": "audio/dialogues/a2-m10-l8/ex-etage-noun.mp3"
+      },
+      {
+        "lemma_id": "bail-noun",
+        "example_fr": "Il faut signer le bail.",
+        "example_ru": "Нужно подписать договор аренды.",
+        "example_audio": "audio/dialogues/a2-m10-l8/ex-bail-noun.mp3"
+      },
+      {
+        "lemma_id": "état-des-lieux-noun",
+        "example_fr": "On fait l'état des lieux ensemble.",
+        "example_ru": "Мы вместе составляем акт осмотра.",
+        "example_audio": "audio/dialogues/a2-m10-l8/ex-etat-des-lieux-noun.mp3"
+      },
+      {
+        "lemma_id": "caution-noun",
+        "example_fr": "Avant d'entrer, le locataire paie une caution.",
+        "example_ru": "Перед заселением съёмщик платит залог.",
+        "example_audio": "audio/dialogues/a2-m10-l8/ex-caution-noun.mp3"
+      },
+      {
+        "lemma_id": "boîte-aux-lettres-noun",
+        "example_fr": "La boîte aux lettres est dans l'entrée.",
+        "example_ru": "Почтовый ящик у входа.",
+        "example_audio": "audio/dialogues/a2-m10-l8/ex-boite-aux-lettres-noun.mp3"
+      },
+      {
+        "lemma_id": "meublé-adj",
+        "example_fr": "Voici le studio : vingt-cinq mètres carrés, meublé.",
+        "example_ru": "Вот студия: двадцать пять квадратных метров, с мебелью.",
+        "example_audio": "audio/dialogues/a2-m10-l8/ex-meuble-adj.mp3"
+      },
+      {
+        "lemma_id": "colocation-noun",
+        "example_fr": "Dans les grandes villes, les jeunes choisissent souvent la colocation.",
+        "example_ru": "В больших городах молодёжь часто снимает жильё вместе.",
+        "example_audio": "audio/dialogues/a2-m10-l8/ex-colocation-noun.mp3"
+      },
+      {
+        "lemma_id": "quartier-noun",
+        "example_fr": "Alors, ton nouveau quartier est bien ?",
+        "example_ru": "Ну как, хороший у тебя новый район?",
+        "example_audio": "audio/dialogues/a2-m10-l8/ex-quartier-noun.mp3"
+      },
+      {
+        "lemma_id": "volet-noun",
+        "example_fr": "Le soir, beaucoup de Français ferment leurs volets.",
+        "example_ru": "Вечером многие французы закрывают ставни.",
+        "example_audio": "audio/dialogues/a2-m10-l8/ex-volet-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m10-l8-g01",
+        "title_ru": "Объявление без переводчика",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "T2, F2",
+                "deux-pièces",
+                "комната + гостиная"
+              ],
+              [
+                "CC",
+                "charges comprises",
+                "коммунальные включены"
+              ],
+              [
+                "HC",
+                "hors charges",
+                "без коммунальных"
+              ],
+              [
+                "RDC",
+                "rez-de-chaussée",
+                "первый этаж"
+              ],
+              [
+                "asc.",
+                "ascenseur",
+                "лифт"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m10-l8-g02",
+        "title_ru": "Похожие слова: слушайте гласную",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "dessus [dəsy]",
+                "dessous [dəsu]",
+                "сверху, снизу"
+              ],
+              [
+                "rue [ʁy]",
+                "roue [ʁu]",
+                "улица, колесо"
+              ],
+              [
+                "vue [vy]",
+                "vous [vu]",
+                "вид, вы"
+              ],
+              [
+                "bureau [byʁo]",
+                "bourreau [buʁo]",
+                "бюро, палач"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m10-l8-g03",
+        "title_ru": "S между гласными",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "одна s",
+                "[z]",
+                "la maison, la cuisine"
+              ],
+              [
+                "две s",
+                "[s]",
+                "dessus, la tasse, l'ascenseur"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Poisson [s] это рыба, а poison [z] это яд. Одна буква многое меняет."
+          }
+        ]
+      },
+      {
+        "id": "a2-m10-l8-g04",
+        "title_ru": "Повторяем qui, que, où",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "C'est un studio qui est clair.",
+                "ru": "Это студия, которая светлая."
+              },
+              {
+                "fr": "C'est le studio que je préfère.",
+                "ru": "Это студия, которую я предпочитаю."
+              },
+              {
+                "fr": "C'est le quartier où j'habite.",
+                "ru": "Это район, где я живу."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Остановка 4: первая квартира",
+    "lines": [
+      {
+        "id": "a2-m10-l8-d01",
+        "translation_ru": "Вот студия: двадцать пять квадратных метров, с мебелью.",
+        "speaker": "Хозяин",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Voici",
+            "lemma_ids": [
+              "voici-prep"
+            ],
+            "gloss_ru": "вот"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "studio",
+            "lemma_ids": [
+              "studio-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "студия"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "vingt-cinq",
+            "lemma_ids": [
+              "vingt-num",
+              "cinq-num"
+            ],
+            "gloss_ru": "двадцать пять"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "mètres",
+            "lemma_ids": [
+              "mètre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "метры"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "carrés",
+            "lemma_ids": [
+              "carré-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "квадратные",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "meublé",
+            "lemma_ids": [
+              "meublé-adj"
+            ],
+            "gloss_ru": "меблированный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l8/d01.mp3"
+      },
+      {
+        "id": "a2-m10-l8-d02",
+        "translation_ru": "Светлая! Какой это этаж?",
+        "speaker": "Ирина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "clair",
+            "lemma_ids": [
+              "clair-adj"
+            ],
+            "gloss_ru": "светлый"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "quel",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какой"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "étage",
+            "lemma_ids": [
+              "étage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "этаж"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t5",
+              "d02-t6"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l8/d02.mp3"
+      },
+      {
+        "id": "a2-m10-l8-d03",
+        "translation_ru": "Третий, с лифтом.",
+        "speaker": "Хозяин",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "deuxième",
+            "lemma_ids": [
+              "deuxième-adj"
+            ],
+            "gloss_ru": "второй",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "ascenseur",
+            "lemma_ids": [
+              "ascenseur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лифт",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Deuxième étage по-русски третий этаж.",
+        "audio": "audio/dialogues/a2-m10-l8/d03.mp3"
+      },
+      {
+        "id": "a2-m10-l8-d04",
+        "translation_ru": "Сколько стоит аренда?",
+        "speaker": "Ирина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "loyer",
+            "lemma_ids": [
+              "loyer-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "арендная плата"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "combien",
+            "lemma_ids": [
+              "combien-adv"
+            ],
+            "gloss_ru": "сколько"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l8/d04.mp3"
+      },
+      {
+        "id": "a2-m10-l8-d05",
+        "translation_ru": "Пятьсот двадцать евро в месяц вместе с коммунальными.",
+        "speaker": "Хозяин",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Cinq",
+            "lemma_ids": [
+              "cinq-num"
+            ],
+            "gloss_ru": "пять"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "cent",
+            "lemma_ids": [
+              "cent-num"
+            ],
+            "gloss_ru": "сто"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "vingt",
+            "lemma_ids": [
+              "vingt-num"
+            ],
+            "gloss_ru": "двадцать"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "euros",
+            "lemma_ids": [
+              "euro-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "евро"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "mois",
+            "lemma_ids": [
+              "mois-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месяц",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "charges",
+            "lemma_ids": [
+              "charges-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "коммунальные платежи"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "comprises",
+            "lemma_ids": [],
+            "gloss_ru": "включены",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Charges comprises, на объявлениях CC: коммунальные включены.",
+        "audio": "audio/dialogues/a2-m10-l8/d05.mp3"
+      },
+      {
+        "id": "a2-m10-l8-d06",
+        "translation_ru": "А залог?",
+        "speaker": "Ирина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "caution",
+            "lemma_ids": [
+              "caution-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "залог"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l8/d06.mp3"
+      },
+      {
+        "id": "a2-m10-l8-d07",
+        "translation_ru": "Месяц аренды. Подписываем договор завтра?",
+        "speaker": "Хозяин",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "mois",
+            "lemma_ids": [
+              "mois-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месяц"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "loyer",
+            "lemma_ids": [
+              "loyer-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "арендная плата",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "signe",
+            "lemma_ids": [
+              "signer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "подписывает"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "bail",
+            "lemma_ids": [
+              "bail-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "договор аренды"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "demain",
+            "lemma_ids": [
+              "demain-adv"
+            ],
+            "gloss_ru": "завтра"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l8/d07.mp3"
+      },
+      {
+        "id": "a2-m10-l8-d08",
+        "translation_ru": "Да! Акт осмотра составим вместе?",
+        "speaker": "Ирина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "fera",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "futur simple, il",
+            "gloss_ru": "сделаем"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "état",
+            "lemma_ids": [],
+            "gloss_ru": "состояние"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "lieux",
+            "lemma_ids": [],
+            "gloss_ru": "места"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "ensemble",
+            "lemma_ids": [
+              "ensemble-adv"
+            ],
+            "gloss_ru": "вместе"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t6",
+              "d08-t7",
+              "d08-t8"
+            ],
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "акт осмотра квартиры"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l8/d08.mp3"
+      },
+      {
+        "id": "a2-m10-l8-d09",
+        "translation_ru": "Конечно, и я дам вам ключи.",
+        "speaker": "Хозяин",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "Bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "sûr",
+            "lemma_ids": [
+              "sûr-adj"
+            ],
+            "gloss_ru": "уверенный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "donnerai",
+            "lemma_ids": [
+              "donner-verb"
+            ],
+            "form_ru": "futur simple, je",
+            "gloss_ru": "дам"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "clés",
+            "lemma_ids": [
+              "clé-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ключи",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d09-u1",
+            "type": "expression",
+            "token_ids": [
+              "d09-t1",
+              "d09-t2"
+            ],
+            "lemma_ids": [
+              "bien-adv",
+              "sûr-adj"
+            ],
+            "gloss_ru": "конечно"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l8/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m10-l8-q001",
+      "a2-m10-l8-q002",
+      "a2-m10-l8-q003",
+      "a2-m10-l8-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m10-l8-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какая это квартира?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Студия с мебелью"
+        },
+        {
+          "id": "b",
+          "text": "Двушка без мебели"
+        },
+        {
+          "id": "c",
+          "text": "Комната"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Le studio, meublé. »"
+    },
+    {
+      "id": "a2-m10-l8-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько в месяц?",
+      "options": [
+        {
+          "id": "a",
+          "text": "520 €"
+        },
+        {
+          "id": "b",
+          "text": "250 €"
+        },
+        {
+          "id": "c",
+          "text": "560 €"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Cinq cent vingt euros. »"
+    },
+    {
+      "id": "a2-m10-l8-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какой залог?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Месяц аренды"
+        },
+        {
+          "id": "b",
+          "text": "Два месяца"
+        },
+        {
+          "id": "c",
+          "text": "Без залога"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Un mois de loyer. »"
+    },
+    {
+      "id": "a2-m10-l8-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Коммунальные нужно платить отдельно.",
+      "answer": false,
+      "explanation_ru": "« Charges comprises. »"
+    },
+    {
+      "id": "a2-m10-l8-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините сокращение с расшифровкой.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "CC",
+          "right": "charges comprises"
+        },
+        {
+          "id": "p2",
+          "left": "HC",
+          "right": "hors charges"
+        },
+        {
+          "id": "p3",
+          "left": "RDC",
+          "right": "rez-de-chaussée"
+        },
+        {
+          "id": "p4",
+          "left": "T2",
+          "right": "deux-pièces"
+        }
+      ],
+      "explanation_ru": "Так экономят место в объявлениях."
+    },
+    {
+      "id": "a2-m10-l8-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Le premier étage » это по-русски…",
+      "options": [
+        {
+          "id": "a",
+          "text": "второй этаж"
+        },
+        {
+          "id": "b",
+          "text": "первый этаж"
+        },
+        {
+          "id": "c",
+          "text": "подвал"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Первый по-русски: rez-de-chaussée."
+    },
+    {
+      "id": "a2-m10-l8-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "В каком слове s звучит как [z]?",
+      "options": [
+        {
+          "id": "a",
+          "text": "maison"
+        },
+        {
+          "id": "b",
+          "text": "tasse"
+        },
+        {
+          "id": "c",
+          "text": "dessus"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Одна s между гласными: [z]."
+    },
+    {
+      "id": "a2-m10-l8-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какое слово значит «снизу»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "dessous"
+        },
+        {
+          "id": "b",
+          "text": "dessus"
+        },
+        {
+          "id": "c",
+          "text": "dessin"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Dessous: ou, [u]."
+    },
+    {
+      "id": "a2-m10-l8-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est l'appartement ___ je préfère.",
+      "options": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "qui"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Дополнение: que."
+    },
+    {
+      "id": "a2-m10-l8-q016",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est la rue ___ j'habite.",
+      "options": [
+        {
+          "id": "a",
+          "text": "où"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "qui"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Место: où."
+    },
+    {
+      "id": "a2-m10-l8-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est un studio ___ a un balcon.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qui"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Подлежащее: qui."
+    },
+    {
+      "id": "a2-m10-l8-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "On signe le {1} et on paie la {2}.",
+      "text_ru": "Подписывают договор и платят залог.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "bail"
+        },
+        {
+          "id": "b",
+          "text": "caution"
+        },
+        {
+          "id": "c",
+          "text": "loyer"
+        },
+        {
+          "id": "d",
+          "text": "clé"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Bail: договор аренды."
+    },
+    {
+      "id": "a2-m10-l8-q019",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Акт осмотра квартиры называется « état des lieux ».",
+      "answer": true,
+      "explanation_ru": "Его делают при въезде и при выезде."
+    },
+    {
+      "id": "a2-m10-l8-q020",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le loyer",
+          "right": "арендная плата"
+        },
+        {
+          "id": "p2",
+          "left": "la caution",
+          "right": "залог"
+        },
+        {
+          "id": "p3",
+          "left": "la colocation",
+          "right": "совместная аренда"
+        },
+        {
+          "id": "p4",
+          "left": "le volet",
+          "right": "ставня"
+        },
+        {
+          "id": "p5",
+          "left": "meublé",
+          "right": "с мебелью"
+        }
+      ],
+      "explanation_ru": "Volets во Франции на многих окнах."
+    },
+    {
+      "id": "a2-m10-l8-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Charges comprises » значит…",
+      "options": [
+        {
+          "id": "a",
+          "text": "коммунальные включены"
+        },
+        {
+          "id": "b",
+          "text": "без мебели"
+        },
+        {
+          "id": "c",
+          "text": "без залога"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "CC в объявлениях."
+    },
+    {
+      "id": "a2-m10-l8-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какое слово со звуком [y]?",
+      "options": [
+        {
+          "id": "a",
+          "text": "rue"
+        },
+        {
+          "id": "b",
+          "text": "roue"
+        },
+        {
+          "id": "c",
+          "text": "vous"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "U: [y]."
+    },
+    {
+      "id": "a2-m10-l8-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Les clés ___ sont sur la table sont à moi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qui"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Подлежащее к sont: qui."
+    },
+    {
+      "id": "a2-m10-l8-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как написать «рыба»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "poisson"
+        },
+        {
+          "id": "b",
+          "text": "poison"
+        },
+        {
+          "id": "c",
+          "text": "poinçon"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Две s: [s]."
+    },
+    {
+      "id": "a2-m10-l8-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le loyer est ___ six cents euros.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "en"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Loyer de + сумма."
+    },
+    {
+      "id": "a2-m10-l8-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто сдаёт квартиру?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le propriétaire"
+        },
+        {
+          "id": "b",
+          "text": "le locataire"
+        },
+        {
+          "id": "c",
+          "text": "le gardien"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Locataire снимает."
+    },
+    {
+      "id": "a2-m10-l8-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le studio {1} j'ai visité est au {2} étage.",
+      "text_ru": "Студия, которую я посмотрела, на третьем этаже.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "que"
+        },
+        {
+          "id": "b",
+          "text": "deuxième"
+        },
+        {
+          "id": "c",
+          "text": "qui"
+        },
+        {
+          "id": "d",
+          "text": "troisième"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Третий по-русски: deuxième."
+    },
+    {
+      "id": "a2-m10-l8-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "L'appartement {1} donne sur la cour est plus {2}.",
+      "text_ru": "Квартира, которая выходит во двор, спокойнее.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "qui"
+        },
+        {
+          "id": "b",
+          "text": "calme"
+        },
+        {
+          "id": "c",
+          "text": "que"
+        },
+        {
+          "id": "d",
+          "text": "bruyant"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Qui + глагол."
+    },
+    {
+      "id": "a2-m10-l8-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слово и звук.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "dessus",
+          "right": "dəsy"
+        },
+        {
+          "id": "p2",
+          "left": "dessous",
+          "right": "dəsu"
+        },
+        {
+          "id": "p3",
+          "left": "maison",
+          "right": "mɛzɔ̃"
+        },
+        {
+          "id": "p4",
+          "left": "tasse",
+          "right": "tas"
+        }
+      ],
+      "explanation_ru": "Следите за u и ou, s и z."
+    },
+    {
+      "id": "a2-m10-l8-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Rez-de-chaussée это этаж на уровне улицы.",
+      "answer": true,
+      "explanation_ru": "Этаж ноль."
+    },
+    {
+      "id": "a2-m10-l8-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Poison и poisson значат одно и то же.",
+      "answer": false,
+      "explanation_ru": "Яд и рыба."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m10-l8-q011",
+      "a2-m10-l8-q012",
+      "a2-m10-l8-q013",
+      "a2-m10-l8-q014",
+      "a2-m10-l8-q015",
+      "a2-m10-l8-q016",
+      "a2-m10-l8-q017",
+      "a2-m10-l8-q018",
+      "a2-m10-l8-q019",
+      "a2-m10-l8-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m10-l8-q031",
+          "a2-m10-l8-q032",
+          "a2-m10-l8-q033",
+          "a2-m10-l8-q034",
+          "a2-m10-l8-q035",
+          "a2-m10-l8-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l8-q037",
+          "a2-m10-l8-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l8-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l8-q040",
+          "a2-m10-l8-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

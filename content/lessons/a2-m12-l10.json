@@ -1,0 +1,2476 @@
+{
+  "schema_version": 1,
+  "id": "a2-m12-l10",
+  "title_ru": "Как я учу язык",
+  "title_fr": "Comment j'apprends",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m12-l10-s01",
+        "translation_ru": "Я учу французский год и нашла свой способ.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "apprends",
+            "lemma_ids": [
+              "apprendre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "учу"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "français",
+            "lemma_ids": [
+              "français-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "французский язык"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "an",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "год",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "trouvé",
+            "lemma_ids": [
+              "trouver-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "нашла"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": "méthode",
+            "lemma_ids": [
+              "méthode-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "метод",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s01-t11",
+              "s01-t12"
+            ],
+            "lemma_ids": [
+              "trouver-verb"
+            ],
+            "gloss_ru": "нашла"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l10/s01.mp3"
+      },
+      {
+        "id": "a2-m12-l10-s02",
+        "translation_ru": "Каждое утро я слушаю подкаст, пока готовлю.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Chaque",
+            "lemma_ids": [
+              "chaque-det"
+            ],
+            "gloss_ru": "каждый"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "écoute",
+            "lemma_ids": [
+              "écouter-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "слушаю"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "podcast",
+            "lemma_ids": [
+              "podcast-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "подкаст"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "когда"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "cuisinant",
+            "lemma_ids": [
+              "cuisiner-verb"
+            ],
+            "form_ru": "gérondif (деепричастие)",
+            "gloss_ru": "готовя (еду)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "En cuisinant: «готовя». Два дела делаются одновременно.",
+        "audio": "audio/dialogues/a2-m12-l10/s02.mp3"
+      },
+      {
+        "id": "a2-m12-l10-s03",
+        "translation_ru": "Новые слова я пишу на карточках, всегда с целой фразой.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "écris",
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "пишу"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "nouveaux",
+            "lemma_ids": [
+              "nouveau-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "новые"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "mots",
+            "lemma_ids": [
+              "mot-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "слова"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "cartes",
+            "lemma_ids": [
+              "carte-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "карточки",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "toujours",
+            "lemma_ids": [
+              "toujours-adv"
+            ],
+            "gloss_ru": "всегда"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": "phrase",
+            "lemma_ids": [
+              "phrase-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "фраза",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Слово с фразой запоминается лучше, чем слово с переводом.",
+        "audio": "audio/dialogues/a2-m12-l10/s03.mp3"
+      },
+      {
+        "id": "a2-m12-l10-s04",
+        "translation_ru": "Я повторяю вслух, чтобы улучшить произношение.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "répète",
+            "lemma_ids": [
+              "répéter-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "повторяю"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "voix",
+            "lemma_ids": [
+              "voix-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "голос"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "haute",
+            "lemma_ids": [
+              "haut-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "высокая"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "améliorer",
+            "lemma_ids": [
+              "améliorer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "улучшать"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "prononciation",
+            "lemma_ids": [
+              "prononciation-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "произношение",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t3",
+              "s04-t4",
+              "s04-t5"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "voix-noun",
+              "haut-adj"
+            ],
+            "gloss_ru": "вслух"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l10/s04.mp3"
+      },
+      {
+        "id": "a2-m12-l10-s05",
+        "translation_ru": "Я ещё делаю ошибки, но больше не боюсь говорить.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "fais",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "делаю"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "encore",
+            "lemma_ids": [
+              "encore-adv"
+            ],
+            "gloss_ru": "ещё"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "fautes",
+            "lemma_ids": [
+              "faute-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ошибки",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "больше"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "peur",
+            "lemma_ids": [
+              "peur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "страх"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "parler",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "говорить",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t9",
+              "s05-t10",
+              "s05-t11",
+              "s05-t12"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "avoir-verb",
+              "plus-adv",
+              "peur-noun"
+            ],
+            "gloss_ru": "больше не страшно"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l10/s05.mp3"
+      },
+      {
+        "id": "a2-m12-l10-s06",
+        "translation_ru": "Пятнадцать минут в день лучше, чем два часа в воскресенье.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Quinze",
+            "lemma_ids": [
+              "quinze-num"
+            ],
+            "gloss_ru": "пятнадцать"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "minutes",
+            "lemma_ids": [
+              "minute-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "минуты"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "jour",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "mieux",
+            "lemma_ids": [
+              "mieux-adv"
+            ],
+            "gloss_ru": "лучше"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "dimanche",
+            "lemma_ids": [
+              "dimanche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "воскресенье",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t6",
+              "s06-t7"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l10/s06.mp3"
+      },
+      {
+        "id": "a2-m12-l10-s07",
+        "translation_ru": "Когда забываю слово, я объясняю его иначе.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Quand",
+            "lemma_ids": [
+              "quand-adv"
+            ],
+            "gloss_ru": "когда"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "oublie",
+            "lemma_ids": [
+              "oublier-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "забываю"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "mot",
+            "lemma_ids": [
+              "mot-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "слово",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его, её",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "explique",
+            "lemma_ids": [
+              "expliquer-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "объясняю"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "autrement",
+            "lemma_ids": [],
+            "gloss_ru": "иначе",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l10/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "apprendre-verb",
+        "example_fr": "Essaie d'apprendre des phrases par cœur.",
+        "example_ru": "Попробуй учить наизусть целые фразы.",
+        "example_audio": "audio/dialogues/a2-m12-l10/ex-apprendre-verb.mp3"
+      },
+      {
+        "lemma_id": "retenir-verb",
+        "example_fr": "J'ai du mal à la retenir.",
+        "example_ru": "Мне трудно её запомнить.",
+        "example_audio": "audio/dialogues/a2-m12-l10/ex-retenir-verb.mp3"
+      },
+      {
+        "lemma_id": "oublier-verb",
+        "example_fr": "Quand j'oublie un mot, je l'explique autrement.",
+        "example_ru": "Когда забываю слово, я объясняю его иначе.",
+        "example_audio": "audio/dialogues/a2-m12-l10/ex-oublier-verb.mp3"
+      },
+      {
+        "lemma_id": "prononcer-verb",
+        "example_fr": "Comment prononcer ce mot ?",
+        "example_ru": "Как произнести это слово?",
+        "example_audio": "audio/dialogues/a2-m12-l10/ex-prononcer-verb.mp3"
+      },
+      {
+        "lemma_id": "prononciation-noun",
+        "example_fr": "Je répète à voix haute pour améliorer ma prononciation.",
+        "example_ru": "Я повторяю вслух, чтобы улучшить произношение.",
+        "example_audio": "audio/dialogues/a2-m12-l10/ex-prononciation-noun.mp3"
+      },
+      {
+        "lemma_id": "vocabulaire-noun",
+        "example_fr": "Je révise mon vocabulaire.",
+        "example_ru": "Я повторяю слова.",
+        "example_audio": "audio/dialogues/a2-m12-l10/ex-vocabulaire-noun.mp3"
+      },
+      {
+        "lemma_id": "exercice-noun",
+        "example_fr": "Si un exercice fait mal, arrêtez-vous tout de suite.",
+        "example_ru": "Если от упражнения больно, сразу остановитесь.",
+        "example_audio": "audio/dialogues/a2-m12-l10/ex-exercice-noun.mp3"
+      },
+      {
+        "lemma_id": "faute-noun",
+        "example_fr": "Tu peux me corriger quand je fais une faute ?",
+        "example_ru": "Можешь исправлять меня, когда я ошибаюсь?",
+        "example_audio": "audio/dialogues/a2-m12-l10/ex-faute-noun.mp3"
+      },
+      {
+        "lemma_id": "progrès-noun",
+        "example_fr": "Tu as fait des progrès !",
+        "example_ru": "Ты сделал успехи!",
+        "example_audio": "audio/dialogues/a2-m12-l10/ex-progres-noun.mp3"
+      },
+      {
+        "lemma_id": "à-voix-haute-adv",
+        "example_fr": "Lisez le texte à voix haute.",
+        "example_ru": "Прочитайте текст вслух.",
+        "example_audio": "audio/dialogues/a2-m12-l10/ex-a-voix-haute-adv.mp3"
+      },
+      {
+        "lemma_id": "par-cœur-adv",
+        "example_fr": "Un jour, il m'a punie : j'ai appris un poème par cœur.",
+        "example_ru": "Однажды он меня наказал: я выучила стихотворение наизусть.",
+        "example_audio": "audio/dialogues/a2-m12-l10/ex-par-coeur-adv.mp3"
+      },
+      {
+        "lemma_id": "régulièrement-adv",
+        "example_fr": "Il faut suivre le traitement régulièrement pendant sept jours.",
+        "example_ru": "Лечение нужно соблюдать регулярно в течение семи дней.",
+        "example_audio": "audio/dialogues/a2-m12-l10/ex-regulierement-adv.mp3"
+      },
+      {
+        "lemma_id": "corriger-verb",
+        "example_fr": "Tu peux me corriger quand je fais une faute ?",
+        "example_ru": "Можешь исправлять меня, когда я ошибаюсь?",
+        "example_audio": "audio/dialogues/a2-m12-l10/ex-corriger-verb.mp3"
+      },
+      {
+        "lemma_id": "traduire-verb",
+        "example_fr": "Pouvez-vous traduire cette phrase ?",
+        "example_ru": "Можете перевести эту фразу?",
+        "example_audio": "audio/dialogues/a2-m12-l10/ex-traduire-verb.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m12-l10-g01",
+        "title_ru": "Два дела сразу: en + -ant",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "écouter",
+                "en écoutant",
+                "слушая"
+              ],
+              [
+                "parler",
+                "en parlant",
+                "разговаривая"
+              ],
+              [
+                "lire",
+                "en lisant",
+                "читая"
+              ],
+              [
+                "faire",
+                "en faisant",
+                "делая"
+              ]
+            ]
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "J'apprends en lisant.",
+                "ru": "Я учусь, читая."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Как образовать: форма с nous без -ons, плюс -ant. Nous lisons, en lisant."
+          }
+        ]
+      },
+      {
+        "id": "a2-m12-l10-g02",
+        "title_ru": "Трудно, легко, получается",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "J'ai du mal à retenir.",
+                "ru": "Мне трудно запоминать."
+              },
+              {
+                "fr": "J'arrive à comprendre.",
+                "ru": "Мне удаётся понимать."
+              },
+              {
+                "fr": "Je n'arrive pas à prononcer ce mot.",
+                "ru": "У меня не получается произнести это слово."
+              },
+              {
+                "fr": "C'est facile à lire.",
+                "ru": "Это легко читать."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Arriver à + глагол значит «удаваться», а не «приезжать»."
+          }
+        ]
+      },
+      {
+        "id": "a2-m12-l10-g03",
+        "title_ru": "Посоветовать, как учиться",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Essaie de parler plus souvent.",
+                "ru": "Попробуй говорить чаще."
+              },
+              {
+                "fr": "Tu devrais écouter des chansons.",
+                "ru": "Тебе стоило бы слушать песни."
+              },
+              {
+                "fr": "N'aie pas peur des fautes.",
+                "ru": "Не бойся ошибок."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Советы подруги",
+    "lines": [
+      {
+        "id": "a2-m12-l10-d01",
+        "translation_ru": "Данило, твой французский стал гораздо лучше! Как тебе это удаётся?",
+        "speaker": "Софи",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Danylo",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "ton",
+            "lemma_ids": [
+              "ton-det"
+            ],
+            "gloss_ru": "твой"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "français",
+            "lemma_ids": [
+              "français-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "французский язык"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "гораздо"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "meilleur",
+            "lemma_ids": [
+              "meilleur-adj"
+            ],
+            "gloss_ru": "лучший"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "Comment",
+            "lemma_ids": [
+              "comment-adv"
+            ],
+            "gloss_ru": "как"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "fais",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "делаешь"
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l10/d01.mp3"
+      },
+      {
+        "id": "a2-m12-l10-d02",
+        "translation_ru": "Смотрю сериалы с французскими субтитрами.",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "regarde",
+            "lemma_ids": [
+              "regarder-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "смотрю"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "séries",
+            "lemma_ids": [
+              "série-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "сериалы"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "sous-titres",
+            "lemma_ids": [
+              "sous-titre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "субтитры"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "français",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "французский",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l10/d02.mp3"
+      },
+      {
+        "id": "a2-m12-l10-d03",
+        "translation_ru": "Хорошая идея! А грамматика?",
+        "speaker": "Софи",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "idée",
+            "lemma_ids": [
+              "idée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "идея"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "grammaire",
+            "lemma_ids": [],
+            "gloss_ru": "грамматика"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l10/d03.mp3"
+      },
+      {
+        "id": "a2-m12-l10-d04",
+        "translation_ru": "Мне трудно её запомнить.",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "mal",
+            "lemma_ids": [
+              "mal-adv"
+            ],
+            "gloss_ru": "плохо"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "la",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "её"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "retenir",
+            "lemma_ids": [
+              "retenir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "запоминать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t2",
+              "d04-t3",
+              "d04-t4"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "de-prep",
+              "le-det",
+              "mal-adv"
+            ],
+            "gloss_ru": "мне трудно"
+          }
+        ],
+        "note_ru": "Avoir du mal à + глагол: «с трудом что-то делать».",
+        "audio": "audio/dialogues/a2-m12-l10/d04.mp3"
+      },
+      {
+        "id": "a2-m12-l10-d05",
+        "translation_ru": "Попробуй учить наизусть целые фразы.",
+        "speaker": "Софи",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Essaie",
+            "lemma_ids": [
+              "essayer-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "попробуй"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "apprendre",
+            "lemma_ids": [
+              "apprendre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "учить"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "phrases",
+            "lemma_ids": [
+              "phrase-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "фразы"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "cœur",
+            "lemma_ids": [
+              "cœur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сердце",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t6",
+              "d05-t7"
+            ],
+            "lemma_ids": [
+              "par-prep",
+              "cœur-noun"
+            ],
+            "gloss_ru": "наизусть"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l10/d05.mp3"
+      },
+      {
+        "id": "a2-m12-l10-d06",
+        "translation_ru": "Да, и ещё я мог бы чаще разговаривать с соседями.",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "pourrais",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "мог бы"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "parler",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "говорить"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "souvent",
+            "lemma_ids": [
+              "souvent-adv"
+            ],
+            "gloss_ru": "часто"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "voisins",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "соседи",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l10/d06.mp3"
+      },
+      {
+        "id": "a2-m12-l10-d07",
+        "translation_ru": "Лучше всего учишься, когда говоришь!",
+        "speaker": "Софи",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "(способ)"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "parlant",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "gérondif (деепричастие)",
+            "gloss_ru": "говоря"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "apprend",
+            "lemma_ids": [
+              "apprendre-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "учит"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "mieux",
+            "lemma_ids": [
+              "mieux-adv"
+            ],
+            "gloss_ru": "лучше"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t1",
+              "d07-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "C'est en … qu'on: выделяем способ.",
+        "audio": "audio/dialogues/a2-m12-l10/d07.mp3"
+      },
+      {
+        "id": "a2-m12-l10-d08",
+        "translation_ru": "Можешь исправлять меня, когда я ошибаюсь?",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "peux",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "можешь"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "corriger",
+            "lemma_ids": [
+              "corriger-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "исправлять"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "quand",
+            "lemma_ids": [
+              "quand-adv"
+            ],
+            "gloss_ru": "когда"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "fais",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "делаю"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "faute",
+            "lemma_ids": [
+              "faute-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ошибка"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l10/d08.mp3"
+      },
+      {
+        "id": "a2-m12-l10-d09",
+        "translation_ru": "С удовольствием, но только грубые ошибки!",
+        "speaker": "Софи",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "Avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "plaisir",
+            "lemma_ids": [
+              "plaisir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "удовольствие",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "seulement",
+            "lemma_ids": [
+              "seulement-adv"
+            ],
+            "gloss_ru": "только"
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "grosses",
+            "lemma_ids": [
+              "gros-adj"
+            ],
+            "form_ru": "женский род, множественное число",
+            "gloss_ru": "грубые"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "fautes",
+            "lemma_ids": [
+              "faute-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ошибки"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l10/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m12-l10-q001",
+      "a2-m12-l10-q002",
+      "a2-m12-l10-q003",
+      "a2-m12-l10-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m12-l10-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что смотрит Данило?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сериалы с французскими субтитрами"
+        },
+        {
+          "id": "b",
+          "text": "Новости"
+        },
+        {
+          "id": "c",
+          "text": "Фильмы с переводом"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Des séries avec des sous-titres français. »"
+    },
+    {
+      "id": "a2-m12-l10-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что ему даётся трудно?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Грамматика"
+        },
+        {
+          "id": "b",
+          "text": "Произношение"
+        },
+        {
+          "id": "c",
+          "text": "Чтение"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'ai du mal à la retenir. »"
+    },
+    {
+      "id": "a2-m12-l10-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что советует Софи?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Учить фразы наизусть"
+        },
+        {
+          "id": "b",
+          "text": "Бросить грамматику"
+        },
+        {
+          "id": "c",
+          "text": "Купить словарь"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Apprendre des phrases par cœur. »"
+    },
+    {
+      "id": "a2-m12-l10-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Софи будет исправлять каждую ошибку.",
+      "answer": false,
+      "explanation_ru": "« Seulement les grosses fautes. »"
+    },
+    {
+      "id": "a2-m12-l10-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'apprends ___ écoutant des chansons.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "par"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "En + -ant: одновременно или способ."
+    },
+    {
+      "id": "a2-m12-l10-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Образуйте от lire:",
+      "prompt_fr": "en ___",
+      "options": [
+        {
+          "id": "a",
+          "text": "lisant"
+        },
+        {
+          "id": "b",
+          "text": "lirant"
+        },
+        {
+          "id": "c",
+          "text": "lant"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous lisons, en lisant."
+    },
+    {
+      "id": "a2-m12-l10-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai du mal ___ retenir ce mot.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "pour"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Avoir du mal à."
+    },
+    {
+      "id": "a2-m12-l10-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Je n'arrive pas à prononcer » значит…",
+      "options": [
+        {
+          "id": "a",
+          "text": "Не получается произнести"
+        },
+        {
+          "id": "b",
+          "text": "Не приеду произносить"
+        },
+        {
+          "id": "c",
+          "text": "Не хочу произносить"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Arriver à: удаваться."
+    },
+    {
+      "id": "a2-m12-l10-q015",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la faute",
+          "right": "ошибка"
+        },
+        {
+          "id": "p2",
+          "left": "retenir",
+          "right": "запоминать"
+        },
+        {
+          "id": "p3",
+          "left": "traduire",
+          "right": "переводить"
+        },
+        {
+          "id": "p4",
+          "left": "à voix haute",
+          "right": "вслух"
+        },
+        {
+          "id": "p5",
+          "left": "par cœur",
+          "right": "наизусть"
+        }
+      ],
+      "explanation_ru": "Par cœur буквально «сердцем»."
+    },
+    {
+      "id": "a2-m12-l10-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "En {1} avec mes voisins, je fais des {2}.",
+      "text_ru": "Разговаривая с соседями, я делаю успехи.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "parlant"
+        },
+        {
+          "id": "b",
+          "text": "progrès"
+        },
+        {
+          "id": "c",
+          "text": "parler"
+        },
+        {
+          "id": "d",
+          "text": "fautes"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Faire des progrès."
+    },
+    {
+      "id": "a2-m12-l10-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Essaie {1} écouter et de {2} à voix haute.",
+      "text_ru": "Попробуй слушать и повторять вслух.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "d'"
+        },
+        {
+          "id": "b",
+          "text": "répéter"
+        },
+        {
+          "id": "c",
+          "text": "à"
+        },
+        {
+          "id": "d",
+          "text": "répète"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Essayer de + инфинитив."
+    },
+    {
+      "id": "a2-m12-l10-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je n'ai plus peur ___ parler.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "pour"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Avoir peur de."
+    },
+    {
+      "id": "a2-m12-l10-q019",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Слово лучше учить вместе с целой фразой.",
+      "answer": true,
+      "explanation_ru": "Так сразу видно, как оно работает."
+    },
+    {
+      "id": "a2-m12-l10-q020",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините глагол с формой.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "parler",
+          "right": "en parlant"
+        },
+        {
+          "id": "p2",
+          "left": "faire",
+          "right": "en faisant"
+        },
+        {
+          "id": "p3",
+          "left": "lire",
+          "right": "en lisant"
+        },
+        {
+          "id": "p4",
+          "left": "écouter",
+          "right": "en écoutant"
+        }
+      ],
+      "explanation_ru": "От формы nous."
+    },
+    {
+      "id": "a2-m12-l10-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est en ___ qu'on apprend.",
+      "options": [
+        {
+          "id": "a",
+          "text": "parlant"
+        },
+        {
+          "id": "b",
+          "text": "parler"
+        },
+        {
+          "id": "c",
+          "text": "parlé"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "En + -ant."
+    },
+    {
+      "id": "a2-m12-l10-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mon français est ___ qu'avant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "meilleur"
+        },
+        {
+          "id": "b",
+          "text": "mieux"
+        },
+        {
+          "id": "c",
+          "text": "plus bon"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Существительное: meilleur."
+    },
+    {
+      "id": "a2-m12-l10-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je parle ___ qu'avant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mieux"
+        },
+        {
+          "id": "b",
+          "text": "meilleur"
+        },
+        {
+          "id": "c",
+          "text": "plus bien"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Глагол: mieux."
+    },
+    {
+      "id": "a2-m12-l10-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Мне удаётся понимать новости.",
+      "options": [
+        {
+          "id": "a",
+          "text": "J'arrive à comprendre les nouvelles."
+        },
+        {
+          "id": "b",
+          "text": "J'arrive comprendre les nouvelles."
+        },
+        {
+          "id": "c",
+          "text": "Je viens comprendre les nouvelles."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Arriver à."
+    },
+    {
+      "id": "a2-m12-l10-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "N'aie pas peur des ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fautes"
+        },
+        {
+          "id": "b",
+          "text": "progrès"
+        },
+        {
+          "id": "c",
+          "text": "conseils"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Faute: ошибка."
+    },
+    {
+      "id": "a2-m12-l10-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Регулярно:",
+      "options": [
+        {
+          "id": "a",
+          "text": "régulièrement"
+        },
+        {
+          "id": "b",
+          "text": "rarement"
+        },
+        {
+          "id": "c",
+          "text": "rapidement"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ключ к языку."
+    },
+    {
+      "id": "a2-m12-l10-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Quinze minutes {1} jour, c'est {2} que deux heures le dimanche.",
+      "text_ru": "Пятнадцать минут в день лучше, чем два часа в воскресенье.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "par"
+        },
+        {
+          "id": "b",
+          "text": "mieux"
+        },
+        {
+          "id": "c",
+          "text": "en"
+        },
+        {
+          "id": "d",
+          "text": "meilleur"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "C'est mieux."
+    },
+    {
+      "id": "a2-m12-l10-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Tu {1} parler plus {2}.",
+      "text_ru": "Тебе стоило бы говорить чаще.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "devrais"
+        },
+        {
+          "id": "b",
+          "text": "souvent"
+        },
+        {
+          "id": "c",
+          "text": "dois à"
+        },
+        {
+          "id": "d",
+          "text": "rarement"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Совет: tu devrais."
+    },
+    {
+      "id": "a2-m12-l10-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините способ и пользу.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "répéter à voix haute",
+          "right": "произношение"
+        },
+        {
+          "id": "p2",
+          "left": "écouter des podcasts",
+          "right": "понимание на слух"
+        },
+        {
+          "id": "p3",
+          "left": "écrire des cartes",
+          "right": "словарный запас"
+        },
+        {
+          "id": "p4",
+          "left": "parler aux voisins",
+          "right": "смелость"
+        }
+      ],
+      "explanation_ru": "Чередуйте разные способы."
+    },
+    {
+      "id": "a2-m12-l10-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« En lirant » правильная форма.",
+      "answer": false,
+      "explanation_ru": "En lisant."
+    },
+    {
+      "id": "a2-m12-l10-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Avoir du mal à » говорит о боли.",
+      "answer": false,
+      "explanation_ru": "О трудности. Боль: avoir mal à la tête."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m12-l10-q011",
+      "a2-m12-l10-q012",
+      "a2-m12-l10-q013",
+      "a2-m12-l10-q014",
+      "a2-m12-l10-q015",
+      "a2-m12-l10-q016",
+      "a2-m12-l10-q017",
+      "a2-m12-l10-q018",
+      "a2-m12-l10-q019",
+      "a2-m12-l10-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m12-l10-q031",
+          "a2-m12-l10-q032",
+          "a2-m12-l10-q033",
+          "a2-m12-l10-q034",
+          "a2-m12-l10-q035",
+          "a2-m12-l10-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m12-l10-q037",
+          "a2-m12-l10-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m12-l10-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m12-l10-q040",
+          "a2-m12-l10-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

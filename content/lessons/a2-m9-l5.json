@@ -1,0 +1,2675 @@
+{
+  "schema_version": 1,
+  "id": "a2-m9-l5",
+  "title_ru": "Звонок в клинику",
+  "title_fr": "Au téléphone avec la clinique",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m9-l5-s01",
+        "translation_ru": "Уже два дня у Тараса температура, и он кашляет.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "jours",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дни",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "Taras",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(немного)"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "fièvre",
+            "lemma_ids": [
+              "fièvre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "температура"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "tousse",
+            "lemma_ids": [
+              "tousser-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "кашляет",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "«У меня температура»: j'ai de la fièvre. Просто « j'ai une température » врач поймёт, но так почти не говорят.",
+        "audio": "audio/dialogues/a2-m9-l5/s01.mp3"
+      },
+      {
+        "id": "a2-m9-l5-s02",
+        "translation_ru": "Он позвонил своему врачу, чтобы записаться.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "appelé",
+            "lemma_ids": [
+              "appeler-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "позвонил"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "médecin",
+            "lemma_ids": [
+              "médecin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "врач"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "généraliste",
+            "lemma_ids": [
+              "généraliste-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "врач общей практики"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "prendre",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "брать"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "rendez-vous",
+            "lemma_ids": [
+              "rendez-vous-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "встреча",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t8",
+              "s02-t9"
+            ],
+            "lemma_ids": [
+              "prendre-verb",
+              "rendez-vous-noun"
+            ],
+            "gloss_ru": "записаться"
+          },
+          {
+            "unit_id": "s02-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s02-t2",
+              "s02-t3"
+            ],
+            "lemma_ids": [
+              "appeler-verb"
+            ],
+            "gloss_ru": "позвонил"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l5/s02.mp3"
+      },
+      {
+        "id": "a2-m9-l5-s03",
+        "translation_ru": "Секретарь спросила о симптомах и дате рождения.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "secrétaire",
+            "lemma_ids": [
+              "secrétaire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "секретарь"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "demandé",
+            "lemma_ids": [
+              "demander-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "спросила"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "ses",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "symptômes",
+            "lemma_ids": [
+              "symptôme-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "симптомы"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "sa",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "date",
+            "lemma_ids": [
+              "date-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дата"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "naissance",
+            "lemma_ids": [
+              "naissance-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рождение",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s03-t4",
+              "s03-t5"
+            ],
+            "lemma_ids": [
+              "demander-verb"
+            ],
+            "gloss_ru": "спросил"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l5/s03.mp3"
+      },
+      {
+        "id": "a2-m9-l5-s04",
+        "translation_ru": "Доктор был занят, но его замещал другой врач.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "docteur",
+            "lemma_ids": [
+              "docteur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "доктор"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "был"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "disponible",
+            "lemma_ids": [
+              "disponible-adj"
+            ],
+            "gloss_ru": "свободный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "autre",
+            "lemma_ids": [
+              "autre-adj"
+            ],
+            "gloss_ru": "другой"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "médecin",
+            "lemma_ids": [
+              "médecin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "врач"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "le",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "remplaçait",
+            "lemma_ids": [
+              "remplacer-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "заменял",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t3",
+              "s04-t4",
+              "s04-t5",
+              "s04-t6"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "être-verb",
+              "pas-particle",
+              "disponible-adj"
+            ],
+            "gloss_ru": "был занят"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l5/s04.mp3"
+      },
+      {
+        "id": "a2-m9-l5-s05",
+        "translation_ru": "На приём нужно принести карту медстраховки.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "consultation",
+            "lemma_ids": [
+              "consultation-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "приём",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "apporter",
+            "lemma_ids": [
+              "apporter-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "приносить"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "sa",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "carte",
+            "lemma_ids": [
+              "carte-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "карта"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "vitale",
+            "lemma_ids": [],
+            "gloss_ru": "медицинская",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t9",
+              "s05-t10"
+            ],
+            "lemma_ids": [
+              "carte-noun"
+            ],
+            "gloss_ru": "карта медстраховки"
+          },
+          {
+            "unit_id": "s05-u2",
+            "type": "expression",
+            "token_ids": [
+              "s05-t5",
+              "s05-t6"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "note_ru": "Carte vitale: зелёная карточка, по ней страховка возвращает часть денег.",
+        "audio": "audio/dialogues/a2-m9-l5/s05.mp3"
+      },
+      {
+        "id": "a2-m9-l5-s06",
+        "translation_ru": "Если вы не можете прийти, запись нужно отменить.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Si",
+            "lemma_ids": [
+              "si-conj"
+            ],
+            "gloss_ru": "если"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "pouvez",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "можете"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "venir",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "приезжать",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "annuler",
+            "lemma_ids": [
+              "annuler-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "отменять"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "rendez-vous",
+            "lemma_ids": [
+              "rendez-vous-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "запись",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t8",
+              "s06-t9"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          },
+          {
+            "unit_id": "s06-u2",
+            "type": "negation",
+            "token_ids": [
+              "s06-t3",
+              "s06-t4",
+              "s06-t5"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "pouvoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не можете"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l5/s06.mp3"
+      },
+      {
+        "id": "a2-m9-l5-s07",
+        "translation_ru": "В экстренном случае звоните 15.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "cas",
+            "lemma_ids": [
+              "cas-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "случай"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "urgence",
+            "lemma_ids": [
+              "urgence-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "срочный случай",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "appelez",
+            "lemma_ids": [
+              "appeler-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "звоните"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "quinze",
+            "lemma_ids": [
+              "quinze-num"
+            ],
+            "gloss_ru": "пятнадцать",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "15: скорая, 17: полиция, 18: пожарные, 112: единый номер.",
+        "audio": "audio/dialogues/a2-m9-l5/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "fièvre-noun",
+        "example_fr": "Depuis deux jours, Taras a de la fièvre et il tousse.",
+        "example_ru": "Уже два дня у Тараса температура, и он кашляет.",
+        "example_audio": "audio/dialogues/a2-m9-l5/ex-fievre-noun.mp3"
+      },
+      {
+        "lemma_id": "toux-noun",
+        "example_fr": "Pour la toux, prenez une cuillère de sirop avant de dormir.",
+        "example_ru": "От кашля принимайте ложку сиропа перед сном.",
+        "example_audio": "audio/dialogues/a2-m9-l5/ex-toux-noun.mp3"
+      },
+      {
+        "lemma_id": "tousser-verb",
+        "example_fr": "Depuis deux jours, Taras a de la fièvre et il tousse.",
+        "example_ru": "Уже два дня у Тараса температура, и он кашляет.",
+        "example_audio": "audio/dialogues/a2-m9-l5/ex-tousser-verb.mp3"
+      },
+      {
+        "lemma_id": "douleur-noun",
+        "example_fr": "C'est une petite douleur.",
+        "example_ru": "Это небольшая боль.",
+        "example_audio": "audio/dialogues/a2-m9-l5/ex-douleur-noun.mp3"
+      },
+      {
+        "lemma_id": "symptôme-noun",
+        "example_fr": "La secrétaire lui a demandé ses symptômes et sa date de naissance.",
+        "example_ru": "Секретарь спросила о симптомах и дате рождения.",
+        "example_audio": "audio/dialogues/a2-m9-l5/ex-symptome-noun.mp3"
+      },
+      {
+        "lemma_id": "rendez-vous-noun",
+        "example_fr": "Je voudrais un rendez-vous, c'est urgent.",
+        "example_ru": "Я хотел бы записаться, это срочно.",
+        "example_audio": "audio/dialogues/a2-m9-l5/ex-rendez-vous-noun.mp3"
+      },
+      {
+        "lemma_id": "secrétaire-noun",
+        "example_fr": "La secrétaire lui a demandé ses symptômes et sa date de naissance.",
+        "example_ru": "Секретарь спросила о симптомах и дате рождения.",
+        "example_audio": "audio/dialogues/a2-m9-l5/ex-secretaire-noun.mp3"
+      },
+      {
+        "lemma_id": "urgent-adj",
+        "example_fr": "Je voudrais un rendez-vous, c'est urgent.",
+        "example_ru": "Я хотел бы записаться, это срочно.",
+        "example_audio": "audio/dialogues/a2-m9-l5/ex-urgent-adj.mp3"
+      },
+      {
+        "lemma_id": "consultation-noun",
+        "example_fr": "Pour la consultation, il faut apporter sa carte vitale.",
+        "example_ru": "На приём нужно принести карту медстраховки.",
+        "example_audio": "audio/dialogues/a2-m9-l5/ex-consultation-noun.mp3"
+      },
+      {
+        "lemma_id": "carte-vitale-noun",
+        "example_fr": "N'oubliez pas votre carte vitale !",
+        "example_ru": "Не забудьте карту медстраховки!",
+        "example_audio": "audio/dialogues/a2-m9-l5/ex-carte-vitale-noun.mp3"
+      },
+      {
+        "lemma_id": "patient-noun",
+        "example_fr": "Le patient attend le médecin.",
+        "example_ru": "Пациент ждёт врача.",
+        "example_audio": "audio/dialogues/a2-m9-l5/ex-patient-noun.mp3"
+      },
+      {
+        "lemma_id": "médecin-noun",
+        "example_fr": "Il a appelé son médecin généraliste pour prendre rendez-vous.",
+        "example_ru": "Он позвонил своему врачу, чтобы записаться.",
+        "example_audio": "audio/dialogues/a2-m9-l5/ex-medecin-noun.mp3"
+      },
+      {
+        "lemma_id": "annuler-verb",
+        "example_fr": "Si vous ne pouvez pas venir, il faut annuler le rendez-vous.",
+        "example_ru": "Если вы не можете прийти, запись нужно отменить.",
+        "example_audio": "audio/dialogues/a2-m9-l5/ex-annuler-verb.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m9-l5-g01",
+        "title_ru": "Описать, что беспокоит",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "J'ai de la fièvre.",
+                "ru": "У меня температура."
+              },
+              {
+                "fr": "J'ai mal à la tête.",
+                "ru": "У меня болит голова."
+              },
+              {
+                "fr": "J'ai mal aux dents.",
+                "ru": "У меня болят зубы."
+              },
+              {
+                "fr": "Je tousse beaucoup.",
+                "ru": "Я сильно кашляю."
+              },
+              {
+                "fr": "Je me sens mal.",
+                "ru": "Я плохо себя чувствую."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "В avoir mal части тела с le, la, les, а не с mon: j'ai mal à la gorge."
+          }
+        ]
+      },
+      {
+        "id": "a2-m9-l5-g02",
+        "title_ru": "Oui, non, si",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "Tu as mal ?",
+                "Oui, j'ai mal.",
+                "да"
+              ],
+              [
+                "Tu n'as pas mal ?",
+                "Si, j'ai mal.",
+                "нет, болит"
+              ],
+              [
+                "Tu n'as pas mal ?",
+                "Non, je n'ai pas mal.",
+                "нет, не болит"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Si возражает на «не»: собеседник сказал «не», а вы говорите «ещё как»."
+          }
+        ]
+      },
+      {
+        "id": "a2-m9-l5-g03",
+        "title_ru": "Телефонные формулы",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Ne quittez pas.",
+                "ru": "Не вешайте трубку."
+              },
+              {
+                "fr": "C'est de la part de qui ?",
+                "ru": "Кто его спрашивает?"
+              },
+              {
+                "fr": "Je vous passe le docteur.",
+                "ru": "Соединяю с доктором."
+              },
+              {
+                "fr": "Il est en ligne.",
+                "ru": "Он разговаривает."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Запись к врачу",
+    "lines": [
+      {
+        "id": "a2-m9-l5-d01",
+        "translation_ru": "Кабинет доктора Дюваля, здравствуйте! Не кладите трубку, пожалуйста.",
+        "speaker": "Секретарь",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Cabinet",
+            "lemma_ids": [
+              "cabinet-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кабинет"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "docteur",
+            "lemma_ids": [
+              "docteur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "доктор"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "Duval",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "Ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "quittez",
+            "lemma_ids": [],
+            "gloss_ru": "вешайте трубку"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t13",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d01-t14",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "d01-t15",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t12",
+              "d01-t13",
+              "d01-t14",
+              "d01-t15"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "vous-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          }
+        ],
+        "note_ru": "Ne quittez pas ! По телефону: «не вешайте трубку».",
+        "audio": "audio/dialogues/a2-m9-l5/d01.mp3"
+      },
+      {
+        "id": "a2-m9-l5-d02",
+        "translation_ru": "Здравствуйте, мадам. Я хотел бы записаться, это срочно.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "voudrais",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "хотел бы"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "rendez-vous",
+            "lemma_ids": [
+              "rendez-vous-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "запись",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "urgent",
+            "lemma_ids": [
+              "urgent-adj"
+            ],
+            "gloss_ru": "срочно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t5",
+              "d02-t6"
+            ],
+            "lemma_ids": [
+              "je-pron",
+              "vouloir-verb"
+            ],
+            "gloss_ru": "я хотел бы"
+          },
+          {
+            "unit_id": "d02-u2",
+            "type": "expression",
+            "token_ids": [
+              "d02-t10",
+              "d02-t11"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l5/d02.mp3"
+      },
+      {
+        "id": "a2-m9-l5-d03",
+        "translation_ru": "Что вас беспокоит?",
+        "speaker": "Секретарь",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t1",
+              "d03-t2",
+              "d03-t3",
+              "d03-t4",
+              "d03-t5",
+              "d03-t6"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron",
+              "qui-pron",
+              "ne-particle",
+              "aller-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "что вас беспокоит"
+          }
+        ],
+        "note_ru": "Qu'est-ce qui ne va pas ? Буквально «что не идёт?».",
+        "audio": "audio/dialogues/a2-m9-l5/d03.mp3"
+      },
+      {
+        "id": "a2-m9-l5-d04",
+        "translation_ru": "Со вчерашнего дня температура, и болит горло.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(немного)"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "fièvre",
+            "lemma_ids": [
+              "fièvre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "температура"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "hier",
+            "lemma_ids": [
+              "hier-adv"
+            ],
+            "gloss_ru": "вчера"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "mal",
+            "lemma_ids": [
+              "mal-adv"
+            ],
+            "gloss_ru": "плохо"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": "gorge",
+            "lemma_ids": [
+              "gorge-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "горло",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t10",
+              "d04-t11"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "mal-adv"
+            ],
+            "gloss_ru": "болит"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l5/d04.mp3"
+      },
+      {
+        "id": "a2-m9-l5-d05",
+        "translation_ru": "Доктор свободен завтра в одиннадцать. Вам подходит?",
+        "speaker": "Секретарь",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "docteur",
+            "lemma_ids": [
+              "docteur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "доктор"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "disponible",
+            "lemma_ids": [
+              "disponible-adj"
+            ],
+            "gloss_ru": "свободный"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "demain",
+            "lemma_ids": [
+              "demain-adv"
+            ],
+            "gloss_ru": "завтра"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "onze",
+            "lemma_ids": [
+              "onze-num"
+            ],
+            "gloss_ru": "одиннадцать"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "Ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "подходит"
+          },
+          {
+            "token_id": "d05-t13",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m9-l5/d05.mp3"
+      },
+      {
+        "id": "a2-m9-l5-d06",
+        "translation_ru": "А сегодня ничего нет?",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "avez",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "rien",
+            "lemma_ids": [
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "aujourd'hui",
+            "lemma_ids": [
+              "aujourd-hui-adv"
+            ],
+            "gloss_ru": "сегодня"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t2",
+              "d06-t3",
+              "d06-t4"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "avoir-verb",
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего нет"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l5/d06.mp3"
+      },
+      {
+        "id": "a2-m9-l5-d07",
+        "translation_ru": "Подождите… Есть, в восемнадцать тридцать.",
+        "speaker": "Секретарь",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Attendez",
+            "lemma_ids": [
+              "attendre-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "подождите",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "…",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "Si",
+            "lemma_ids": [
+              "si-conj"
+            ],
+            "gloss_ru": "да (в ответ на «не»)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "dix-huit",
+            "lemma_ids": [
+              "dix-num",
+              "huit-num"
+            ],
+            "gloss_ru": "восемнадцать"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "trente",
+            "lemma_ids": [
+              "trente-num"
+            ],
+            "gloss_ru": "тридцать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Si, а не oui: ответ «да» на вопрос с отрицанием.",
+        "audio": "audio/dialogues/a2-m9-l5/d07.mp3"
+      },
+      {
+        "id": "a2-m9-l5-d08",
+        "translation_ru": "Отлично. Меня зовут Тарас Марченко.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "parfait",
+            "lemma_ids": [
+              "parfait-adj"
+            ],
+            "gloss_ru": "прекрасный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "зовут"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "Taras",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "Marchenko",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t1",
+              "d08-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          },
+          {
+            "unit_id": "d08-u2",
+            "type": "reflexive",
+            "token_ids": [
+              "d08-t6",
+              "d08-t7"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l5/d08.mp3"
+      },
+      {
+        "id": "a2-m9-l5-d09",
+        "translation_ru": "Записала. Не забудьте карту медстраховки!",
+        "speaker": "Секретарь",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": "noté",
+            "lemma_ids": [
+              "noter-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "записано",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "N'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "oubliez",
+            "lemma_ids": [
+              "oublier-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "забудьте"
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "carte",
+            "lemma_ids": [
+              "carte-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "карта"
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": "vitale",
+            "lemma_ids": [],
+            "gloss_ru": "медицинская"
+          },
+          {
+            "token_id": "d09-t11",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d09-u1",
+            "type": "expression",
+            "token_ids": [
+              "d09-t9",
+              "d09-t10"
+            ],
+            "lemma_ids": [
+              "carte-noun"
+            ],
+            "gloss_ru": "карта медстраховки"
+          },
+          {
+            "unit_id": "d09-u2",
+            "type": "negation",
+            "token_ids": [
+              "d09-t5",
+              "d09-t6",
+              "d09-t7"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "oublier-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не забудьте"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m9-l5/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m9-l5-q001",
+      "a2-m9-l5-q002",
+      "a2-m9-l5-q003",
+      "a2-m9-l5-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m9-l5-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что беспокоит Тараса?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Температура и горло"
+        },
+        {
+          "id": "b",
+          "text": "Зубы"
+        },
+        {
+          "id": "c",
+          "text": "Спина"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'ai de la fièvre et j'ai mal à la gorge. »"
+    },
+    {
+      "id": "a2-m9-l5-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Когда у него приём?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сегодня в 18:30"
+        },
+        {
+          "id": "b",
+          "text": "Завтра в 11:00"
+        },
+        {
+          "id": "c",
+          "text": "Сегодня в 11:00"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Si, à dix-huit heures trente. »"
+    },
+    {
+      "id": "a2-m9-l5-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что нельзя забыть?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Карту медстраховки"
+        },
+        {
+          "id": "b",
+          "text": "Паспорт"
+        },
+        {
+          "id": "c",
+          "text": "Рецепт"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« N'oubliez pas votre carte vitale ! »"
+    },
+    {
+      "id": "a2-m9-l5-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Тарас сам говорит, что это срочно.",
+      "answer": true,
+      "explanation_ru": "« C'est urgent. »"
+    },
+    {
+      "id": "a2-m9-l5-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la fièvre",
+          "right": "температура"
+        },
+        {
+          "id": "p2",
+          "left": "la toux",
+          "right": "кашель"
+        },
+        {
+          "id": "p3",
+          "left": "la douleur",
+          "right": "боль"
+        },
+        {
+          "id": "p4",
+          "left": "l'ordonnance",
+          "right": "рецепт"
+        },
+        {
+          "id": "p5",
+          "left": "la gorge",
+          "right": "горло"
+        }
+      ],
+      "explanation_ru": "La recette тоже «рецепт», но кулинарный."
+    },
+    {
+      "id": "a2-m9-l5-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai mal ___ gorge.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à la"
+        },
+        {
+          "id": "b",
+          "text": "ma"
+        },
+        {
+          "id": "c",
+          "text": "de la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Avoir mal à."
+    },
+    {
+      "id": "a2-m9-l5-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai mal ___ dents.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aux"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "À + les = aux."
+    },
+    {
+      "id": "a2-m9-l5-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Vous n'avez pas de fièvre ? (температура есть)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si, un peu."
+        },
+        {
+          "id": "b",
+          "text": "Oui, un peu."
+        },
+        {
+          "id": "c",
+          "text": "Non, un peu."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "На вопрос с «не»: si."
+    },
+    {
+      "id": "a2-m9-l5-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ne ___ pas, s'il vous plaît.",
+      "options": [
+        {
+          "id": "a",
+          "text": "quittez"
+        },
+        {
+          "id": "b",
+          "text": "quitter"
+        },
+        {
+          "id": "c",
+          "text": "quittes"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ne quittez pas: не вешайте трубку."
+    },
+    {
+      "id": "a2-m9-l5-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'ai {1} la fièvre {2} deux jours.",
+      "text_ru": "У меня уже два дня температура.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "depuis"
+        },
+        {
+          "id": "c",
+          "text": "à"
+        },
+        {
+          "id": "d",
+          "text": "pendant"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ещё продолжается: depuis."
+    },
+    {
+      "id": "a2-m9-l5-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je ne {1} pas venir demain, je voudrais {2} mon rendez-vous.",
+      "text_ru": "Я не могу прийти завтра, хочу отменить запись.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "peux"
+        },
+        {
+          "id": "b",
+          "text": "annuler"
+        },
+        {
+          "id": "c",
+          "text": "peut"
+        },
+        {
+          "id": "d",
+          "text": "appeler"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Annuler: отменить."
+    },
+    {
+      "id": "a2-m9-l5-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какой номер у скорой во Франции?",
+      "options": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "SAMU: 15."
+    },
+    {
+      "id": "a2-m9-l5-q019",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините фразы.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Ne quittez pas.",
+          "right": "Не вешайте трубку."
+        },
+        {
+          "id": "p2",
+          "left": "Ça vous va ?",
+          "right": "Вам подходит?"
+        },
+        {
+          "id": "p3",
+          "left": "C'est noté.",
+          "right": "Записал."
+        },
+        {
+          "id": "p4",
+          "left": "Qu'est-ce qui ne va pas ?",
+          "right": "Что беспокоит?"
+        }
+      ],
+      "explanation_ru": "Их вы услышите от секретаря."
+    },
+    {
+      "id": "a2-m9-l5-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Carte vitale это банковская карта.",
+      "answer": false,
+      "explanation_ru": "Это карта медицинской страховки."
+    },
+    {
+      "id": "a2-m9-l5-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai ___ fièvre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de la"
+        },
+        {
+          "id": "b",
+          "text": "une"
+        },
+        {
+          "id": "c",
+          "text": "la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Avoir de la fièvre."
+    },
+    {
+      "id": "a2-m9-l5-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто заменяет врача: « Un médecin le ___. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "remplace"
+        },
+        {
+          "id": "b",
+          "text": "remplacer"
+        },
+        {
+          "id": "c",
+          "text": "remplaces"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Il remplace."
+    },
+    {
+      "id": "a2-m9-l5-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle tousse ___ lundi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "depuis"
+        },
+        {
+          "id": "b",
+          "text": "il y a"
+        },
+        {
+          "id": "c",
+          "text": "pendant"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С понедельника: depuis."
+    },
+    {
+      "id": "a2-m9-l5-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как попросить запись?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je voudrais un rendez-vous."
+        },
+        {
+          "id": "b",
+          "text": "Je voudrais une recette."
+        },
+        {
+          "id": "c",
+          "text": "Je voudrais un bureau."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Rendez-vous: запись."
+    },
+    {
+      "id": "a2-m9-l5-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Врач пишет…",
+      "options": [
+        {
+          "id": "a",
+          "text": "une ordonnance"
+        },
+        {
+          "id": "b",
+          "text": "une recette"
+        },
+        {
+          "id": "c",
+          "text": "une note"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Рецепт на лекарства: ordonnance."
+    },
+    {
+      "id": "a2-m9-l5-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tu n'es pas malade ? — ___, j'ai mal à la tête.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si"
+        },
+        {
+          "id": "b",
+          "text": "Oui"
+        },
+        {
+          "id": "c",
+          "text": "Non"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Возражаем: si."
+    },
+    {
+      "id": "a2-m9-l5-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il a mal {1} dos et {2} jambes.",
+      "text_ru": "У него болят спина и ноги.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "au"
+        },
+        {
+          "id": "b",
+          "text": "aux"
+        },
+        {
+          "id": "c",
+          "text": "à la"
+        },
+        {
+          "id": "d",
+          "text": "des"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Le dos: au. Les jambes: aux."
+    },
+    {
+      "id": "a2-m9-l5-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "N'{1} pas votre carte et {2} à l'heure.",
+      "text_ru": "Не забудьте карту и приходите вовремя.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "oubliez"
+        },
+        {
+          "id": "b",
+          "text": "venez"
+        },
+        {
+          "id": "c",
+          "text": "oublier"
+        },
+        {
+          "id": "d",
+          "text": "venir"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Повелительное с vous."
+    },
+    {
+      "id": "a2-m9-l5-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините номер со службой.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "15",
+          "right": "скорая"
+        },
+        {
+          "id": "p2",
+          "left": "17",
+          "right": "полиция"
+        },
+        {
+          "id": "p3",
+          "left": "18",
+          "right": "пожарные"
+        },
+        {
+          "id": "p4",
+          "left": "112",
+          "right": "единый номер"
+        }
+      ],
+      "explanation_ru": "112 работает во всей Европе."
+    },
+    {
+      "id": "a2-m9-l5-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« J'ai mal à ma gorge » правильная фраза.",
+      "answer": false,
+      "explanation_ru": "J'ai mal à la gorge."
+    },
+    {
+      "id": "a2-m9-l5-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Annuler un rendez-vous значит «отменить запись».",
+      "answer": true,
+      "explanation_ru": "Лучше предупредить заранее."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m9-l5-q011",
+      "a2-m9-l5-q012",
+      "a2-m9-l5-q013",
+      "a2-m9-l5-q014",
+      "a2-m9-l5-q015",
+      "a2-m9-l5-q016",
+      "a2-m9-l5-q017",
+      "a2-m9-l5-q018",
+      "a2-m9-l5-q019",
+      "a2-m9-l5-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m9-l5-q031",
+          "a2-m9-l5-q032",
+          "a2-m9-l5-q033",
+          "a2-m9-l5-q034",
+          "a2-m9-l5-q035",
+          "a2-m9-l5-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m9-l5-q037",
+          "a2-m9-l5-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m9-l5-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m9-l5-q040",
+          "a2-m9-l5-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

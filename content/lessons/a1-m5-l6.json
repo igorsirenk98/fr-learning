@@ -1,0 +1,2322 @@
+{
+  "schema_version": 1,
+  "id": "a1-m5-l6",
+  "title_ru": "Часы работы и запись",
+  "title_fr": "Ouvert ou fermé ?",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m5-l6-s01",
+        "translation_ru": "Банк открыт со вторника по субботу.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "banque",
+            "lemma_ids": [
+              "banque-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "банк"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "ouverte",
+            "lemma_ids": [
+              "ouvert-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "открытая"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "с",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "mardi",
+            "lemma_ids": [
+              "mardi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вторник"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "по",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "samedi",
+            "lemma_ids": [
+              "samedi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суббота",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Du … au … : «с … по …» для дней.",
+        "audio": "audio/dialogues/a1-m5-l6/s01.mp3"
+      },
+      {
+        "id": "a1-m5-l6-s02",
+        "translation_ru": "Он открывается в девять и закрывается в пять вечера.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "ouvre",
+            "lemma_ids": [
+              "ouvrir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "открывает"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "neuf",
+            "lemma_ids": [
+              "neuf-num"
+            ],
+            "gloss_ru": "девять"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "ferme",
+            "lemma_ids": [
+              "fermer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "закрывает"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "dix-sept",
+            "lemma_ids": [
+              "dix-num",
+              "sept-num"
+            ],
+            "gloss_ru": "семнадцать"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l6/s02.mp3"
+      },
+      {
+        "id": "a1-m5-l6-s03",
+        "translation_ru": "Почта закрыта с двенадцати до двух.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "poste",
+            "lemma_ids": [
+              "poste-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "почта"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "ferme",
+            "lemma_ids": [
+              "fermer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "закрывается"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "entre",
+            "lemma_ids": [
+              "entre-prep"
+            ],
+            "gloss_ru": "между"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "midi",
+            "lemma_ids": [
+              "midi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "полдень"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "quatorze",
+            "lemma_ids": [
+              "quatorze-num"
+            ],
+            "gloss_ru": "четырнадцать"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Обеденный перерыв во многих учреждениях настоящий: дверь закрыта.",
+        "audio": "audio/dialogues/a1-m5-l6/s03.mp3"
+      },
+      {
+        "id": "a1-m5-l6-s04",
+        "translation_ru": "По воскресеньям почти всё закрыто, кроме булочной.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "dimanche",
+            "lemma_ids": [
+              "dimanche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "воскресенье",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "presque",
+            "lemma_ids": [
+              "presque-adv"
+            ],
+            "gloss_ru": "почти"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-pron"
+            ],
+            "gloss_ru": "всё"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "fermé",
+            "lemma_ids": [
+              "fermé-adj"
+            ],
+            "gloss_ru": "закрытый",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "sauf",
+            "lemma_ids": [
+              "sauf-prep"
+            ],
+            "gloss_ru": "кроме"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "boulangerie",
+            "lemma_ids": [
+              "boulangerie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "булочная",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l6/s04.mp3"
+      },
+      {
+        "id": "a1-m5-l6-s05",
+        "translation_ru": "К зубному нужно записываться.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "dentiste",
+            "lemma_ids": [
+              "dentiste-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "зубной врач",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "prendre",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "брать"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "rendez-vous",
+            "lemma_ids": [
+              "rendez-vous-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "встреча",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t7",
+              "s05-t8"
+            ],
+            "lemma_ids": [
+              "prendre-verb",
+              "rendez-vous-noun"
+            ],
+            "gloss_ru": "записаться"
+          },
+          {
+            "unit_id": "s05-u2",
+            "type": "expression",
+            "token_ids": [
+              "s05-t5",
+              "s05-t6"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "note_ru": "Prendre rendez-vous: «записаться», без артикля.",
+        "audio": "audio/dialogues/a1-m5-l6/s05.mp3"
+      },
+      {
+        "id": "a1-m5-l6-s06",
+        "translation_ru": "У Олены запись на четверг, на половину одиннадцатого.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Olena",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "rendez-vous",
+            "lemma_ids": [
+              "rendez-vous-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "встреча"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "jeudi",
+            "lemma_ids": [
+              "jeudi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "четверг",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "demie",
+            "lemma_ids": [
+              "demi-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "половина",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t2",
+              "s06-t3"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "rendez-vous-noun"
+            ],
+            "gloss_ru": "записана"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l6/s06.mp3"
+      },
+      {
+        "id": "a1-m5-l6-s07",
+        "translation_ru": "Аптека открыта допоздна.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "pharmacie",
+            "lemma_ids": [
+              "pharmacie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "аптека"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "ouverte",
+            "lemma_ids": [
+              "ouvert-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "открытая"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "tard",
+            "lemma_ids": [
+              "tard-adv"
+            ],
+            "gloss_ru": "поздно"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l6/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "ouvert-adj",
+        "example_fr": "La pharmacie est ouverte tard le soir.",
+        "example_ru": "Аптека открыта допоздна.",
+        "example_audio": "audio/dialogues/a1-m5-l6/ex-ouvert-adj.mp3"
+      },
+      {
+        "lemma_id": "fermé-adj",
+        "example_fr": "Le dimanche, presque tout est fermé, sauf la boulangerie.",
+        "example_ru": "По воскресеньям почти всё закрыто, кроме булочной.",
+        "example_audio": "audio/dialogues/a1-m5-l6/ex-ferme-adj.mp3"
+      },
+      {
+        "lemma_id": "horaire-noun",
+        "example_fr": "Regardez les horaires.",
+        "example_ru": "Посмотрите расписание.",
+        "example_audio": "audio/dialogues/a1-m5-l6/ex-horaire-noun.mp3"
+      },
+      {
+        "lemma_id": "rendez-vous-noun",
+        "example_fr": "Pour le dentiste, il faut prendre rendez-vous.",
+        "example_ru": "К зубному нужно записываться.",
+        "example_audio": "audio/dialogues/a1-m5-l6/ex-rendez-vous-noun.mp3"
+      },
+      {
+        "lemma_id": "ouvrir-verb",
+        "example_fr": "Elle ouvre à neuf heures et elle ferme à dix-sept heures.",
+        "example_ru": "Он открывается в девять и закрывается в пять вечера.",
+        "example_audio": "audio/dialogues/a1-m5-l6/ex-ouvrir-verb.mp3"
+      },
+      {
+        "lemma_id": "fermer-verb",
+        "example_fr": "La poste ferme entre midi et quatorze heures.",
+        "example_ru": "Почта закрыта с двенадцати до двух.",
+        "example_audio": "audio/dialogues/a1-m5-l6/ex-fermer-verb.mp3"
+      },
+      {
+        "lemma_id": "midi-noun",
+        "example_fr": "La poste ferme entre midi et quatorze heures.",
+        "example_ru": "Почта закрыта с двенадцати до двух.",
+        "example_audio": "audio/dialogues/a1-m5-l6/ex-midi-noun.mp3"
+      },
+      {
+        "lemma_id": "après-midi-noun",
+        "example_fr": "L'après-midi, à quinze heures ?",
+        "example_ru": "После обеда, в три?",
+        "example_audio": "audio/dialogues/a1-m5-l6/ex-apres-midi-noun.mp3"
+      },
+      {
+        "lemma_id": "libre-adj",
+        "example_fr": "« Mais je suis libre dimanche.",
+        "example_ru": "«Но я свободна в воскресенье.",
+        "example_audio": "audio/dialogues/a1-m5-l6/ex-libre-adj.mp3"
+      },
+      {
+        "lemma_id": "coiffeur-noun",
+        "example_fr": "Je vais chez le coiffeur.",
+        "example_ru": "Я иду к парикмахеру.",
+        "example_audio": "audio/dialogues/a1-m5-l6/ex-coiffeur-noun.mp3"
+      },
+      {
+        "lemma_id": "dentiste-noun",
+        "example_fr": "Pour le dentiste, il faut prendre rendez-vous.",
+        "example_ru": "К зубному нужно записываться.",
+        "example_audio": "audio/dialogues/a1-m5-l6/ex-dentiste-noun.mp3"
+      },
+      {
+        "lemma_id": "prendre-verb",
+        "example_fr": "Pour le dentiste, il faut prendre rendez-vous.",
+        "example_ru": "К зубному нужно записываться.",
+        "example_audio": "audio/dialogues/a1-m5-l6/ex-prendre-verb.mp3"
+      },
+      {
+        "lemma_id": "sauf-prep",
+        "example_fr": "Le dimanche, presque tout est fermé, sauf la boulangerie.",
+        "example_ru": "По воскресеньям почти всё закрыто, кроме булочной.",
+        "example_audio": "audio/dialogues/a1-m5-l6/ex-sauf-prep.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m5-l6-g01",
+        "title_ru": "С какого и до какого",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "du … au",
+                "дни",
+                "du lundi au vendredi"
+              ],
+              [
+                "de … à",
+                "часы",
+                "de neuf heures à midi"
+              ],
+              [
+                "entre … et",
+                "между",
+                "entre midi et deux heures"
+              ],
+              [
+                "jusqu'à",
+                "до",
+                "jusqu'à dix-neuf heures"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Midi и minuit без слова heures: de huit heures à midi."
+          }
+        ]
+      },
+      {
+        "id": "a1-m5-l6-g02",
+        "title_ru": "15 heures или 3 heures?",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "В расписаниях и по телефону пользуются 24 часами: quinze heures. В разговоре с друзьями чаще trois heures."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "9 h 30",
+                "ru": "neuf heures trente"
+              },
+              {
+                "fr": "14 h",
+                "ru": "quatorze heures"
+              },
+              {
+                "fr": "18 h 15",
+                "ru": "dix-huit heures quinze"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "С 24-часовым временем не говорят et demie и et quart: dix-huit heures trente."
+          }
+        ]
+      },
+      {
+        "id": "a1-m5-l6-g03",
+        "title_ru": "Глагол ouvrir",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Оканчивается на -ir, но в настоящем ведёт себя как глаголы на -er."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "j'ouvre",
+                "nous ouvrons",
+                "открываю, открываем"
+              ],
+              [
+                "tu ouvres",
+                "vous ouvrez",
+                "открываешь, открываете"
+              ],
+              [
+                "il ouvre",
+                "ils ouvrent",
+                "открывает, открывают"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Запись к парикмахеру",
+    "lines": [
+      {
+        "id": "a1-m5-l6-d01",
+        "translation_ru": "Салон «Юго», здравствуйте!",
+        "speaker": "Парикмахер",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Salon",
+            "lemma_ids": [
+              "salon-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "салон"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "Hugo",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l6/d01.mp3"
+      },
+      {
+        "id": "a1-m5-l6-d02",
+        "translation_ru": "Здравствуйте! Я хотела бы записаться.",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "voudrais",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "conditionnel, je",
+            "gloss_ru": "хотела бы"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "prendre",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "брать"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "rendez-vous",
+            "lemma_ids": [
+              "rendez-vous-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "встреча",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t5",
+              "d02-t6"
+            ],
+            "lemma_ids": [
+              "prendre-verb",
+              "rendez-vous-noun"
+            ],
+            "gloss_ru": "записаться"
+          },
+          {
+            "unit_id": "d02-u2",
+            "type": "expression",
+            "token_ids": [
+              "d02-t8",
+              "d02-t9",
+              "d02-t10",
+              "d02-t11"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "vous-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          },
+          {
+            "unit_id": "d02-u3",
+            "type": "expression",
+            "token_ids": [
+              "d02-t3",
+              "d02-t4"
+            ],
+            "lemma_ids": [
+              "je-pron",
+              "vouloir-verb"
+            ],
+            "gloss_ru": "я хотел бы"
+          }
+        ],
+        "note_ru": "С этой фразы начинается любой такой звонок.",
+        "audio": "audio/dialogues/a1-m5-l6/d02.mp3"
+      },
+      {
+        "id": "a1-m5-l6-d03",
+        "translation_ru": "Да, мадам. На какой день?",
+        "speaker": "Парикмахер",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "Quel",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какой"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "jour",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l6/d03.mp3"
+      },
+      {
+        "id": "a1-m5-l6-d04",
+        "translation_ru": "В среду можно?",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Mercredi",
+            "lemma_ids": [
+              "mercredi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "среда",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "possible",
+            "lemma_ids": [
+              "possible-adj"
+            ],
+            "gloss_ru": "возможный"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t3",
+              "d04-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l6/d04.mp3"
+      },
+      {
+        "id": "a1-m5-l6-d05",
+        "translation_ru": "В среду утром нет. После обеда, в три?",
+        "speaker": "Парикмахер",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Mercredi",
+            "lemma_ids": [
+              "mercredi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "среда"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "après-midi",
+            "lemma_ids": [
+              "après-midi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "время после полудня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "quinze",
+            "lemma_ids": [
+              "quinze-num"
+            ],
+            "gloss_ru": "пятнадцать"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t7"
+            ],
+            "lemma_ids": [
+              "après-midi-noun"
+            ],
+            "gloss_ru": "после полудня"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l6/d05.mp3"
+      },
+      {
+        "id": "a1-m5-l6-d06",
+        "translation_ru": "Я работаю до четырёх. А вечером вы открыты?",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "travaille",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "работаю"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "jusqu'",
+            "lemma_ids": [
+              "jusque-prep"
+            ],
+            "gloss_ru": "до",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "до"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "seize",
+            "lemma_ids": [
+              "seize-num"
+            ],
+            "gloss_ru": "шестнадцать"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "ouvert",
+            "lemma_ids": [
+              "ouvert-adj"
+            ],
+            "gloss_ru": "открытый"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m5-l6/d06.mp3"
+      },
+      {
+        "id": "a1-m5-l6-d07",
+        "translation_ru": "Да, до семи. В пять подойдёт?",
+        "speaker": "Парикмахер",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "jusqu'",
+            "lemma_ids": [
+              "jusque-prep"
+            ],
+            "gloss_ru": "до",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "до"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "dix-neuf",
+            "lemma_ids": [
+              "dix-num",
+              "neuf-num"
+            ],
+            "gloss_ru": "девятнадцать"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "Dix-sept",
+            "lemma_ids": [
+              "dix-num",
+              "sept-num"
+            ],
+            "gloss_ru": "семнадцать"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "d07-t13",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t11",
+              "d07-t12"
+            ],
+            "lemma_ids": [
+              "ça-pron",
+              "aller-verb"
+            ],
+            "gloss_ru": "подойдёт"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l6/d07.mp3"
+      },
+      {
+        "id": "a1-m5-l6-d08",
+        "translation_ru": "Отлично! Меня зовут Олена Коваль.",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "зовут"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "Olena",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "Koval",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d08-t5",
+              "d08-t6"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m5-l6/d08.mp3"
+      },
+      {
+        "id": "a1-m5-l6-d09",
+        "translation_ru": "Записал. До среды, мадам!",
+        "speaker": "Парикмахер",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": "noté",
+            "lemma_ids": [
+              "noter-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "записано",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "до"
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "mercredi",
+            "lemma_ids": [
+              "mercredi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "среды",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "À + день: «до среды», «до понедельника».",
+        "audio": "audio/dialogues/a1-m5-l6/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m5-l6-q001",
+      "a1-m5-l6-q002",
+      "a1-m5-l6-q003",
+      "a1-m5-l6-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m5-l6-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Зачем звонит Олена?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Записаться"
+        },
+        {
+          "id": "b",
+          "text": "Отменить запись"
+        },
+        {
+          "id": "c",
+          "text": "Узнать цену"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je voudrais prendre rendez-vous. »"
+    },
+    {
+      "id": "a1-m5-l6-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "На какой день она записалась?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На среду"
+        },
+        {
+          "id": "b",
+          "text": "На четверг"
+        },
+        {
+          "id": "c",
+          "text": "На вторник"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« À mercredi, madame ! »"
+    },
+    {
+      "id": "a1-m5-l6-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "На какое время?",
+      "options": [
+        {
+          "id": "a",
+          "text": "17:00"
+        },
+        {
+          "id": "b",
+          "text": "15:00"
+        },
+        {
+          "id": "c",
+          "text": "19:00"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Dix-sept heures, ça va ? »"
+    },
+    {
+      "id": "a1-m5-l6-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Салон работает до 19 часов.",
+      "answer": true,
+      "explanation_ru": "« Jusqu'à dix-neuf heures. »"
+    },
+    {
+      "id": "a1-m5-l6-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "ouvert",
+          "right": "открытый"
+        },
+        {
+          "id": "p2",
+          "left": "fermé",
+          "right": "закрытый"
+        },
+        {
+          "id": "p3",
+          "left": "l'horaire",
+          "right": "часы работы"
+        },
+        {
+          "id": "p4",
+          "left": "le rendez-vous",
+          "right": "запись"
+        },
+        {
+          "id": "p5",
+          "left": "libre",
+          "right": "свободный"
+        }
+      ],
+      "explanation_ru": "Horaire часто встретите на двери магазина."
+    },
+    {
+      "id": "a1-m5-l6-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "La poste est ___ le dimanche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fermée"
+        },
+        {
+          "id": "b",
+          "text": "fermé"
+        },
+        {
+          "id": "c",
+          "text": "fermer"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Poste женского рода."
+    },
+    {
+      "id": "a1-m5-l6-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ouvert ___ lundi au vendredi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "du"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Du … au: с … по."
+    },
+    {
+      "id": "a1-m5-l6-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le magasin ouvre ___ neuf heures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "en"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Во сколько: à."
+    },
+    {
+      "id": "a1-m5-l6-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Я хотела бы записаться»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je voudrais prendre rendez-vous."
+        },
+        {
+          "id": "b",
+          "text": "Je voudrais faire rendez-vous."
+        },
+        {
+          "id": "c",
+          "text": "Je veux un horaire."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Prendre rendez-vous."
+    },
+    {
+      "id": "a1-m5-l6-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "La banque {1} à neuf heures et {2} à midi.",
+      "text_ru": "Банк открывается в девять и закрывается в двенадцать.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ouvre"
+        },
+        {
+          "id": "b",
+          "text": "ferme"
+        },
+        {
+          "id": "c",
+          "text": "ouvert"
+        },
+        {
+          "id": "d",
+          "text": "fermé"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Глагол ouvre, прилагательное ouvert."
+    },
+    {
+      "id": "a1-m5-l6-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько это: « dix-huit heures trente »?",
+      "options": [
+        {
+          "id": "a",
+          "text": "18:30"
+        },
+        {
+          "id": "b",
+          "text": "16:30"
+        },
+        {
+          "id": "c",
+          "text": "18:13"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Dix-huit: 18, trente: 30."
+    },
+    {
+      "id": "a1-m5-l6-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je travaille {1} huit heures {2} seize heures.",
+      "text_ru": "Я работаю с восьми до четырёх.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "du"
+        },
+        {
+          "id": "d",
+          "text": "au"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Часы: de … à."
+    },
+    {
+      "id": "a1-m5-l6-q019",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« À jeudi ! » значит «До четверга!»",
+      "answer": true,
+      "explanation_ru": "À + день недели на прощание."
+    },
+    {
+      "id": "a1-m5-l6-q020",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините время.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "9 h",
+          "right": "neuf heures"
+        },
+        {
+          "id": "p2",
+          "left": "12 h",
+          "right": "midi"
+        },
+        {
+          "id": "p3",
+          "left": "14 h",
+          "right": "quatorze heures"
+        },
+        {
+          "id": "p4",
+          "left": "0 h",
+          "right": "minuit"
+        }
+      ],
+      "explanation_ru": "Midi: полдень, minuit: полночь."
+    },
+    {
+      "id": "a1-m5-l6-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ à dix heures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ouvrons"
+        },
+        {
+          "id": "b",
+          "text": "ouvrez"
+        },
+        {
+          "id": "c",
+          "text": "ouvrent"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous ouvrons."
+    },
+    {
+      "id": "a1-m5-l6-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tous les jours, ___ le lundi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sauf"
+        },
+        {
+          "id": "b",
+          "text": "entre"
+        },
+        {
+          "id": "c",
+          "text": "avec"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Sauf: кроме."
+    },
+    {
+      "id": "a1-m5-l6-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai ___ chez le dentiste.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rendez-vous"
+        },
+        {
+          "id": "b",
+          "text": "un horaire"
+        },
+        {
+          "id": "c",
+          "text": "ouvert"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Avoir rendez-vous: быть записанным."
+    },
+    {
+      "id": "a1-m5-l6-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ouvert de neuf heures ___ midi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "et"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "De … à."
+    },
+    {
+      "id": "a1-m5-l6-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что спросит секретарь?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quel jour ?"
+        },
+        {
+          "id": "b",
+          "text": "Quel âge ?"
+        },
+        {
+          "id": "c",
+          "text": "Quel temps ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Quel jour ? На какой день?"
+    },
+    {
+      "id": "a1-m5-l6-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Les magasins ___ à dix-neuf heures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ferment"
+        },
+        {
+          "id": "b",
+          "text": "ferme"
+        },
+        {
+          "id": "c",
+          "text": "fermés"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils ferment."
+    },
+    {
+      "id": "a1-m5-l6-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le salon est ouvert {1} mardi {2} samedi.",
+      "text_ru": "Салон открыт со вторника по субботу.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "du"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Дни: du … au."
+    },
+    {
+      "id": "a1-m5-l6-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "La pharmacie est {1}, mais le bureau est {2}.",
+      "text_ru": "Аптека открыта, а бюро закрыто.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ouverte"
+        },
+        {
+          "id": "b",
+          "text": "fermé"
+        },
+        {
+          "id": "c",
+          "text": "ouvert"
+        },
+        {
+          "id": "d",
+          "text": "fermée"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Pharmacie ж. р., bureau м. р."
+    },
+    {
+      "id": "a1-m5-l6-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините время.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "13 h",
+          "right": "une heure de l'après-midi"
+        },
+        {
+          "id": "p2",
+          "left": "20 h",
+          "right": "huit heures du soir"
+        },
+        {
+          "id": "p3",
+          "left": "7 h",
+          "right": "sept heures du matin"
+        },
+        {
+          "id": "p4",
+          "left": "15 h 30",
+          "right": "quinze heures trente"
+        }
+      ],
+      "explanation_ru": "В расписании 24 часа."
+    },
+    {
+      "id": "a1-m5-l6-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Говорят « dix-huit heures et demie ».",
+      "answer": false,
+      "explanation_ru": "С 24-часовым временем: dix-huit heures trente."
+    },
+    {
+      "id": "a1-m5-l6-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Entre midi et deux heures многие почты закрыты.",
+      "answer": true,
+      "explanation_ru": "Это обеденный перерыв."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m5-l6-q011",
+      "a1-m5-l6-q012",
+      "a1-m5-l6-q013",
+      "a1-m5-l6-q014",
+      "a1-m5-l6-q015",
+      "a1-m5-l6-q016",
+      "a1-m5-l6-q017",
+      "a1-m5-l6-q018",
+      "a1-m5-l6-q019",
+      "a1-m5-l6-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m5-l6-q031",
+          "a1-m5-l6-q032",
+          "a1-m5-l6-q033",
+          "a1-m5-l6-q034",
+          "a1-m5-l6-q035",
+          "a1-m5-l6-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m5-l6-q037",
+          "a1-m5-l6-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m5-l6-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m5-l6-q040",
+          "a1-m5-l6-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

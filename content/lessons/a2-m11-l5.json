@@ -1,0 +1,2620 @@
+{
+  "schema_version": 1,
+  "id": "a2-m11-l5",
+  "title_ru": "Офис и техника",
+  "title_fr": "Au bureau",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m11-l5-s01",
+        "translation_ru": "Сегодня утром я включила компьютер, но экран оставался чёрным.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "allumé",
+            "lemma_ids": [
+              "allumer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "включила"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "ordinateur",
+            "lemma_ids": [
+              "ordinateur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "компьютер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "écran",
+            "lemma_ids": [
+              "écran-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "экран"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "restait",
+            "lemma_ids": [
+              "rester-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "оставался"
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": "noir",
+            "lemma_ids": [
+              "noir-adj"
+            ],
+            "gloss_ru": "чёрный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s01-t5",
+              "s01-t6"
+            ],
+            "lemma_ids": [
+              "allumer-verb"
+            ],
+            "gloss_ru": "включила"
+          }
+        ],
+        "note_ru": "Одно действие: j'ai allumé. Состояние: l'écran restait.",
+        "audio": "audio/dialogues/a2-m11-l5/s01.mp3"
+      },
+      {
+        "id": "a2-m11-l5-s02",
+        "translation_ru": "Коллега подключил кабель, и сразу всё заработало.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "collègue",
+            "lemma_ids": [
+              "collègue-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "коллега"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "branché",
+            "lemma_ids": [
+              "brancher-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "подключил"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "câble",
+            "lemma_ids": [],
+            "gloss_ru": "кабель"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "marché",
+            "lemma_ids": [
+              "marcher-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "работал"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "suite",
+            "lemma_ids": [
+              "suite-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "продолжение",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t9",
+              "s02-t10"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "marcher-verb"
+            ],
+            "gloss_ru": "заработало"
+          },
+          {
+            "unit_id": "s02-u2",
+            "type": "expression",
+            "token_ids": [
+              "s02-t11",
+              "s02-t12",
+              "s02-t13"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "de-prep",
+              "suite-noun"
+            ],
+            "gloss_ru": "сразу, сейчас же"
+          },
+          {
+            "unit_id": "s02-u3",
+            "type": "compound_tense",
+            "token_ids": [
+              "s02-t3",
+              "s02-t4"
+            ],
+            "lemma_ids": [
+              "brancher-verb"
+            ],
+            "gloss_ru": "подключила"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l5/s02.mp3"
+      },
+      {
+        "id": "a2-m11-l5-s03",
+        "translation_ru": "Потом я забыла пароль!",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Ensuite",
+            "lemma_ids": [
+              "ensuite-adv"
+            ],
+            "gloss_ru": "затем",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "oublié",
+            "lemma_ids": [
+              "oublier-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "забыла"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "mot",
+            "lemma_ids": [
+              "mot-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "слово"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "passe",
+            "lemma_ids": [
+              "passer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "проводит"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t7",
+              "s03-t8",
+              "s03-t9"
+            ],
+            "lemma_ids": [
+              "mot-noun",
+              "de-prep",
+              "passer-verb"
+            ],
+            "gloss_ru": "пароль"
+          },
+          {
+            "unit_id": "s03-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s03-t4",
+              "s03-t5"
+            ],
+            "lemma_ids": [
+              "oublier-verb"
+            ],
+            "gloss_ru": "забыла"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l5/s03.mp3"
+      },
+      {
+        "id": "a2-m11-l5-s04",
+        "translation_ru": "Я позвонила компьютерщику, который мне очень помог.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "appelé",
+            "lemma_ids": [
+              "appeler-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "позвонила"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "informaticien",
+            "lemma_ids": [
+              "informaticien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "айтишник",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "aidée",
+            "lemma_ids": [
+              "aider-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "помог",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s04-t2",
+              "s04-t3"
+            ],
+            "lemma_ids": [
+              "appeler-verb"
+            ],
+            "gloss_ru": "позвонила"
+          },
+          {
+            "unit_id": "s04-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s04-t9",
+              "s04-t11"
+            ],
+            "lemma_ids": [
+              "aider-verb"
+            ],
+            "gloss_ru": "помогла"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l5/s04.mp3"
+      },
+      {
+        "id": "a2-m11-l5-s05",
+        "translation_ru": "В десять мне нужно было напечатать тридцать страниц к собранию.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "devais",
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "должна была"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "imprimer",
+            "lemma_ids": [
+              "imprimer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "печатать"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "trente",
+            "lemma_ids": [
+              "trente-num"
+            ],
+            "gloss_ru": "тридцать"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "pages",
+            "lemma_ids": [
+              "page-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "страницы"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "réunion",
+            "lemma_ids": [
+              "réunion-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собрание",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l5/s05.mp3"
+      },
+      {
+        "id": "a2-m11-l5-s06",
+        "translation_ru": "Принтер был сломан, поэтому я отправила файл начальнице.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "imprimante",
+            "lemma_ids": [
+              "imprimante-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "принтер"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "была"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "panne",
+            "lemma_ids": [
+              "panne-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "поломка",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "donc",
+            "lemma_ids": [
+              "donc-conj"
+            ],
+            "gloss_ru": "значит, поэтому"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "envoyé",
+            "lemma_ids": [
+              "envoyer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "отправила"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "fichier",
+            "lemma_ids": [
+              "fichier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "файл"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s06-t15",
+            "surface": "chef",
+            "lemma_ids": [
+              "chef-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "начальница",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t4",
+              "s06-t5"
+            ],
+            "lemma_ids": [
+              "en-prep",
+              "panne-noun"
+            ],
+            "gloss_ru": "сломан"
+          },
+          {
+            "unit_id": "s06-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s06-t9",
+              "s06-t10"
+            ],
+            "lemma_ids": [
+              "envoyer-verb"
+            ],
+            "gloss_ru": "отправила"
+          }
+        ],
+        "note_ru": "Le chef, la chef: форма одна, меняется артикль.",
+        "audio": "audio/dialogues/a2-m11-l5/s06.mp3"
+      },
+      {
+        "id": "a2-m11-l5-s07",
+        "translation_ru": "Она ответила: «Тут нет вложения!»",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "répondu",
+            "lemma_ids": [
+              "répondre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "ответила"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "pièce",
+            "lemma_ids": [],
+            "gloss_ru": "деталь"
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": "jointe",
+            "lemma_ids": [],
+            "gloss_ru": "приложенная"
+          },
+          {
+            "token_id": "s07-t15",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t16",
+            "surface": "»",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t13",
+              "s07-t14"
+            ],
+            "lemma_ids": [],
+            "gloss_ru": "вложение"
+          },
+          {
+            "unit_id": "s07-u2",
+            "type": "expression",
+            "token_ids": [
+              "s07-t7",
+              "s07-t8",
+              "s07-t9",
+              "s07-t10",
+              "s07-t11"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "ne-particle",
+              "y-pron",
+              "avoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "нет"
+          },
+          {
+            "unit_id": "s07-u3",
+            "type": "compound_tense",
+            "token_ids": [
+              "s07-t3",
+              "s07-t4"
+            ],
+            "lemma_ids": [
+              "répondre-verb"
+            ],
+            "gloss_ru": "ответила"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l5/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "ordinateur-noun",
+        "example_fr": "Ce matin, j'ai allumé mon ordinateur, mais l'écran restait noir.",
+        "example_ru": "Сегодня утром я включила компьютер, но экран оставался чёрным.",
+        "example_audio": "audio/dialogues/a2-m11-l5/ex-ordinateur-noun.mp3"
+      },
+      {
+        "lemma_id": "imprimante-noun",
+        "example_fr": "L'imprimante ne marche pas.",
+        "example_ru": "Принтер не работает.",
+        "example_audio": "audio/dialogues/a2-m11-l5/ex-imprimante-noun.mp3"
+      },
+      {
+        "lemma_id": "imprimer-verb",
+        "example_fr": "Oui, mais elle n'imprime rien.",
+        "example_ru": "Да, но ничего не печатает.",
+        "example_audio": "audio/dialogues/a2-m11-l5/ex-imprimer-verb.mp3"
+      },
+      {
+        "lemma_id": "écran-noun",
+        "example_fr": "Le papier est dans l'armoire, à côté de l'écran.",
+        "example_ru": "Бумага в шкафу, рядом с экраном.",
+        "example_audio": "audio/dialogues/a2-m11-l5/ex-ecran-noun.mp3"
+      },
+      {
+        "lemma_id": "clavier-noun",
+        "example_fr": "Mon clavier est en panne.",
+        "example_ru": "Моя клавиатура сломана.",
+        "example_audio": "audio/dialogues/a2-m11-l5/ex-clavier-noun.mp3"
+      },
+      {
+        "lemma_id": "souris-noun",
+        "example_fr": "La souris est à droite du clavier.",
+        "example_ru": "Мышь справа от клавиатуры.",
+        "example_audio": "audio/dialogues/a2-m11-l5/ex-souris-noun.mp3"
+      },
+      {
+        "lemma_id": "fichier-noun",
+        "example_fr": "Et mon fichier, tu l'as reçu ?",
+        "example_ru": "А мой файл ты получил?",
+        "example_audio": "audio/dialogues/a2-m11-l5/ex-fichier-noun.mp3"
+      },
+      {
+        "lemma_id": "pièce-jointe-noun",
+        "example_fr": "La pièce jointe est trop lourde.",
+        "example_ru": "Вложение слишком большое.",
+        "example_audio": "audio/dialogues/a2-m11-l5/ex-piece-jointe-noun.mp3"
+      },
+      {
+        "lemma_id": "mot-de-passe-noun",
+        "example_fr": "Ensuite, j'ai oublié mon mot de passe !",
+        "example_ru": "Потом я забыла пароль!",
+        "example_audio": "audio/dialogues/a2-m11-l5/ex-mot-de-passe-noun.mp3"
+      },
+      {
+        "lemma_id": "enregistrer-verb",
+        "example_fr": "Il faut enregistrer le fichier.",
+        "example_ru": "Нужно сохранить файл.",
+        "example_audio": "audio/dialogues/a2-m11-l5/ex-enregistrer-verb.mp3"
+      },
+      {
+        "lemma_id": "allumer-verb",
+        "example_fr": "Elle est allumée ?",
+        "example_ru": "Он включён?",
+        "example_audio": "audio/dialogues/a2-m11-l5/ex-allumer-verb.mp3"
+      },
+      {
+        "lemma_id": "éteindre-verb",
+        "example_fr": "Éteins ton ordinateur à neuf heures et lis un livre.",
+        "example_ru": "Выключай компьютер в девять и читай книгу.",
+        "example_audio": "audio/dialogues/a2-m11-l5/ex-eteindre-verb.mp3"
+      },
+      {
+        "lemma_id": "brancher-verb",
+        "example_fr": "Mon collègue a branché le câble et ça a marché tout de suite.",
+        "example_ru": "Коллега подключил кабель, и сразу всё заработало.",
+        "example_audio": "audio/dialogues/a2-m11-l5/ex-brancher-verb.mp3"
+      },
+      {
+        "lemma_id": "réunion-noun",
+        "example_fr": "À dix heures, je devais imprimer trente pages pour la réunion.",
+        "example_ru": "В десять мне нужно было напечатать тридцать страниц к собранию.",
+        "example_audio": "audio/dialogues/a2-m11-l5/ex-reunion-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m11-l5-g01",
+        "title_ru": "Включить и выключить",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "allumer",
+                "ru": "включить свет, компьютер"
+              },
+              {
+                "fr": "éteindre",
+                "ru": "выключить"
+              },
+              {
+                "fr": "brancher",
+                "ru": "включить в розетку"
+              },
+              {
+                "fr": "débrancher",
+                "ru": "вынуть из розетки"
+              },
+              {
+                "fr": "appuyer sur",
+                "ru": "нажать на кнопку"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Fermer l'ordinateur говорят о крышке ноутбука. Выключить: éteindre."
+          }
+        ]
+      },
+      {
+        "id": "a2-m11-l5-g02",
+        "title_ru": "Письмо по работе",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "envoyer un mail",
+                "ru": "отправить письмо"
+              },
+              {
+                "fr": "recevoir un mail",
+                "ru": "получить письмо"
+              },
+              {
+                "fr": "répondre à un mail",
+                "ru": "ответить на письмо"
+              },
+              {
+                "fr": "joindre un fichier",
+                "ru": "приложить файл"
+              },
+              {
+                "fr": "Vous trouverez le document en pièce jointe.",
+                "ru": "Документ вы найдёте во вложении."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m11-l5-g03",
+        "title_ru": "Два местоимения в просьбе",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "Envoie le fichier à Marc.",
+                "Envoie-le-lui.",
+                "отправь его ему"
+              ],
+              [
+                "Donne la clé à moi.",
+                "Donne-la-moi.",
+                "дай его мне"
+              ],
+              [
+                "Montrez les photos à nous.",
+                "Montrez-les-nous.",
+                "покажите их нам"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Порядок в команде: глагол, что, кому. Всё через дефис."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Принтер не печатает",
+    "lines": [
+      {
+        "id": "a2-m11-l5-d01",
+        "translation_ru": "Марк, поможешь? Принтер не работает.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Marc",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "peux",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "можешь"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "aider",
+            "lemma_ids": [
+              "aider-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "помочь"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "imprimante",
+            "lemma_ids": [
+              "imprimante-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "принтер"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "marche",
+            "lemma_ids": [
+              "marcher-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "работает"
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "negation",
+            "token_ids": [
+              "d01-t10",
+              "d01-t11",
+              "d01-t12"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "marcher-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не работает"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l5/d01.mp3"
+      },
+      {
+        "id": "a2-m11-l5-d02",
+        "translation_ru": "Он включён?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "allumée",
+            "lemma_ids": [
+              "allumer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "включён"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l5/d02.mp3"
+      },
+      {
+        "id": "a2-m11-l5-d03",
+        "translation_ru": "Да, но ничего не печатает.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "imprime",
+            "lemma_ids": [
+              "imprimer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "печатает"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "rien",
+            "lemma_ids": [
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "negation",
+            "token_ids": [
+              "d03-t5",
+              "d03-t6",
+              "d03-t7"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "imprimer-verb",
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего не печатает"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l5/d03.mp3"
+      },
+      {
+        "id": "a2-m11-l5-d04",
+        "translation_ru": "Бумага ещё есть?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "encore",
+            "lemma_ids": [
+              "encore-adv"
+            ],
+            "gloss_ru": "ещё"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "papier",
+            "lemma_ids": [
+              "papier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бумага"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t1",
+              "d04-t2",
+              "d04-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l5/d04.mp3"
+      },
+      {
+        "id": "a2-m11-l5-d05",
+        "translation_ru": "Ой нет, лоток пустой!",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Ah",
+            "lemma_ids": [
+              "ah-intj"
+            ],
+            "gloss_ru": "а"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "bac",
+            "lemma_ids": [
+              "bac-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бак"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "vide",
+            "lemma_ids": [
+              "vide-adj"
+            ],
+            "gloss_ru": "пустой"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Bac: любая ёмкость. Здесь это лоток для бумаги.",
+        "audio": "audio/dialogues/a2-m11-l5/d05.mp3"
+      },
+      {
+        "id": "a2-m11-l5-d06",
+        "translation_ru": "Вот видишь! Бумага в шкафу, рядом с экраном.",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Voilà",
+            "lemma_ids": [
+              "voilà-prep"
+            ],
+            "gloss_ru": "вот"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "papier",
+            "lemma_ids": [
+              "papier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бумага"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "armoire",
+            "lemma_ids": [
+              "armoire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "шкаф",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "côté",
+            "lemma_ids": [
+              "côté-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сторона"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": "écran",
+            "lemma_ids": [
+              "écran-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "экран",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t10",
+              "d06-t11",
+              "d06-t12"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "côté-noun",
+              "de-prep"
+            ],
+            "gloss_ru": "рядом с"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l5/d06.mp3"
+      },
+      {
+        "id": "a2-m11-l5-d07",
+        "translation_ru": "Спасибо! А мой файл ты получил?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "fichier",
+            "lemma_ids": [
+              "fichier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "файл",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его, её",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "as",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "имеешь"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "reçu",
+            "lemma_ids": [
+              "recevoir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "получил"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d07-t9",
+              "d07-t10"
+            ],
+            "lemma_ids": [
+              "recevoir-verb"
+            ],
+            "gloss_ru": "получил"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l5/d07.mp3"
+      },
+      {
+        "id": "a2-m11-l5-d08",
+        "translation_ru": "Нет. Пришли мне его ещё раз, пожалуйста, с вложением!",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "Renvoie-le-moi",
+            "lemma_ids": [],
+            "gloss_ru": "пришли мне его ещё раз",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "te",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "тебе, тебя"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "pièce",
+            "lemma_ids": [],
+            "gloss_ru": "деталь"
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": "jointe",
+            "lemma_ids": [],
+            "gloss_ru": "приложенная"
+          },
+          {
+            "token_id": "d08-t14",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t12",
+              "d08-t13"
+            ],
+            "lemma_ids": [],
+            "gloss_ru": "вложение"
+          },
+          {
+            "unit_id": "d08-u2",
+            "type": "expression",
+            "token_ids": [
+              "d08-t5",
+              "d08-t6",
+              "d08-t7",
+              "d08-t8"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          }
+        ],
+        "note_ru": "Renvoie-le-moi: сначала le (что), потом moi (кому).",
+        "audio": "audio/dialogues/a2-m11-l5/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m11-l5-q001",
+      "a2-m11-l5-q002",
+      "a2-m11-l5-q003",
+      "a2-m11-l5-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m11-l5-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Почему принтер не печатает?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Нет бумаги"
+        },
+        {
+          "id": "b",
+          "text": "Он выключен"
+        },
+        {
+          "id": "c",
+          "text": "Он сломан"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Le bac est vide ! »"
+    },
+    {
+      "id": "a2-m11-l5-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где бумага?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В шкафу"
+        },
+        {
+          "id": "b",
+          "text": "На столе"
+        },
+        {
+          "id": "c",
+          "text": "В коробке у двери"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Dans l'armoire. »"
+    },
+    {
+      "id": "a2-m11-l5-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что просит Марк?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Прислать файл ещё раз"
+        },
+        {
+          "id": "b",
+          "text": "Купить бумагу"
+        },
+        {
+          "id": "c",
+          "text": "Позвонить мастеру"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Renvoie-le-moi. »"
+    },
+    {
+      "id": "a2-m11-l5-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Марк уже получил файл.",
+      "answer": false,
+      "explanation_ru": "« Tu l'as reçu ? » « Non. »"
+    },
+    {
+      "id": "a2-m11-l5-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "l'écran",
+          "right": "экран"
+        },
+        {
+          "id": "p2",
+          "left": "le clavier",
+          "right": "клавиатура"
+        },
+        {
+          "id": "p3",
+          "left": "la souris",
+          "right": "мышь"
+        },
+        {
+          "id": "p4",
+          "left": "l'imprimante",
+          "right": "принтер"
+        },
+        {
+          "id": "p5",
+          "left": "le fichier",
+          "right": "файл"
+        }
+      ],
+      "explanation_ru": "Souris это и животное, и устройство."
+    },
+    {
+      "id": "a2-m11-l5-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Компьютер не нужен. Вы его…",
+      "options": [
+        {
+          "id": "a",
+          "text": "éteignez"
+        },
+        {
+          "id": "b",
+          "text": "fermez à clé"
+        },
+        {
+          "id": "c",
+          "text": "branchez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Выключить: éteindre."
+    },
+    {
+      "id": "a2-m11-l5-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai oublié mon ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mot de passe"
+        },
+        {
+          "id": "b",
+          "text": "pièce jointe"
+        },
+        {
+          "id": "c",
+          "text": "souris de passe"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Mot de passe: пароль."
+    },
+    {
+      "id": "a2-m11-l5-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Le fichier ? Отправь мне его!",
+      "options": [
+        {
+          "id": "a",
+          "text": "Envoie-le-moi !"
+        },
+        {
+          "id": "b",
+          "text": "Envoie-moi-le !"
+        },
+        {
+          "id": "c",
+          "text": "Me l'envoie !"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Сначала «что», потом «кому»."
+    },
+    {
+      "id": "a2-m11-l5-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "L'imprimante est ___ panne.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "à"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Être en panne."
+    },
+    {
+      "id": "a2-m11-l5-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'ai {1} l'ordinateur, mais l'écran {2} noir.",
+      "text_ru": "Я включила компьютер, но экран был чёрным.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "allumé"
+        },
+        {
+          "id": "b",
+          "text": "était"
+        },
+        {
+          "id": "c",
+          "text": "allumer"
+        },
+        {
+          "id": "d",
+          "text": "a été"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Действие и состояние."
+    },
+    {
+      "id": "a2-m11-l5-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Vous trouverez le document en {1} {2}.",
+      "text_ru": "Документ вы найдёте во вложении.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "pièce"
+        },
+        {
+          "id": "b",
+          "text": "jointe"
+        },
+        {
+          "id": "c",
+          "text": "joint"
+        },
+        {
+          "id": "d",
+          "text": "page"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Pièce женского рода: jointe."
+    },
+    {
+      "id": "a2-m11-l5-q018",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините противоположные действия.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "allumer",
+          "right": "éteindre"
+        },
+        {
+          "id": "p2",
+          "left": "brancher",
+          "right": "débrancher"
+        },
+        {
+          "id": "p3",
+          "left": "envoyer",
+          "right": "recevoir"
+        },
+        {
+          "id": "p4",
+          "left": "ouvrir",
+          "right": "fermer"
+        }
+      ],
+      "explanation_ru": "Приставка dé- означает обратное действие."
+    },
+    {
+      "id": "a2-m11-l5-q019",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« La chef » говорят о женщине-начальнице.",
+      "answer": true,
+      "explanation_ru": "Слово то же, артикль женский."
+    },
+    {
+      "id": "a2-m11-l5-q020",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut ___ le document avant d'éteindre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "enregistrer"
+        },
+        {
+          "id": "b",
+          "text": "allumer"
+        },
+        {
+          "id": "c",
+          "text": "brancher"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Enregistrer: сохранить."
+    },
+    {
+      "id": "a2-m11-l5-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai ___ ton mail hier.",
+      "options": [
+        {
+          "id": "a",
+          "text": "reçu"
+        },
+        {
+          "id": "b",
+          "text": "recevoir"
+        },
+        {
+          "id": "c",
+          "text": "reçois"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Recevoir: j'ai reçu."
+    },
+    {
+      "id": "a2-m11-l5-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Appuyez ___ le bouton.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sur"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "dans"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Appuyer sur."
+    },
+    {
+      "id": "a2-m11-l5-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "La clé ? Дайте её нам!",
+      "options": [
+        {
+          "id": "a",
+          "text": "Donnez-la-nous !"
+        },
+        {
+          "id": "b",
+          "text": "Donnez-nous-la !"
+        },
+        {
+          "id": "c",
+          "text": "Nous la donnez !"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Что, потом кому."
+    },
+    {
+      "id": "a2-m11-l5-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Чем печатают текст?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le clavier"
+        },
+        {
+          "id": "b",
+          "text": "l'écran"
+        },
+        {
+          "id": "c",
+          "text": "le fichier"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Clavier: клавиатура."
+    },
+    {
+      "id": "a2-m11-l5-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle n'imprime ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rien"
+        },
+        {
+          "id": "b",
+          "text": "pas rien"
+        },
+        {
+          "id": "c",
+          "text": "aucun"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ne … rien: ничего."
+    },
+    {
+      "id": "a2-m11-l5-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je réponds ___ ton mail.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "—"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Répondre à."
+    },
+    {
+      "id": "a2-m11-l5-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Mon ordinateur ne {1} pas, il est en {2}.",
+      "text_ru": "Мой компьютер не работает, он сломан.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "marche"
+        },
+        {
+          "id": "b",
+          "text": "panne"
+        },
+        {
+          "id": "c",
+          "text": "marcher"
+        },
+        {
+          "id": "d",
+          "text": "casse"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ne marche pas, en panne."
+    },
+    {
+      "id": "a2-m11-l5-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'ai {1} le mail, mais j'ai oublié la pièce {2}.",
+      "text_ru": "Я отправил письмо, но забыл вложение.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "envoyé"
+        },
+        {
+          "id": "b",
+          "text": "jointe"
+        },
+        {
+          "id": "c",
+          "text": "envoyer"
+        },
+        {
+          "id": "d",
+          "text": "joint"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Pièce jointe."
+    },
+    {
+      "id": "a2-m11-l5-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le mot de passe",
+          "right": "пароль"
+        },
+        {
+          "id": "p2",
+          "left": "la pièce jointe",
+          "right": "вложение"
+        },
+        {
+          "id": "p3",
+          "left": "imprimer",
+          "right": "печатать"
+        },
+        {
+          "id": "p4",
+          "left": "enregistrer",
+          "right": "сохранять"
+        }
+      ],
+      "explanation_ru": "Эти слова видны и в меню программ."
+    },
+    {
+      "id": "a2-m11-l5-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Envoie-le-moi » значит «Отправь мне его».",
+      "answer": true,
+      "explanation_ru": "Le: его, moi: мне."
+    },
+    {
+      "id": "a2-m11-l5-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Brancher значит «выключить из розетки».",
+      "answer": false,
+      "explanation_ru": "Наоборот: подключить."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m11-l5-q011",
+      "a2-m11-l5-q012",
+      "a2-m11-l5-q013",
+      "a2-m11-l5-q014",
+      "a2-m11-l5-q015",
+      "a2-m11-l5-q016",
+      "a2-m11-l5-q017",
+      "a2-m11-l5-q018",
+      "a2-m11-l5-q019",
+      "a2-m11-l5-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m11-l5-q031",
+          "a2-m11-l5-q032",
+          "a2-m11-l5-q033",
+          "a2-m11-l5-q034",
+          "a2-m11-l5-q035",
+          "a2-m11-l5-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m11-l5-q037",
+          "a2-m11-l5-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m11-l5-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m11-l5-q040",
+          "a2-m11-l5-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

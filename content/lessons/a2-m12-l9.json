@@ -1,0 +1,2435 @@
+{
+  "schema_version": 1,
+  "id": "a2-m12-l9",
+  "title_ru": "На рынке",
+  "title_fr": "Au marché aux puces",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m12-l9-s01",
+        "translation_ru": "В воскресенье мы с Марком были на блошином рынке.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Dimanche",
+            "lemma_ids": [
+              "dimanche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "воскресенье",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "allée",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "съездила"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "marché",
+            "lemma_ids": [
+              "marché-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рынок"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "aux",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и les всегда сливаются в aux."
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "puces",
+            "lemma_ids": [],
+            "gloss_ru": "блохи"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "Marc",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t4",
+              "s01-t5"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "aller-verb"
+            ],
+            "gloss_ru": "ходила"
+          },
+          {
+            "unit_id": "s01-u2",
+            "type": "expression",
+            "token_ids": [
+              "s01-t8",
+              "s01-t9"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "блошиный"
+          }
+        ],
+        "note_ru": "Marché aux puces: буквально «рынок блох».",
+        "audio": "audio/dialogues/a2-m12-l9/s01.mp3"
+      },
+      {
+        "id": "a2-m12-l9-s02",
+        "translation_ru": "Там есть всё: мебель, чашки, старые книги.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "trouve",
+            "lemma_ids": [
+              "trouver-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "находят"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-pron"
+            ],
+            "gloss_ru": "всё"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "meubles",
+            "lemma_ids": [
+              "meuble-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "предметы мебели",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "tasses",
+            "lemma_ids": [
+              "tasse-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "чашки",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t14",
+            "surface": "vieux",
+            "lemma_ids": [
+              "vieux-adj"
+            ],
+            "gloss_ru": "старые"
+          },
+          {
+            "token_id": "s02-t15",
+            "surface": "livres",
+            "lemma_ids": [
+              "livre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "книги",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l9/s02.mp3"
+      },
+      {
+        "id": "a2-m12-l9-s03",
+        "translation_ru": "Я не искала ничего особенного, но увидела два зеркала.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "cherchais",
+            "lemma_ids": [
+              "chercher-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "искала"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "rien",
+            "lemma_ids": [
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "spécial",
+            "lemma_ids": [],
+            "gloss_ru": "особенный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "vu",
+            "lemma_ids": [
+              "voir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "увидела"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": "miroirs",
+            "lemma_ids": [
+              "miroir-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "зеркала",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "negation",
+            "token_ids": [
+              "s03-t2",
+              "s03-t3",
+              "s03-t4"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "chercher-verb",
+              "rien-pron"
+            ],
+            "gloss_ru": "ничего не искала"
+          },
+          {
+            "unit_id": "s03-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s03-t10",
+              "s03-t11"
+            ],
+            "lemma_ids": [
+              "voir-verb"
+            ],
+            "gloss_ru": "увидела"
+          }
+        ],
+        "note_ru": "Rien de + прилагательное, как quelque chose de.",
+        "audio": "audio/dialogues/a2-m12-l9/s03.mp3"
+      },
+      {
+        "id": "a2-m12-l9-s04",
+        "translation_ru": "То, что слева, было деревянное, а то, что справа, более современное.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Celui",
+            "lemma_ids": [
+              "celui-pron"
+            ],
+            "gloss_ru": "тот"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "gauche",
+            "lemma_ids": [
+              "gauche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "левая сторона"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "была"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "bois",
+            "lemma_ids": [
+              "bois-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дерево",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "celui",
+            "lemma_ids": [
+              "celui-pron"
+            ],
+            "gloss_ru": "тот"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "droite",
+            "lemma_ids": [
+              "droite-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "правая сторона"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "était",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "была"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "moderne",
+            "lemma_ids": [
+              "moderne-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "современный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l9/s04.mp3"
+      },
+      {
+        "id": "a2-m12-l9-s05",
+        "translation_ru": "Я не знала, какое выбрать.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "savais",
+            "lemma_ids": [
+              "savoir-verb"
+            ],
+            "form_ru": "imparfait, je",
+            "gloss_ru": "знала"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "lequel",
+            "lemma_ids": [
+              "lequel-pron"
+            ],
+            "gloss_ru": "который"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "choisir",
+            "lemma_ids": [
+              "choisir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "выбирать",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "negation",
+            "token_ids": [
+              "s05-t2",
+              "s05-t3",
+              "s05-t4"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "savoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не знала"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l9/s05.mp3"
+      },
+      {
+        "id": "a2-m12-l9-s06",
+        "translation_ru": "Продавец просил пятьдесят евро, я предложила тридцать.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "vendeur",
+            "lemma_ids": [
+              "vendeur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "продавец"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "demandait",
+            "lemma_ids": [
+              "demander-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "просил"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "cinquante",
+            "lemma_ids": [
+              "cinquante-num"
+            ],
+            "gloss_ru": "пятьдесят"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "euros",
+            "lemma_ids": [
+              "euro-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "евро",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "en",
+            "lemma_ids": [
+              "en-pron"
+            ],
+            "gloss_ru": "этого, оттуда"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "proposé",
+            "lemma_ids": [
+              "proposer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "предложила"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "trente",
+            "lemma_ids": [
+              "trente-num"
+            ],
+            "gloss_ru": "тридцать",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s06-t9",
+              "s06-t10"
+            ],
+            "lemma_ids": [
+              "proposer-verb"
+            ],
+            "gloss_ru": "предложила"
+          }
+        ],
+        "note_ru": "En заменяет euros: «тридцать их».",
+        "audio": "audio/dialogues/a2-m12-l9/s06.mp3"
+      },
+      {
+        "id": "a2-m12-l9-s07",
+        "translation_ru": "В итоге я заплатила сорок евро наличными.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Finalement",
+            "lemma_ids": [
+              "finalement-adv"
+            ],
+            "gloss_ru": "в конце концов",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "payé",
+            "lemma_ids": [
+              "payer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "платила"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "quarante",
+            "lemma_ids": [
+              "quarante-num"
+            ],
+            "gloss_ru": "сорок"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "euros",
+            "lemma_ids": [
+              "euro-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "евро"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "liquide",
+            "lemma_ids": [
+              "liquide-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "наличные",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t4",
+              "s07-t5"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "payer-verb"
+            ],
+            "gloss_ru": "заплатила"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l9/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "marché-noun",
+        "example_fr": "Dimanche, je suis allée au marché aux puces avec Marc.",
+        "example_ru": "В воскресенье мы с Марком были на блошином рынке.",
+        "example_audio": "audio/dialogues/a2-m12-l9/ex-marche-noun.mp3"
+      },
+      {
+        "lemma_id": "objet-noun",
+        "example_fr": "C'est un objet ancien.",
+        "example_ru": "Это старинный предмет.",
+        "example_audio": "audio/dialogues/a2-m12-l9/ex-objet-noun.mp3"
+      },
+      {
+        "lemma_id": "prix-noun",
+        "example_fr": "Trente-cinq, c'est mon dernier prix.",
+        "example_ru": "Тридцать пять, последняя цена.",
+        "example_audio": "audio/dialogues/a2-m12-l9/ex-prix-noun.mp3"
+      },
+      {
+        "lemma_id": "négocier-verb",
+        "example_fr": "Il faut négocier le prix.",
+        "example_ru": "Нужно договориться о цене.",
+        "example_audio": "audio/dialogues/a2-m12-l9/ex-negocier-verb.mp3"
+      },
+      {
+        "lemma_id": "vendre-verb",
+        "example_fr": "Il vend des fleurs.",
+        "example_ru": "Он продаёт цветы.",
+        "example_audio": "audio/dialogues/a2-m12-l9/ex-vendre-verb.mp3"
+      },
+      {
+        "lemma_id": "occasion-noun",
+        "example_fr": "C'est une bonne occasion.",
+        "example_ru": "Это хорошая возможность.",
+        "example_audio": "audio/dialogues/a2-m12-l9/ex-occasion-noun.mp3"
+      },
+      {
+        "lemma_id": "neuf-adj",
+        "example_fr": "Ce vélo n'est pas neuf.",
+        "example_ru": "Этот велосипед не новый.",
+        "example_audio": "audio/dialogues/a2-m12-l9/ex-neuf-adj.mp3"
+      },
+      {
+        "lemma_id": "ancien-adj",
+        "example_fr": "Elle est ancienne et en bon état.",
+        "example_ru": "Старинная и в хорошем состоянии.",
+        "example_audio": "audio/dialogues/a2-m12-l9/ex-ancien-adj.mp3"
+      },
+      {
+        "lemma_id": "celui-pron",
+        "example_fr": "Celui de gauche était en bois, celui de droite était plus moderne.",
+        "example_ru": "То, что слева, было деревянное, а то, что справа, более современное.",
+        "example_audio": "audio/dialogues/a2-m12-l9/ex-celui-pron.mp3"
+      },
+      {
+        "lemma_id": "lequel-pron",
+        "example_fr": "Ces deux sacs sont beaux. Lequel préfères-tu ?",
+        "example_ru": "Обе сумки красивые. Какую ты предпочитаешь?",
+        "example_audio": "audio/dialogues/a2-m12-l9/ex-lequel-pron.mp3"
+      },
+      {
+        "lemma_id": "cher-adj",
+        "example_fr": "C'est un peu cher.",
+        "example_ru": "Дороговато.",
+        "example_audio": "audio/dialogues/a2-m12-l9/ex-cher-adj.mp3"
+      },
+      {
+        "lemma_id": "état-noun",
+        "example_fr": "Elle est ancienne et en bon état.",
+        "example_ru": "Старинная и в хорошем состоянии.",
+        "example_audio": "audio/dialogues/a2-m12-l9/ex-etat-noun.mp3"
+      },
+      {
+        "lemma_id": "liquide-noun",
+        "example_fr": "Je paie en liquide.",
+        "example_ru": "Я плачу наличными.",
+        "example_audio": "audio/dialogues/a2-m12-l9/ex-liquide-noun.mp3"
+      },
+      {
+        "lemma_id": "quelque-chose-pron",
+        "example_fr": "Tu veux quelque chose ?",
+        "example_ru": "Хочешь что-нибудь?",
+        "example_audio": "audio/dialogues/a2-m12-l9/ex-quelque-chose-pron.mp3"
+      },
+      {
+        "lemma_id": "rien-pron",
+        "example_fr": "Je ne cherchais rien de spécial, mais j'ai vu deux miroirs.",
+        "example_ru": "Я не искала ничего особенного, но увидела два зеркала.",
+        "example_audio": "audio/dialogues/a2-m12-l9/ex-rien-pron.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m12-l9-g01",
+        "title_ru": "Который? Lequel",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "м. р.",
+                "lequel ?",
+                "Quel sac ? — Lequel ?"
+              ],
+              [
+                "ж. р.",
+                "laquelle ?",
+                "Quelle lampe ? — Laquelle ?"
+              ],
+              [
+                "мн. м. р.",
+                "lesquels ?",
+                "Quels livres ? — Lesquels ?"
+              ],
+              [
+                "мн. ж. р.",
+                "lesquelles ?",
+                "Quelles tasses ? — Lesquelles ?"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m12-l9-g02",
+        "title_ru": "Вот этот: celui-ci",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "м. р.",
+                "celui-ci",
+                "celui-là"
+              ],
+              [
+                "ж. р.",
+                "celle-ci",
+                "celle-là"
+              ],
+              [
+                "мн. м. р.",
+                "ceux-ci",
+                "ceux-là"
+              ],
+              [
+                "мн. ж. р.",
+                "celles-ci",
+                "celles-là"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "-ci ближе, -là дальше. Можно и с de: celui de Marc «тот, что у Марка»."
+          }
+        ]
+      },
+      {
+        "id": "a2-m12-l9-g03",
+        "title_ru": "Всё, что-то, ничего",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "tout",
+                "всё",
+                "Je prends tout."
+              ],
+              [
+                "quelque chose",
+                "что-то",
+                "Je cherche quelque chose."
+              ],
+              [
+                "ne … rien",
+                "ничего",
+                "Je ne cherche rien."
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "С прилагательным нужно de: quelque chose de beau, rien de cher."
+          }
+        ]
+      },
+      {
+        "id": "a2-m12-l9-g04",
+        "title_ru": "Поторговаться вежливо",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "C'est votre dernier prix ?",
+                "ru": "Это последняя цена?"
+              },
+              {
+                "fr": "Vous pouvez baisser un peu ?",
+                "ru": "Можете немного уступить?"
+              },
+              {
+                "fr": "Et si je prends les deux ?",
+                "ru": "А если возьму оба?"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Торг за лампу",
+    "lines": [
+      {
+        "id": "a2-m12-l9-d01",
+        "translation_ru": "Здравствуйте! Сколько стоит эта лампа?",
+        "speaker": "Микола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Combien",
+            "lemma_ids": [
+              "combien-adv"
+            ],
+            "gloss_ru": "сколько"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "coûte",
+            "lemma_ids": [
+              "coûter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "стоит"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "cette",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "эта",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "lampe",
+            "lemma_ids": [
+              "lampe-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лампа"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l9/d01.mp3"
+      },
+      {
+        "id": "a2-m12-l9-d02",
+        "translation_ru": "Какая? Большая или маленькая?",
+        "speaker": "Продавщица",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Laquelle",
+            "lemma_ids": [
+              "laquelle-pron"
+            ],
+            "gloss_ru": "какая"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "La",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "grande",
+            "lemma_ids": [
+              "grand-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "большая"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "ou",
+            "lemma_ids": [
+              "ou-conj"
+            ],
+            "gloss_ru": "или"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "petite",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "маленькая"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l9/d02.mp3"
+      },
+      {
+        "id": "a2-m12-l9-d03",
+        "translation_ru": "Вот эта, маленькая, фарфоровая.",
+        "speaker": "Микола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Celle-ci",
+            "lemma_ids": [],
+            "gloss_ru": "вот эта",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "petite",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "маленькая",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "porcelaine",
+            "lemma_ids": [
+              "porcelaine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "фарфор",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l9/d03.mp3"
+      },
+      {
+        "id": "a2-m12-l9-d04",
+        "translation_ru": "Сорок евро. Старинная и в хорошем состоянии.",
+        "speaker": "Продавщица",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Quarante",
+            "lemma_ids": [
+              "quarante-num"
+            ],
+            "gloss_ru": "сорок"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "euros",
+            "lemma_ids": [
+              "euro-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "евро",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "ancienne",
+            "lemma_ids": [
+              "ancien-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "старинная"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "bon",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "gloss_ru": "хороший"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "état",
+            "lemma_ids": [
+              "état-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "состояние",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l9/d04.mp3"
+      },
+      {
+        "id": "a2-m12-l9-d05",
+        "translation_ru": "Дороговато. Можете сбросить цену?",
+        "speaker": "Микола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "peu",
+            "lemma_ids": [
+              "peu-adv"
+            ],
+            "gloss_ru": "мало"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "cher",
+            "lemma_ids": [
+              "cher-adj"
+            ],
+            "gloss_ru": "дорогой",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "pouvez",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "можете"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "baisser",
+            "lemma_ids": [
+              "baisser-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "опускать"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "prix",
+            "lemma_ids": [
+              "prix-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "цена"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t3",
+              "d05-t4"
+            ],
+            "lemma_ids": [
+              "un-det",
+              "peu-adv"
+            ],
+            "gloss_ru": "немного"
+          },
+          {
+            "unit_id": "d05-u2",
+            "type": "expression",
+            "token_ids": [
+              "d05-t1",
+              "d05-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l9/d05.mp3"
+      },
+      {
+        "id": "a2-m12-l9-d06",
+        "translation_ru": "Тридцать пять, последняя цена.",
+        "speaker": "Продавщица",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Trente-cinq",
+            "lemma_ids": [
+              "trente-num",
+              "cinq-num"
+            ],
+            "gloss_ru": "тридцать пять",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "dernier",
+            "lemma_ids": [
+              "dernier-adj"
+            ],
+            "gloss_ru": "последний"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "prix",
+            "lemma_ids": [
+              "prix-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "цена",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t3",
+              "d06-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l9/d06.mp3"
+      },
+      {
+        "id": "a2-m12-l9-d07",
+        "translation_ru": "А вместе с этими двумя чашками?",
+        "speaker": "Микола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "ces",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "эти",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "tasses",
+            "lemma_ids": [
+              "tasse-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "чашки"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l9/d07.mp3"
+      },
+      {
+        "id": "a2-m12-l9-d08",
+        "translation_ru": "Ладно, хорошо: сорок за всё.",
+        "speaker": "Продавщица",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Bon",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "gloss_ru": "хороший",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "accord",
+            "lemma_ids": [
+              "accord-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "согласие"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "quarante",
+            "lemma_ids": [
+              "quarante-num"
+            ],
+            "gloss_ru": "сорок"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-pron"
+            ],
+            "gloss_ru": "всё",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t3",
+              "d08-t4"
+            ],
+            "lemma_ids": [
+              "de-prep",
+              "accord-noun"
+            ],
+            "gloss_ru": "хорошо, согласен"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l9/d08.mp3"
+      },
+      {
+        "id": "a2-m12-l9-d09",
+        "translation_ru": "Отлично, беру всё! Карту принимаете?",
+        "speaker": "Микола",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "Parfait",
+            "lemma_ids": [
+              "parfait-adj"
+            ],
+            "gloss_ru": "прекрасный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "prends",
+            "lemma_ids": [
+              "prendre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "беру"
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-pron"
+            ],
+            "gloss_ru": "всё"
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "acceptez",
+            "lemma_ids": [
+              "accepter-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "принимаете"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": "carte",
+            "lemma_ids": [
+              "carte-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "карта"
+          },
+          {
+            "token_id": "d09-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l9/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m12-l9-q001",
+      "a2-m12-l9-q002",
+      "a2-m12-l9-q003",
+      "a2-m12-l9-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m12-l9-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какую лампу выбирает Микола?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Маленькую фарфоровую"
+        },
+        {
+          "id": "b",
+          "text": "Большую"
+        },
+        {
+          "id": "c",
+          "text": "Деревянную"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« La petite, en porcelaine. »"
+    },
+    {
+      "id": "a2-m12-l9-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько продавщица просит сначала?",
+      "options": [
+        {
+          "id": "a",
+          "text": "40 €"
+        },
+        {
+          "id": "b",
+          "text": "35 €"
+        },
+        {
+          "id": "c",
+          "text": "30 €"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Quarante euros. »"
+    },
+    {
+      "id": "a2-m12-l9-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что он в итоге купил?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Лампу и две чашки"
+        },
+        {
+          "id": "b",
+          "text": "Только лампу"
+        },
+        {
+          "id": "c",
+          "text": "Две лампы"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Quarante pour tout. »"
+    },
+    {
+      "id": "a2-m12-l9-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Цена совсем не изменилась: он получил за те же деньги больше вещей.",
+      "answer": true,
+      "explanation_ru": "40 € за лампу, потом 40 € за всё."
+    },
+    {
+      "id": "a2-m12-l9-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Je voudrais cette tasse. —",
+      "prompt_fr": "___ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Laquelle"
+        },
+        {
+          "id": "b",
+          "text": "Lequel"
+        },
+        {
+          "id": "c",
+          "text": "Lesquelles"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tasse ж. р., одна."
+    },
+    {
+      "id": "a2-m12-l9-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Je prends ces livres. —",
+      "prompt_fr": "___ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lesquels"
+        },
+        {
+          "id": "b",
+          "text": "Lequel"
+        },
+        {
+          "id": "c",
+          "text": "Laquelle"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Livres м. р., несколько."
+    },
+    {
+      "id": "a2-m12-l9-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Вот эту лампу!",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle-ci !"
+        },
+        {
+          "id": "b",
+          "text": "Celui-ci !"
+        },
+        {
+          "id": "c",
+          "text": "Cette-ci !"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Lampe женского рода."
+    },
+    {
+      "id": "a2-m12-l9-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ne cherche ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rien"
+        },
+        {
+          "id": "b",
+          "text": "quelque chose"
+        },
+        {
+          "id": "c",
+          "text": "tout de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ne … rien."
+    },
+    {
+      "id": "a2-m12-l9-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Quelque chose ___ beau.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "—"
+        },
+        {
+          "id": "c",
+          "text": "du"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед прилагательным: de."
+    },
+    {
+      "id": "a2-m12-l9-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} de gauche est en bois, {2} de droite est moderne. (le miroir)",
+      "text_ru": "Левое деревянное, правое современное.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Celui"
+        },
+        {
+          "id": "b",
+          "text": "celui"
+        },
+        {
+          "id": "c",
+          "text": "Celle"
+        },
+        {
+          "id": "d",
+          "text": "celle"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Miroir мужского рода."
+    },
+    {
+      "id": "a2-m12-l9-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le prix",
+          "right": "цена"
+        },
+        {
+          "id": "p2",
+          "left": "l'objet",
+          "right": "предмет"
+        },
+        {
+          "id": "p3",
+          "left": "l'état",
+          "right": "состояние"
+        },
+        {
+          "id": "p4",
+          "left": "en liquide",
+          "right": "наличными"
+        },
+        {
+          "id": "p5",
+          "left": "ancien",
+          "right": "старинный"
+        }
+      ],
+      "explanation_ru": "Prix не меняется во множественном числе."
+    },
+    {
+      "id": "a2-m12-l9-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le vendeur a {1} le prix et j'ai {2} la lampe.",
+      "text_ru": "Продавец снизил цену, и я купил лампу.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "baissé"
+        },
+        {
+          "id": "b",
+          "text": "acheté"
+        },
+        {
+          "id": "c",
+          "text": "baisser"
+        },
+        {
+          "id": "d",
+          "text": "acheter"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Passé composé."
+    },
+    {
+      "id": "a2-m12-l9-q019",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить о последней цене?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C'est votre dernier prix ?"
+        },
+        {
+          "id": "b",
+          "text": "C'est le dernier jour ?"
+        },
+        {
+          "id": "c",
+          "text": "Quel est l'état ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Dernier prix."
+    },
+    {
+      "id": "a2-m12-l9-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Celui-là указывает на предмет подальше.",
+      "answer": true,
+      "explanation_ru": "-là: там."
+    },
+    {
+      "id": "a2-m12-l9-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Quelles chaussures ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celles-ci."
+        },
+        {
+          "id": "b",
+          "text": "Ceux-ci."
+        },
+        {
+          "id": "c",
+          "text": "Celle-ci."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Chaussures ж. р. мн. ч."
+    },
+    {
+      "id": "a2-m12-l9-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Combien d'euros ?",
+      "prompt_fr": "J'___ ai proposé trente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "y"
+        },
+        {
+          "id": "c",
+          "text": "les"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Число и en."
+    },
+    {
+      "id": "a2-m12-l9-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ce vélo n'est pas ___, mais il marche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "neuf"
+        },
+        {
+          "id": "b",
+          "text": "nouvelle"
+        },
+        {
+          "id": "c",
+          "text": "neuve"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vélo мужского рода."
+    },
+    {
+      "id": "a2-m12-l9-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je prends ___ ! (всё)",
+      "options": [
+        {
+          "id": "a",
+          "text": "tout"
+        },
+        {
+          "id": "b",
+          "text": "tous"
+        },
+        {
+          "id": "c",
+          "text": "toute"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Tout: всё."
+    },
+    {
+      "id": "a2-m12-l9-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est le sac de Marc ? — Non, c'est ___ de Paul.",
+      "options": [
+        {
+          "id": "a",
+          "text": "celui"
+        },
+        {
+          "id": "b",
+          "text": "celui-ci"
+        },
+        {
+          "id": "c",
+          "text": "ce"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед de: celui."
+    },
+    {
+      "id": "a2-m12-l9-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Купить с рук:",
+      "options": [
+        {
+          "id": "a",
+          "text": "acheter d'occasion"
+        },
+        {
+          "id": "b",
+          "text": "acheter en liquide"
+        },
+        {
+          "id": "c",
+          "text": "acheter neuf"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "D'occasion: подержанное."
+    },
+    {
+      "id": "a2-m12-l9-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je n'ai {1} trouvé {2} intéressant.",
+      "text_ru": "Я не нашёл ничего интересного.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "rien"
+        },
+        {
+          "id": "b",
+          "text": "d'"
+        },
+        {
+          "id": "c",
+          "text": "quelque chose"
+        },
+        {
+          "id": "d",
+          "text": "de l'"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Rien de + прилагательное."
+    },
+    {
+      "id": "a2-m12-l9-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1} préférez-vous ? — {2}-ci, le bleu.",
+      "text_ru": "Какой вы предпочитаете? — Вот этот, синий.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "Lequel"
+        },
+        {
+          "id": "b",
+          "text": "Celui"
+        },
+        {
+          "id": "c",
+          "text": "Laquelle"
+        },
+        {
+          "id": "d",
+          "text": "Celle"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Мужской род: le bleu."
+    },
+    {
+      "id": "a2-m12-l9-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините вопрос и ответ.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Quel livre ?",
+          "right": "Celui-ci."
+        },
+        {
+          "id": "p2",
+          "left": "Quelle tasse ?",
+          "right": "Celle-ci."
+        },
+        {
+          "id": "p3",
+          "left": "Quels verres ?",
+          "right": "Ceux-ci."
+        },
+        {
+          "id": "p4",
+          "left": "Quelles lampes ?",
+          "right": "Celles-ci."
+        }
+      ],
+      "explanation_ru": "По роду и числу."
+    },
+    {
+      "id": "a2-m12-l9-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Payer en liquide » значит «платить картой».",
+      "answer": false,
+      "explanation_ru": "Наличными."
+    },
+    {
+      "id": "a2-m12-l9-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Laquelle спрашивают о слове женского рода.",
+      "answer": true,
+      "explanation_ru": "La + quelle."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m12-l9-q011",
+      "a2-m12-l9-q012",
+      "a2-m12-l9-q013",
+      "a2-m12-l9-q014",
+      "a2-m12-l9-q015",
+      "a2-m12-l9-q016",
+      "a2-m12-l9-q017",
+      "a2-m12-l9-q018",
+      "a2-m12-l9-q019",
+      "a2-m12-l9-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m12-l9-q031",
+          "a2-m12-l9-q032",
+          "a2-m12-l9-q033",
+          "a2-m12-l9-q034",
+          "a2-m12-l9-q035",
+          "a2-m12-l9-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m12-l9-q037",
+          "a2-m12-l9-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m12-l9-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m12-l9-q040",
+          "a2-m12-l9-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,2601 @@
+{
+  "schema_version": 1,
+  "id": "a2-m12-l8",
+  "title_ru": "Записка в детский сад",
+  "title_fr": "Un mot pour la crèche",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m12-l8-s01",
+        "translation_ru": "Уважаемая мадам, мой сын Иван болен и сегодня не придёт.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Chère",
+            "lemma_ids": [
+              "cher-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "дорогая"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "Madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "fils",
+            "lemma_ids": [
+              "fils-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сын"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "Ivan",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "malade",
+            "lemma_ids": [
+              "malade-adj"
+            ],
+            "gloss_ru": "больной"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "viendra",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "futur simple, il",
+            "gloss_ru": "придёт"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": "aujourd'hui",
+            "lemma_ids": [
+              "aujourd-hui-adv"
+            ],
+            "gloss_ru": "сегодня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "negation",
+            "token_ids": [
+              "s01-t11",
+              "s01-t12",
+              "s01-t13"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "venir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не придёт"
+          }
+        ],
+        "note_ru": "Записку воспитателю начинают с Madame, или Chère Madame, если вы знакомы.",
+        "audio": "audio/dialogues/a2-m12-l8/s01.mp3"
+      },
+      {
+        "id": "a2-m12-l8-s02",
+        "translation_ru": "У него ветрянка: врач осмотрел его вчера вечером.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "varicelle",
+            "lemma_ids": [
+              "varicelle-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ветрянка"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "médecin",
+            "lemma_ids": [
+              "médecin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "врач"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его, её",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "examiné",
+            "lemma_ids": [
+              "examiner-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "осмотрел"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "hier",
+            "lemma_ids": [
+              "hier-adv"
+            ],
+            "gloss_ru": "вчера"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s02-t9",
+              "s02-t10"
+            ],
+            "lemma_ids": [
+              "examiner-verb"
+            ],
+            "gloss_ru": "осмотрел"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l8/s02.mp3"
+      },
+      {
+        "id": "a2-m12-l8-s03",
+        "translation_ru": "Его не будет до понедельника.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "sera",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "futur simple, il",
+            "gloss_ru": "будет"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "absent",
+            "lemma_ids": [
+              "absent-adj"
+            ],
+            "gloss_ru": "отсутствующий"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "jusqu'",
+            "lemma_ids": [
+              "jusque-prep"
+            ],
+            "gloss_ru": "до",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "до"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "lundi",
+            "lemma_ids": [
+              "lundi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "понедельник",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l8/s03.mp3"
+      },
+      {
+        "id": "a2-m12-l8-s04",
+        "translation_ru": "Прошу извинить его отсутствие.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "prie",
+            "lemma_ids": [
+              "prier-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "прошу"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "excuser",
+            "lemma_ids": [
+              "excuser-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "извинять"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "absence",
+            "lemma_ids": [
+              "absence-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "отсутствие",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Готовая фраза для школы и садика. Запомните её целиком.",
+        "audio": "audio/dialogues/a2-m12-l8/s04.mp3"
+      },
+      {
+        "id": "a2-m12-l8-s05",
+        "translation_ru": "В понедельник за ним в четыре придёт бабушка.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Lundi",
+            "lemma_ids": [
+              "lundi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "понедельник",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "sa",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "grand-mère",
+            "lemma_ids": [
+              "grand-mère-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бабушка"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "viendra",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "futur simple, il",
+            "gloss_ru": "придёт"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "le",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "récupérer",
+            "lemma_ids": [
+              "récupérer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "забирать"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "seize",
+            "lemma_ids": [
+              "seize-num"
+            ],
+            "gloss_ru": "шестнадцать"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l8/s05.mp3"
+      },
+      {
+        "id": "a2-m12-l8-s06",
+        "translation_ru": "Я положила ему в рюкзак любимую игрушку и чистую одежду.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "mis",
+            "lemma_ids": [
+              "mettre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "положила"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "doudou",
+            "lemma_ids": [
+              "doudou-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "любимая мягкая игрушка"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "vêtements",
+            "lemma_ids": [
+              "vêtement-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "одежда"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "propres",
+            "lemma_ids": [
+              "propre-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "чистая"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "sac",
+            "lemma_ids": [
+              "sac-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сумка",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s06-t2",
+              "s06-t3"
+            ],
+            "lemma_ids": [
+              "mettre-verb"
+            ],
+            "gloss_ru": "положила"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l8/s06.mp3"
+      },
+      {
+        "id": "a2-m12-l8-s07",
+        "translation_ru": "Благодарю вас и желаю хорошего дня. Оксана Бондар",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "remercie",
+            "lemma_ids": [
+              "remercier-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "благодарю"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "souhaite",
+            "lemma_ids": [
+              "souhaiter-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "желаю"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "journée",
+            "lemma_ids": [
+              "journée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "Oksana",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "Bondar",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l8/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "crèche-noun",
+        "example_fr": "Crèche des Petits Pas, bonjour !",
+        "example_ru": "Ясли «Маленькие шаги», здравствуйте!",
+        "example_audio": "audio/dialogues/a2-m12-l8/ex-creche-noun.mp3"
+      },
+      {
+        "lemma_id": "absence-noun",
+        "example_fr": "Je vous prie d'excuser son absence.",
+        "example_ru": "Прошу извинить его отсутствие.",
+        "example_audio": "audio/dialogues/a2-m12-l8/ex-absence-noun.mp3"
+      },
+      {
+        "lemma_id": "absent-adj",
+        "example_fr": "Il sera absent jusqu'à lundi.",
+        "example_ru": "Его не будет до понедельника.",
+        "example_audio": "audio/dialogues/a2-m12-l8/ex-absent-adj.mp3"
+      },
+      {
+        "lemma_id": "excuser-verb",
+        "example_fr": "Je vous prie d'excuser son absence.",
+        "example_ru": "Прошу извинить его отсутствие.",
+        "example_audio": "audio/dialogues/a2-m12-l8/ex-excuser-verb.mp3"
+      },
+      {
+        "lemma_id": "malade-adj",
+        "example_fr": "Chère Madame, mon fils Ivan est malade et il ne viendra pas aujourd'hui.",
+        "example_ru": "Уважаемая мадам, мой сын Иван болен и сегодня не придёт.",
+        "example_audio": "audio/dialogues/a2-m12-l8/ex-malade-adj.mp3"
+      },
+      {
+        "lemma_id": "mot-noun",
+        "example_fr": "J'ai commencé avec des mots faciles : bonjour, merci, un café.",
+        "example_ru": "Я начала с простых слов: здравствуйте, спасибо, кофе.",
+        "example_audio": "audio/dialogues/a2-m12-l8/ex-mot-noun.mp3"
+      },
+      {
+        "lemma_id": "maîtresse-noun",
+        "example_fr": "Ma mère m'a donné des fleurs pour la maîtresse.",
+        "example_ru": "Мама дала мне цветы для учительницы.",
+        "example_audio": "audio/dialogues/a2-m12-l8/ex-maitresse-noun.mp3"
+      },
+      {
+        "lemma_id": "retard-noun",
+        "example_fr": "Je vous appelle pour vous prévenir : nous serons en retard.",
+        "example_ru": "Звоню предупредить: мы опоздаем.",
+        "example_audio": "audio/dialogues/a2-m12-l8/ex-retard-noun.mp3"
+      },
+      {
+        "lemma_id": "prévenir-verb",
+        "example_fr": "Je vous appelle pour vous prévenir : nous serons en retard.",
+        "example_ru": "Звоню предупредить: мы опоздаем.",
+        "example_audio": "audio/dialogues/a2-m12-l8/ex-prevenir-verb.mp3"
+      },
+      {
+        "lemma_id": "récupérer-verb",
+        "example_fr": "Ce soir, c'est ma sœur qui viendra la récupérer.",
+        "example_ru": "Вечером её заберёт моя сестра.",
+        "example_audio": "audio/dialogues/a2-m12-l8/ex-recuperer-verb.mp3"
+      },
+      {
+        "lemma_id": "autoriser-verb",
+        "example_fr": "Les chiens sont autorisés ici.",
+        "example_ru": "Сюда можно с собаками.",
+        "example_audio": "audio/dialogues/a2-m12-l8/ex-autoriser-verb.mp3"
+      },
+      {
+        "lemma_id": "sieste-noun",
+        "example_fr": "Les enfants font la sieste.",
+        "example_ru": "У детей тихий час.",
+        "example_audio": "audio/dialogues/a2-m12-l8/ex-sieste-noun.mp3"
+      },
+      {
+        "lemma_id": "goûter-noun",
+        "example_fr": "Le goûter est à seize heures.",
+        "example_ru": "Полдник в четыре часа.",
+        "example_audio": "audio/dialogues/a2-m12-l8/ex-gouter-noun.mp3"
+      },
+      {
+        "lemma_id": "doudou-noun",
+        "example_fr": "J'ai mis son doudou et des vêtements propres dans son sac.",
+        "example_ru": "Я положила ему в рюкзак любимую игрушку и чистую одежду.",
+        "example_audio": "audio/dialogues/a2-m12-l8/ex-doudou-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m12-l8-g01",
+        "title_ru": "Записка в сад или школу: четыре строки",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Madame, / Chère Madame,",
+                "ru": "Обращение"
+              },
+              {
+                "fr": "Mon fils est malade.",
+                "ru": "Причина"
+              },
+              {
+                "fr": "Je vous prie d'excuser son absence.",
+                "ru": "Просьба"
+              },
+              {
+                "fr": "Je vous remercie. Cordialement,",
+                "ru": "Прощание"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m12-l8-g02",
+        "title_ru": "Почему и до какого дня",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "à cause de",
+                "из-за",
+                "absent à cause d'une fièvre"
+              ],
+              [
+                "parce que",
+                "потому что",
+                "parce qu'il a de la fièvre"
+              ],
+              [
+                "jusqu'à",
+                "до",
+                "absent jusqu'à jeudi"
+              ],
+              [
+                "à partir de",
+                "начиная с",
+                "présent à partir de vendredi"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "После à cause de существительное, после parce que целое предложение."
+          }
+        ]
+      },
+      {
+        "id": "a2-m12-l8-g03",
+        "title_ru": "Местоимение перед инфинитивом",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Второй глагол в начальной форме: местоимение стоит прямо перед ним."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Elle viendra le récupérer.",
+                "ru": "Она придёт его забрать."
+              },
+              {
+                "fr": "Je voudrais vous prévenir.",
+                "ru": "Я хотел бы вас предупредить."
+              },
+              {
+                "fr": "Il faut lui donner un médicament.",
+                "ru": "Ему нужно дать лекарство."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Не elle le viendra récupérer: местоимение остаётся со своим глаголом."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Звонок воспитателю",
+    "lines": [
+      {
+        "id": "a2-m12-l8-d01",
+        "translation_ru": "Ясли «Маленькие шаги», здравствуйте!",
+        "speaker": "Воспитательница",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Crèche",
+            "lemma_ids": [
+              "crèche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ясли"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Petits",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "маленькие"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "Pas",
+            "lemma_ids": [],
+            "gloss_ru": "шаги",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m12-l8/d01.mp3"
+      },
+      {
+        "id": "a2-m12-l8-d02",
+        "translation_ru": "Здравствуйте, я папа Софии. Звоню предупредить: мы опоздаем.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "papa",
+            "lemma_ids": [],
+            "gloss_ru": "папа"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "Sofia",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "appelle",
+            "lemma_ids": [
+              "appeler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "зову"
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d02-t14",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d02-t15",
+            "surface": "prévenir",
+            "lemma_ids": [
+              "prévenir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "предупредить"
+          },
+          {
+            "token_id": "d02-t16",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t17",
+            "surface": "nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "d02-t18",
+            "surface": "serons",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "futur simple, nous",
+            "gloss_ru": "будем"
+          },
+          {
+            "token_id": "d02-t19",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d02-t20",
+            "surface": "retard",
+            "lemma_ids": [
+              "retard-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "опоздание",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t21",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t19",
+              "d02-t20"
+            ],
+            "lemma_ids": [
+              "en-prep",
+              "retard-noun"
+            ],
+            "gloss_ru": "с опозданием"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l8/d02.mp3"
+      },
+      {
+        "id": "a2-m12-l8-d03",
+        "translation_ru": "Хорошо, спасибо. Во сколько вы придёте?",
+        "speaker": "Воспитательница",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "D'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "accord",
+            "lemma_ids": [
+              "accord-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "согласие",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "arriverez",
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "form_ru": "futur simple, vous",
+            "gloss_ru": "придёте"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "quelle",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какая",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "heure",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "час"
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t1",
+              "d03-t2"
+            ],
+            "lemma_ids": [
+              "de-prep",
+              "accord-noun"
+            ],
+            "gloss_ru": "хорошо, согласен"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l8/d03.mp3"
+      },
+      {
+        "id": "a2-m12-l8-d04",
+        "translation_ru": "Около половины десятого. Она плохо спала.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Vers",
+            "lemma_ids": [
+              "vers-prep"
+            ],
+            "gloss_ru": "около"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "neuf",
+            "lemma_ids": [
+              "neuf-num"
+            ],
+            "gloss_ru": "девять"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "demie",
+            "lemma_ids": [
+              "demi-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "половина",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "mal",
+            "lemma_ids": [
+              "mal-adv"
+            ],
+            "gloss_ru": "плохо"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "dormi",
+            "lemma_ids": [
+              "dormir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "спала",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t8",
+              "d04-t9",
+              "d04-t10"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "mal-adv",
+              "dormir-verb"
+            ],
+            "gloss_ru": "плохо спала"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l8/d04.mp3"
+      },
+      {
+        "id": "a2-m12-l8-d05",
+        "translation_ru": "Ничего страшного. У неё температура?",
+        "speaker": "Воспитательница",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "grave",
+            "lemma_ids": [
+              "grave-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "серьёзная",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(немного)"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "fièvre",
+            "lemma_ids": [
+              "fièvre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "температура"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t1",
+              "d05-t2",
+              "d05-t3",
+              "d05-t4",
+              "d05-t5"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "ne-particle",
+              "être-verb",
+              "pas-particle",
+              "grave-adj"
+            ],
+            "gloss_ru": "ничего страшного"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l8/d05.mp3"
+      },
+      {
+        "id": "a2-m12-l8-d06",
+        "translation_ru": "Нет, всё хорошо. Вечером её заберёт моя сестра.",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "sœur",
+            "lemma_ids": [
+              "sœur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сестра"
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "d06-t15",
+            "surface": "viendra",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "futur simple, il",
+            "gloss_ru": "придёт"
+          },
+          {
+            "token_id": "d06-t16",
+            "surface": "la",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "её"
+          },
+          {
+            "token_id": "d06-t17",
+            "surface": "récupérer",
+            "lemma_ids": [
+              "récupérer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "забирать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t18",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t10",
+              "d06-t11"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "C'est … qui выделяет, кто именно придёт.",
+        "audio": "audio/dialogues/a2-m12-l8/d06.mp3"
+      },
+      {
+        "id": "a2-m12-l8-d07",
+        "translation_ru": "Назовите мне её фамилию, и у неё должно быть удостоверение личности.",
+        "speaker": "Воспитательница",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "me",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "donner",
+            "lemma_ids": [
+              "donner-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "давать"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "nom",
+            "lemma_ids": [
+              "nom-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "фамилия",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "doit",
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "должна"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "avoir",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "иметь"
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d07-t13",
+            "surface": "pièce",
+            "lemma_ids": [],
+            "gloss_ru": "документ"
+          },
+          {
+            "token_id": "d07-t14",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t15",
+            "surface": "identité",
+            "lemma_ids": [],
+            "gloss_ru": "личность",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t13",
+              "d07-t14",
+              "d07-t15"
+            ],
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "удостоверение личности"
+          },
+          {
+            "unit_id": "d07-u2",
+            "type": "expression",
+            "token_ids": [
+              "d07-t1",
+              "d07-t2"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m12-l8/d07.mp3"
+      },
+      {
+        "id": "a2-m12-l8-d08",
+        "translation_ru": "Ирина Марченко. Большое спасибо, до скорого!",
+        "speaker": "Тарас",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Iryna",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "Marchenko",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "Merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "heure",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "час"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t7",
+              "d08-t8",
+              "d08-t9",
+              "d08-t10",
+              "d08-t11"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "tout-det",
+              "le-det",
+              "heure-noun"
+            ],
+            "gloss_ru": "до скорого"
+          }
+        ],
+        "note_ru": "À tout à l'heure: увидимся сегодня же.",
+        "audio": "audio/dialogues/a2-m12-l8/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m12-l8-q001",
+      "a2-m12-l8-q002",
+      "a2-m12-l8-q003",
+      "a2-m12-l8-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m12-l8-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Зачем звонит Тарас?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Они опоздают"
+        },
+        {
+          "id": "b",
+          "text": "София больна"
+        },
+        {
+          "id": "c",
+          "text": "Он забыл сумку"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Nous serons en retard. »"
+    },
+    {
+      "id": "a2-m12-l8-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Почему?",
+      "options": [
+        {
+          "id": "a",
+          "text": "София плохо спала"
+        },
+        {
+          "id": "b",
+          "text": "У неё температура"
+        },
+        {
+          "id": "c",
+          "text": "Нет автобуса"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Elle a mal dormi. »"
+    },
+    {
+      "id": "a2-m12-l8-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто заберёт Софию вечером?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Тётя"
+        },
+        {
+          "id": "b",
+          "text": "Бабушка"
+        },
+        {
+          "id": "c",
+          "text": "Папа"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« C'est ma sœur qui viendra. » Сестра папы: тётя."
+    },
+    {
+      "id": "a2-m12-l8-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Тёте понадобится документ.",
+      "answer": true,
+      "explanation_ru": "« Une pièce d'identité. »"
+    },
+    {
+      "id": "a2-m12-l8-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какая фраза просит извинить отсутствие?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je vous prie d'excuser son absence."
+        },
+        {
+          "id": "b",
+          "text": "Il est absent, tant pis."
+        },
+        {
+          "id": "c",
+          "text": "Excusez l'heure."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Формула целиком."
+    },
+    {
+      "id": "a2-m12-l8-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il est absent ___ sa fièvre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à cause de"
+        },
+        {
+          "id": "b",
+          "text": "parce que"
+        },
+        {
+          "id": "c",
+          "text": "grâce"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Дальше существительное: à cause de."
+    },
+    {
+      "id": "a2-m12-l8-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il est absent ___ il a de la fièvre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "parce qu'"
+        },
+        {
+          "id": "b",
+          "text": "à cause d'"
+        },
+        {
+          "id": "c",
+          "text": "jusqu'à"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Дальше предложение: parce que."
+    },
+    {
+      "id": "a2-m12-l8-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Mon fils ?",
+      "prompt_fr": "Sa grand-mère viendra ___ récupérer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "le"
+        },
+        {
+          "id": "b",
+          "text": "lui"
+        },
+        {
+          "id": "c",
+          "text": "l'en"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Кого: le."
+    },
+    {
+      "id": "a2-m12-l8-q015",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "l'absence",
+          "right": "отсутствие"
+        },
+        {
+          "id": "p2",
+          "left": "la sieste",
+          "right": "дневной сон"
+        },
+        {
+          "id": "p3",
+          "left": "le goûter",
+          "right": "полдник"
+        },
+        {
+          "id": "p4",
+          "left": "la maîtresse",
+          "right": "воспитательница"
+        },
+        {
+          "id": "p5",
+          "left": "le doudou",
+          "right": "любимая игрушка"
+        }
+      ],
+      "explanation_ru": "Doudou есть почти у каждого французского малыша."
+    },
+    {
+      "id": "a2-m12-l8-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il sera {1} {2} mercredi.",
+      "text_ru": "Его не будет до среды.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "absent"
+        },
+        {
+          "id": "b",
+          "text": "jusqu'à"
+        },
+        {
+          "id": "c",
+          "text": "absence"
+        },
+        {
+          "id": "d",
+          "text": "depuis"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Absent: прилагательное."
+    },
+    {
+      "id": "a2-m12-l8-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je vous {1} pour vous {2}.",
+      "text_ru": "Я вам звоню, чтобы предупредить.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "appelle"
+        },
+        {
+          "id": "b",
+          "text": "prévenir"
+        },
+        {
+          "id": "c",
+          "text": "appelez"
+        },
+        {
+          "id": "d",
+          "text": "prévenez"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "После pour инфинитив."
+    },
+    {
+      "id": "a2-m12-l8-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« À tout à l'heure ! » говорят, если…",
+      "options": [
+        {
+          "id": "a",
+          "text": "увидятся сегодня"
+        },
+        {
+          "id": "b",
+          "text": "увидятся через год"
+        },
+        {
+          "id": "c",
+          "text": "прощаются навсегда"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Скоро, в тот же день."
+    },
+    {
+      "id": "a2-m12-l8-q019",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините части записки.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Обращение",
+          "right": "Chère Madame,"
+        },
+        {
+          "id": "p2",
+          "left": "Причина",
+          "right": "Ma fille est malade."
+        },
+        {
+          "id": "p3",
+          "left": "Просьба",
+          "right": "Je vous prie d'excuser son absence."
+        },
+        {
+          "id": "p4",
+          "left": "Подпись",
+          "right": "Oksana Bondar"
+        }
+      ],
+      "explanation_ru": "Четырёх строк достаточно."
+    },
+    {
+      "id": "a2-m12-l8-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После à cause de стоит целое предложение.",
+      "answer": false,
+      "explanation_ru": "Существительное: à cause de la pluie."
+    },
+    {
+      "id": "a2-m12-l8-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je voudrais vous ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "prévenir"
+        },
+        {
+          "id": "b",
+          "text": "prévenez"
+        },
+        {
+          "id": "c",
+          "text": "prévenu"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Инфинитив."
+    },
+    {
+      "id": "a2-m12-l8-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous serons ___ retard.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Être en retard."
+    },
+    {
+      "id": "a2-m12-l8-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est ma mère ___ viendra.",
+      "options": [
+        {
+          "id": "a",
+          "text": "qui"
+        },
+        {
+          "id": "b",
+          "text": "que"
+        },
+        {
+          "id": "c",
+          "text": "où"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "C'est … qui: выделяем подлежащее."
+    },
+    {
+      "id": "a2-m12-l8-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Нужно дать ей лекарство.",
+      "prompt_fr": "Il faut ___ donner un médicament.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lui"
+        },
+        {
+          "id": "b",
+          "text": "la"
+        },
+        {
+          "id": "c",
+          "text": "leur"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Кому: lui."
+    },
+    {
+      "id": "a2-m12-l8-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Présent à ___ de lundi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "partir"
+        },
+        {
+          "id": "b",
+          "text": "part"
+        },
+        {
+          "id": "c",
+          "text": "parti"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "À partir de: начиная с."
+    },
+    {
+      "id": "a2-m12-l8-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Детские ясли до трёх лет:",
+      "options": [
+        {
+          "id": "a",
+          "text": "la crèche"
+        },
+        {
+          "id": "b",
+          "text": "le collège"
+        },
+        {
+          "id": "c",
+          "text": "la cantine"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Дальше идёт maternelle."
+    },
+    {
+      "id": "a2-m12-l8-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ma fille a {1} dormi, elle est {2}.",
+      "text_ru": "Моя дочь плохо спала, она устала.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "mal"
+        },
+        {
+          "id": "b",
+          "text": "fatiguée"
+        },
+        {
+          "id": "c",
+          "text": "mauvais"
+        },
+        {
+          "id": "d",
+          "text": "fatigué"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Mal: наречие."
+    },
+    {
+      "id": "a2-m12-l8-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je vous prie d'{1} son {2}.",
+      "text_ru": "Прошу извинить его отсутствие.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "excuser"
+        },
+        {
+          "id": "b",
+          "text": "absence"
+        },
+        {
+          "id": "c",
+          "text": "excusez"
+        },
+        {
+          "id": "d",
+          "text": "absent"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Prier de + инфинитив."
+    },
+    {
+      "id": "a2-m12-l8-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "absent",
+          "right": "présent"
+        },
+        {
+          "id": "p2",
+          "left": "en retard",
+          "right": "en avance"
+        },
+        {
+          "id": "p3",
+          "left": "malade",
+          "right": "en bonne santé"
+        },
+        {
+          "id": "p4",
+          "left": "propre",
+          "right": "sale"
+        }
+      ],
+      "explanation_ru": "Противоположные значения."
+    },
+    {
+      "id": "a2-m12-l8-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Elle le viendra récupérer » правильный порядок.",
+      "answer": false,
+      "explanation_ru": "Elle viendra le récupérer."
+    },
+    {
+      "id": "a2-m12-l8-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Récupérer un enfant значит «забрать ребёнка».",
+      "answer": true,
+      "explanation_ru": "Из сада или школы."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m12-l8-q011",
+      "a2-m12-l8-q012",
+      "a2-m12-l8-q013",
+      "a2-m12-l8-q014",
+      "a2-m12-l8-q015",
+      "a2-m12-l8-q016",
+      "a2-m12-l8-q017",
+      "a2-m12-l8-q018",
+      "a2-m12-l8-q019",
+      "a2-m12-l8-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m12-l8-q031",
+          "a2-m12-l8-q032",
+          "a2-m12-l8-q033",
+          "a2-m12-l8-q034",
+          "a2-m12-l8-q035",
+          "a2-m12-l8-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m12-l8-q037",
+          "a2-m12-l8-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m12-l8-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m12-l8-q040",
+          "a2-m12-l8-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

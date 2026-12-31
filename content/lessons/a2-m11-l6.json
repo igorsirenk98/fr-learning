@@ -1,0 +1,2657 @@
+{
+  "schema_version": 1,
+  "id": "a2-m11-l6",
+  "title_ru": "Первый день на работе",
+  "title_fr": "Le premier jour",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m11-l6-s01",
+        "translation_ru": "Сегодня Данило начинает на новой работе.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Aujourd'hui",
+            "lemma_ids": [
+              "aujourd-hui-adv"
+            ],
+            "gloss_ru": "сегодня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "Danylo",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "commence",
+            "lemma_ids": [
+              "commencer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "начинает"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "nouveau",
+            "lemma_ids": [
+              "nouveau-adj"
+            ],
+            "gloss_ru": "новый"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "travail",
+            "lemma_ids": [
+              "travail-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "работа",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l6/s01.mp3"
+      },
+      {
+        "id": "a2-m11-l6-s02",
+        "translation_ru": "Сначала он идёт в отдел кадров.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "D'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "abord",
+            "lemma_ids": [
+              "abord-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "подход (d'abord: сначала)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "aux",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и les всегда сливаются в aux."
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "ressources",
+            "lemma_ids": [
+              "ressource-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ресурсы"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "humaines",
+            "lemma_ids": [
+              "humain-adj"
+            ],
+            "form_ru": "женский род, множественное число",
+            "gloss_ru": "человеческие",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t7",
+              "s02-t8"
+            ],
+            "lemma_ids": [
+              "ressource-noun",
+              "humain-adj"
+            ],
+            "gloss_ru": "отдел кадров"
+          },
+          {
+            "unit_id": "s02-u2",
+            "type": "expression",
+            "token_ids": [
+              "s02-t1",
+              "s02-t2"
+            ],
+            "lemma_ids": [
+              "de-prep",
+              "abord-noun"
+            ],
+            "gloss_ru": "сначала"
+          }
+        ],
+        "note_ru": "Ressources humaines сокращают до RH [ɛʁ aʃ].",
+        "audio": "audio/dialogues/a2-m11-l6/s02.mp3"
+      },
+      {
+        "id": "a2-m11-l6-s03",
+        "translation_ru": "Он заполняет анкету: фамилия, имя, дата рождения, гражданство.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "remplit",
+            "lemma_ids": [
+              "remplir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "заполняет"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "formulaire",
+            "lemma_ids": [
+              "formulaire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бланк"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "nom",
+            "lemma_ids": [
+              "nom-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "фамилия",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "prénom",
+            "lemma_ids": [
+              "prénom-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "имя",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "date",
+            "lemma_ids": [
+              "date-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дата"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "naissance",
+            "lemma_ids": [
+              "naissance-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рождение",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": "nationalité",
+            "lemma_ids": [
+              "nationalité-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "гражданство",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l6/s03.mp3"
+      },
+      {
+        "id": "a2-m11-l6-s04",
+        "translation_ru": "Он отдаёт копию удостоверения и банковские реквизиты.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "donne",
+            "lemma_ids": [
+              "donner-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "даёт"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "copie",
+            "lemma_ids": [
+              "copie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "копия"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "sa",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "pièce",
+            "lemma_ids": [],
+            "gloss_ru": "документ"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "identité",
+            "lemma_ids": [],
+            "gloss_ru": "личность"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "RIB",
+            "lemma_ids": [],
+            "gloss_ru": "реквизиты счёта",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t7",
+              "s04-t8",
+              "s04-t9"
+            ],
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "удостоверение личности"
+          }
+        ],
+        "note_ru": "RIB: листок с номером счёта. Без него не перечислят зарплату.",
+        "audio": "audio/dialogues/a2-m11-l6/s04.mp3"
+      },
+      {
+        "id": "a2-m11-l6-s05",
+        "translation_ru": "Договор на тридцать пять часов в неделю, с пятью неделями отпуска.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "contrat",
+            "lemma_ids": [
+              "contrat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "договор"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "trente-cinq",
+            "lemma_ids": [
+              "trente-num",
+              "cinq-num"
+            ],
+            "gloss_ru": "тридцать пять"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "через, по"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "semaine",
+            "lemma_ids": [
+              "semaine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "неделя",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "cinq",
+            "lemma_ids": [
+              "cinq-num"
+            ],
+            "gloss_ru": "пять"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "semaines",
+            "lemma_ids": [
+              "semaine-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "недели"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "congés",
+            "lemma_ids": [
+              "congé-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "отпуска",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Столько полагается по закону при полной занятости.",
+        "audio": "audio/dialogues/a2-m11-l6/s05.mp3"
+      },
+      {
+        "id": "a2-m11-l6-s06",
+        "translation_ru": "Испытательный срок два месяца.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "période",
+            "lemma_ids": [
+              "période-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "период"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "essai",
+            "lemma_ids": [
+              "essai-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "проба"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "mois",
+            "lemma_ids": [
+              "mois-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "месяцы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t5",
+              "s06-t6",
+              "s06-t7"
+            ],
+            "lemma_ids": [
+              "période-noun",
+              "de-prep",
+              "essai-noun"
+            ],
+            "gloss_ru": "испытательный срок"
+          },
+          {
+            "unit_id": "s06-u2",
+            "type": "expression",
+            "token_ids": [
+              "s06-t1",
+              "s06-t2",
+              "s06-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l6/s06.mp3"
+      },
+      {
+        "id": "a2-m11-l6-s07",
+        "translation_ru": "После подписания его знакомят с командой, которая встречает его кофе.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Après",
+            "lemma_ids": [
+              "après-prep"
+            ],
+            "gloss_ru": "после"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "signature",
+            "lemma_ids": [
+              "signature-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "подпись",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "présente",
+            "lemma_ids": [
+              "présenter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "представляют"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "équipe",
+            "lemma_ids": [
+              "équipe-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "команда",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "qui",
+            "lemma_ids": [
+              "qui-pron"
+            ],
+            "gloss_ru": "который; кто"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его, её",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "accueille",
+            "lemma_ids": [
+              "accueillir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "встречает"
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s07-t15",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s07-t16",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кофе",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l6/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "embauche-noun",
+        "example_fr": "L'embauche est en mai.",
+        "example_ru": "Приём на работу в мае.",
+        "example_audio": "audio/dialogues/a2-m11-l6/ex-embauche-noun.mp3"
+      },
+      {
+        "lemma_id": "contrat-noun",
+        "example_fr": "Son contrat est de trente-cinq heures par semaine, avec cinq semaines de congés.",
+        "example_ru": "Договор на тридцать пять часов в неделю, с пятью неделями отпуска.",
+        "example_audio": "audio/dialogues/a2-m11-l6/ex-contrat-noun.mp3"
+      },
+      {
+        "lemma_id": "formulaire-noun",
+        "example_fr": "Vous pouvez remplir ce formulaire ?",
+        "example_ru": "Можете заполнить эту анкету?",
+        "example_audio": "audio/dialogues/a2-m11-l6/ex-formulaire-noun.mp3"
+      },
+      {
+        "lemma_id": "remplir-verb",
+        "example_fr": "Vous pouvez remplir ce formulaire ?",
+        "example_ru": "Можете заполнить эту анкету?",
+        "example_audio": "audio/dialogues/a2-m11-l6/ex-remplir-verb.mp3"
+      },
+      {
+        "lemma_id": "signer-verb",
+        "example_fr": "Signez ici, s'il vous plaît.",
+        "example_ru": "Подпишите здесь, пожалуйста.",
+        "example_audio": "audio/dialogues/a2-m11-l6/ex-signer-verb.mp3"
+      },
+      {
+        "lemma_id": "date-de-naissance-noun",
+        "example_fr": "Il remplit un formulaire : nom, prénom, date de naissance, nationalité.",
+        "example_ru": "Он заполняет анкету: фамилия, имя, дата рождения, гражданство.",
+        "example_audio": "audio/dialogues/a2-m11-l6/ex-date-de-naissance-noun.mp3"
+      },
+      {
+        "lemma_id": "nationalité-noun",
+        "example_fr": "Il remplit un formulaire : nom, prénom, date de naissance, nationalité.",
+        "example_ru": "Он заполняет анкету: фамилия, имя, дата рождения, гражданство.",
+        "example_audio": "audio/dialogues/a2-m11-l6/ex-nationalite-noun.mp3"
+      },
+      {
+        "lemma_id": "situation-de-famille-noun",
+        "example_fr": "« Situation de famille », qu'est-ce que ça veut dire ?",
+        "example_ru": "«Situation de famille», что это значит?",
+        "example_audio": "audio/dialogues/a2-m11-l6/ex-situation-de-famille-noun.mp3"
+      },
+      {
+        "lemma_id": "pièce-d-identité-noun",
+        "example_fr": "Vous avez votre pièce d'identité ?",
+        "example_ru": "Удостоверение у вас с собой?",
+        "example_audio": "audio/dialogues/a2-m11-l6/ex-piece-d-identite-noun.mp3"
+      },
+      {
+        "lemma_id": "salaire-noun",
+        "example_fr": "Le salaire arrive à la fin du mois.",
+        "example_ru": "Зарплата приходит в конце месяца.",
+        "example_audio": "audio/dialogues/a2-m11-l6/ex-salaire-noun.mp3"
+      },
+      {
+        "lemma_id": "congé-noun",
+        "example_fr": "Son contrat est de trente-cinq heures par semaine, avec cinq semaines de congés.",
+        "example_ru": "Договор на тридцать пять часов в неделю, с пятью неделями отпуска.",
+        "example_audio": "audio/dialogues/a2-m11-l6/ex-conge-noun.mp3"
+      },
+      {
+        "lemma_id": "badge-noun",
+        "example_fr": "Voici votre badge.",
+        "example_ru": "Вот ваш пропуск.",
+        "example_audio": "audio/dialogues/a2-m11-l6/ex-badge-noun.mp3"
+      },
+      {
+        "lemma_id": "équipe-noun",
+        "example_fr": "Après la signature, on lui présente l'équipe, qui l'accueille avec un café.",
+        "example_ru": "После подписания его знакомят с командой, которая встречает его кофе.",
+        "example_audio": "audio/dialogues/a2-m11-l6/ex-equipe-noun.mp3"
+      },
+      {
+        "lemma_id": "compte-noun",
+        "example_fr": "Oh… je ne m'en étais pas rendu compte !",
+        "example_ru": "Ох… а я и не заметила!",
+        "example_audio": "audio/dialogues/a2-m11-l6/ex-compte-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m11-l6-g01",
+        "title_ru": "Анкета: что писать",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "Nom",
+                "фамилия",
+                "KOVAL"
+              ],
+              [
+                "Prénom",
+                "имя",
+                "Danylo"
+              ],
+              [
+                "Né(e) le",
+                "дата рождения",
+                "12/04/1986"
+              ],
+              [
+                "Nationalité",
+                "гражданство",
+                "ukrainienne"
+              ],
+              [
+                "Situation de famille",
+                "семейное положение",
+                "marié"
+              ],
+              [
+                "Signature",
+                "подпись",
+                "в конце"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Nationalité женского рода, поэтому и мужчина пишет ukrainienne. Дату пишут день, месяц, год."
+          }
+        ]
+      },
+      {
+        "id": "a2-m11-l6-g02",
+        "title_ru": "Какой договор?",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "CDI",
+                "contrat à durée indéterminée",
+                "бессрочный"
+              ],
+              [
+                "CDD",
+                "contrat à durée déterminée",
+                "на срок"
+              ],
+              [
+                "temps plein",
+                "полный день",
+                "35 heures"
+              ],
+              [
+                "temps partiel",
+                "неполный день",
+                "20 heures"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m11-l6-g03",
+        "title_ru": "Глаголы на -ir: remplir и accueillir",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "je remplis",
+                "ru": "j'accueille"
+              },
+              {
+                "fr": "il remplit",
+                "ru": "il accueille"
+              },
+              {
+                "fr": "nous remplissons",
+                "ru": "nous accueillons"
+              },
+              {
+                "fr": "ils remplissent",
+                "ru": "ils accueillent"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Remplir идёт как finir (-iss-). Accueillir, как и ouvrir, ведёт себя как глаголы на -er."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "В отделе кадров",
+    "lines": [
+      {
+        "id": "a2-m11-l6-d01",
+        "translation_ru": "Здравствуйте и добро пожаловать! Можете заполнить эту анкету?",
+        "speaker": "Отдел кадров",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "bienvenue",
+            "lemma_ids": [
+              "bienvenue-intj"
+            ],
+            "gloss_ru": "добро пожаловать"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "pouvez",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "можете"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "remplir",
+            "lemma_ids": [
+              "remplir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "заполнять"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "formulaire",
+            "lemma_ids": [
+              "formulaire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бланк"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l6/d01.mp3"
+      },
+      {
+        "id": "a2-m11-l6-d02",
+        "translation_ru": "Конечно. «Situation de famille», что это значит?",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "sûr",
+            "lemma_ids": [
+              "sûr-adj"
+            ],
+            "gloss_ru": "уверенный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "Situation",
+            "lemma_ids": [
+              "situation-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "положение"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "famille",
+            "lemma_ids": [
+              "famille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "семья"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "»",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": "ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d02-t14",
+            "surface": "veut",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "значит"
+          },
+          {
+            "token_id": "d02-t15",
+            "surface": "dire",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "говорить"
+          },
+          {
+            "token_id": "d02-t16",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t10",
+              "d02-t11",
+              "d02-t12"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "что"
+          },
+          {
+            "unit_id": "d02-u2",
+            "type": "expression",
+            "token_ids": [
+              "d02-t1",
+              "d02-t2"
+            ],
+            "lemma_ids": [
+              "bien-adv",
+              "sûr-adj"
+            ],
+            "gloss_ru": "конечно"
+          }
+        ],
+        "note_ru": "Ça veut dire quoi ? «Что это значит?»: спрашивайте не стесняясь.",
+        "audio": "audio/dialogues/a2-m11-l6/d02.mp3"
+      },
+      {
+        "id": "a2-m11-l6-d03",
+        "translation_ru": "Вы женаты, холосты, разведены?",
+        "speaker": "Отдел кадров",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "marié",
+            "lemma_ids": [
+              "marié-adj"
+            ],
+            "gloss_ru": "женатый",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "célibataire",
+            "lemma_ids": [
+              "célibataire-adj"
+            ],
+            "gloss_ru": "холостой",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "divorcé",
+            "lemma_ids": [],
+            "gloss_ru": "разведённый"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l6/d03.mp3"
+      },
+      {
+        "id": "a2-m11-l6-d04",
+        "translation_ru": "Я женат, у меня дочь.",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "marié",
+            "lemma_ids": [
+              "marié-adj"
+            ],
+            "gloss_ru": "женатый"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дочь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l6/d04.mp3"
+      },
+      {
+        "id": "a2-m11-l6-d05",
+        "translation_ru": "Отлично. Удостоверение у вас с собой?",
+        "speaker": "Отдел кадров",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "avez",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "pièce",
+            "lemma_ids": [],
+            "gloss_ru": "документ"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "identité",
+            "lemma_ids": [],
+            "gloss_ru": "личность"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t7",
+              "d05-t8",
+              "d05-t9"
+            ],
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "удостоверение личности"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l6/d05.mp3"
+      },
+      {
+        "id": "a2-m11-l6-d06",
+        "translation_ru": "Да, вот мой паспорт. Когда мне будут платить?",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "voici",
+            "lemma_ids": [
+              "voici-prep"
+            ],
+            "gloss_ru": "вот"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "passeport",
+            "lemma_ids": [
+              "passeport-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "паспорт",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "Quand",
+            "lemma_ids": [
+              "quand-adv"
+            ],
+            "gloss_ru": "когда"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "serai",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "futur simple, je",
+            "gloss_ru": "буду"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "payé",
+            "lemma_ids": [
+              "payer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "оплачен"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t11",
+              "d06-t12"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "payer-verb"
+            ],
+            "gloss_ru": "мне заплатят"
+          },
+          {
+            "unit_id": "d06-u2",
+            "type": "expression",
+            "token_ids": [
+              "d06-t8",
+              "d06-t9"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l6/d06.mp3"
+      },
+      {
+        "id": "a2-m11-l6-d07",
+        "translation_ru": "Зарплата приходит в конце месяца. Подпишите здесь, пожалуйста.",
+        "speaker": "Отдел кадров",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "salaire",
+            "lemma_ids": [
+              "salaire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "зарплата"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "arrive",
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "приходит"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "fin",
+            "lemma_ids": [
+              "fin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "конец"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "mois",
+            "lemma_ids": [
+              "mois-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месяц",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "Signez",
+            "lemma_ids": [
+              "signer-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "подпишите"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "ici",
+            "lemma_ids": [
+              "ici-adv"
+            ],
+            "gloss_ru": "здесь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t13",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t14",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d07-t15",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "d07-t16",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t13",
+              "d07-t14",
+              "d07-t15",
+              "d07-t16"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "vous-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          },
+          {
+            "unit_id": "d07-u2",
+            "type": "expression",
+            "token_ids": [
+              "d07-t4",
+              "d07-t5",
+              "d07-t6"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "le-det",
+              "fin-noun"
+            ],
+            "gloss_ru": "в конце"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l6/d07.mp3"
+      },
+      {
+        "id": "a2-m11-l6-d08",
+        "translation_ru": "Вот. А как входить в здание?",
+        "speaker": "Данило",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Voilà",
+            "lemma_ids": [
+              "voilà-prep"
+            ],
+            "gloss_ru": "вот",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "entrer",
+            "lemma_ids": [
+              "entrer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "входить"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "bâtiment",
+            "lemma_ids": [],
+            "gloss_ru": "здание"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l6/d08.mp3"
+      },
+      {
+        "id": "a2-m11-l6-d09",
+        "translation_ru": "Вот ваш пропуск. Ваш кабинет на третьем этаже.",
+        "speaker": "Отдел кадров",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "Voici",
+            "lemma_ids": [
+              "voici-prep"
+            ],
+            "gloss_ru": "вот"
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": "badge",
+            "lemma_ids": [
+              "badge-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пропуск",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "Votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "bureau",
+            "lemma_ids": [
+              "bureau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "офис"
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "deuxième",
+            "lemma_ids": [
+              "deuxième-adj"
+            ],
+            "gloss_ru": "второй"
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": "étage",
+            "lemma_ids": [
+              "étage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "этаж",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l6/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m11-l6-q001",
+      "a2-m11-l6-q002",
+      "a2-m11-l6-q003",
+      "a2-m11-l6-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m11-l6-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где происходит разговор?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В отделе кадров"
+        },
+        {
+          "id": "b",
+          "text": "В банке"
+        },
+        {
+          "id": "c",
+          "text": "В мэрии"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Заполняют анкету и подписывают договор."
+    },
+    {
+      "id": "a2-m11-l6-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Семейное положение Данилы?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Женат, есть дочь"
+        },
+        {
+          "id": "b",
+          "text": "Холост"
+        },
+        {
+          "id": "c",
+          "text": "Разведён"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je suis marié et j'ai une fille. »"
+    },
+    {
+      "id": "a2-m11-l6-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Когда приходит зарплата?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В конце месяца"
+        },
+        {
+          "id": "b",
+          "text": "В начале месяца"
+        },
+        {
+          "id": "c",
+          "text": "Каждую неделю"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« À la fin du mois. »"
+    },
+    {
+      "id": "a2-m11-l6-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Кабинет Данилы на втором этаже по-украински.",
+      "answer": false,
+      "explanation_ru": "Deuxième étage это наш третий."
+    },
+    {
+      "id": "a2-m11-l6-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините поле анкеты с ответом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Nom",
+          "right": "Koval"
+        },
+        {
+          "id": "p2",
+          "left": "Prénom",
+          "right": "Danylo"
+        },
+        {
+          "id": "p3",
+          "left": "Né le",
+          "right": "12/04/1986"
+        },
+        {
+          "id": "p4",
+          "left": "Nationalité",
+          "right": "ukrainienne"
+        },
+        {
+          "id": "p5",
+          "left": "Situation de famille",
+          "right": "marié"
+        }
+      ],
+      "explanation_ru": "Nom: фамилия, prénom: имя."
+    },
+    {
+      "id": "a2-m11-l6-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Мужчина-украинец пишет в поле Nationalité:",
+      "options": [
+        {
+          "id": "a",
+          "text": "ukrainienne"
+        },
+        {
+          "id": "b",
+          "text": "ukrainien"
+        },
+        {
+          "id": "c",
+          "text": "Ukraine"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nationalité женского рода."
+    },
+    {
+      "id": "a2-m11-l6-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous pouvez ___ ce formulaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "remplir"
+        },
+        {
+          "id": "b",
+          "text": "remplissez"
+        },
+        {
+          "id": "c",
+          "text": "rempli"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После pouvoir инфинитив."
+    },
+    {
+      "id": "a2-m11-l6-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils ___ les formulaires.",
+      "options": [
+        {
+          "id": "a",
+          "text": "remplissent"
+        },
+        {
+          "id": "b",
+          "text": "remplient"
+        },
+        {
+          "id": "c",
+          "text": "remplit"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Как finir: -iss-."
+    },
+    {
+      "id": "a2-m11-l6-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "CDI это договор…",
+      "options": [
+        {
+          "id": "a",
+          "text": "бессрочный"
+        },
+        {
+          "id": "b",
+          "text": "на месяц"
+        },
+        {
+          "id": "c",
+          "text": "на лето"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Durée indéterminée."
+    },
+    {
+      "id": "a2-m11-l6-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "On {1} le contrat et on {2} le badge.",
+      "text_ru": "Подписывают договор и получают пропуск.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "signe"
+        },
+        {
+          "id": "b",
+          "text": "reçoit"
+        },
+        {
+          "id": "c",
+          "text": "signer"
+        },
+        {
+          "id": "d",
+          "text": "recevoir"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "On: форма как с il."
+    },
+    {
+      "id": "a2-m11-l6-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Trente-cinq heures {1} semaine et cinq semaines de {2}.",
+      "text_ru": "Тридцать пять часов в неделю и пять недель отпуска.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "par"
+        },
+        {
+          "id": "b",
+          "text": "congés"
+        },
+        {
+          "id": "c",
+          "text": "en"
+        },
+        {
+          "id": "d",
+          "text": "salaire"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Congés: отпуск."
+    },
+    {
+      "id": "a2-m11-l6-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить «Что это значит?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Qu'est-ce que ça veut dire ?"
+        },
+        {
+          "id": "b",
+          "text": "Qu'est-ce que tu dis ?"
+        },
+        {
+          "id": "c",
+          "text": "Ça dit comment ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vouloir dire: значить."
+    },
+    {
+      "id": "a2-m11-l6-q019",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le salaire",
+          "right": "зарплата"
+        },
+        {
+          "id": "p2",
+          "left": "l'équipe",
+          "right": "команда"
+        },
+        {
+          "id": "p3",
+          "left": "le congé",
+          "right": "отпуск"
+        },
+        {
+          "id": "p4",
+          "left": "l'embauche",
+          "right": "приём на работу"
+        },
+        {
+          "id": "p5",
+          "left": "le compte",
+          "right": "счёт"
+        }
+      ],
+      "explanation_ru": "Compte bancaire: банковский счёт."
+    },
+    {
+      "id": "a2-m11-l6-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "RIB это листок с реквизитами счёта.",
+      "answer": true,
+      "explanation_ru": "По нему перечисляют зарплату."
+    },
+    {
+      "id": "a2-m11-l6-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Date de ___ : 12/04/1986.",
+      "options": [
+        {
+          "id": "a",
+          "text": "naissance"
+        },
+        {
+          "id": "b",
+          "text": "né"
+        },
+        {
+          "id": "c",
+          "text": "anniversaire"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Date de naissance."
+    },
+    {
+      "id": "a2-m11-l6-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как французы пишут 5 марта 1990?",
+      "options": [
+        {
+          "id": "a",
+          "text": "05.03.1990"
+        },
+        {
+          "id": "b",
+          "text": "03.05.1990"
+        },
+        {
+          "id": "c",
+          "text": "1990.05.03"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "День, месяц, год."
+    },
+    {
+      "id": "a2-m11-l6-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "L'équipe l'___ avec un café.",
+      "options": [
+        {
+          "id": "a",
+          "text": "accueille"
+        },
+        {
+          "id": "b",
+          "text": "accueillit pas"
+        },
+        {
+          "id": "c",
+          "text": "accueillir"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Il accueille: как у -er."
+    },
+    {
+      "id": "a2-m11-l6-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Паспорт это…",
+      "options": [
+        {
+          "id": "a",
+          "text": "une pièce d'identité"
+        },
+        {
+          "id": "b",
+          "text": "une pièce de théâtre"
+        },
+        {
+          "id": "c",
+          "text": "une pièce jointe"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Pièce d'identité: удостоверение."
+    },
+    {
+      "id": "a2-m11-l6-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Période d'essai » это…",
+      "options": [
+        {
+          "id": "a",
+          "text": "испытательный срок"
+        },
+        {
+          "id": "b",
+          "text": "отпуск"
+        },
+        {
+          "id": "c",
+          "text": "собрание"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Essai: проба."
+    },
+    {
+      "id": "a2-m11-l6-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il travaille à temps ___ : vingt heures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "partiel"
+        },
+        {
+          "id": "b",
+          "text": "plein"
+        },
+        {
+          "id": "c",
+          "text": "libre"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Неполный день."
+    },
+    {
+      "id": "a2-m11-l6-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Vous {1} marié ? Vous {2} des enfants ?",
+      "text_ru": "Вы женаты? У вас есть дети?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "êtes"
+        },
+        {
+          "id": "b",
+          "text": "avez"
+        },
+        {
+          "id": "c",
+          "text": "avez été"
+        },
+        {
+          "id": "d",
+          "text": "êtes de"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Être marié, avoir des enfants."
+    },
+    {
+      "id": "a2-m11-l6-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Nous {1} le formulaire et nous {2} le contrat.",
+      "text_ru": "Мы заполняем анкету и подписываем договор.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "remplissons"
+        },
+        {
+          "id": "b",
+          "text": "signons"
+        },
+        {
+          "id": "c",
+          "text": "remplons"
+        },
+        {
+          "id": "d",
+          "text": "signez"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Remplir: -issons."
+    },
+    {
+      "id": "a2-m11-l6-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините сокращение с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "CDI",
+          "right": "бессрочный договор"
+        },
+        {
+          "id": "p2",
+          "left": "CDD",
+          "right": "срочный договор"
+        },
+        {
+          "id": "p3",
+          "left": "RH",
+          "right": "отдел кадров"
+        },
+        {
+          "id": "p4",
+          "left": "RIB",
+          "right": "реквизиты счёта"
+        }
+      ],
+      "explanation_ru": "Эти сокращения встречаются постоянно."
+    },
+    {
+      "id": "a2-m11-l6-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Nom » в анкете это имя.",
+      "answer": false,
+      "explanation_ru": "Nom: фамилия. Prénom: имя."
+    },
+    {
+      "id": "a2-m11-l6-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "При полной занятости во Франции обычно 35 часов в неделю.",
+      "answer": true,
+      "explanation_ru": "Такова законная продолжительность."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m11-l6-q011",
+      "a2-m11-l6-q012",
+      "a2-m11-l6-q013",
+      "a2-m11-l6-q014",
+      "a2-m11-l6-q015",
+      "a2-m11-l6-q016",
+      "a2-m11-l6-q017",
+      "a2-m11-l6-q018",
+      "a2-m11-l6-q019",
+      "a2-m11-l6-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m11-l6-q031",
+          "a2-m11-l6-q032",
+          "a2-m11-l6-q033",
+          "a2-m11-l6-q034",
+          "a2-m11-l6-q035",
+          "a2-m11-l6-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m11-l6-q037",
+          "a2-m11-l6-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m11-l6-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m11-l6-q040",
+          "a2-m11-l6-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

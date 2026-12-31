@@ -1,0 +1,2566 @@
+{
+  "schema_version": 1,
+  "id": "a1-m4-l7",
+  "title_ru": "Готовим по рецепту",
+  "title_fr": "Une recette facile",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m4-l7-s01",
+        "translation_ru": "Для блинов нужно двести пятьдесят граммов муки.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "crêpes",
+            "lemma_ids": [
+              "crêpe-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "блинчики",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "cent",
+            "lemma_ids": [
+              "cent-num"
+            ],
+            "gloss_ru": "сто"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "cinquante",
+            "lemma_ids": [
+              "cinquante-num"
+            ],
+            "gloss_ru": "пятьдесят"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "grammes",
+            "lemma_ids": [
+              "gramme-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "граммов"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "farine",
+            "lemma_ids": [
+              "farine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мука",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t5",
+              "s01-t6"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "note_ru": "Il faut + продукт: «нужно столько-то».",
+        "audio": "audio/dialogues/a1-m4-l7/s01.mp3"
+      },
+      {
+        "id": "a1-m4-l7-s02",
+        "translation_ru": "Ещё нужны три яйца, пол-литра молока и немного масла.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "aussi",
+            "lemma_ids": [
+              "aussi-adv"
+            ],
+            "gloss_ru": "тоже"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "œufs",
+            "lemma_ids": [
+              "œuf-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "яйца",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "demi-litre",
+            "lemma_ids": [
+              "demi-litre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пол-литра"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "lait",
+            "lemma_ids": [
+              "lait-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "молоко"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "peu",
+            "lemma_ids": [
+              "peu-adv"
+            ],
+            "gloss_ru": "мало"
+          },
+          {
+            "token_id": "s02-t14",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t15",
+            "surface": "huile",
+            "lemma_ids": [
+              "huile-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "масло",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t1",
+              "s02-t2"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          },
+          {
+            "unit_id": "s02-u2",
+            "type": "expression",
+            "token_ids": [
+              "s02-t12",
+              "s02-t13"
+            ],
+            "lemma_ids": [
+              "un-det",
+              "peu-adv"
+            ],
+            "gloss_ru": "немного"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l7/s02.mp3"
+      },
+      {
+        "id": "a1-m4-l7-s03",
+        "translation_ru": "Сначала смешивают муку и яйца в миске.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "D'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "abord",
+            "lemma_ids": [
+              "abord-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "подход (d'abord: сначала)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "mélange",
+            "lemma_ids": [
+              "mélanger-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "смешивает"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "farine",
+            "lemma_ids": [
+              "farine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мука"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "œufs",
+            "lemma_ids": [
+              "œuf-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "яйца"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": "saladier",
+            "lemma_ids": [
+              "saladier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "миска",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t1",
+              "s03-t2"
+            ],
+            "lemma_ids": [
+              "de-prep",
+              "abord-noun"
+            ],
+            "gloss_ru": "сначала"
+          }
+        ],
+        "note_ru": "D'abord, ensuite, puis, enfin: четыре слова, на которых держится любой рецепт.",
+        "audio": "audio/dialogues/a1-m4-l7/s03.mp3"
+      },
+      {
+        "id": "a1-m4-l7-s04",
+        "translation_ru": "Затем наливают молоко и добавляют щепотку соли.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Ensuite",
+            "lemma_ids": [
+              "ensuite-adv"
+            ],
+            "gloss_ru": "затем",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "verse",
+            "lemma_ids": [
+              "verser-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "наливает"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "lait",
+            "lemma_ids": [
+              "lait-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "молоко"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "ajoute",
+            "lemma_ids": [
+              "ajouter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "добавляет"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "pincée",
+            "lemma_ids": [
+              "pincée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "щепотка"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "sel",
+            "lemma_ids": [
+              "sel-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "соль",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l7/s04.mp3"
+      },
+      {
+        "id": "a1-m4-l7-s05",
+        "translation_ru": "Потом ждут час.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Puis",
+            "lemma_ids": [
+              "puis-adv"
+            ],
+            "gloss_ru": "затем",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "attend",
+            "lemma_ids": [
+              "attendre-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "ждёт"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "heure",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "час",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Тесто для блинов должно постоять.",
+        "audio": "audio/dialogues/a1-m4-l7/s05.mp3"
+      },
+      {
+        "id": "a1-m4-l7-s06",
+        "translation_ru": "На горячую сковороду наливают немного теста.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "verse",
+            "lemma_ids": [
+              "verser-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "наливает"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "peu",
+            "lemma_ids": [
+              "peu-adv"
+            ],
+            "gloss_ru": "мало"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "pâte",
+            "lemma_ids": [
+              "pâte-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "тесто"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "poêle",
+            "lemma_ids": [
+              "poêle-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сковорода"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "chaude",
+            "lemma_ids": [
+              "chaud-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "горячая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t3",
+              "s06-t4"
+            ],
+            "lemma_ids": [
+              "un-det",
+              "peu-adv"
+            ],
+            "gloss_ru": "немного"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l7/s06.mp3"
+      },
+      {
+        "id": "a1-m4-l7-s07",
+        "translation_ru": "И наконец, едят блины с сахаром или вареньем.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Enfin",
+            "lemma_ids": [
+              "enfin-adv"
+            ],
+            "gloss_ru": "наконец",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "mange",
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "ест"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "crêpes",
+            "lemma_ids": [
+              "crêpe-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "блинчики"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "sucre",
+            "lemma_ids": [
+              "sucre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сахар"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "ou",
+            "lemma_ids": [
+              "ou-conj"
+            ],
+            "gloss_ru": "или"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(немного)"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "confiture",
+            "lemma_ids": [
+              "confiture-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "варенье",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l7/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "recette-noun",
+        "example_fr": "J'ai une recette facile.",
+        "example_ru": "У меня есть лёгкий рецепт.",
+        "example_audio": "audio/dialogues/a1-m4-l7/ex-recette-noun.mp3"
+      },
+      {
+        "lemma_id": "farine-noun",
+        "example_fr": "Moi, je mélange la farine et les œufs.",
+        "example_ru": "А я смешаю муку и яйца.",
+        "example_audio": "audio/dialogues/a1-m4-l7/ex-farine-noun.mp3"
+      },
+      {
+        "lemma_id": "œuf-noun",
+        "example_fr": "Moi, je mélange la farine et les œufs.",
+        "example_ru": "А я смешаю муку и яйца.",
+        "example_audio": "audio/dialogues/a1-m4-l7/ex-oeuf-noun.mp3"
+      },
+      {
+        "lemma_id": "huile-noun",
+        "example_fr": "Il faut aussi trois œufs, un demi-litre de lait et un peu d'huile.",
+        "example_ru": "Ещё нужны три яйца, пол-литра молока и немного масла.",
+        "example_audio": "audio/dialogues/a1-m4-l7/ex-huile-noun.mp3"
+      },
+      {
+        "lemma_id": "sucre-noun",
+        "example_fr": "Et combien de sucre ?",
+        "example_ru": "А сахара сколько?",
+        "example_audio": "audio/dialogues/a1-m4-l7/ex-sucre-noun.mp3"
+      },
+      {
+        "lemma_id": "couper-verb",
+        "example_fr": "Il faut couper le pain.",
+        "example_ru": "Нужно нарезать хлеб.",
+        "example_audio": "audio/dialogues/a1-m4-l7/ex-couper-verb.mp3"
+      },
+      {
+        "lemma_id": "mélanger-verb",
+        "example_fr": "Moi, je mélange la farine et les œufs.",
+        "example_ru": "А я смешаю муку и яйца.",
+        "example_audio": "audio/dialogues/a1-m4-l7/ex-melanger-verb.mp3"
+      },
+      {
+        "lemma_id": "ajouter-verb",
+        "example_fr": "Ensuite, on verse le lait et on ajoute une pincée de sel.",
+        "example_ru": "Затем наливают молоко и добавляют щепотку соли.",
+        "example_audio": "audio/dialogues/a1-m4-l7/ex-ajouter-verb.mp3"
+      },
+      {
+        "lemma_id": "verser-verb",
+        "example_fr": "On verse un peu de pâte dans la poêle chaude.",
+        "example_ru": "На горячую сковороду наливают немного теста.",
+        "example_audio": "audio/dialogues/a1-m4-l7/ex-verser-verb.mp3"
+      },
+      {
+        "lemma_id": "cuire-verb",
+        "example_fr": "Il faut cuire les légumes.",
+        "example_ru": "Овощи нужно сварить.",
+        "example_audio": "audio/dialogues/a1-m4-l7/ex-cuire-verb.mp3"
+      },
+      {
+        "lemma_id": "poêle-noun",
+        "example_fr": "On verse un peu de pâte dans la poêle chaude.",
+        "example_ru": "На горячую сковороду наливают немного теста.",
+        "example_audio": "audio/dialogues/a1-m4-l7/ex-poele-noun.mp3"
+      },
+      {
+        "lemma_id": "chaud-adj",
+        "example_fr": "On verse un peu de pâte dans la poêle chaude.",
+        "example_ru": "На горячую сковороду наливают немного теста.",
+        "example_audio": "audio/dialogues/a1-m4-l7/ex-chaud-adj.mp3"
+      },
+      {
+        "lemma_id": "minute-noun",
+        "example_fr": "Puis deux minutes de chaque côté dans la poêle !",
+        "example_ru": "А потом по две минуты с каждой стороны на сковороде!",
+        "example_audio": "audio/dialogues/a1-m4-l7/ex-minute-noun.mp3"
+      },
+      {
+        "lemma_id": "pâte-noun",
+        "example_fr": "La pâte est prête.",
+        "example_ru": "Тесто готово.",
+        "example_audio": "audio/dialogues/a1-m4-l7/ex-pate-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m4-l7-g01",
+        "title_ru": "Что нужно: il faut",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Il faut trois œufs.",
+                "ru": "il faut + продукт"
+              },
+              {
+                "fr": "Il faut attendre une heure.",
+                "ru": "il faut + глагол"
+              },
+              {
+                "fr": "il ne faut pas",
+                "ru": "Il ne faut pas ajouter de sel."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Il faut не меняется: «мне, тебе, нам нужно» ясно из разговора."
+          }
+        ]
+      },
+      {
+        "id": "a1-m4-l7-g02",
+        "title_ru": "Порядок шагов",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "d'abord",
+                "ru": "сначала"
+              },
+              {
+                "fr": "ensuite, puis",
+                "ru": "затем, потом"
+              },
+              {
+                "fr": "après",
+                "ru": "после этого"
+              },
+              {
+                "fr": "enfin",
+                "ru": "наконец"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m4-l7-g03",
+        "title_ru": "Как пишут рецепты",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Во французских рецептах глагол часто стоит в начальной форме."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Couper les pommes.",
+                "ru": "Нарезать яблоки."
+              },
+              {
+                "fr": "Ajouter le sucre.",
+                "ru": "Добавить сахар."
+              },
+              {
+                "fr": "Mélanger.",
+                "ru": "Перемешать."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "По-русски рецепты пишут точно так же, поэтому читать их легко."
+          }
+        ]
+      },
+      {
+        "id": "a1-m4-l7-g04",
+        "title_ru": "Attendre: ждать",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "j'attends",
+                "nous attendons",
+                "жду, ждём"
+              ],
+              [
+                "tu attends",
+                "vous attendez",
+                "ждёшь, ждёте"
+              ],
+              [
+                "il attend",
+                "ils attendent",
+                "ждёт, ждут"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Печём блины вместе",
+    "lines": [
+      {
+        "id": "a1-m4-l7-d01",
+        "translation_ru": "Напечём блинов? У меня есть лёгкий рецепт.",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "делает"
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "crêpes",
+            "lemma_ids": [
+              "crêpe-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "блинчики"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "recette",
+            "lemma_ids": [
+              "recette-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рецепт (блюда)"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "facile",
+            "lemma_ids": [
+              "facile-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "лёгкая",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l7/d01.mp3"
+      },
+      {
+        "id": "a1-m4-l7-d02",
+        "translation_ru": "Хорошая идея! Что нужно?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "idée",
+            "lemma_ids": [
+              "idée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "идея"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "Qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t4",
+              "d02-t5",
+              "d02-t6"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "что"
+          },
+          {
+            "unit_id": "d02-u2",
+            "type": "expression",
+            "token_ids": [
+              "d02-t7",
+              "d02-t8"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "note_ru": "Qu'est-ce qu'il faut ? «Что нужно?»",
+        "audio": "audio/dialogues/a1-m4-l7/d02.mp3"
+      },
+      {
+        "id": "a1-m4-l7-d03",
+        "translation_ru": "Мука, яйца и молоко.",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "De",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(немного)"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "farine",
+            "lemma_ids": [
+              "farine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мука",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "œufs",
+            "lemma_ids": [
+              "œuf-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "яйца"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "lait",
+            "lemma_ids": [
+              "lait-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "молоко",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l7/d03.mp3"
+      },
+      {
+        "id": "a1-m4-l7-d04",
+        "translation_ru": "У нас есть три яйца, а молока нет.",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "œufs",
+            "lemma_ids": [
+              "œuf-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "яйца",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "lait",
+            "lemma_ids": [
+              "lait-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "молоко",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t7",
+              "d04-t8",
+              "d04-t9",
+              "d04-t10",
+              "d04-t11"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "ne-particle",
+              "y-pron",
+              "avoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "нет"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l7/d04.mp3"
+      },
+      {
+        "id": "a1-m4-l7-d05",
+        "translation_ru": "Можешь купить бутылку молока?",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "peux",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "можешь"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "acheter",
+            "lemma_ids": [
+              "acheter-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "покупать"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "bouteille",
+            "lemma_ids": [
+              "bouteille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бутылка"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "lait",
+            "lemma_ids": [
+              "lait-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "молоко"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l7/d05.mp3"
+      },
+      {
+        "id": "a1-m4-l7-d06",
+        "translation_ru": "Да. А сахара сколько?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "combien",
+            "lemma_ids": [
+              "combien-adv"
+            ],
+            "gloss_ru": "сколько"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "sucre",
+            "lemma_ids": [
+              "sucre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сахар"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l7/d06.mp3"
+      },
+      {
+        "id": "a1-m4-l7-d07",
+        "translation_ru": "Две ложки. А я смешаю муку и яйца.",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "cuillères",
+            "lemma_ids": [
+              "cuillère-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "ложки",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "Moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "я, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "mélange",
+            "lemma_ids": [
+              "mélanger-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "смешиваю"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "farine",
+            "lemma_ids": [
+              "farine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мука"
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t12",
+            "surface": "œufs",
+            "lemma_ids": [
+              "œuf-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "яйца",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l7/d07.mp3"
+      },
+      {
+        "id": "a1-m4-l7-d08",
+        "translation_ru": "А потом ждём?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "après",
+            "lemma_ids": [
+              "après-prep"
+            ],
+            "gloss_ru": "после",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "attend",
+            "lemma_ids": [
+              "attendre-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "ждёт"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l7/d08.mp3"
+      },
+      {
+        "id": "a1-m4-l7-d09",
+        "translation_ru": "Да, час. А потом по две минуты с каждой стороны на сковороде!",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "heure",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "час",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "Puis",
+            "lemma_ids": [
+              "puis-adv"
+            ],
+            "gloss_ru": "затем"
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "minutes",
+            "lemma_ids": [
+              "minute-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "минуты"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": "chaque",
+            "lemma_ids": [
+              "chaque-det"
+            ],
+            "gloss_ru": "каждый"
+          },
+          {
+            "token_id": "d09-t11",
+            "surface": "côté",
+            "lemma_ids": [
+              "côté-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сторона"
+          },
+          {
+            "token_id": "d09-t12",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d09-t13",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d09-t14",
+            "surface": "poêle",
+            "lemma_ids": [
+              "poêle-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сковорода"
+          },
+          {
+            "token_id": "d09-t15",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l7/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m4-l7-q001",
+      "a1-m4-l7-q002",
+      "a1-m4-l7-q003",
+      "a1-m4-l7-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m4-l7-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Чего не хватает для блинов?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Молока"
+        },
+        {
+          "id": "b",
+          "text": "Яиц"
+        },
+        {
+          "id": "c",
+          "text": "Муки"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Il n'y a pas de lait. »"
+    },
+    {
+      "id": "a1-m4-l7-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько яиц у них есть?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Три"
+        },
+        {
+          "id": "b",
+          "text": "Два"
+        },
+        {
+          "id": "c",
+          "text": "Шесть"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« On a trois œufs. »"
+    },
+    {
+      "id": "a1-m4-l7-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что будет делать Марк?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Купит молоко"
+        },
+        {
+          "id": "b",
+          "text": "Смешает муку"
+        },
+        {
+          "id": "c",
+          "text": "Помоет посуду"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Tu peux acheter une bouteille de lait ? » « Oui. »"
+    },
+    {
+      "id": "a1-m4-l7-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Блин жарят по две минуты с каждой стороны.",
+      "answer": true,
+      "explanation_ru": "« Deux minutes de chaque côté. »"
+    },
+    {
+      "id": "a1-m4-l7-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините глаголы с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "couper",
+          "right": "резать"
+        },
+        {
+          "id": "p2",
+          "left": "mélanger",
+          "right": "смешивать"
+        },
+        {
+          "id": "p3",
+          "left": "ajouter",
+          "right": "добавлять"
+        },
+        {
+          "id": "p4",
+          "left": "verser",
+          "right": "наливать"
+        },
+        {
+          "id": "p5",
+          "left": "attendre",
+          "right": "ждать"
+        }
+      ],
+      "explanation_ru": "С этими глаголами вы прочитаете почти любой рецепт."
+    },
+    {
+      "id": "a1-m4-l7-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il ___ trois œufs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "faut"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "fait"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Il faut: нужно."
+    },
+    {
+      "id": "a1-m4-l7-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut un litre ___ lait.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После количества: de."
+    },
+    {
+      "id": "a1-m4-l7-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какое слово начинает рецепт?",
+      "options": [
+        {
+          "id": "a",
+          "text": "D'abord"
+        },
+        {
+          "id": "b",
+          "text": "Enfin"
+        },
+        {
+          "id": "c",
+          "text": "Puis"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "D'abord: сначала."
+    },
+    {
+      "id": "a1-m4-l7-q015",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "{1}, on coupe les pommes, {2} on ajoute le sucre.",
+      "text_ru": "Сначала режут яблоки, потом добавляют сахар.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "D'abord"
+        },
+        {
+          "id": "b",
+          "text": "puis"
+        },
+        {
+          "id": "c",
+          "text": "Enfin"
+        },
+        {
+          "id": "d",
+          "text": "avant"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Порядок шагов."
+    },
+    {
+      "id": "a1-m4-l7-q016",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "On ___ une heure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "attend"
+        },
+        {
+          "id": "b",
+          "text": "attends"
+        },
+        {
+          "id": "c",
+          "text": "attendent"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "On: форма как с il."
+    },
+    {
+      "id": "a1-m4-l7-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "On fait les crêpes avec de la ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "farine"
+        },
+        {
+          "id": "b",
+          "text": "poêle"
+        },
+        {
+          "id": "c",
+          "text": "recette"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Farine: мука."
+    },
+    {
+      "id": "a1-m4-l7-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il faut {1} la pâte et {2} une heure.",
+      "text_ru": "Нужно перемешать тесто и подождать час.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "mélanger"
+        },
+        {
+          "id": "b",
+          "text": "attendre"
+        },
+        {
+          "id": "c",
+          "text": "mélange"
+        },
+        {
+          "id": "d",
+          "text": "attend"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "После il faut глагол в начальной форме."
+    },
+    {
+      "id": "a1-m4-l7-q019",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В рецепте « Ajouter le sel » значит «Добавить соль».",
+      "answer": true,
+      "explanation_ru": "Начальная форма, как по-русски."
+    },
+    {
+      "id": "a1-m4-l7-q020",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la farine",
+          "right": "мука"
+        },
+        {
+          "id": "p2",
+          "left": "l'huile",
+          "right": "растительное масло"
+        },
+        {
+          "id": "p3",
+          "left": "la poêle",
+          "right": "сковорода"
+        },
+        {
+          "id": "p4",
+          "left": "le sel",
+          "right": "соль"
+        },
+        {
+          "id": "p5",
+          "left": "la recette",
+          "right": "рецепт"
+        }
+      ],
+      "explanation_ru": "Сливочное масло: le beurre."
+    },
+    {
+      "id": "a1-m4-l7-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut ___ les légumes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "couper"
+        },
+        {
+          "id": "b",
+          "text": "coupe"
+        },
+        {
+          "id": "c",
+          "text": "coupez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После il faut инфинитив."
+    },
+    {
+      "id": "a1-m4-l7-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il ne faut pas ajouter ___ sel.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После отрицания: de."
+    },
+    {
+      "id": "a1-m4-l7-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ dix minutes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "attendons"
+        },
+        {
+          "id": "b",
+          "text": "attendez"
+        },
+        {
+          "id": "c",
+          "text": "attend"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous attendons."
+    },
+    {
+      "id": "a1-m4-l7-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить «Что нужно?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Qu'est-ce qu'il faut ?"
+        },
+        {
+          "id": "b",
+          "text": "Qui est-ce ?"
+        },
+        {
+          "id": "c",
+          "text": "Il faut combien ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Il faut combien ? «Сколько нужно?»"
+    },
+    {
+      "id": "a1-m4-l7-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Последний шаг рецепта начинается со слова…",
+      "options": [
+        {
+          "id": "a",
+          "text": "Enfin"
+        },
+        {
+          "id": "b",
+          "text": "D'abord"
+        },
+        {
+          "id": "c",
+          "text": "Ensuite"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Enfin: наконец."
+    },
+    {
+      "id": "a1-m4-l7-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je mets un peu ___ dans la poêle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "d'huile"
+        },
+        {
+          "id": "b",
+          "text": "de l'huile"
+        },
+        {
+          "id": "c",
+          "text": "huile"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Un peu de + гласная: d'."
+    },
+    {
+      "id": "a1-m4-l7-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il faut deux cents grammes {1} sucre et un peu {2} eau.",
+      "text_ru": "Нужно двести граммов сахара и немного воды.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "d'"
+        },
+        {
+          "id": "c",
+          "text": "du"
+        },
+        {
+          "id": "d",
+          "text": "de l'"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "После количества de или d'."
+    },
+    {
+      "id": "a1-m4-l7-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "On {1} la pâte dans la poêle {2}.",
+      "text_ru": "Тесто наливают на горячую сковороду.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "verse"
+        },
+        {
+          "id": "b",
+          "text": "chaude"
+        },
+        {
+          "id": "c",
+          "text": "versent"
+        },
+        {
+          "id": "d",
+          "text": "chaud"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Poêle женского рода: chaude."
+    },
+    {
+      "id": "a1-m4-l7-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините местоимение с формой attendre.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "j'",
+          "right": "attends"
+        },
+        {
+          "id": "p2",
+          "left": "il",
+          "right": "attend"
+        },
+        {
+          "id": "p3",
+          "left": "nous",
+          "right": "attendons"
+        },
+        {
+          "id": "p4",
+          "left": "vous",
+          "right": "attendez"
+        },
+        {
+          "id": "p5",
+          "left": "ils",
+          "right": "attendent"
+        }
+      ],
+      "explanation_ru": "В единственном числе d немая."
+    },
+    {
+      "id": "a1-m4-l7-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Il faut меняется по лицам: je faut, tu faut.",
+      "answer": false,
+      "explanation_ru": "Только il faut."
+    },
+    {
+      "id": "a1-m4-l7-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Puis и ensuite значат «потом, затем».",
+      "answer": true,
+      "explanation_ru": "Их можно менять местами."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m4-l7-q011",
+      "a1-m4-l7-q012",
+      "a1-m4-l7-q013",
+      "a1-m4-l7-q014",
+      "a1-m4-l7-q015",
+      "a1-m4-l7-q016",
+      "a1-m4-l7-q017",
+      "a1-m4-l7-q018",
+      "a1-m4-l7-q019",
+      "a1-m4-l7-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m4-l7-q031",
+          "a1-m4-l7-q032",
+          "a1-m4-l7-q033",
+          "a1-m4-l7-q034",
+          "a1-m4-l7-q035",
+          "a1-m4-l7-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l7-q037",
+          "a1-m4-l7-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l7-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l7-q040",
+          "a1-m4-l7-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

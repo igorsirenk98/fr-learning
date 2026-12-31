@@ -1,0 +1,2356 @@
+{
+  "schema_version": 1,
+  "id": "a1-m1-l5",
+  "title_ru": "Алфавит и почта",
+  "title_fr": "L'alphabet et l'adresse mail",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m1-l5-s01",
+        "translation_ru": "Во французском алфавите двадцать шесть букв.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "alphabet",
+            "lemma_ids": [
+              "alphabet-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "алфавит"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "français",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "французский"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "vingt-six",
+            "lemma_ids": [
+              "vingt-num",
+              "six-num"
+            ],
+            "gloss_ru": "двадцать шесть"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "lettres",
+            "lemma_ids": [
+              "lettre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "буквы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "А в украинском тридцать три.",
+        "audio": "audio/dialogues/a1-m1-l5/s01.mp3"
+      },
+      {
+        "id": "a1-m1-l5-s02",
+        "translation_ru": "Меня зовут Олена Коваль.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "зовут"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "Olena",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "Koval",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s02-t2",
+              "s02-t3"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l5/s02.mp3"
+      },
+      {
+        "id": "a1-m1-l5-s03",
+        "translation_ru": "Коваль пишется К, О, V, А, L.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Koval",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "écrit",
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "пишется"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "K",
+            "lemma_ids": [],
+            "gloss_ru": "ка",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "O",
+            "lemma_ids": [],
+            "gloss_ru": "о",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "V",
+            "lemma_ids": [],
+            "gloss_ru": "вэ",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "A",
+            "lemma_ids": [],
+            "gloss_ru": "а",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": "L",
+            "lemma_ids": [],
+            "gloss_ru": "эль",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Ça s'écrit… «это пишется…». Так начинают, когда диктуют имя.",
+        "audio": "audio/dialogues/a1-m1-l5/s03.mp3"
+      },
+      {
+        "id": "a1-m1-l5-s04",
+        "translation_ru": "Моё имя пишется с заглавной буквы: Олена.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "prénom",
+            "lemma_ids": [
+              "prénom-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "имя"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "majuscule",
+            "lemma_ids": [
+              "majuscule-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "заглавная буква"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "Olena",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l5/s04.mp3"
+      },
+      {
+        "id": "a1-m1-l5-s05",
+        "translation_ru": "Мой адрес почты: olena.koval@exemple.fr.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "adresse",
+            "lemma_ids": [
+              "adresse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "адрес"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "mail",
+            "lemma_ids": [
+              "mail-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "электронное письмо"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "olena",
+            "lemma_ids": [],
+            "gloss_ru": "olena"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "point",
+            "lemma_ids": [
+              "point-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "точка"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "koval",
+            "lemma_ids": [],
+            "gloss_ru": "koval"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "arobase",
+            "lemma_ids": [
+              "arobase-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собака (@)"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "exemple",
+            "lemma_ids": [
+              "exemple-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пример"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "point",
+            "lemma_ids": [
+              "point-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "точка"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "fr",
+            "lemma_ids": [],
+            "gloss_ru": "fr",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Точка в адресе читается point, а @ читается arobase.",
+        "audio": "audio/dialogues/a1-m1-l5/s05.mp3"
+      },
+      {
+        "id": "a1-m1-l5-s06",
+        "translation_ru": "Мой номер телефона: 06 12 30 45 08.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "numéro",
+            "lemma_ids": [
+              "numéro-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "номер"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "téléphone",
+            "lemma_ids": [
+              "téléphone-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "телефон"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "zéro",
+            "lemma_ids": [
+              "zéro-num"
+            ],
+            "gloss_ru": "ноль"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "six",
+            "lemma_ids": [
+              "six-num"
+            ],
+            "gloss_ru": "шесть",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "douze",
+            "lemma_ids": [
+              "douze-num"
+            ],
+            "gloss_ru": "двенадцать",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "trente",
+            "lemma_ids": [
+              "trente-num"
+            ],
+            "gloss_ru": "тридцать",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": "quarante-cinq",
+            "lemma_ids": [
+              "quarante-num",
+              "cinq-num"
+            ],
+            "gloss_ru": "сорок пять",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t15",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t16",
+            "surface": "zéro",
+            "lemma_ids": [
+              "zéro-num"
+            ],
+            "gloss_ru": "ноль"
+          },
+          {
+            "token_id": "s06-t17",
+            "surface": "huit",
+            "lemma_ids": [
+              "huit-num"
+            ],
+            "gloss_ru": "восемь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t18",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Французы диктуют номер парами: 06, 12, 30, 45, 08.",
+        "audio": "audio/dialogues/a1-m1-l5/s06.mp3"
+      },
+      {
+        "id": "a1-m1-l5-s07",
+        "translation_ru": "А ваша фамилия как пишется?",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "nom",
+            "lemma_ids": [
+              "nom-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "фамилия",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "écrit",
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "пишется"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "comment",
+            "lemma_ids": [
+              "comment-adv"
+            ],
+            "gloss_ru": "как"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l5/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "alphabet-noun",
+        "example_fr": "L'alphabet français a vingt-six lettres.",
+        "example_ru": "Во французском алфавите двадцать шесть букв.",
+        "example_audio": "audio/dialogues/a1-m1-l5/ex-alphabet-noun.mp3"
+      },
+      {
+        "lemma_id": "lettre-noun",
+        "example_fr": "L'alphabet français a vingt-six lettres.",
+        "example_ru": "Во французском алфавите двадцать шесть букв.",
+        "example_audio": "audio/dialogues/a1-m1-l5/ex-lettre-noun.mp3"
+      },
+      {
+        "lemma_id": "épeler-verb",
+        "example_fr": "Vous pouvez épeler, s'il vous plaît ?",
+        "example_ru": "Можете назвать по буквам?",
+        "example_audio": "audio/dialogues/a1-m1-l5/ex-epeler-verb.mp3"
+      },
+      {
+        "lemma_id": "arobase-noun",
+        "example_fr": "C'est iryna point bondar arobase exemple point fr.",
+        "example_ru": "iryna.bondar@exemple.fr.",
+        "example_audio": "audio/dialogues/a1-m1-l5/ex-arobase-noun.mp3"
+      },
+      {
+        "lemma_id": "point-noun",
+        "example_fr": "C'est iryna point bondar arobase exemple point fr.",
+        "example_ru": "iryna.bondar@exemple.fr.",
+        "example_audio": "audio/dialogues/a1-m1-l5/ex-point-noun.mp3"
+      },
+      {
+        "lemma_id": "tiret-noun",
+        "example_fr": "Il y a un tiret dans mon nom.",
+        "example_ru": "В моей фамилии есть дефис.",
+        "example_audio": "audio/dialogues/a1-m1-l5/ex-tiret-noun.mp3"
+      },
+      {
+        "lemma_id": "adresse-noun",
+        "example_fr": "Et votre adresse mail ?",
+        "example_ru": "А ваша почта?",
+        "example_audio": "audio/dialogues/a1-m1-l5/ex-adresse-noun.mp3"
+      },
+      {
+        "lemma_id": "mail-noun",
+        "example_fr": "Je vous écris un mail.",
+        "example_ru": "Я пишу вам электронное письмо.",
+        "example_audio": "audio/dialogues/a1-m1-l5/ex-mail-noun.mp3"
+      },
+      {
+        "lemma_id": "numéro-noun",
+        "example_fr": "Et votre numéro de portable ?",
+        "example_ru": "А номер мобильного?",
+        "example_audio": "audio/dialogues/a1-m1-l5/ex-numero-noun.mp3"
+      },
+      {
+        "lemma_id": "téléphone-noun",
+        "example_fr": "Mon numéro de téléphone est le zéro six, douze, trente, quarante-cinq, zéro huit.",
+        "example_ru": "Мой номер телефона: 06 12 30 45 08.",
+        "example_audio": "audio/dialogues/a1-m1-l5/ex-telephone-noun.mp3"
+      },
+      {
+        "lemma_id": "prénom-noun",
+        "example_fr": "Mon prénom a une majuscule : Olena.",
+        "example_ru": "Моё имя пишется с заглавной буквы: Олена.",
+        "example_audio": "audio/dialogues/a1-m1-l5/ex-prenom-noun.mp3"
+      },
+      {
+        "lemma_id": "comment-adv",
+        "example_fr": "Et vous, votre nom, ça s'écrit comment ?",
+        "example_ru": "А ваша фамилия как пишется?",
+        "example_audio": "audio/dialogues/a1-m1-l5/ex-comment-adv.mp3"
+      },
+      {
+        "lemma_id": "écrire-verb",
+        "example_fr": "Et vous, votre nom, ça s'écrit comment ?",
+        "example_ru": "А ваша фамилия как пишется?",
+        "example_audio": "audio/dialogues/a1-m1-l5/ex-ecrire-verb.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m1-l5-g01",
+        "title_ru": "Как называются буквы",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Большинство букв звучит почти как в украинских названиях латиницы. Запомните те, что путают."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "E",
+                "[ə]",
+                "как звук в le"
+              ],
+              [
+                "G",
+                "[ʒe]",
+                "«же»"
+              ],
+              [
+                "J",
+                "[ʒi]",
+                "«жи»"
+              ],
+              [
+                "H",
+                "[aʃ]",
+                "«аш», в словах не читается"
+              ],
+              [
+                "Q",
+                "[ky]",
+                "«кю»"
+              ],
+              [
+                "U",
+                "[y]",
+                "губы как для «у», язык как для «и»"
+              ],
+              [
+                "W",
+                "[dublə ve]",
+                "«двойное вэ»"
+              ],
+              [
+                "Y",
+                "[i gʁɛk]",
+                "«и греческое»"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "G и J звучат наоборот по сравнению с английским: G это «же», J это «жи»."
+          }
+        ]
+      },
+      {
+        "id": "a1-m1-l5-g02",
+        "title_ru": "Знаки над буквами",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "é",
+                "accent aigu",
+                "étudiant, école"
+              ],
+              [
+                "è",
+                "accent grave",
+                "père, mère"
+              ],
+              [
+                "ê",
+                "accent circonflexe",
+                "être, fête"
+              ],
+              [
+                "ç",
+                "c cédille",
+                "français, ça"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Две одинаковые буквы: deux «l», например Emma: E, deux M, A."
+          }
+        ]
+      },
+      {
+        "id": "a1-m1-l5-g03",
+        "title_ru": "Почта и телефон",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "@",
+                "arobase",
+                "собака"
+              ],
+              [
+                ".",
+                "point",
+                "точка"
+              ],
+              [
+                "-",
+                "tiret",
+                "дефис"
+              ],
+              [
+                "_",
+                "tiret bas",
+                "нижнее подчёркивание"
+              ]
+            ]
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Mon adresse, c'est marc point morel arobase exemple point fr.",
+                "ru": "Мой адрес: marc.morel@exemple.fr."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Запись на курсы",
+    "lines": [
+      {
+        "id": "a1-m1-l5-d01",
+        "translation_ru": "Здравствуйте, мадам. Ваша фамилия, пожалуйста?",
+        "speaker": "Секретарь",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "Votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "nom",
+            "lemma_ids": [
+              "nom-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "фамилия",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно"
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t8",
+              "d01-t9",
+              "d01-t10",
+              "d01-t11"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "vous-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l5/d01.mp3"
+      },
+      {
+        "id": "a1-m1-l5-d02",
+        "translation_ru": "Меня зовут Ирина Бондар.",
+        "speaker": "Ирина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "зовут"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "Iryna",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "Bondar",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d02-t2",
+              "d02-t3"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l5/d02.mp3"
+      },
+      {
+        "id": "a1-m1-l5-d03",
+        "translation_ru": "Бондар? Можете назвать по буквам?",
+        "speaker": "Секретарь",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Bondar",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "pouvez",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "можете"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "épeler",
+            "lemma_ids": [
+              "épeler-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "называть по буквам",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно"
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t7",
+              "d03-t8",
+              "d03-t9",
+              "d03-t10"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "vous-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          }
+        ],
+        "note_ru": "Vous pouvez épeler ? Эту просьбу вы услышите в любом учреждении.",
+        "audio": "audio/dialogues/a1-m1-l5/d03.mp3"
+      },
+      {
+        "id": "a1-m1-l5-d04",
+        "translation_ru": "Да: B, O, N, D, A, R.",
+        "speaker": "Ирина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "B",
+            "lemma_ids": [],
+            "gloss_ru": "бэ",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "O",
+            "lemma_ids": [],
+            "gloss_ru": "о",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "N",
+            "lemma_ids": [],
+            "gloss_ru": "эн",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "D",
+            "lemma_ids": [],
+            "gloss_ru": "дэ",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "A",
+            "lemma_ids": [],
+            "gloss_ru": "а",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "R",
+            "lemma_ids": [],
+            "gloss_ru": "эр",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l5/d04.mp3"
+      },
+      {
+        "id": "a1-m1-l5-d05",
+        "translation_ru": "Спасибо. А ваша почта?",
+        "speaker": "Секретарь",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "adresse",
+            "lemma_ids": [
+              "adresse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "адрес"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "mail",
+            "lemma_ids": [
+              "mail-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "электронное письмо"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l5/d05.mp3"
+      },
+      {
+        "id": "a1-m1-l5-d06",
+        "translation_ru": "iryna.bondar@exemple.fr.",
+        "speaker": "Ирина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "iryna",
+            "lemma_ids": [],
+            "gloss_ru": "iryna"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "point",
+            "lemma_ids": [
+              "point-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "точка"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "bondar",
+            "lemma_ids": [],
+            "gloss_ru": "bondar"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "arobase",
+            "lemma_ids": [
+              "arobase-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собака (@)"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "exemple",
+            "lemma_ids": [
+              "exemple-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пример"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "point",
+            "lemma_ids": [
+              "point-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "точка"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "fr",
+            "lemma_ids": [],
+            "gloss_ru": "fr",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t1",
+              "d06-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l5/d06.mp3"
+      },
+      {
+        "id": "a1-m1-l5-d07",
+        "translation_ru": "Iryna, через «игрек»?",
+        "speaker": "Секретарь",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Iryna",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "i",
+            "lemma_ids": [],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "grec",
+            "lemma_ids": [
+              "grec-adj"
+            ],
+            "gloss_ru": "греческий"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Y по-французски называется i grec, «греческая i».",
+        "audio": "audio/dialogues/a1-m1-l5/d07.mp3"
+      },
+      {
+        "id": "a1-m1-l5-d08",
+        "translation_ru": "Да, через «игрек».",
+        "speaker": "Ирина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "i",
+            "lemma_ids": [],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "grec",
+            "lemma_ids": [
+              "grec-adj"
+            ],
+            "gloss_ru": "греческий",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l5/d08.mp3"
+      },
+      {
+        "id": "a1-m1-l5-d09",
+        "translation_ru": "А номер мобильного?",
+        "speaker": "Секретарь",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": "numéro",
+            "lemma_ids": [
+              "numéro-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "номер"
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "portable",
+            "lemma_ids": [
+              "portable-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мобильный телефон"
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l5/d09.mp3"
+      },
+      {
+        "id": "a1-m1-l5-d10",
+        "translation_ru": "06 11 22 15 10.",
+        "speaker": "Ирина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d10-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d10-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d10-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d10-t4",
+            "surface": "zéro",
+            "lemma_ids": [
+              "zéro-num"
+            ],
+            "gloss_ru": "ноль"
+          },
+          {
+            "token_id": "d10-t5",
+            "surface": "six",
+            "lemma_ids": [
+              "six-num"
+            ],
+            "gloss_ru": "шесть",
+            "glue_next": true
+          },
+          {
+            "token_id": "d10-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d10-t7",
+            "surface": "onze",
+            "lemma_ids": [
+              "onze-num"
+            ],
+            "gloss_ru": "одиннадцать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d10-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d10-t9",
+            "surface": "vingt-deux",
+            "lemma_ids": [
+              "vingt-num",
+              "deux-num"
+            ],
+            "gloss_ru": "двадцать два",
+            "glue_next": true
+          },
+          {
+            "token_id": "d10-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d10-t11",
+            "surface": "quinze",
+            "lemma_ids": [
+              "quinze-num"
+            ],
+            "gloss_ru": "пятнадцать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d10-t12",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d10-t13",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять",
+            "glue_next": true
+          },
+          {
+            "token_id": "d10-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d10-u1",
+            "type": "expression",
+            "token_ids": [
+              "d10-t1",
+              "d10-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l5/d10.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m1-l5-q001",
+      "a1-m1-l5-q002",
+      "a1-m1-l5-q003",
+      "a1-m1-l5-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m1-l5-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какая фамилия у Ирины?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bondar"
+        },
+        {
+          "id": "b",
+          "text": "Bandor"
+        },
+        {
+          "id": "c",
+          "text": "Bonder"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« B, O, N, D, A, R. »"
+    },
+    {
+      "id": "a1-m1-l5-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как пишется имя Ирины?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Через Y"
+        },
+        {
+          "id": "b",
+          "text": "Через две N"
+        },
+        {
+          "id": "c",
+          "text": "Без I"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Avec un i grec. »"
+    },
+    {
+      "id": "a1-m1-l5-q003",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Секретарь просит назвать фамилию по буквам.",
+      "answer": true,
+      "explanation_ru": "« Vous pouvez épeler ? »"
+    },
+    {
+      "id": "a1-m1-l5-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какой номер у Ирины?",
+      "options": [
+        {
+          "id": "a",
+          "text": "06 11 22 15 10"
+        },
+        {
+          "id": "b",
+          "text": "06 12 22 15 10"
+        },
+        {
+          "id": "c",
+          "text": "06 11 20 15 16"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Zéro six, onze, vingt-deux, quinze, dix. »"
+    },
+    {
+      "id": "a1-m1-l5-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините знак с названием.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "@",
+          "right": "arobase"
+        },
+        {
+          "id": "p2",
+          "left": ".",
+          "right": "point"
+        },
+        {
+          "id": "p3",
+          "left": "-",
+          "right": "tiret"
+        },
+        {
+          "id": "p4",
+          "left": "Y",
+          "right": "i grec"
+        },
+        {
+          "id": "p5",
+          "left": "W",
+          "right": "double vé"
+        }
+      ],
+      "explanation_ru": "Эти названия нужны, чтобы диктовать почту."
+    },
+    {
+      "id": "a1-m1-l5-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить «Как это пишется?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ça s'écrit comment ?"
+        },
+        {
+          "id": "b",
+          "text": "Ça va comment ?"
+        },
+        {
+          "id": "c",
+          "text": "C'est qui ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ça s'écrit: «это пишется»."
+    },
+    {
+      "id": "a1-m1-l5-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какая буква называется [ʒi]?",
+      "options": [
+        {
+          "id": "a",
+          "text": "J"
+        },
+        {
+          "id": "b",
+          "text": "G"
+        },
+        {
+          "id": "c",
+          "text": "I"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "J это «жи», G это «же»."
+    },
+    {
+      "id": "a1-m1-l5-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какая буква называется [ʒe]?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G"
+        },
+        {
+          "id": "b",
+          "text": "J"
+        },
+        {
+          "id": "c",
+          "text": "E"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "G это «же»."
+    },
+    {
+      "id": "a1-m1-l5-q015",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Vous pouvez {1}, s'il vous {2} ?",
+      "text_ru": "Можете назвать по буквам, пожалуйста?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "épeler"
+        },
+        {
+          "id": "b",
+          "text": "plaît"
+        },
+        {
+          "id": "c",
+          "text": "écrire"
+        },
+        {
+          "id": "d",
+          "text": "va"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Épeler: называть по буквам."
+    },
+    {
+      "id": "a1-m1-l5-q016",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как прочитать адрес anna.koval@…",
+      "options": [
+        {
+          "id": "a",
+          "text": "anna point koval arobase"
+        },
+        {
+          "id": "b",
+          "text": "anna tiret koval arobase"
+        },
+        {
+          "id": "c",
+          "text": "anna point koval accent"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Точка: point, собака: arobase."
+    },
+    {
+      "id": "a1-m1-l5-q017",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Букву H во французских словах произносят.",
+      "answer": false,
+      "explanation_ru": "H не читается: hôtel, homme."
+    },
+    {
+      "id": "a1-m1-l5-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mon ___ de téléphone est le 06 12 30 45 08.",
+      "options": [
+        {
+          "id": "a",
+          "text": "numéro"
+        },
+        {
+          "id": "b",
+          "text": "nombre"
+        },
+        {
+          "id": "c",
+          "text": "prénom"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Номер телефона: numéro de téléphone."
+    },
+    {
+      "id": "a1-m1-l5-q019",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Mon {1} mail est marc {2} morel arobase exemple point fr.",
+      "text_ru": "Мой адрес почты: marc.morel@exemple.fr.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "adresse"
+        },
+        {
+          "id": "b",
+          "text": "point"
+        },
+        {
+          "id": "c",
+          "text": "lettre"
+        },
+        {
+          "id": "d",
+          "text": "tiret"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Adresse mail: адрес электронной почты."
+    },
+    {
+      "id": "a1-m1-l5-q020",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "l'alphabet",
+          "right": "алфавит"
+        },
+        {
+          "id": "p2",
+          "left": "la lettre",
+          "right": "буква"
+        },
+        {
+          "id": "p3",
+          "left": "le prénom",
+          "right": "имя"
+        },
+        {
+          "id": "p4",
+          "left": "le nom",
+          "right": "фамилия"
+        },
+        {
+          "id": "p5",
+          "left": "le numéro",
+          "right": "номер"
+        }
+      ],
+      "explanation_ru": "Prénom буквально «перед фамилией»."
+    },
+    {
+      "id": "a1-m1-l5-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как называется знак @?",
+      "options": [
+        {
+          "id": "a",
+          "text": "arobase"
+        },
+        {
+          "id": "b",
+          "text": "point"
+        },
+        {
+          "id": "c",
+          "text": "tiret"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Arobase женского рода: une arobase."
+    },
+    {
+      "id": "a1-m1-l5-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как называется буква Y?",
+      "options": [
+        {
+          "id": "a",
+          "text": "i grec"
+        },
+        {
+          "id": "b",
+          "text": "double vé"
+        },
+        {
+          "id": "c",
+          "text": "ji"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "I grec: «и греческое»."
+    },
+    {
+      "id": "a1-m1-l5-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Koval, ça s'écrit avec un ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "K"
+        },
+        {
+          "id": "b",
+          "text": "quai"
+        },
+        {
+          "id": "c",
+          "text": "cas"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Называем букву: K."
+    },
+    {
+      "id": "a1-m1-l5-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous pouvez ___ votre nom ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "épeler"
+        },
+        {
+          "id": "b",
+          "text": "appeler"
+        },
+        {
+          "id": "c",
+          "text": "parler"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Épeler: по буквам. Appeler: звать, звонить."
+    },
+    {
+      "id": "a1-m1-l5-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как называется знак над буквой в слове père?",
+      "options": [
+        {
+          "id": "a",
+          "text": "accent grave"
+        },
+        {
+          "id": "b",
+          "text": "accent aigu"
+        },
+        {
+          "id": "c",
+          "text": "cédille"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "È: accent grave, открытый звук."
+    },
+    {
+      "id": "a1-m1-l5-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как называется знак в слове français?",
+      "options": [
+        {
+          "id": "a",
+          "text": "cédille"
+        },
+        {
+          "id": "b",
+          "text": "accent aigu"
+        },
+        {
+          "id": "c",
+          "text": "accent grave"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ç читается как [s]."
+    },
+    {
+      "id": "a1-m1-l5-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Votre nom, ça s'{1} {2} ?",
+      "text_ru": "Ваша фамилия как пишется?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "écrit"
+        },
+        {
+          "id": "b",
+          "text": "comment"
+        },
+        {
+          "id": "c",
+          "text": "appelle"
+        },
+        {
+          "id": "d",
+          "text": "combien"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Ça s'écrit comment ?"
+    },
+    {
+      "id": "a1-m1-l5-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Mon numéro, c'est le {1} six, {2}, vingt.",
+      "text_ru": "Мой номер: 06 11 20.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "zéro"
+        },
+        {
+          "id": "b",
+          "text": "onze"
+        },
+        {
+          "id": "c",
+          "text": "un"
+        },
+        {
+          "id": "d",
+          "text": "dix"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "0: zéro, 11: onze."
+    },
+    {
+      "id": "a1-m1-l5-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините букву с её названием.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "G",
+          "right": "ʒe"
+        },
+        {
+          "id": "p2",
+          "left": "J",
+          "right": "ʒi"
+        },
+        {
+          "id": "p3",
+          "left": "H",
+          "right": "aʃ"
+        },
+        {
+          "id": "p4",
+          "left": "Q",
+          "right": "ky"
+        },
+        {
+          "id": "p5",
+          "left": "E",
+          "right": "ə"
+        }
+      ],
+      "explanation_ru": "G и J путают чаще всего."
+    },
+    {
+      "id": "a1-m1-l5-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Французы обычно диктуют номер телефона по одной цифре.",
+      "answer": false,
+      "explanation_ru": "Диктуют парами: zéro six, douze, trente…"
+    },
+    {
+      "id": "a1-m1-l5-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Mail и adresse mail связаны с электронной почтой.",
+      "answer": true,
+      "explanation_ru": "Adresse mail: адрес почты."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m1-l5-q011",
+      "a1-m1-l5-q012",
+      "a1-m1-l5-q013",
+      "a1-m1-l5-q014",
+      "a1-m1-l5-q015",
+      "a1-m1-l5-q016",
+      "a1-m1-l5-q017",
+      "a1-m1-l5-q018",
+      "a1-m1-l5-q019",
+      "a1-m1-l5-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m1-l5-q031",
+          "a1-m1-l5-q032",
+          "a1-m1-l5-q033",
+          "a1-m1-l5-q034",
+          "a1-m1-l5-q035",
+          "a1-m1-l5-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l5-q037",
+          "a1-m1-l5-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l5-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l5-q040",
+          "a1-m1-l5-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

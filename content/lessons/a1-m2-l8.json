@@ -1,0 +1,2037 @@
+{
+  "schema_version": 1,
+  "id": "a1-m2-l8",
+  "title_ru": "Остановка 1: жизнь во Франции",
+  "title_fr": "Halte 1 : la vie en France",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m2-l8-s01",
+        "translation_ru": "Во Франции в магазинах здороваются.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "En",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "Во"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "France",
+            "lemma_ids": [],
+            "gloss_ru": "Франция",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "dit",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "говорят"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "magasins",
+            "lemma_ids": [
+              "magasin-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "магазины",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "On dit: «говорят», «принято говорить».",
+        "audio": "audio/dialogues/a1-m2-l8/s01.mp3"
+      },
+      {
+        "id": "a1-m2-l8-s02",
+        "translation_ru": "Без «здравствуйте» это не очень вежливо!",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Sans",
+            "lemma_ids": [
+              "sans-prep"
+            ],
+            "gloss_ru": "без"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "poli",
+            "lemma_ids": [
+              "poli-adj"
+            ],
+            "gloss_ru": "вежливый"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t4",
+              "s02-t5",
+              "s02-t6",
+              "s02-t7"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "ne-particle",
+              "être-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "это не"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l8/s02.mp3"
+      },
+      {
+        "id": "a1-m2-l8-s03",
+        "translation_ru": "С коллегами пожимают руку.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "collègues",
+            "lemma_ids": [
+              "collègue-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "коллеги",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "serre",
+            "lemma_ids": [
+              "serrer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "пожимает"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "main",
+            "lemma_ids": [
+              "main-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рука (кисть)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l8/s03.mp3"
+      },
+      {
+        "id": "a1-m2-l8-s04",
+        "translation_ru": "С друзьями целуются в щёку.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "amis",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "друзья",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "делает"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "bise",
+            "lemma_ids": [
+              "bise-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "поцелуй в щёку (приветствие)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t6",
+              "s04-t7",
+              "s04-t8"
+            ],
+            "lemma_ids": [
+              "faire-verb",
+              "le-det",
+              "bise-noun"
+            ],
+            "gloss_ru": "целуются в щёку"
+          }
+        ],
+        "note_ru": "В разных городах число поцелуев разное: два, три, иногда четыре.",
+        "audio": "audio/dialogues/a1-m2-l8/s04.mp3"
+      },
+      {
+        "id": "a1-m2-l8-s05",
+        "translation_ru": "К незнакомому обращаются на «вы», к другу на «ты».",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "vouvoie",
+            "lemma_ids": [
+              "vouvoyer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "обращаются на «вы»"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "inconnu",
+            "lemma_ids": [
+              "inconnu-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "незнакомец"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "tutoie",
+            "lemma_ids": [
+              "tutoyer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "обращаются на «ты»"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "ami",
+            "lemma_ids": [
+              "ami-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "друг",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l8/s05.mp3"
+      },
+      {
+        "id": "a1-m2-l8-s06",
+        "translation_ru": "Утром французы любят хороший белый хлеб.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "Français",
+            "lemma_ids": [],
+            "gloss_ru": "французы"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "aiment",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "любят"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "bon",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "gloss_ru": "хороший"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "pain",
+            "lemma_ids": [
+              "pain-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "хлеб"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "blanc",
+            "lemma_ids": [
+              "blanc-adj"
+            ],
+            "gloss_ru": "белый",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l8/s06.mp3"
+      },
+      {
+        "id": "a1-m2-l8-s07",
+        "translation_ru": "Вечером говорят «bonsoir».",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "dit",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "говорят"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "bonsoir",
+            "lemma_ids": [
+              "bonsoir-intj"
+            ],
+            "gloss_ru": "добрый вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l8/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "vie-noun",
+        "example_fr": "La vie était meilleure avant ?",
+        "example_ru": "Раньше жизнь была лучше?",
+        "example_audio": "audio/dialogues/a1-m2-l8/ex-vie-noun.mp3"
+      },
+      {
+        "lemma_id": "bise-noun",
+        "example_fr": "Avec des amis, on fait la bise.",
+        "example_ru": "С друзьями целуются в щёку.",
+        "example_audio": "audio/dialogues/a1-m2-l8/ex-bise-noun.mp3"
+      },
+      {
+        "lemma_id": "main-noun",
+        "example_fr": "Avec des collègues, on serre la main.",
+        "example_ru": "С коллегами пожимают руку.",
+        "example_audio": "audio/dialogues/a1-m2-l8/ex-main-noun.mp3"
+      },
+      {
+        "lemma_id": "ami-noun",
+        "example_fr": "On vouvoie un inconnu et on tutoie un ami.",
+        "example_ru": "К незнакомому обращаются на «вы», к другу на «ты».",
+        "example_audio": "audio/dialogues/a1-m2-l8/ex-ami-noun.mp3"
+      },
+      {
+        "lemma_id": "collègue-noun",
+        "example_fr": "Avec des collègues, on serre la main.",
+        "example_ru": "С коллегами пожимают руку.",
+        "example_audio": "audio/dialogues/a1-m2-l8/ex-collegue-noun.mp3"
+      },
+      {
+        "lemma_id": "tutoyer-verb",
+        "example_fr": "On vouvoie un inconnu et on tutoie un ami.",
+        "example_ru": "К незнакомому обращаются на «вы», к другу на «ты».",
+        "example_audio": "audio/dialogues/a1-m2-l8/ex-tutoyer-verb.mp3"
+      },
+      {
+        "lemma_id": "vouvoyer-verb",
+        "example_fr": "On vouvoie un inconnu et on tutoie un ami.",
+        "example_ru": "К незнакомому обращаются на «вы», к другу на «ты».",
+        "example_audio": "audio/dialogues/a1-m2-l8/ex-vouvoyer-verb.mp3"
+      },
+      {
+        "lemma_id": "dire-verb",
+        "example_fr": "En France, on dit bonjour dans les magasins.",
+        "example_ru": "Во Франции в магазинах здороваются.",
+        "example_audio": "audio/dialogues/a1-m2-l8/ex-dire-verb.mp3"
+      },
+      {
+        "lemma_id": "bonjour-intj",
+        "example_fr": "Sans bonjour, ce n'est pas très poli !",
+        "example_ru": "Без «здравствуйте» это не очень вежливо!",
+        "example_audio": "audio/dialogues/a1-m2-l8/ex-bonjour-intj.mp3"
+      },
+      {
+        "lemma_id": "boulangerie-noun",
+        "example_fr": "Il y a une boulangerie ?",
+        "example_ru": "А булочная есть?",
+        "example_audio": "audio/dialogues/a1-m2-l8/ex-boulangerie-noun.mp3"
+      },
+      {
+        "lemma_id": "pain-noun",
+        "example_fr": "Le matin, les Français aiment le bon pain blanc.",
+        "example_ru": "Утром французы любят хороший белый хлеб.",
+        "example_audio": "audio/dialogues/a1-m2-l8/ex-pain-noun.mp3"
+      },
+      {
+        "lemma_id": "bon-adj",
+        "example_fr": "Le matin, les Français aiment le bon pain blanc.",
+        "example_ru": "Утром французы любят хороший белый хлеб.",
+        "example_audio": "audio/dialogues/a1-m2-l8/ex-bon-adj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m2-l8-g01",
+        "title_ru": "Носовые звуки",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Воздух идёт через нос, а сама n не произносится."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "[ɔ̃]",
+                "on, om",
+                "bonjour, non, nom"
+              ],
+              [
+                "[ɑ̃]",
+                "an, en, am, em",
+                "enfant, France, temps"
+              ],
+              [
+                "[ɛ̃]",
+                "in, ain, ien",
+                "matin, pain, bien"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Если после n стоит гласная или ещё одна n, носового звука нет: bon [bɔ̃], но bonne [bɔn]."
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l8-g02",
+        "title_ru": "Немые окончания",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Последняя согласная обычно не читается: petit, français, vous, beaucoup."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "читаются чаще",
+                "c, r, f, l",
+                "avec, bonjour, neuf, avril"
+              ],
+              [
+                "не читаются",
+                "s, t, d, x, p, z",
+                "dans, petit, grand, deux"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "В глаголах на -er буква r немая: parler [paʁle]."
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l8-g03",
+        "title_ru": "Связывание слов",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Немая согласная оживает перед гласной: vous avez [vuzave], les amis [lezami], un enfant [œ̃nɑ̃fɑ̃]."
+          },
+          {
+            "type": "note",
+            "text_ru": "После et связывания не бывает никогда."
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l8-g04",
+        "title_ru": "Повторяем: tu или vous?",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "tu",
+                "друзья, семья, дети",
+                "Tu vas bien ?"
+              ],
+              [
+                "vous",
+                "незнакомые, продавцы, врач",
+                "Vous allez bien ?"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Остановка 1: первый день в Лионе",
+    "lines": [
+      {
+        "id": "a1-m2-l8-d01",
+        "translation_ru": "Здравствуйте, мадам!",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l8/d01.mp3"
+      },
+      {
+        "id": "a1-m2-l8-d02",
+        "translation_ru": "Здравствуйте, месье! Что желаете?",
+        "speaker": "Продавщица",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "monsieur",
+            "lemma_ids": [
+              "monsieur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месье"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "désirez",
+            "lemma_ids": [
+              "désirer-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "желаете"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l8/d02.mp3"
+      },
+      {
+        "id": "a1-m2-l8-d03",
+        "translation_ru": "Багет, пожалуйста.",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "baguette",
+            "lemma_ids": [
+              "baguette-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "багет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t4",
+              "d03-t5",
+              "d03-t6",
+              "d03-t7"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "vous-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l8/d03.mp3"
+      },
+      {
+        "id": "a1-m2-l8-d04",
+        "translation_ru": "Вот. Вы не француз?",
+        "speaker": "Продавщица",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Voilà",
+            "lemma_ids": [
+              "voilà-prep"
+            ],
+            "gloss_ru": "вот",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "français",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "французский"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t3",
+              "d04-t4",
+              "d04-t5",
+              "d04-t6",
+              "d04-t7"
+            ],
+            "lemma_ids": [
+              "vous-pron",
+              "ne-particle",
+              "être-verb",
+              "pas-particle",
+              "français-adj"
+            ],
+            "gloss_ru": "вы не француз"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l8/d04.mp3"
+      },
+      {
+        "id": "a1-m2-l8-d05",
+        "translation_ru": "Нет, я украинец. Это мой первый день в Лионе.",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "ukrainien",
+            "lemma_ids": [
+              "ukrainien-adj"
+            ],
+            "gloss_ru": "украинец",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "premier",
+            "lemma_ids": [
+              "premier-adj"
+            ],
+            "gloss_ru": "первый"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "jour",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d05-t13",
+            "surface": "Lyon",
+            "lemma_ids": [],
+            "gloss_ru": "Лион",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t7",
+              "d05-t8"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l8/d05.mp3"
+      },
+      {
+        "id": "a1-m2-l8-d06",
+        "translation_ru": "Добро пожаловать! Вы хорошо говорите по-французски.",
+        "speaker": "Продавщица",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Bienvenue",
+            "lemma_ids": [
+              "bienvenue-intj"
+            ],
+            "gloss_ru": "добро пожаловать"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "parlez",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "говорите"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "français",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "французский",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l8/d06.mp3"
+      },
+      {
+        "id": "a1-m2-l8-d07",
+        "translation_ru": "Спасибо, очень мило. Хорошего дня, мадам!",
+        "speaker": "Андрий",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "gentil",
+            "lemma_ids": [
+              "gentil-adj"
+            ],
+            "gloss_ru": "добрый",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "Bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "journée",
+            "lemma_ids": [
+              "journée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам"
+          },
+          {
+            "token_id": "d07-t11",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t3",
+              "d07-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l8/d07.mp3"
+      },
+      {
+        "id": "a1-m2-l8-d08",
+        "translation_ru": "Хорошего дня, месье!",
+        "speaker": "Продавщица",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "journée",
+            "lemma_ids": [
+              "journée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "monsieur",
+            "lemma_ids": [
+              "monsieur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месье"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l8/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m2-l8-q001",
+      "a1-m2-l8-q002",
+      "a1-m2-l8-q003",
+      "a1-m2-l8-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m2-l8-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где происходит разговор?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В булочной"
+        },
+        {
+          "id": "b",
+          "text": "В школе"
+        },
+        {
+          "id": "c",
+          "text": "На вокзале"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Une baguette, s'il vous plaît. »"
+    },
+    {
+      "id": "a1-m2-l8-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Откуда Андрий?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Из Украины"
+        },
+        {
+          "id": "b",
+          "text": "Из Франции"
+        },
+        {
+          "id": "c",
+          "text": "Из Польши"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je suis ukrainien. »"
+    },
+    {
+      "id": "a1-m2-l8-q003",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Андрий давно живёт в Лионе.",
+      "answer": false,
+      "explanation_ru": "« C'est mon premier jour à Lyon. »"
+    },
+    {
+      "id": "a1-m2-l8-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что он говорит на прощание?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bonne journée"
+        },
+        {
+          "id": "b",
+          "text": "Bonsoir"
+        },
+        {
+          "id": "c",
+          "text": "À bientôt"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Bonne journée, madame ! »"
+    },
+    {
+      "id": "a1-m2-l8-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "В каком слове есть носовой звук?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pain"
+        },
+        {
+          "id": "b",
+          "text": "bonne"
+        },
+        {
+          "id": "c",
+          "text": "ami"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Pain: [pɛ̃]. В bonne звука два: [ɔ] и [n]."
+    },
+    {
+      "id": "a1-m2-l8-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "В каком слове последняя буква читается?",
+      "options": [
+        {
+          "id": "a",
+          "text": "avec"
+        },
+        {
+          "id": "b",
+          "text": "petit"
+        },
+        {
+          "id": "c",
+          "text": "dans"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "C на конце обычно читается."
+    },
+    {
+      "id": "a1-m2-l8-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "С продавцом говорят…",
+      "options": [
+        {
+          "id": "a",
+          "text": "vous"
+        },
+        {
+          "id": "b",
+          "text": "tu"
+        },
+        {
+          "id": "c",
+          "text": "elle"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "К незнакомому обращаются на vous."
+    },
+    {
+      "id": "a1-m2-l8-q014",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слово со звуком.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "non",
+          "right": "ɔ̃"
+        },
+        {
+          "id": "p2",
+          "left": "France",
+          "right": "ɑ̃"
+        },
+        {
+          "id": "p3",
+          "left": "matin",
+          "right": "ɛ̃"
+        },
+        {
+          "id": "p4",
+          "left": "lune",
+          "right": "yn"
+        }
+      ],
+      "explanation_ru": "Lune без носового: после n стоит гласная."
+    },
+    {
+      "id": "a1-m2-l8-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где есть связывание?",
+      "options": [
+        {
+          "id": "a",
+          "text": "les amis"
+        },
+        {
+          "id": "b",
+          "text": "les livres"
+        },
+        {
+          "id": "c",
+          "text": "et elle"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Les‿amis: s читается как [z]."
+    },
+    {
+      "id": "a1-m2-l8-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Avec un ami, on dit « {1} vas bien ? », avec un inconnu, « {2} allez bien ? »",
+      "text_ru": "С другом говорят «tu vas bien ?», с незнакомым «vous allez bien ?».",
+      "bank": [
+        {
+          "id": "a",
+          "text": "tu"
+        },
+        {
+          "id": "b",
+          "text": "vous"
+        },
+        {
+          "id": "c",
+          "text": "il"
+        },
+        {
+          "id": "d",
+          "text": "on"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Tu другу, vous незнакомому."
+    },
+    {
+      "id": "a1-m2-l8-q017",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В слове parler буква r на конце не читается.",
+      "answer": true,
+      "explanation_ru": "[paʁle]."
+    },
+    {
+      "id": "a1-m2-l8-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что принято сказать, входя в магазин?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bonjour !"
+        },
+        {
+          "id": "b",
+          "text": "Rien."
+        },
+        {
+          "id": "c",
+          "text": "Au revoir !"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Без bonjour покажется невежливо."
+    },
+    {
+      "id": "a1-m2-l8-q019",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la main",
+          "right": "рука"
+        },
+        {
+          "id": "p2",
+          "left": "la vie",
+          "right": "жизнь"
+        },
+        {
+          "id": "p3",
+          "left": "le pain",
+          "right": "хлеб"
+        },
+        {
+          "id": "p4",
+          "left": "l'ami",
+          "right": "друг"
+        },
+        {
+          "id": "p5",
+          "left": "le magasin",
+          "right": "магазин"
+        }
+      ],
+      "explanation_ru": "Main женского рода: la main."
+    },
+    {
+      "id": "a1-m2-l8-q020",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "En France, on {1} bonjour et on {2} la bise.",
+      "text_ru": "Во Франции здороваются и целуются в щёку.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "dit"
+        },
+        {
+          "id": "b",
+          "text": "fait"
+        },
+        {
+          "id": "c",
+          "text": "dis"
+        },
+        {
+          "id": "d",
+          "text": "fais"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "On dit, on fait: форма как с il."
+    },
+    {
+      "id": "a1-m2-l8-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "В каком слове нет носового звука?",
+      "options": [
+        {
+          "id": "a",
+          "text": "bonne"
+        },
+        {
+          "id": "b",
+          "text": "bon"
+        },
+        {
+          "id": "c",
+          "text": "bonjour"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Две n и гласная: носового нет."
+    },
+    {
+      "id": "a1-m2-l8-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как читается конец слова petit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Без t"
+        },
+        {
+          "id": "b",
+          "text": "С t"
+        },
+        {
+          "id": "c",
+          "text": "Как s"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Последняя t немая."
+    },
+    {
+      "id": "a1-m2-l8-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "On ___ la main.",
+      "options": [
+        {
+          "id": "a",
+          "text": "serre"
+        },
+        {
+          "id": "b",
+          "text": "serres"
+        },
+        {
+          "id": "c",
+          "text": "serrer"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "On: форма как с il."
+    },
+    {
+      "id": "a1-m2-l8-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как обратиться к незнакомой женщине?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bonjour, madame !"
+        },
+        {
+          "id": "b",
+          "text": "Salut !"
+        },
+        {
+          "id": "c",
+          "text": "Tu vas bien ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Вежливо: madame и vous."
+    },
+    {
+      "id": "a1-m2-l8-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Tutoyer значит…",
+      "options": [
+        {
+          "id": "a",
+          "text": "говорить на «ты»"
+        },
+        {
+          "id": "b",
+          "text": "говорить на «вы»"
+        },
+        {
+          "id": "c",
+          "text": "здороваться"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "От tu. Vouvoyer от vous."
+    },
+    {
+      "id": "a1-m2-l8-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "После какого слова связывания не бывает?",
+      "options": [
+        {
+          "id": "a",
+          "text": "et"
+        },
+        {
+          "id": "b",
+          "text": "les"
+        },
+        {
+          "id": "c",
+          "text": "vous"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Et elle: без связывания."
+    },
+    {
+      "id": "a1-m2-l8-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Bonjour, {1} ! Une {2}, s'il vous plaît.",
+      "text_ru": "Здравствуйте, мадам! Багет, пожалуйста.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "madame"
+        },
+        {
+          "id": "b",
+          "text": "baguette"
+        },
+        {
+          "id": "c",
+          "text": "mademoiselle"
+        },
+        {
+          "id": "d",
+          "text": "pain"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Une baguette: женский род."
+    },
+    {
+      "id": "a1-m2-l8-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} ukrainien et j'{2} deux enfants.",
+      "text_ru": "Я украинец, и у меня двое детей.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "suis"
+        },
+        {
+          "id": "b",
+          "text": "ai"
+        },
+        {
+          "id": "c",
+          "text": "es"
+        },
+        {
+          "id": "d",
+          "text": "a"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Повторяем être и avoir."
+    },
+    {
+      "id": "a1-m2-l8-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары по роду.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "bon",
+          "right": "bonne"
+        },
+        {
+          "id": "p2",
+          "left": "français",
+          "right": "française"
+        },
+        {
+          "id": "p3",
+          "left": "petit",
+          "right": "petite"
+        },
+        {
+          "id": "p4",
+          "left": "blanc",
+          "right": "blanche"
+        }
+      ],
+      "explanation_ru": "В женском роде конечная согласная начинает звучать."
+    },
+    {
+      "id": "a1-m2-l8-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В словах temps и enfant есть звук [ɑ̃].",
+      "answer": true,
+      "explanation_ru": "Em и en читаются [ɑ̃]."
+    },
+    {
+      "id": "a1-m2-l8-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В vous avez буква s не читается.",
+      "answer": false,
+      "explanation_ru": "Перед гласной она звучит как [z]."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m2-l8-q011",
+      "a1-m2-l8-q012",
+      "a1-m2-l8-q013",
+      "a1-m2-l8-q014",
+      "a1-m2-l8-q015",
+      "a1-m2-l8-q016",
+      "a1-m2-l8-q017",
+      "a1-m2-l8-q018",
+      "a1-m2-l8-q019",
+      "a1-m2-l8-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m2-l8-q031",
+          "a1-m2-l8-q032",
+          "a1-m2-l8-q033",
+          "a1-m2-l8-q034",
+          "a1-m2-l8-q035",
+          "a1-m2-l8-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l8-q037",
+          "a1-m2-l8-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l8-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l8-q040",
+          "a1-m2-l8-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

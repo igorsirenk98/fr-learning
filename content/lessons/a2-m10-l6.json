@@ -1,0 +1,2613 @@
+{
+  "schema_version": 1,
+  "id": "a2-m10-l6",
+  "title_ru": "Правила дома",
+  "title_fr": "Le règlement de l'immeuble",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m10-l6-s01",
+        "translation_ru": "В подъезде висят правила дома.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "entrée",
+            "lemma_ids": [
+              "entrée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "подъезд"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "immeuble",
+            "lemma_ids": [
+              "immeuble-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "многоквартирный дом",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "règlement",
+            "lemma_ids": [
+              "règlement-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "правила",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t8",
+              "s01-t9",
+              "s01-t10"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l6/s01.mp3"
+      },
+      {
+        "id": "a2-m10-l6-s02",
+        "translation_ru": "Запрещено курить на лестнице и в лифте.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "interdit",
+            "lemma_ids": [
+              "interdit-adj"
+            ],
+            "gloss_ru": "запрещённый"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "fumer",
+            "lemma_ids": [
+              "fumer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "курить"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "escalier",
+            "lemma_ids": [
+              "escalier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лестница"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "ascenseur",
+            "lemma_ids": [
+              "ascenseur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лифт",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t1",
+              "s02-t2",
+              "s02-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "être-verb",
+              "interdit-adj"
+            ],
+            "gloss_ru": "запрещено"
+          }
+        ],
+        "note_ru": "Il est interdit de + глагол: так пишут на табличках.",
+        "audio": "audio/dialogues/a2-m10-l6/s02.mp3"
+      },
+      {
+        "id": "a2-m10-l6-s03",
+        "translation_ru": "После десяти вечера нельзя шуметь.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "doit",
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "должно"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "faire",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "делать"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "bruit",
+            "lemma_ids": [
+              "bruit-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "шум"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "après",
+            "lemma_ids": [
+              "après-prep"
+            ],
+            "gloss_ru": "после"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "vingt-deux",
+            "lemma_ids": [
+              "vingt-num",
+              "deux-num"
+            ],
+            "gloss_ru": "двадцать два"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t2",
+              "s03-t3",
+              "s03-t4"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "devoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "нельзя"
+          },
+          {
+            "unit_id": "s03-u2",
+            "type": "expression",
+            "token_ids": [
+              "s03-t5",
+              "s03-t6",
+              "s03-t7"
+            ],
+            "lemma_ids": [
+              "faire-verb",
+              "de-prep",
+              "bruit-noun"
+            ],
+            "gloss_ru": "шуметь"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l6/s03.mp3"
+      },
+      {
+        "id": "a2-m10-l6-s04",
+        "translation_ru": "Велосипеды можно оставлять во дворе, но не в подъезде.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "peut",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "можно"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "laisser",
+            "lemma_ids": [
+              "laisser-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "оставлять"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "vélos",
+            "lemma_ids": [
+              "vélo-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "велосипеды"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "cour",
+            "lemma_ids": [
+              "cour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "двор",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": "entrée",
+            "lemma_ids": [
+              "entrée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "подъезд",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l6/s04.mp3"
+      },
+      {
+        "id": "a2-m10-l6-s05",
+        "translation_ru": "Собаки разрешены, но должны быть на поводке.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "chiens",
+            "lemma_ids": [
+              "chien-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "собаки"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "autorisés",
+            "lemma_ids": [
+              "autorisé-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "разрешённые",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "ils",
+            "lemma_ids": [
+              "ils-pron"
+            ],
+            "gloss_ru": "они"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "doivent",
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "должны"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "être",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "быть"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "laisse",
+            "lemma_ids": [
+              "laisse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "поводок",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l6/s05.mp3"
+      },
+      {
+        "id": "a2-m10-l6-s06",
+        "translation_ru": "Мусор нужно сортировать: для стекла и бумаги свои баки.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "trier",
+            "lemma_ids": [
+              "trier-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "сортировать"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "déchets",
+            "lemma_ids": [
+              "déchet-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "отходы"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "verre",
+            "lemma_ids": [
+              "verre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "стекло"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "papier",
+            "lemma_ids": [
+              "papier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бумага"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "ont",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "имеют"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "leurs",
+            "lemma_ids": [
+              "leur-det"
+            ],
+            "gloss_ru": "их"
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": "bacs",
+            "lemma_ids": [
+              "bac-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "баки",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t1",
+              "s06-t2"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "note_ru": "Цвета баков зависят от города, поэтому смотрите на наклейку.",
+        "audio": "audio/dialogues/a2-m10-l6/s06.mp3"
+      },
+      {
+        "id": "a2-m10-l6-s07",
+        "translation_ru": "Все жильцы обязаны соблюдать правила.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Tous",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "все",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "locataires",
+            "lemma_ids": [
+              "locataire-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "съёмщики"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "doivent",
+            "lemma_ids": [
+              "devoir-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "должны"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "respecter",
+            "lemma_ids": [
+              "respecter-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "соблюдать"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "règlement",
+            "lemma_ids": [
+              "règlement-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "правила",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l6/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "règlement-noun",
+        "example_fr": "Dans l'entrée de l'immeuble, il y a un règlement.",
+        "example_ru": "В подъезде висят правила дома.",
+        "example_audio": "audio/dialogues/a2-m10-l6/ex-reglement-noun.mp3"
+      },
+      {
+        "lemma_id": "interdit-adj",
+        "example_fr": "Ah non, ici, c'est interdit.",
+        "example_ru": "А нет, здесь запрещено.",
+        "example_audio": "audio/dialogues/a2-m10-l6/ex-interdit-adj.mp3"
+      },
+      {
+        "lemma_id": "permis-adj",
+        "example_fr": "C'est permis ?",
+        "example_ru": "Это разрешено?",
+        "example_audio": "audio/dialogues/a2-m10-l6/ex-permis-adj.mp3"
+      },
+      {
+        "lemma_id": "autorisé-adj",
+        "example_fr": "Les chiens sont autorisés, mais ils doivent être en laisse.",
+        "example_ru": "Собаки разрешены, но должны быть на поводке.",
+        "example_audio": "audio/dialogues/a2-m10-l6/ex-autorise-adj.mp3"
+      },
+      {
+        "lemma_id": "fumer-verb",
+        "example_fr": "Il est interdit de fumer dans l'escalier et dans l'ascenseur.",
+        "example_ru": "Запрещено курить на лестнице и в лифте.",
+        "example_audio": "audio/dialogues/a2-m10-l6/ex-fumer-verb.mp3"
+      },
+      {
+        "lemma_id": "déranger-verb",
+        "example_fr": "Excusez-moi de vous déranger.",
+        "example_ru": "Извините за беспокойство.",
+        "example_audio": "audio/dialogues/a2-m10-l6/ex-deranger-verb.mp3"
+      },
+      {
+        "lemma_id": "bruit-noun",
+        "example_fr": "On ne doit pas faire de bruit après vingt-deux heures.",
+        "example_ru": "После десяти вечера нельзя шуметь.",
+        "example_audio": "audio/dialogues/a2-m10-l6/ex-bruit-noun.mp3"
+      },
+      {
+        "lemma_id": "poubelle-noun",
+        "example_fr": "Et où sont les poubelles ?",
+        "example_ru": "А где мусорные баки?",
+        "example_audio": "audio/dialogues/a2-m10-l6/ex-poubelle-noun.mp3"
+      },
+      {
+        "lemma_id": "trier-verb",
+        "example_fr": "N'oubliez pas de trier !",
+        "example_ru": "Не забывайте сортировать!",
+        "example_audio": "audio/dialogues/a2-m10-l6/ex-trier-verb.mp3"
+      },
+      {
+        "lemma_id": "escalier-noun",
+        "example_fr": "Oui, mais tenez-le en laisse dans l'escalier.",
+        "example_ru": "Да, но на лестнице держите её на поводке.",
+        "example_audio": "audio/dialogues/a2-m10-l6/ex-escalier-noun.mp3"
+      },
+      {
+        "lemma_id": "cour-noun",
+        "example_fr": "Au fond de la cour, à gauche.",
+        "example_ru": "В глубине двора, слева.",
+        "example_audio": "audio/dialogues/a2-m10-l6/ex-cour-noun.mp3"
+      },
+      {
+        "lemma_id": "vélo-noun",
+        "example_fr": "Est-ce que je peux mettre mon vélo ici ?",
+        "example_ru": "Можно поставить велосипед здесь?",
+        "example_audio": "audio/dialogues/a2-m10-l6/ex-velo-noun.mp3"
+      },
+      {
+        "lemma_id": "laisser-verb",
+        "example_fr": "On peut laisser les vélos dans la cour, mais pas dans l'entrée.",
+        "example_ru": "Велосипеды можно оставлять во дворе, но не в подъезде.",
+        "example_audio": "audio/dialogues/a2-m10-l6/ex-laisser-verb.mp3"
+      },
+      {
+        "lemma_id": "respecter-verb",
+        "example_fr": "Tous les locataires doivent respecter le règlement.",
+        "example_ru": "Все жильцы обязаны соблюдать правила.",
+        "example_audio": "audio/dialogues/a2-m10-l6/ex-respecter-verb.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m10-l6-g01",
+        "title_ru": "Можно и нельзя",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Il est interdit de fumer.",
+                "ru": "Курить запрещено."
+              },
+              {
+                "fr": "Défense d'entrer.",
+                "ru": "Вход воспрещён."
+              },
+              {
+                "fr": "On ne doit pas faire de bruit.",
+                "ru": "Нельзя шуметь."
+              },
+              {
+                "fr": "On n'a pas le droit de fumer ici.",
+                "ru": "Здесь не имеют права курить."
+              },
+              {
+                "fr": "Il est permis de…",
+                "ru": "Разрешается…"
+              },
+              {
+                "fr": "On peut laisser un vélo.",
+                "ru": "Можно оставить велосипед."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Il ne faut pas значит «нельзя», а не «не обязательно». «Не обязательно»: ce n'est pas obligatoire."
+          }
+        ]
+      },
+      {
+        "id": "a2-m10-l6-g02",
+        "title_ru": "Как спросить разрешения",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je peux ouvrir la fenêtre ?",
+                "ru": "Можно открыть окно?"
+              },
+              {
+                "fr": "Est-ce qu'on peut se garer ici ?",
+                "ru": "Здесь можно парковаться?"
+              },
+              {
+                "fr": "Ça vous dérange si je fume ?",
+                "ru": "Вам не помешает, если я закурю?"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "На последний вопрос ответ «нет» означает согласие: Non, pas du tout."
+          }
+        ]
+      },
+      {
+        "id": "a2-m10-l6-g03",
+        "title_ru": "Приказ + местоимение",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "Mettez le vélo ici.",
+                "Mettez-le ici.",
+                "поставьте его"
+              ],
+              [
+                "Ne laissez pas le vélo ici.",
+                "Ne le laissez pas ici.",
+                "не оставляйте его"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "В утвердительной команде местоимение после глагола через дефис, в отрицательной перед глаголом."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Новая соседка и правила",
+    "lines": [
+      {
+        "id": "a2-m10-l6-d01",
+        "translation_ru": "Здравствуйте, мадам! Это вы новая жиличка с третьего?",
+        "speaker": "Консьерж",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "nouvelle",
+            "lemma_ids": [
+              "nouveau-adj"
+            ],
+            "gloss_ru": "новая"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "locataire",
+            "lemma_ids": [
+              "locataire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "съёмщик"
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "d01-t13",
+            "surface": "troisième",
+            "lemma_ids": [
+              "troisième-adj"
+            ],
+            "gloss_ru": "третий"
+          },
+          {
+            "token_id": "d01-t14",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t5",
+              "d01-t6"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "Du troisième: «с третьего (этажа)». По-русски это четвёртый: счёт идёт от нуля.",
+        "audio": "audio/dialogues/a2-m10-l6/d01.mp3"
+      },
+      {
+        "id": "a2-m10-l6-d02",
+        "translation_ru": "Да, здравствуйте! Можно поставить велосипед здесь?",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "Est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "peux",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "могу"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "mettre",
+            "lemma_ids": [
+              "mettre-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "поставить"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "vélo",
+            "lemma_ids": [
+              "vélo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "велосипед"
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "ici",
+            "lemma_ids": [
+              "ici-adv"
+            ],
+            "gloss_ru": "здесь"
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t5",
+              "d02-t6"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l6/d02.mp3"
+      },
+      {
+        "id": "a2-m10-l6-d03",
+        "translation_ru": "А нет, здесь запрещено. Поставьте его во дворе.",
+        "speaker": "Консьерж",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Ah",
+            "lemma_ids": [
+              "ah-intj"
+            ],
+            "gloss_ru": "а"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "ici",
+            "lemma_ids": [
+              "ici-adv"
+            ],
+            "gloss_ru": "здесь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "interdit",
+            "lemma_ids": [
+              "interdit-adj"
+            ],
+            "gloss_ru": "запрещено",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "Mettez-le",
+            "lemma_ids": [
+              "mettre-verb"
+            ],
+            "gloss_ru": "поставьте его"
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d03-t12",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t13",
+            "surface": "cour",
+            "lemma_ids": [
+              "cour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "двор",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t6",
+              "d03-t7"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l6/d03.mp3"
+      },
+      {
+        "id": "a2-m10-l6-d04",
+        "translation_ru": "Хорошо. А где мусорные баки?",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "D'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "accord",
+            "lemma_ids": [
+              "accord-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "согласие",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "где, куда"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "poubelles",
+            "lemma_ids": [
+              "poubelle-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "мусорные баки"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t1",
+              "d04-t2"
+            ],
+            "lemma_ids": [
+              "de-prep",
+              "accord-noun"
+            ],
+            "gloss_ru": "хорошо, согласен"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l6/d04.mp3"
+      },
+      {
+        "id": "a2-m10-l6-d05",
+        "translation_ru": "В глубине двора, слева. Не забывайте сортировать!",
+        "speaker": "Консьерж",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "fond",
+            "lemma_ids": [
+              "fond-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "глубина"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "cour",
+            "lemma_ids": [
+              "cour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "двор",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "gauche",
+            "lemma_ids": [
+              "gauche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "левая сторона",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "N'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "oubliez",
+            "lemma_ids": [
+              "oublier-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "забудьте"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d05-t13",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d05-t14",
+            "surface": "trier",
+            "lemma_ids": [
+              "trier-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "сортировать"
+          },
+          {
+            "token_id": "d05-t15",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t7",
+              "d05-t8"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "gauche-noun"
+            ],
+            "gloss_ru": "налево, слева"
+          },
+          {
+            "unit_id": "d05-u2",
+            "type": "negation",
+            "token_ids": [
+              "d05-t10",
+              "d05-t11",
+              "d05-t12"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "oublier-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не забудьте"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l6/d05.mp3"
+      },
+      {
+        "id": "a2-m10-l6-d06",
+        "translation_ru": "Конечно. Ещё у меня маленькая собака. Это разрешено?",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "sûr",
+            "lemma_ids": [
+              "sûr-adj"
+            ],
+            "gloss_ru": "уверенный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "aussi",
+            "lemma_ids": [
+              "aussi-adv"
+            ],
+            "gloss_ru": "тоже"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "petit",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "gloss_ru": "маленький"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "chien",
+            "lemma_ids": [
+              "chien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собака",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "permis",
+            "lemma_ids": [
+              "permis-adj"
+            ],
+            "gloss_ru": "разрешено"
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t1",
+              "d06-t2"
+            ],
+            "lemma_ids": [
+              "bien-adv",
+              "sûr-adj"
+            ],
+            "gloss_ru": "конечно"
+          },
+          {
+            "unit_id": "d06-u2",
+            "type": "expression",
+            "token_ids": [
+              "d06-t11",
+              "d06-t12"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l6/d06.mp3"
+      },
+      {
+        "id": "a2-m10-l6-d07",
+        "translation_ru": "Да, но на лестнице держите её на поводке.",
+        "speaker": "Консьерж",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "tenez-le",
+            "lemma_ids": [
+              "tenir-verb"
+            ],
+            "gloss_ru": "держите его"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "laisse",
+            "lemma_ids": [
+              "laisse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "поводок"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "escalier",
+            "lemma_ids": [
+              "escalier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лестница",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l6/d07.mp3"
+      },
+      {
+        "id": "a2-m10-l6-d08",
+        "translation_ru": "Хорошо, спасибо за информацию!",
+        "speaker": "Олена",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "renseignements",
+            "lemma_ids": [
+              "renseignement-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "справки"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l6/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m10-l6-q001",
+      "a2-m10-l6-q002",
+      "a2-m10-l6-q003",
+      "a2-m10-l6-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m10-l6-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Куда можно поставить велосипед?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Во двор"
+        },
+        {
+          "id": "b",
+          "text": "В подъезд"
+        },
+        {
+          "id": "c",
+          "text": "В подвал"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Mettez-le dans la cour. »"
+    },
+    {
+      "id": "a2-m10-l6-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где мусорные баки?",
+      "options": [
+        {
+          "id": "a",
+          "text": "В глубине двора слева"
+        },
+        {
+          "id": "b",
+          "text": "У входа"
+        },
+        {
+          "id": "c",
+          "text": "В подвале"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Au fond de la cour, à gauche. »"
+    },
+    {
+      "id": "a2-m10-l6-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто ещё живёт у Олены?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Собака"
+        },
+        {
+          "id": "b",
+          "text": "Кошка"
+        },
+        {
+          "id": "c",
+          "text": "Брат"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'ai aussi un petit chien. »"
+    },
+    {
+      "id": "a2-m10-l6-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Собак в доме держать нельзя.",
+      "answer": false,
+      "explanation_ru": "« Oui, mais tenez-le en laisse. »"
+    },
+    {
+      "id": "a2-m10-l6-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините фразы.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Défense de fumer",
+          "right": "Курить запрещено"
+        },
+        {
+          "id": "p2",
+          "left": "Défense d'entrer",
+          "right": "Вход воспрещён"
+        },
+        {
+          "id": "p3",
+          "left": "Entrée libre",
+          "right": "Вход свободный"
+        },
+        {
+          "id": "p4",
+          "left": "Chien en laisse",
+          "right": "Собака на поводке"
+        }
+      ],
+      "explanation_ru": "Défense de: запрещено."
+    },
+    {
+      "id": "a2-m10-l6-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il est interdit ___ fumer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "pour"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Interdit de + глагол."
+    },
+    {
+      "id": "a2-m10-l6-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "On ne ___ pas faire de bruit.",
+      "options": [
+        {
+          "id": "a",
+          "text": "doit"
+        },
+        {
+          "id": "b",
+          "text": "doivent"
+        },
+        {
+          "id": "c",
+          "text": "devoir"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "On doit."
+    },
+    {
+      "id": "a2-m10-l6-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Il ne faut pas entrer » значит…",
+      "options": [
+        {
+          "id": "a",
+          "text": "Входить нельзя"
+        },
+        {
+          "id": "b",
+          "text": "Входить не обязательно"
+        },
+        {
+          "id": "c",
+          "text": "Нужно войти"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Это запрет."
+    },
+    {
+      "id": "a2-m10-l6-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Le vélo ? —",
+      "prompt_fr": "___ dans la cour !",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mettez-le"
+        },
+        {
+          "id": "b",
+          "text": "Le mettez"
+        },
+        {
+          "id": "c",
+          "text": "Mettez-lui"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "В команде местоимение после глагола."
+    },
+    {
+      "id": "a2-m10-l6-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ne {1} pas vos sacs ici, laissez-{2} dans la cave.",
+      "text_ru": "Не оставляйте сумки здесь, оставьте их в подвале.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "laissez"
+        },
+        {
+          "id": "b",
+          "text": "les"
+        },
+        {
+          "id": "c",
+          "text": "laisser"
+        },
+        {
+          "id": "d",
+          "text": "leur"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Sacs: les."
+    },
+    {
+      "id": "a2-m10-l6-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ça vous ___ si j'ouvre la fenêtre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "dérange"
+        },
+        {
+          "id": "b",
+          "text": "déranger"
+        },
+        {
+          "id": "c",
+          "text": "dérangez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ça dérange."
+    },
+    {
+      "id": "a2-m10-l6-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Les chiens sont {1}, mais les motos sont {2}.",
+      "text_ru": "Собаки разрешены, а мотоциклы запрещены.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "autorisés"
+        },
+        {
+          "id": "b",
+          "text": "interdites"
+        },
+        {
+          "id": "c",
+          "text": "autorisé"
+        },
+        {
+          "id": "d",
+          "text": "interdits"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Chien м. р., moto ж. р."
+    },
+    {
+      "id": "a2-m10-l6-q019",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la cour",
+          "right": "двор"
+        },
+        {
+          "id": "p2",
+          "left": "la poubelle",
+          "right": "мусорный бак"
+        },
+        {
+          "id": "p3",
+          "left": "la cave",
+          "right": "подвал"
+        },
+        {
+          "id": "p4",
+          "left": "l'escalier",
+          "right": "лестница"
+        },
+        {
+          "id": "p5",
+          "left": "le bruit",
+          "right": "шум"
+        }
+      ],
+      "explanation_ru": "La cour без s, le cours с s."
+    },
+    {
+      "id": "a2-m10-l6-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Le troisième étage » во Франции это третий этаж по-русски.",
+      "answer": false,
+      "explanation_ru": "Четвёртый: первый у французов rez-de-chaussée."
+    },
+    {
+      "id": "a2-m10-l6-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il est ___ de laisser des vélos dans l'entrée.",
+      "options": [
+        {
+          "id": "a",
+          "text": "interdit"
+        },
+        {
+          "id": "b",
+          "text": "interdite"
+        },
+        {
+          "id": "c",
+          "text": "interdits"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Безличное il: мужской род."
+    },
+    {
+      "id": "a2-m10-l6-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Табличка « Défense d'entrer » значит…",
+      "options": [
+        {
+          "id": "a",
+          "text": "Не входить"
+        },
+        {
+          "id": "b",
+          "text": "Осторожно"
+        },
+        {
+          "id": "c",
+          "text": "Вход справа"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Défense: запрет."
+    },
+    {
+      "id": "a2-m10-l6-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Ça vous dérange si je fume ? Вы не против:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non, allez-y."
+        },
+        {
+          "id": "b",
+          "text": "Oui, allez-y."
+        },
+        {
+          "id": "c",
+          "text": "Si, ça va."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "«Нет, не мешает»."
+    },
+    {
+      "id": "a2-m10-l6-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Tous les locataires ___ trier les déchets.",
+      "options": [
+        {
+          "id": "a",
+          "text": "doivent"
+        },
+        {
+          "id": "b",
+          "text": "doit"
+        },
+        {
+          "id": "c",
+          "text": "devez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils doivent."
+    },
+    {
+      "id": "a2-m10-l6-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "N'oubliez pas ___ fermer la porte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "pour"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Oublier de + глагол."
+    },
+    {
+      "id": "a2-m10-l6-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Le chien ?",
+      "prompt_fr": "Ne ___ pas seul !",
+      "options": [
+        {
+          "id": "a",
+          "text": "le laissez"
+        },
+        {
+          "id": "b",
+          "text": "laissez-le"
+        },
+        {
+          "id": "c",
+          "text": "laissez lui"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "В отрицании местоимение перед глаголом."
+    },
+    {
+      "id": "a2-m10-l6-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "On n'a pas le {1} de {2} ici.",
+      "text_ru": "Здесь не имеют права курить.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "droit"
+        },
+        {
+          "id": "b",
+          "text": "fumer"
+        },
+        {
+          "id": "c",
+          "text": "droite"
+        },
+        {
+          "id": "d",
+          "text": "fumé"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Avoir le droit de."
+    },
+    {
+      "id": "a2-m10-l6-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Est-ce que je {1} {2} ma voiture ici ?",
+      "text_ru": "Можно оставить здесь машину?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "peux"
+        },
+        {
+          "id": "b",
+          "text": "laisser"
+        },
+        {
+          "id": "c",
+          "text": "peut"
+        },
+        {
+          "id": "d",
+          "text": "laisse"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Pouvoir + инфинитив."
+    },
+    {
+      "id": "a2-m10-l6-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "autorisé",
+          "right": "interdit"
+        },
+        {
+          "id": "p2",
+          "left": "dedans",
+          "right": "dehors"
+        },
+        {
+          "id": "p3",
+          "left": "plein",
+          "right": "vide"
+        },
+        {
+          "id": "p4",
+          "left": "calme",
+          "right": "bruyant"
+        }
+      ],
+      "explanation_ru": "Dedans: внутри, dehors: снаружи."
+    },
+    {
+      "id": "a2-m10-l6-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Mettez-le ici » значит «Поставьте его сюда».",
+      "answer": true,
+      "explanation_ru": "Le: его."
+    },
+    {
+      "id": "a2-m10-l6-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Il ne faut pas » значит «не обязательно».",
+      "answer": false,
+      "explanation_ru": "Это «нельзя»."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m10-l6-q011",
+      "a2-m10-l6-q012",
+      "a2-m10-l6-q013",
+      "a2-m10-l6-q014",
+      "a2-m10-l6-q015",
+      "a2-m10-l6-q016",
+      "a2-m10-l6-q017",
+      "a2-m10-l6-q018",
+      "a2-m10-l6-q019",
+      "a2-m10-l6-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m10-l6-q031",
+          "a2-m10-l6-q032",
+          "a2-m10-l6-q033",
+          "a2-m10-l6-q034",
+          "a2-m10-l6-q035",
+          "a2-m10-l6-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l6-q037",
+          "a2-m10-l6-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l6-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l6-q040",
+          "a2-m10-l6-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,2256 @@
+{
+  "schema_version": 1,
+  "id": "a1-m1-l6",
+  "title_ru": "Как это по-французски?",
+  "title_fr": "Comment dit-on en français ?",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m1-l6-s01",
+        "translation_ru": "София на занятии.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Sofia",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "classe",
+            "lemma_ids": [
+              "classe-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "класс",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l6/s01.mp3"
+      },
+      {
+        "id": "a1-m1-l6-s02",
+        "translation_ru": "На столе книга, тетрадь и ручка.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "table",
+            "lemma_ids": [
+              "table-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "стол",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "livre",
+            "lemma_ids": [
+              "livre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "книга",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "cahier",
+            "lemma_ids": [
+              "cahier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "тетрадь"
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t14",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t15",
+            "surface": "stylo",
+            "lemma_ids": [
+              "stylo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ручка",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t5",
+              "s02-t6",
+              "s02-t7"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Il y a значит «есть, находится» и не меняется.",
+        "audio": "audio/dialogues/a1-m1-l6/s02.mp3"
+      },
+      {
+        "id": "a1-m1-l6-s03",
+        "translation_ru": "Это не карандаш, это ручка.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "crayon",
+            "lemma_ids": [
+              "crayon-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "карандаш",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "stylo",
+            "lemma_ids": [
+              "stylo-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ручка",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t1",
+              "s03-t2",
+              "s03-t3",
+              "s03-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "ne-particle",
+              "être-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "это не"
+          },
+          {
+            "unit_id": "s03-u2",
+            "type": "expression",
+            "token_ids": [
+              "s03-t8",
+              "s03-t9"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "После ce n'est pas остаётся un, une, des.",
+        "audio": "audio/dialogues/a1-m1-l6/s03.mp3"
+      },
+      {
+        "id": "a1-m1-l6-s04",
+        "translation_ru": "Это компьютер учителя.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "ordinateur",
+            "lemma_ids": [
+              "ordinateur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "компьютер"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "professeur",
+            "lemma_ids": [
+              "professeur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "преподаватель",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t1",
+              "s04-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l6/s04.mp3"
+      },
+      {
+        "id": "a1-m1-l6-s05",
+        "translation_ru": "Это стулья, а это сумки.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "chaises",
+            "lemma_ids": [
+              "chaise-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "стулы"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "ce",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "sacs",
+            "lemma_ids": [
+              "sac-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "сумки",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Одна вещь: c'est. Несколько: ce sont.",
+        "audio": "audio/dialogues/a1-m1-l6/s05.mp3"
+      },
+      {
+        "id": "a1-m1-l6-s06",
+        "translation_ru": "София не понимает одно слово.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Sofia",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "comprend",
+            "lemma_ids": [
+              "comprendre-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "понимает"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "mot",
+            "lemma_ids": [
+              "mot-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "слово",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "negation",
+            "token_ids": [
+              "s06-t2",
+              "s06-t3",
+              "s06-t4"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "comprendre-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не понимает"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l6/s06.mp3"
+      },
+      {
+        "id": "a1-m1-l6-s07",
+        "translation_ru": "Она спрашивает: что это?",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "demande",
+            "lemma_ids": [
+              "demander-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "требует"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t4",
+              "s07-t5",
+              "s07-t6",
+              "s07-t7",
+              "s07-t8"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "что это"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l6/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "cahier-noun",
+        "example_fr": "C'est un cahier.",
+        "example_ru": "Это тетрадь.",
+        "example_audio": "audio/dialogues/a1-m1-l6/ex-cahier-noun.mp3"
+      },
+      {
+        "lemma_id": "livre-noun",
+        "example_fr": "Sur la table, il y a un livre, un cahier et un stylo.",
+        "example_ru": "На столе книга, тетрадь и ручка.",
+        "example_audio": "audio/dialogues/a1-m1-l6/ex-livre-noun.mp3"
+      },
+      {
+        "lemma_id": "stylo-noun",
+        "example_fr": "Ce n'est pas un crayon, c'est un stylo.",
+        "example_ru": "Это не карандаш, это ручка.",
+        "example_audio": "audio/dialogues/a1-m1-l6/ex-stylo-noun.mp3"
+      },
+      {
+        "lemma_id": "crayon-noun",
+        "example_fr": "Ce n'est pas un crayon, c'est un stylo.",
+        "example_ru": "Это не карандаш, это ручка.",
+        "example_audio": "audio/dialogues/a1-m1-l6/ex-crayon-noun.mp3"
+      },
+      {
+        "lemma_id": "ordinateur-noun",
+        "example_fr": "C'est l'ordinateur du professeur.",
+        "example_ru": "Это компьютер учителя.",
+        "example_audio": "audio/dialogues/a1-m1-l6/ex-ordinateur-noun.mp3"
+      },
+      {
+        "lemma_id": "chaise-noun",
+        "example_fr": "Ce sont des chaises et ce sont des sacs.",
+        "example_ru": "Это стулья, а это сумки.",
+        "example_audio": "audio/dialogues/a1-m1-l6/ex-chaise-noun.mp3"
+      },
+      {
+        "lemma_id": "table-noun",
+        "example_fr": "Sur la table, il y a un livre, un cahier et un stylo.",
+        "example_ru": "На столе книга, тетрадь и ручка.",
+        "example_audio": "audio/dialogues/a1-m1-l6/ex-table-noun.mp3"
+      },
+      {
+        "lemma_id": "sac-noun",
+        "example_fr": "Ce sont des chaises et ce sont des sacs.",
+        "example_ru": "Это стулья, а это сумки.",
+        "example_audio": "audio/dialogues/a1-m1-l6/ex-sac-noun.mp3"
+      },
+      {
+        "lemma_id": "mot-noun",
+        "example_fr": "Sofia ne comprend pas un mot.",
+        "example_ru": "София не понимает одно слово.",
+        "example_audio": "audio/dialogues/a1-m1-l6/ex-mot-noun.mp3"
+      },
+      {
+        "lemma_id": "dire-verb",
+        "example_fr": "Excusez-moi, comment dit-on « стол » en français ?",
+        "example_ru": "Извините, как сказать «стол» по-французски?",
+        "example_audio": "audio/dialogues/a1-m1-l6/ex-dire-verb.mp3"
+      },
+      {
+        "lemma_id": "comprendre-verb",
+        "example_fr": "Sofia ne comprend pas un mot.",
+        "example_ru": "София не понимает одно слово.",
+        "example_audio": "audio/dialogues/a1-m1-l6/ex-comprendre-verb.mp3"
+      },
+      {
+        "lemma_id": "répéter-verb",
+        "example_fr": "Vous pouvez répéter ?",
+        "example_ru": "Можете повторить?",
+        "example_audio": "audio/dialogues/a1-m1-l6/ex-repeter-verb.mp3"
+      },
+      {
+        "lemma_id": "lentement-adv",
+        "example_fr": "Plus lentement, s'il vous plaît.",
+        "example_ru": "Помедленнее, пожалуйста.",
+        "example_audio": "audio/dialogues/a1-m1-l6/ex-lentement-adv.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m1-l6-g01",
+        "title_ru": "Что это?",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Qu'est-ce que c'est ?",
+                "ru": "Что это?"
+              },
+              {
+                "fr": "C'est un livre.",
+                "ru": "Это книга."
+              },
+              {
+                "fr": "Ce sont des livres.",
+                "ru": "Это книги."
+              },
+              {
+                "fr": "Ce n'est pas un livre.",
+                "ru": "Это не книга."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "В разговоре часто говорят просто C'est quoi ? Смысл тот же."
+          }
+        ]
+      },
+      {
+        "id": "a1-m1-l6-g02",
+        "title_ru": "Un или le?",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "un, une",
+                "какой-то, один из многих",
+                "C'est un sac."
+              ],
+              [
+                "le, la, l'",
+                "тот самый, чей-то",
+                "C'est le sac de Sofia."
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text_ru": "По-русски артикля нет: «это сумка» и «это сумка Софии». По-французски разница слышна."
+          }
+        ]
+      },
+      {
+        "id": "a1-m1-l6-g03",
+        "title_ru": "Фразы-спасатели",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je ne comprends pas.",
+                "ru": "Я не понимаю."
+              },
+              {
+                "fr": "Vous pouvez répéter ?",
+                "ru": "Можете повторить?"
+              },
+              {
+                "fr": "Plus lentement, s'il vous plaît.",
+                "ru": "Помедленнее, пожалуйста."
+              },
+              {
+                "fr": "Comment dit-on… en français ?",
+                "ru": "Как сказать… по-французски?"
+              },
+              {
+                "fr": "Je ne sais pas.",
+                "ru": "Я не знаю."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Выучите их наизусть целиком: они пригодятся раньше любой грамматики."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Как это по-французски?",
+    "lines": [
+      {
+        "id": "a1-m1-l6-d01",
+        "translation_ru": "Извините, как сказать «стол» по-французски?",
+        "speaker": "София",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Excusez-moi",
+            "lemma_ids": [],
+            "gloss_ru": "извините",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "comment",
+            "lemma_ids": [
+              "comment-adv"
+            ],
+            "gloss_ru": "как"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "dit-on",
+            "lemma_ids": [
+              "dire-verb",
+              "on-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "говорит",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "стол",
+            "lemma_ids": [],
+            "gloss_ru": "стол"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "»",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "по-"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "français",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "французский"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "expression",
+            "token_ids": [
+              "d01-t4"
+            ],
+            "lemma_ids": [
+              "dire-verb",
+              "on-pron"
+            ],
+            "gloss_ru": "говорят"
+          }
+        ],
+        "note_ru": "Excusez-moi: вежливое «извините», когда обращаетесь к человеку.",
+        "audio": "audio/dialogues/a1-m1-l6/d01.mp3"
+      },
+      {
+        "id": "a1-m1-l6-d02",
+        "translation_ru": "Говорят «une table».",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "dit",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "говорят"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "table",
+            "lemma_ids": [
+              "table-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "стол"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "»",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l6/d02.mp3"
+      },
+      {
+        "id": "a1-m1-l6-d03",
+        "translation_ru": "А это что?",
+        "speaker": "София",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t4",
+              "d03-t5",
+              "d03-t6",
+              "d03-t7",
+              "d03-t8"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "что это"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l6/d03.mp3"
+      },
+      {
+        "id": "a1-m1-l6-d04",
+        "translation_ru": "Это тетрадь.",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "cahier",
+            "lemma_ids": [
+              "cahier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "тетрадь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t1",
+              "d04-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l6/d04.mp3"
+      },
+      {
+        "id": "a1-m1-l6-d05",
+        "translation_ru": "Простите, я не понимаю. Можете повторить?",
+        "speaker": "София",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Pardon",
+            "lemma_ids": [
+              "pardon-intj"
+            ],
+            "gloss_ru": "извините",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "comprends",
+            "lemma_ids": [
+              "comprendre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "понимаю"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "pouvez",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "можете"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "répéter",
+            "lemma_ids": [
+              "répéter-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "повторять"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "negation",
+            "token_ids": [
+              "d05-t4",
+              "d05-t5",
+              "d05-t6"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "comprendre-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не понимаю"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l6/d05.mp3"
+      },
+      {
+        "id": "a1-m1-l6-d06",
+        "translation_ru": "Тетрадь.",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "cahier",
+            "lemma_ids": [
+              "cahier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "тетрадь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l6/d06.mp3"
+      },
+      {
+        "id": "a1-m1-l6-d07",
+        "translation_ru": "Помедленнее, пожалуйста.",
+        "speaker": "София",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "lentement",
+            "lemma_ids": [
+              "lentement-adv"
+            ],
+            "gloss_ru": "медленно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t4",
+              "d07-t5",
+              "d07-t6",
+              "d07-t7"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "vous-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          }
+        ],
+        "note_ru": "Plus lentement: «медленнее». Самая полезная просьба новичка.",
+        "audio": "audio/dialogues/a1-m1-l6/d07.mp3"
+      },
+      {
+        "id": "a1-m1-l6-d08",
+        "translation_ru": "Тет-радь.",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "ca-hier",
+            "lemma_ids": [
+              "cahier-noun"
+            ],
+            "gloss_ru": "тетрадь",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l6/d08.mp3"
+      },
+      {
+        "id": "a1-m1-l6-d09",
+        "translation_ru": "А, понятно! Как это пишется?",
+        "speaker": "София",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "Ah",
+            "lemma_ids": [
+              "ah-intj"
+            ],
+            "gloss_ru": "а",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "accord",
+            "lemma_ids": [
+              "accord-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "согласие"
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "Ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "écrit",
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "пишется"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "comment",
+            "lemma_ids": [
+              "comment-adv"
+            ],
+            "gloss_ru": "как"
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d09-u1",
+            "type": "expression",
+            "token_ids": [
+              "d09-t3",
+              "d09-t4"
+            ],
+            "lemma_ids": [
+              "de-prep",
+              "accord-noun"
+            ],
+            "gloss_ru": "хорошо, согласен"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m1-l6/d09.mp3"
+      },
+      {
+        "id": "a1-m1-l6-d10",
+        "translation_ru": "C, A, H, I, E, R.",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d10-t1",
+            "surface": "C",
+            "lemma_ids": [],
+            "gloss_ru": "сэ",
+            "glue_next": true
+          },
+          {
+            "token_id": "d10-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d10-t3",
+            "surface": "A",
+            "lemma_ids": [],
+            "gloss_ru": "а",
+            "glue_next": true
+          },
+          {
+            "token_id": "d10-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d10-t5",
+            "surface": "H",
+            "lemma_ids": [],
+            "gloss_ru": "аш",
+            "glue_next": true
+          },
+          {
+            "token_id": "d10-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d10-t7",
+            "surface": "I",
+            "lemma_ids": [],
+            "gloss_ru": "и",
+            "glue_next": true
+          },
+          {
+            "token_id": "d10-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d10-t9",
+            "surface": "E",
+            "lemma_ids": [],
+            "gloss_ru": "э",
+            "glue_next": true
+          },
+          {
+            "token_id": "d10-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d10-t11",
+            "surface": "R",
+            "lemma_ids": [],
+            "gloss_ru": "эр",
+            "glue_next": true
+          },
+          {
+            "token_id": "d10-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m1-l6/d10.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m1-l6-q001",
+      "a1-m1-l6-q002",
+      "a1-m1-l6-q003",
+      "a1-m1-l6-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m1-l6-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что София спрашивает сначала?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Как сказать «стол»"
+        },
+        {
+          "id": "b",
+          "text": "Где стол"
+        },
+        {
+          "id": "c",
+          "text": "Чей это стол"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Comment dit-on… en français ? »"
+    },
+    {
+      "id": "a1-m1-l6-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что показывает София потом?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Тетрадь"
+        },
+        {
+          "id": "b",
+          "text": "Книгу"
+        },
+        {
+          "id": "c",
+          "text": "Сумку"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« C'est un cahier. »"
+    },
+    {
+      "id": "a1-m1-l6-q003",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "София сразу всё поняла.",
+      "answer": false,
+      "explanation_ru": "« Je ne comprends pas. »"
+    },
+    {
+      "id": "a1-m1-l6-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "О чём она просит?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Говорить медленнее"
+        },
+        {
+          "id": "b",
+          "text": "Говорить громче"
+        },
+        {
+          "id": "c",
+          "text": "Написать письмо"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Plus lentement, s'il vous plaît. »"
+    },
+    {
+      "id": "a1-m1-l6-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la table",
+          "right": "стол"
+        },
+        {
+          "id": "p2",
+          "left": "la chaise",
+          "right": "стул"
+        },
+        {
+          "id": "p3",
+          "left": "le cahier",
+          "right": "тетрадь"
+        },
+        {
+          "id": "p4",
+          "left": "le stylo",
+          "right": "ручка"
+        },
+        {
+          "id": "p5",
+          "left": "le sac",
+          "right": "сумка"
+        }
+      ],
+      "explanation_ru": "Стол и стул по-французски женского рода."
+    },
+    {
+      "id": "a1-m1-l6-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Qu'est-ce que c'est ? — ___ un livre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C'est"
+        },
+        {
+          "id": "b",
+          "text": "Ce sont"
+        },
+        {
+          "id": "c",
+          "text": "Il a"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Одна вещь: c'est."
+    },
+    {
+      "id": "a1-m1-l6-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ des cahiers.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce sont"
+        },
+        {
+          "id": "b",
+          "text": "C'est"
+        },
+        {
+          "id": "c",
+          "text": "Il est"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Несколько вещей: ce sont."
+    },
+    {
+      "id": "a1-m1-l6-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ce n'est pas ___ stylo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "un"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "le un"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После c'est и ce n'est pas остаётся un."
+    },
+    {
+      "id": "a1-m1-l6-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est ___ sac de Marc.",
+      "options": [
+        {
+          "id": "a",
+          "text": "le"
+        },
+        {
+          "id": "b",
+          "text": "un"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Сумка конкретного человека: le."
+    },
+    {
+      "id": "a1-m1-l6-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je ne {1} pas. Vous pouvez {2} ?",
+      "text_ru": "Я не понимаю. Можете повторить?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "comprends"
+        },
+        {
+          "id": "b",
+          "text": "répéter"
+        },
+        {
+          "id": "c",
+          "text": "comprend"
+        },
+        {
+          "id": "d",
+          "text": "répétez"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "После pouvez глагол стоит в начальной форме."
+    },
+    {
+      "id": "a1-m1-l6-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Comment {1}-on « стул » {2} français ?",
+      "text_ru": "Как сказать «стул» по-французски?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "dit"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "dis"
+        },
+        {
+          "id": "d",
+          "text": "à"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "En français: по-французски."
+    },
+    {
+      "id": "a1-m1-l6-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как попросить говорить медленнее?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plus lentement, s'il vous plaît."
+        },
+        {
+          "id": "b",
+          "text": "Je ne sais pas."
+        },
+        {
+          "id": "c",
+          "text": "C'est quoi ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Lentement: медленно."
+    },
+    {
+      "id": "a1-m1-l6-q019",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините фразы.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Je ne sais pas.",
+          "right": "Я не знаю."
+        },
+        {
+          "id": "p2",
+          "left": "Je ne comprends pas.",
+          "right": "Я не понимаю."
+        },
+        {
+          "id": "p3",
+          "left": "C'est quoi ?",
+          "right": "Что это?"
+        },
+        {
+          "id": "p4",
+          "left": "Excusez-moi.",
+          "right": "Извините."
+        }
+      ],
+      "explanation_ru": "Эти фразы лучше выучить целиком."
+    },
+    {
+      "id": "a1-m1-l6-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Слово chaise женского рода.",
+      "answer": true,
+      "explanation_ru": "Une chaise."
+    },
+    {
+      "id": "a1-m1-l6-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est ___ chaise.",
+      "options": [
+        {
+          "id": "a",
+          "text": "une"
+        },
+        {
+          "id": "b",
+          "text": "un"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Chaise женского рода."
+    },
+    {
+      "id": "a1-m1-l6-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ des stylos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce sont"
+        },
+        {
+          "id": "b",
+          "text": "C'est"
+        },
+        {
+          "id": "c",
+          "text": "Il y"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Много предметов: ce sont."
+    },
+    {
+      "id": "a1-m1-l6-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить «Что это?»",
+      "options": [
+        {
+          "id": "a",
+          "text": "Qu'est-ce que c'est ?"
+        },
+        {
+          "id": "b",
+          "text": "Qui est-ce ?"
+        },
+        {
+          "id": "c",
+          "text": "Comment ça va ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Qui est-ce ? «Кто это?»"
+    },
+    {
+      "id": "a1-m1-l6-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ne ___ pas ce mot.",
+      "options": [
+        {
+          "id": "a",
+          "text": "comprends"
+        },
+        {
+          "id": "b",
+          "text": "comprend"
+        },
+        {
+          "id": "c",
+          "text": "comprendre"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Je comprends."
+    },
+    {
+      "id": "a1-m1-l6-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "C'est ___ ordinateur du professeur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'"
+        },
+        {
+          "id": "b",
+          "text": "le"
+        },
+        {
+          "id": "c",
+          "text": "la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед гласной l'."
+    },
+    {
+      "id": "a1-m1-l6-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Вы не расслышали. Что скажете?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vous pouvez répéter ?"
+        },
+        {
+          "id": "b",
+          "text": "Au revoir !"
+        },
+        {
+          "id": "c",
+          "text": "Ça va ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Répéter: повторить."
+    },
+    {
+      "id": "a1-m1-l6-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Sur la table, {1} un livre et un {2}.",
+      "text_ru": "На столе книга и карандаш.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "il y a"
+        },
+        {
+          "id": "b",
+          "text": "crayon"
+        },
+        {
+          "id": "c",
+          "text": "c'est"
+        },
+        {
+          "id": "d",
+          "text": "crayons"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Il y a: «есть, находится»."
+    },
+    {
+      "id": "a1-m1-l6-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ce n'est pas {1} livre, c'est {2} cahier de Sofia.",
+      "text_ru": "Это не книга, это тетрадь Софии.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "un"
+        },
+        {
+          "id": "b",
+          "text": "le"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        },
+        {
+          "id": "d",
+          "text": "des"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Просто книга: un. Тетрадь Софии: le."
+    },
+    {
+      "id": "a1-m1-l6-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le crayon",
+          "right": "карандаш"
+        },
+        {
+          "id": "p2",
+          "left": "le livre",
+          "right": "книга"
+        },
+        {
+          "id": "p3",
+          "left": "l'ordinateur",
+          "right": "компьютер"
+        },
+        {
+          "id": "p4",
+          "left": "le mot",
+          "right": "слово"
+        }
+      ],
+      "explanation_ru": "Все мужского рода."
+    },
+    {
+      "id": "a1-m1-l6-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Excusez-moi говорят, когда обращаются к незнакомому человеку.",
+      "answer": true,
+      "explanation_ru": "Это вежливая форма."
+    },
+    {
+      "id": "a1-m1-l6-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Ce sont говорят об одном предмете.",
+      "answer": false,
+      "explanation_ru": "Об одном предмете говорят c'est."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m1-l6-q011",
+      "a1-m1-l6-q012",
+      "a1-m1-l6-q013",
+      "a1-m1-l6-q014",
+      "a1-m1-l6-q015",
+      "a1-m1-l6-q016",
+      "a1-m1-l6-q017",
+      "a1-m1-l6-q018",
+      "a1-m1-l6-q019",
+      "a1-m1-l6-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m1-l6-q031",
+          "a1-m1-l6-q032",
+          "a1-m1-l6-q033",
+          "a1-m1-l6-q034",
+          "a1-m1-l6-q035",
+          "a1-m1-l6-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l6-q037",
+          "a1-m1-l6-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l6-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m1-l6-q040",
+          "a1-m1-l6-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

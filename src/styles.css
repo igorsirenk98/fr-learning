@@ -168,6 +168,7 @@ summary { cursor: pointer; font-weight: 600; font-size: 1.1rem; }
 table { border-collapse: collapse; max-width: 100%; }
 td, th { text-align: left; padding: .35rem 1.4rem .35rem 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
 td:last-child, th:last-child { padding-right: 0; }
+td:not(:last-child) { overflow-wrap: break-word; }
 /* Узкий экран: в широкой таблице первый столбец становится подписью над двумя другими. */
 @media (max-width: 480px) {
   table { display: block; overflow-x: auto; }

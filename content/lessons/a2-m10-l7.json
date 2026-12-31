@@ -1,0 +1,2877 @@
+{
+  "schema_version": 1,
+  "id": "a2-m10-l7",
+  "title_ru": "Соседи и ремонт",
+  "title_fr": "Une fuite d'eau !",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m10-l7-s01",
+        "translation_ru": "Вчера утром в дверь позвонила соседка снизу.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Hier",
+            "lemma_ids": [
+              "hier-adv"
+            ],
+            "gloss_ru": "вчера"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "matin",
+            "lemma_ids": [
+              "matin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утро",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "voisine",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "соседка"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "dessous",
+            "lemma_ids": [
+              "dessous-adv"
+            ],
+            "gloss_ru": "снизу"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "sonné",
+            "lemma_ids": [
+              "sonner-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "позвонила"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "porte",
+            "lemma_ids": [
+              "porte-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дверь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s01-t8",
+              "s01-t9"
+            ],
+            "lemma_ids": [
+              "sonner-verb"
+            ],
+            "gloss_ru": "позвонила"
+          }
+        ],
+        "note_ru": "La voisine du dessous: соседка снизу, du dessus: сверху.",
+        "audio": "audio/dialogues/a2-m10-l7/s01.mp3"
+      },
+      {
+        "id": "a2-m10-l7-s02",
+        "translation_ru": "У неё на потолке была вода!",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "avait",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "имел"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "eau",
+            "lemma_ids": [
+              "eau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вода"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "plafond",
+            "lemma_ids": [
+              "plafond-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "потолок"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "expression",
+            "token_ids": [
+              "s02-t1",
+              "s02-t2",
+              "s02-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "было, имелось"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l7/s02.mp3"
+      },
+      {
+        "id": "a2-m10-l7-s03",
+        "translation_ru": "Моя стиральная машина протекала, и вода текла по кухне.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "machine",
+            "lemma_ids": [
+              "machine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "машина"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "laver",
+            "lemma_ids": [
+              "laver-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "мыть"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "avait",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "имела"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "fuite",
+            "lemma_ids": [
+              "fuite-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утечка"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "eau",
+            "lemma_ids": [
+              "eau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вода"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "coulait",
+            "lemma_ids": [
+              "couler-verb"
+            ],
+            "form_ru": "imparfait, il",
+            "gloss_ru": "текла"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t14",
+            "surface": "cuisine",
+            "lemma_ids": [
+              "cuisine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кухня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t2",
+              "s03-t3",
+              "s03-t4"
+            ],
+            "lemma_ids": [
+              "machine-noun",
+              "à-prep",
+              "laver-verb"
+            ],
+            "gloss_ru": "стиральная машина"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l7/s03.mp3"
+      },
+      {
+        "id": "a2-m10-l7-s04",
+        "translation_ru": "Я перекрыла воду и вызвала сантехника.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "fermé",
+            "lemma_ids": [
+              "fermé-adj"
+            ],
+            "gloss_ru": "закрытый"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "eau",
+            "lemma_ids": [
+              "eau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вода"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "appelé",
+            "lemma_ids": [
+              "appeler-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "позвонила"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "plombier",
+            "lemma_ids": [
+              "plombier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сантехник",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t2",
+              "s04-t3"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "fermé-adj"
+            ],
+            "gloss_ru": "перекрыла"
+          },
+          {
+            "unit_id": "s04-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s04-t8",
+              "s04-t9"
+            ],
+            "lemma_ids": [
+              "appeler-verb"
+            ],
+            "gloss_ru": "позвонила"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l7/s04.mp3"
+      },
+      {
+        "id": "a2-m10-l7-s05",
+        "translation_ru": "Он пришёл через час и заменил трубку.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "arrivé",
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "приехал"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "heure",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "час"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "tard",
+            "lemma_ids": [
+              "tard-adv"
+            ],
+            "gloss_ru": "поздно"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "remplacé",
+            "lemma_ids": [
+              "remplacer-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "заменил"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "tuyau",
+            "lemma_ids": [],
+            "gloss_ru": "трубка",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t6",
+              "s05-t7"
+            ],
+            "lemma_ids": [
+              "plus-adv",
+              "tard-adv"
+            ],
+            "gloss_ru": "позже"
+          },
+          {
+            "unit_id": "s05-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s05-t2",
+              "s05-t3"
+            ],
+            "lemma_ids": [
+              "arriver-verb"
+            ],
+            "gloss_ru": "приехал"
+          },
+          {
+            "unit_id": "s05-u3",
+            "type": "compound_tense",
+            "token_ids": [
+              "s05-t10",
+              "s05-t11"
+            ],
+            "lemma_ids": [
+              "remplacer-verb"
+            ],
+            "gloss_ru": "заменил"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l7/s05.mp3"
+      },
+      {
+        "id": "a2-m10-l7-s06",
+        "translation_ru": "Я отдала машину в ремонт и написала в страховую.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "сделала"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "réparer",
+            "lemma_ids": [
+              "réparer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "чинить"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "machine",
+            "lemma_ids": [
+              "machine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "машина"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "écrit",
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "написала"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "assurance",
+            "lemma_ids": [
+              "assurance-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "страховка",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t2",
+              "s06-t3",
+              "s06-t4"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "faire-verb",
+              "réparer-verb"
+            ],
+            "gloss_ru": "отдала в ремонт"
+          },
+          {
+            "unit_id": "s06-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s06-t9",
+              "s06-t10"
+            ],
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "gloss_ru": "написала"
+          }
+        ],
+        "note_ru": "Faire + глагол: работу делает кто-то другой.",
+        "audio": "audio/dialogues/a2-m10-l7/s06.mp3"
+      },
+      {
+        "id": "a2-m10-l7-s07",
+        "translation_ru": "Чтобы поблагодарить соседку за терпение, я принесла ей торт.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "remercier",
+            "lemma_ids": [
+              "remercier-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "благодарить"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "voisine",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "соседка"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "sa",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "patience",
+            "lemma_ids": [
+              "patience-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "терпение",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "lui",
+            "lemma_ids": [
+              "lui-pron"
+            ],
+            "gloss_ru": "ему, ей"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "apporté",
+            "lemma_ids": [
+              "apporter-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "принесла"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": "gâteau",
+            "lemma_ids": [
+              "gâteau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "торт",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s07-t11",
+              "s07-t12"
+            ],
+            "lemma_ids": [
+              "apporter-verb"
+            ],
+            "gloss_ru": "принесла"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l7/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "fuite-noun",
+        "example_fr": "Vous avez une fuite ?",
+        "example_ru": "У вас протечка?",
+        "example_audio": "audio/dialogues/a2-m10-l7/ex-fuite-noun.mp3"
+      },
+      {
+        "lemma_id": "plombier-noun",
+        "example_fr": "Vous connaissez un plombier ?",
+        "example_ru": "Вы знаете сантехника?",
+        "example_audio": "audio/dialogues/a2-m10-l7/ex-plombier-noun.mp3"
+      },
+      {
+        "lemma_id": "électricien-noun",
+        "example_fr": "L'électricien vient demain.",
+        "example_ru": "Электрик придёт завтра.",
+        "example_audio": "audio/dialogues/a2-m10-l7/ex-electricien-noun.mp3"
+      },
+      {
+        "lemma_id": "voisin-noun",
+        "example_fr": "Bonsoir, je suis votre voisin du dessous.",
+        "example_ru": "Добрый вечер, я ваш сосед снизу.",
+        "example_audio": "audio/dialogues/a2-m10-l7/ex-voisin-noun.mp3"
+      },
+      {
+        "lemma_id": "plafond-noun",
+        "example_fr": "Il y avait de l'eau sur son plafond !",
+        "example_ru": "У неё на потолке была вода!",
+        "example_audio": "audio/dialogues/a2-m10-l7/ex-plafond-noun.mp3"
+      },
+      {
+        "lemma_id": "robinet-noun",
+        "example_fr": "C'est là, le robinet coule.",
+        "example_ru": "Вот здесь, кран течёт.",
+        "example_audio": "audio/dialogues/a2-m10-l7/ex-robinet-noun.mp3"
+      },
+      {
+        "lemma_id": "réparer-verb",
+        "example_fr": "Je ne sais pas le réparer.",
+        "example_ru": "Я не умею его чинить.",
+        "example_audio": "audio/dialogues/a2-m10-l7/ex-reparer-verb.mp3"
+      },
+      {
+        "lemma_id": "couler-verb",
+        "example_fr": "C'est là, le robinet coule.",
+        "example_ru": "Вот здесь, кран течёт.",
+        "example_audio": "audio/dialogues/a2-m10-l7/ex-couler-verb.mp3"
+      },
+      {
+        "lemma_id": "inondation-noun",
+        "example_fr": "À cause de l'inondation, trois écoles sont fermées.",
+        "example_ru": "Из-за наводнения закрыты три школы.",
+        "example_audio": "audio/dialogues/a2-m10-l7/ex-inondation-noun.mp3"
+      },
+      {
+        "lemma_id": "devis-noun",
+        "example_fr": "Le devis est gratuit.",
+        "example_ru": "Смета бесплатная.",
+        "example_audio": "audio/dialogues/a2-m10-l7/ex-devis-noun.mp3"
+      },
+      {
+        "lemma_id": "propriétaire-noun",
+        "example_fr": "Le propriétaire demande un mois de caution.",
+        "example_ru": "Хозяин просит залог за один месяц.",
+        "example_audio": "audio/dialogues/a2-m10-l7/ex-proprietaire-noun.mp3"
+      },
+      {
+        "lemma_id": "assurance-noun",
+        "example_fr": "Ne vous inquiétez pas, l'assurance va payer.",
+        "example_ru": "Не волнуйтесь, страховка заплатит.",
+        "example_audio": "audio/dialogues/a2-m10-l7/ex-assurance-noun.mp3"
+      },
+      {
+        "lemma_id": "prêter-verb",
+        "example_fr": "Et je peux vous prêter des outils.",
+        "example_ru": "И я могу одолжить вам инструменты.",
+        "example_audio": "audio/dialogues/a2-m10-l7/ex-preter-verb.mp3"
+      },
+      {
+        "lemma_id": "outil-noun",
+        "example_fr": "Et je peux vous prêter des outils.",
+        "example_ru": "И я могу одолжить вам инструменты.",
+        "example_audio": "audio/dialogues/a2-m10-l7/ex-outil-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m10-l7-g01",
+        "title_ru": "Сам или мастер: faire + глагол",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Je répare le robinet.",
+                "ru": "Чиню сам."
+              },
+              {
+                "fr": "Je fais réparer le robinet.",
+                "ru": "Отдаю чинить, зову мастера."
+              },
+              {
+                "fr": "J'ai fait réparer la machine.",
+                "ru": "Машину мне починили."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Между faire и вторым глаголом ничего не вставляют: Je fais réparer la voiture."
+          }
+        ]
+      },
+      {
+        "id": "a2-m10-l7-g02",
+        "title_ru": "Кого звать?",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "le plombier",
+                "вода, трубы",
+                "une fuite"
+              ],
+              [
+                "l'électricien",
+                "электричество",
+                "une panne"
+              ],
+              [
+                "le serrurier",
+                "замки",
+                "une clé perdue"
+              ],
+              [
+                "le peintre",
+                "стены, потолок",
+                "un plafond sale"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Перед ремонтом попросите un devis: письменную смету, чаще всего бесплатную."
+          }
+        ]
+      },
+      {
+        "id": "a2-m10-l7-g03",
+        "title_ru": "Prêter и emprunter",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "prêter à",
+                "давать на время",
+                "Je prête un livre à Marc."
+              ],
+              [
+                "emprunter à",
+                "брать на время",
+                "J'emprunte un livre à Marc."
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "С emprunter предлог à значит «у кого», а не «кому»."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Срочно нужен сантехник",
+    "lines": [
+      {
+        "id": "a2-m10-l7-d01",
+        "translation_ru": "Добрый вечер, я ваш сосед снизу. У вас протечка?",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonsoir",
+            "lemma_ids": [
+              "bonsoir-intj"
+            ],
+            "gloss_ru": "добрый вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "voisin",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сосед"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "dessous",
+            "lemma_ids": [
+              "dessous-adv"
+            ],
+            "gloss_ru": "снизу",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "avez",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "имеете"
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d01-t13",
+            "surface": "fuite",
+            "lemma_ids": [
+              "fuite-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утечка"
+          },
+          {
+            "token_id": "d01-t14",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l7/d01.mp3"
+      },
+      {
+        "id": "a2-m10-l7-d02",
+        "translation_ru": "Протечка? О нет! Входите, посмотрим.",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "fuite",
+            "lemma_ids": [
+              "fuite-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "утечка"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "?",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "Oh",
+            "lemma_ids": [
+              "oh-intj"
+            ],
+            "gloss_ru": "о"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "Entrez",
+            "lemma_ids": [
+              "entrer-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "входите",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "regarder",
+            "lemma_ids": [
+              "regarder-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "посмотрим",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "near_future",
+            "token_ids": [
+              "d02-t10",
+              "d02-t11"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "regarder-verb"
+            ],
+            "gloss_ru": "посмотрим"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l7/d02.mp3"
+      },
+      {
+        "id": "a2-m10-l7-d03",
+        "translation_ru": "Вот здесь, кран течёт. Вода повсюду!",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "là",
+            "lemma_ids": [
+              "là-adv"
+            ],
+            "gloss_ru": "там",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "robinet",
+            "lemma_ids": [
+              "robinet-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кран"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "coule",
+            "lemma_ids": [
+              "couler-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "течёт",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d03-t12",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d03-t13",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t14",
+            "surface": "eau",
+            "lemma_ids": [
+              "eau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вода"
+          },
+          {
+            "token_id": "d03-t15",
+            "surface": "partout",
+            "lemma_ids": [
+              "partout-adv"
+            ],
+            "gloss_ru": "повсюду"
+          },
+          {
+            "token_id": "d03-t16",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t9",
+              "d03-t10",
+              "d03-t11"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          },
+          {
+            "unit_id": "d03-u2",
+            "type": "expression",
+            "token_ids": [
+              "d03-t1",
+              "d03-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l7/d03.mp3"
+      },
+      {
+        "id": "a2-m10-l7-d04",
+        "translation_ru": "Я не умею его чинить. Вы знаете сантехника?",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "sais",
+            "lemma_ids": [
+              "savoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "знаю"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "réparer",
+            "lemma_ids": [
+              "réparer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "чинить",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "connaissez",
+            "lemma_ids": [
+              "connaître-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "знаете"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "plombier",
+            "lemma_ids": [
+              "plombier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сантехник"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t2",
+              "d04-t3",
+              "d04-t4"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "savoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не умею"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l7/d04.mp3"
+      },
+      {
+        "id": "a2-m10-l7-d05",
+        "translation_ru": "Да, месье Морель. Берёт недорого и приезжает быстро.",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "monsieur",
+            "lemma_ids": [
+              "monsieur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месье"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "Morel",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "cher",
+            "lemma_ids": [
+              "cher-adj"
+            ],
+            "gloss_ru": "дорогой"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d05-t13",
+            "surface": "vient",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "приезжает"
+          },
+          {
+            "token_id": "d05-t14",
+            "surface": "vite",
+            "lemma_ids": [
+              "vite-adv"
+            ],
+            "gloss_ru": "быстро",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t7",
+              "d05-t8",
+              "d05-t9",
+              "d05-t10"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "être-verb",
+              "pas-particle",
+              "cher-adj"
+            ],
+            "gloss_ru": "недорого берёт"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l7/d05.mp3"
+      },
+      {
+        "id": "a2-m10-l7-d06",
+        "translation_ru": "Сейчас ему позвоню. А ваш потолок?",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его, её",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "appelle",
+            "lemma_ids": [
+              "appeler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "позвоню"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-det"
+            ],
+            "gloss_ru": "весь"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "suite",
+            "lemma_ids": [
+              "suite-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "продолжение",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "plafond",
+            "lemma_ids": [
+              "plafond-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "потолок"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t4",
+              "d06-t5",
+              "d06-t6"
+            ],
+            "lemma_ids": [
+              "tout-det",
+              "de-prep",
+              "suite-noun"
+            ],
+            "gloss_ru": "сразу, сейчас же"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m10-l7/d06.mp3"
+      },
+      {
+        "id": "a2-m10-l7-d07",
+        "translation_ru": "Не волнуйтесь, страховка заплатит.",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "inquiétez",
+            "lemma_ids": [
+              "s-inquiéter-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "волнуйтесь"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "assurance",
+            "lemma_ids": [
+              "assurance-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "страховка"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "d07-t9",
+            "surface": "payer",
+            "lemma_ids": [
+              "payer-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "платить",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "negation",
+            "token_ids": [
+              "d07-t1",
+              "d07-t2",
+              "d07-t3",
+              "d07-t4"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "vous-pron",
+              "s-inquiéter-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не волнуйтесь"
+          },
+          {
+            "unit_id": "d07-u2",
+            "type": "near_future",
+            "token_ids": [
+              "d07-t8",
+              "d07-t9"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "payer-verb"
+            ],
+            "gloss_ru": "будет платить"
+          }
+        ],
+        "note_ru": "Ne vous inquiétez pas: «не волнуйтесь».",
+        "audio": "audio/dialogues/a2-m10-l7/d07.mp3"
+      },
+      {
+        "id": "a2-m10-l7-d08",
+        "translation_ru": "Мне так жаль! Хотите кофе?",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "désolée",
+            "lemma_ids": [
+              "désolé-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "сожалеющая"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "voulez",
+            "lemma_ids": [
+              "vouloir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "хотите"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кофе"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l7/d08.mp3"
+      },
+      {
+        "id": "a2-m10-l7-d09",
+        "translation_ru": "С удовольствием. И я могу одолжить вам инструменты.",
+        "speaker": "Марк",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "Avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "plaisir",
+            "lemma_ids": [
+              "plaisir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "удовольствие",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "peux",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "могу"
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "prêter",
+            "lemma_ids": [
+              "prêter-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "одалживать (кому-то)"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": "outils",
+            "lemma_ids": [
+              "outil-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "инструменты",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m10-l7/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m10-l7-q001",
+      "a2-m10-l7-q002",
+      "a2-m10-l7-q003",
+      "a2-m10-l7-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m10-l7-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Почему пришёл Марк?",
+      "options": [
+        {
+          "id": "a",
+          "text": "У него капает с потолка"
+        },
+        {
+          "id": "b",
+          "text": "Нужен инструмент"
+        },
+        {
+          "id": "c",
+          "text": "Хочет кофе"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Vous avez une fuite ? »"
+    },
+    {
+      "id": "a2-m10-l7-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что сломалось?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Кран"
+        },
+        {
+          "id": "b",
+          "text": "Лифт"
+        },
+        {
+          "id": "c",
+          "text": "Стиральная машина"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Le robinet coule. »"
+    },
+    {
+      "id": "a2-m10-l7-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кого вызовет Оксана?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сантехника"
+        },
+        {
+          "id": "b",
+          "text": "Электрика"
+        },
+        {
+          "id": "c",
+          "text": "Хозяина"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Vous connaissez un plombier ? »"
+    },
+    {
+      "id": "a2-m10-l7-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Марк сердится и отказывается от кофе.",
+      "answer": false,
+      "explanation_ru": "« Avec plaisir. »"
+    },
+    {
+      "id": "a2-m10-l7-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините мастера и проблему.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le plombier",
+          "right": "une fuite"
+        },
+        {
+          "id": "p2",
+          "left": "l'électricien",
+          "right": "pas de lumière"
+        },
+        {
+          "id": "p3",
+          "left": "le peintre",
+          "right": "un plafond sale"
+        },
+        {
+          "id": "p4",
+          "left": "le serrurier",
+          "right": "une clé perdue"
+        }
+      ],
+      "explanation_ru": "Serrurier: от serrure, замок."
+    },
+    {
+      "id": "a2-m10-l7-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Приходит мастер. Что вы скажете о машине?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je fais réparer la machine."
+        },
+        {
+          "id": "b",
+          "text": "Je répare la machine."
+        },
+        {
+          "id": "c",
+          "text": "La machine me répare."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Работу делает другой: faire réparer."
+    },
+    {
+      "id": "a2-m10-l7-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le robinet ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "coule"
+        },
+        {
+          "id": "b",
+          "text": "marche"
+        },
+        {
+          "id": "c",
+          "text": "tombe"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Couler: течь."
+    },
+    {
+      "id": "a2-m10-l7-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je ___ appelle tout de suite. (le plombier)",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'"
+        },
+        {
+          "id": "b",
+          "text": "lui"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Appeler quelqu'un: le → l'."
+    },
+    {
+      "id": "a2-m10-l7-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Перед ремонтом просят…",
+      "options": [
+        {
+          "id": "a",
+          "text": "un devis"
+        },
+        {
+          "id": "b",
+          "text": "un règlement"
+        },
+        {
+          "id": "c",
+          "text": "un outil"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Devis: смета."
+    },
+    {
+      "id": "a2-m10-l7-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "L'eau {1} et j'ai {2} un plombier.",
+      "text_ru": "Вода текла, и я вызвала сантехника.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "coulait"
+        },
+        {
+          "id": "b",
+          "text": "appelé"
+        },
+        {
+          "id": "c",
+          "text": "a coulée"
+        },
+        {
+          "id": "d",
+          "text": "appeler"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Фон: imparfait. Действие: passé composé."
+    },
+    {
+      "id": "a2-m10-l7-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il m'a {1} ses outils et je lui ai {2} merci.",
+      "text_ru": "Он одолжил мне инструменты, и я сказала ему спасибо.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "prêté"
+        },
+        {
+          "id": "b",
+          "text": "dit"
+        },
+        {
+          "id": "c",
+          "text": "prêter"
+        },
+        {
+          "id": "d",
+          "text": "dire"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Причастия: prêté, dit."
+    },
+    {
+      "id": "a2-m10-l7-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Соседка снизу:",
+      "options": [
+        {
+          "id": "a",
+          "text": "la voisine du dessous"
+        },
+        {
+          "id": "b",
+          "text": "la voisine du dessus"
+        },
+        {
+          "id": "c",
+          "text": "la voisine d'à côté"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Dessous: [dəsu], с ou."
+    },
+    {
+      "id": "a2-m10-l7-q019",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la fuite",
+          "right": "утечка"
+        },
+        {
+          "id": "p2",
+          "left": "le plafond",
+          "right": "потолок"
+        },
+        {
+          "id": "p3",
+          "left": "l'outil",
+          "right": "инструмент"
+        },
+        {
+          "id": "p4",
+          "left": "l'assurance",
+          "right": "страховка"
+        },
+        {
+          "id": "p5",
+          "left": "le propriétaire",
+          "right": "хозяин"
+        }
+      ],
+      "explanation_ru": "В outil последняя l не читается."
+    },
+    {
+      "id": "a2-m10-l7-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Ne vous inquiétez pas » значит «не волнуйтесь».",
+      "answer": true,
+      "explanation_ru": "От s'inquiéter."
+    },
+    {
+      "id": "a2-m10-l7-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai fait ___ la voiture.",
+      "options": [
+        {
+          "id": "a",
+          "text": "réparer"
+        },
+        {
+          "id": "b",
+          "text": "réparé"
+        },
+        {
+          "id": "c",
+          "text": "répare"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Faire + инфинитив."
+    },
+    {
+      "id": "a2-m10-l7-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто чинит, если « Je répare le vélo »?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Я сам"
+        },
+        {
+          "id": "b",
+          "text": "Мастер"
+        },
+        {
+          "id": "c",
+          "text": "Сосед"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Без faire: сам."
+    },
+    {
+      "id": "a2-m10-l7-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je prête mon vélo ___ mon voisin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "chez"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Prêter à: кому."
+    },
+    {
+      "id": "a2-m10-l7-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "L'électricien ___ arrivé à midi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "est"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "était en"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Arriver с être."
+    },
+    {
+      "id": "a2-m10-l7-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Погас свет во всей квартире. Зовём…",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'électricien"
+        },
+        {
+          "id": "b",
+          "text": "le plombier"
+        },
+        {
+          "id": "c",
+          "text": "le peintre"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Электричество: électricien."
+    },
+    {
+      "id": "a2-m10-l7-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il y a de l'eau ___ !",
+      "options": [
+        {
+          "id": "a",
+          "text": "partout"
+        },
+        {
+          "id": "b",
+          "text": "jamais"
+        },
+        {
+          "id": "c",
+          "text": "dessous de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Partout: повсюду."
+    },
+    {
+      "id": "a2-m10-l7-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'ai {1} l'eau, puis j'ai {2} à l'assurance.",
+      "text_ru": "Я перекрыла воду, потом написала в страховую.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "fermé"
+        },
+        {
+          "id": "b",
+          "text": "écrit"
+        },
+        {
+          "id": "c",
+          "text": "fermer"
+        },
+        {
+          "id": "d",
+          "text": "écrire"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Passé composé."
+    },
+    {
+      "id": "a2-m10-l7-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} fais {2} demain. (la télé)",
+      "text_ru": "Завтра я отдам его в ремонт.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "la"
+        },
+        {
+          "id": "b",
+          "text": "réparer"
+        },
+        {
+          "id": "c",
+          "text": "le"
+        },
+        {
+          "id": "d",
+          "text": "réparée"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Местоимение перед faire."
+    },
+    {
+      "id": "a2-m10-l7-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "dessus",
+          "right": "dessous"
+        },
+        {
+          "id": "p2",
+          "left": "ouvrir",
+          "right": "fermer"
+        },
+        {
+          "id": "p3",
+          "left": "casser",
+          "right": "réparer"
+        },
+        {
+          "id": "p4",
+          "left": "prêter",
+          "right": "emprunter"
+        }
+      ],
+      "explanation_ru": "Противоположные значения."
+    },
+    {
+      "id": "a2-m10-l7-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Emprunter à Marc » значит «одолжить Марку».",
+      "answer": false,
+      "explanation_ru": "«Взять на время у Марка»."
+    },
+    {
+      "id": "a2-m10-l7-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Faire réparer значит, что чинит кто-то другой.",
+      "answer": true,
+      "explanation_ru": "Je fais réparer ma voiture."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m10-l7-q011",
+      "a2-m10-l7-q012",
+      "a2-m10-l7-q013",
+      "a2-m10-l7-q014",
+      "a2-m10-l7-q015",
+      "a2-m10-l7-q016",
+      "a2-m10-l7-q017",
+      "a2-m10-l7-q018",
+      "a2-m10-l7-q019",
+      "a2-m10-l7-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m10-l7-q031",
+          "a2-m10-l7-q032",
+          "a2-m10-l7-q033",
+          "a2-m10-l7-q034",
+          "a2-m10-l7-q035",
+          "a2-m10-l7-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l7-q037",
+          "a2-m10-l7-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l7-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m10-l7-q040",
+          "a2-m10-l7-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

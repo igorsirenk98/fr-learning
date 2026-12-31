@@ -1,0 +1,2387 @@
+{
+  "schema_version": 1,
+  "id": "a1-m6-l7",
+  "title_ru": "Курсы и кружки",
+  "title_fr": "S'inscrire à un cours",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m6-l7-s01",
+        "translation_ru": "В мэрии Галина увидела объявление.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "mairie",
+            "lemma_ids": [
+              "mairie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мэрия",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "Halyna",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "vu",
+            "lemma_ids": [
+              "voir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "увидела"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "annonce",
+            "lemma_ids": [
+              "annonce-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "объявление",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s01-t6",
+              "s01-t7"
+            ],
+            "lemma_ids": [
+              "voir-verb"
+            ],
+            "gloss_ru": "увидела"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l7/s01.mp3"
+      },
+      {
+        "id": "a1-m6-l7-s02",
+        "translation_ru": "Общество предлагает занятия рисованием для взрослых.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "association",
+            "lemma_ids": [
+              "association-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "объединение"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "propose",
+            "lemma_ids": [
+              "proposer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "предлагает"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "cours",
+            "lemma_ids": [
+              "cours-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "занятия"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "dessin",
+            "lemma_ids": [
+              "dessin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рисование"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "adultes",
+            "lemma_ids": [
+              "adulte-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "взрослые",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Association: некоммерческое объединение. Кружки во Франции чаще всего ведут они.",
+        "audio": "audio/dialogues/a1-m6-l7/s02.mp3"
+      },
+      {
+        "id": "a1-m6-l7-s03",
+        "translation_ru": "Есть группа для начинающих, по вторникам вечером.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "groupe",
+            "lemma_ids": [
+              "groupe-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "группа"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "débutants",
+            "lemma_ids": [
+              "débutant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "начинающие",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "mardi",
+            "lemma_ids": [
+              "mardi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вторник"
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t1",
+              "s03-t2",
+              "s03-t3"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l7/s03.mp3"
+      },
+      {
+        "id": "a1-m6-l7-s04",
+        "translation_ru": "Первое занятие бесплатное: это пробный урок.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "premier",
+            "lemma_ids": [
+              "premier-adj"
+            ],
+            "gloss_ru": "первый"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "cours",
+            "lemma_ids": [
+              "cours-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "занятие"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "gratuit",
+            "lemma_ids": [
+              "gratuit-adj"
+            ],
+            "gloss_ru": "бесплатный"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "cours",
+            "lemma_ids": [
+              "cours-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "занятие"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "essai",
+            "lemma_ids": [
+              "essai-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "проба",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t7",
+              "s04-t8"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l7/s04.mp3"
+      },
+      {
+        "id": "a1-m6-l7-s05",
+        "translation_ru": "Занятия начинаются в начале сентября.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "cours",
+            "lemma_ids": [
+              "cours-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "занятия"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "commencent",
+            "lemma_ids": [
+              "commencer-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "начинаются"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "début",
+            "lemma_ids": [
+              "début-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "начало"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "septembre",
+            "lemma_ids": [
+              "septembre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сентябрь",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Почти все кружки набирают людей в сентябре.",
+        "audio": "audio/dialogues/a1-m6-l7/s05.mp3"
+      },
+      {
+        "id": "a1-m6-l7-s06",
+        "translation_ru": "Галина позвонила, чтобы всё узнать.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Halyna",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "téléphoné",
+            "lemma_ids": [
+              "téléphoner-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "позвонила"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "avoir",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "иметь"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "renseignements",
+            "lemma_ids": [
+              "renseignement-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "справки",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "s06-t2",
+              "s06-t3"
+            ],
+            "lemma_ids": [
+              "téléphoner-verb"
+            ],
+            "gloss_ru": "позвонила"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l7/s06.mp3"
+      },
+      {
+        "id": "a1-m6-l7-s07",
+        "translation_ru": "Она запишется на следующей неделе.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "inscrire",
+            "lemma_ids": [
+              "s-inscrire-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "записаться"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "semaine",
+            "lemma_ids": [
+              "semaine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "неделя"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "prochaine",
+            "lemma_ids": [
+              "prochain-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "следующая",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "near_future",
+            "token_ids": [
+              "s07-t2",
+              "s07-t3",
+              "s07-t4"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "s-inscrire-verb"
+            ],
+            "gloss_ru": "записаться"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l7/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "cours-noun",
+        "example_fr": "Les cours commencent au début de septembre.",
+        "example_ru": "Занятия начинаются в начале сентября.",
+        "example_audio": "audio/dialogues/a1-m6-l7/ex-cours-noun.mp3"
+      },
+      {
+        "lemma_id": "s-inscrire-verb",
+        "example_fr": "Elle va s'inscrire la semaine prochaine.",
+        "example_ru": "Она запишется на следующей неделе.",
+        "example_audio": "audio/dialogues/a1-m6-l7/ex-s-inscrire-verb.mp3"
+      },
+      {
+        "lemma_id": "débutant-noun",
+        "example_fr": "Vous êtes débutante ?",
+        "example_ru": "Вы начинающая?",
+        "example_audio": "audio/dialogues/a1-m6-l7/ex-debutant-noun.mp3"
+      },
+      {
+        "lemma_id": "niveau-noun",
+        "example_fr": "Quel est votre niveau ?",
+        "example_ru": "Какой у вас уровень?",
+        "example_audio": "audio/dialogues/a1-m6-l7/ex-niveau-noun.mp3"
+      },
+      {
+        "lemma_id": "gratuit-adj",
+        "example_fr": "Trente euros, et le premier cours est gratuit.",
+        "example_ru": "Тридцать евро, и первое занятие бесплатно.",
+        "example_audio": "audio/dialogues/a1-m6-l7/ex-gratuit-adj.mp3"
+      },
+      {
+        "lemma_id": "professeur-noun",
+        "example_fr": "Marc est professeur.",
+        "example_ru": "Марк преподаватель.",
+        "example_audio": "audio/dialogues/a1-m6-l7/ex-professeur-noun.mp3"
+      },
+      {
+        "lemma_id": "dessin-noun",
+        "example_fr": "Je n'ai jamais fait de dessin.",
+        "example_ru": "Я никогда не рисовала.",
+        "example_audio": "audio/dialogues/a1-m6-l7/ex-dessin-noun.mp3"
+      },
+      {
+        "lemma_id": "danse-noun",
+        "example_fr": "On y fait de la peinture, de la danse et de la cuisine.",
+        "example_ru": "Там занимаются живописью, танцами и кулинарией.",
+        "example_audio": "audio/dialogues/a1-m6-l7/ex-danse-noun.mp3"
+      },
+      {
+        "lemma_id": "annonce-noun",
+        "example_fr": "À la mairie, Halyna a vu une annonce.",
+        "example_ru": "В мэрии Галина увидела объявление.",
+        "example_audio": "audio/dialogues/a1-m6-l7/ex-annonce-noun.mp3"
+      },
+      {
+        "lemma_id": "essai-noun",
+        "example_fr": "Le premier cours est gratuit : c'est un cours d'essai.",
+        "example_ru": "Первое занятие бесплатное: это пробный урок.",
+        "example_audio": "audio/dialogues/a1-m6-l7/ex-essai-noun.mp3"
+      },
+      {
+        "lemma_id": "inscription-noun",
+        "example_fr": "L'inscription est gratuite.",
+        "example_ru": "Запись бесплатная.",
+        "example_audio": "audio/dialogues/a1-m6-l7/ex-inscription-noun.mp3"
+      },
+      {
+        "lemma_id": "association-noun",
+        "example_fr": "Une association propose des cours de dessin pour adultes.",
+        "example_ru": "Общество предлагает занятия рисованием для взрослых.",
+        "example_audio": "audio/dialogues/a1-m6-l7/ex-association-noun.mp3"
+      },
+      {
+        "lemma_id": "apporter-verb",
+        "example_fr": "Est-ce qu'il faut apporter quelque chose ?",
+        "example_ru": "Нужно что-нибудь принести?",
+        "example_audio": "audio/dialogues/a1-m6-l7/ex-apporter-verb.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m6-l7-g01",
+        "title_ru": "О чём спросить по объявлению",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "C'est quel jour ?",
+                "ru": "В какой день?"
+              },
+              {
+                "fr": "C'est combien par mois ?",
+                "ru": "Сколько в месяц?"
+              },
+              {
+                "fr": "C'est pour les débutants ?",
+                "ru": "Это для начинающих?"
+              },
+              {
+                "fr": "Il faut apporter quelque chose ?",
+                "ru": "Нужно что-то принести?"
+              },
+              {
+                "fr": "Comment faire pour s'inscrire ?",
+                "ru": "Как записаться?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m6-l7-g02",
+        "title_ru": "Курсы чего: de без артикля",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "un cours de français",
+                "ru": "курс французского"
+              },
+              {
+                "fr": "un cours de danse",
+                "ru": "танцы"
+              },
+              {
+                "fr": "un cours d'anglais",
+                "ru": "курс английского"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Cours всегда с s: un cours, des cours. Не путайте: la cour «двор», la course «бег»."
+          }
+        ]
+      },
+      {
+        "id": "a1-m6-l7-g03",
+        "title_ru": "Опыт: déjà и ne … jamais",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Vous avez déjà fait du yoga ?",
+                "ru": "Вы уже занимались йогой?"
+              },
+              {
+                "fr": "Oui, j'ai déjà essayé.",
+                "ru": "Да, уже пробовал."
+              },
+              {
+                "fr": "Non, je n'ai jamais essayé.",
+                "ru": "Нет, никогда не пробовал."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text_ru": "Déjà и jamais стоят между avoir и причастием."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Звонок в клуб рисования",
+    "lines": [
+      {
+        "id": "a1-m6-l7-d01",
+        "translation_ru": "Здравствуйте, я увидела ваше объявление о курсах рисования.",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "vu",
+            "lemma_ids": [
+              "voir-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "увидела"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "annonce",
+            "lemma_ids": [
+              "annonce-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "объявление"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d01-t9",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t10",
+            "surface": "cours",
+            "lemma_ids": [
+              "cours-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "занятия"
+          },
+          {
+            "token_id": "d01-t11",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d01-t12",
+            "surface": "dessin",
+            "lemma_ids": [
+              "dessin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рисование",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d01-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d01-t4",
+              "d01-t5"
+            ],
+            "lemma_ids": [
+              "voir-verb"
+            ],
+            "gloss_ru": "увидела"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l7/d01.mp3"
+      },
+      {
+        "id": "a1-m6-l7-d02",
+        "translation_ru": "Да, здравствуйте, мадам! Вы начинающая?",
+        "speaker": "Преподаватель",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "débutante",
+            "lemma_ids": [
+              "débutant-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "начинающая"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m6-l7/d02.mp3"
+      },
+      {
+        "id": "a1-m6-l7-d03",
+        "translation_ru": "Да. Я никогда не рисовала.",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "jamais",
+            "lemma_ids": [
+              "jamais-adv"
+            ],
+            "gloss_ru": "никогда"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "занималась"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "dessin",
+            "lemma_ids": [
+              "dessin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "рисование",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d03-t4",
+              "d03-t5",
+              "d03-t6",
+              "d03-t7"
+            ],
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "gloss_ru": "никогда не занималась"
+          }
+        ],
+        "note_ru": "Jamais стоит на месте pas: je n'ai jamais fait.",
+        "audio": "audio/dialogues/a1-m6-l7/d03.mp3"
+      },
+      {
+        "id": "a1-m6-l7-d04",
+        "translation_ru": "Ничего страшного! Занятие по вторникам, с шести до восьми.",
+        "speaker": "Преподаватель",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "problème",
+            "lemma_ids": [
+              "problème-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "проблема"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "cours",
+            "lemma_ids": [
+              "cours-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "занятие"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "mardi",
+            "lemma_ids": [
+              "mardi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вторник",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "dix-huit",
+            "lemma_ids": [
+              "dix-num",
+              "huit-num"
+            ],
+            "gloss_ru": "восемнадцать"
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": "vingt",
+            "lemma_ids": [
+              "vingt-num"
+            ],
+            "gloss_ru": "двадцать"
+          },
+          {
+            "token_id": "d04-t15",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m6-l7/d04.mp3"
+      },
+      {
+        "id": "a1-m6-l7-d05",
+        "translation_ru": "Сколько стоит в месяц?",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "combien",
+            "lemma_ids": [
+              "combien-adv"
+            ],
+            "gloss_ru": "сколько"
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "par",
+            "lemma_ids": [
+              "par-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "mois",
+            "lemma_ids": [
+              "mois-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месяц"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "expression",
+            "token_ids": [
+              "d05-t1",
+              "d05-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l7/d05.mp3"
+      },
+      {
+        "id": "a1-m6-l7-d06",
+        "translation_ru": "Тридцать евро, и первое занятие бесплатно.",
+        "speaker": "Преподаватель",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Trente",
+            "lemma_ids": [
+              "trente-num"
+            ],
+            "gloss_ru": "тридцать"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "euros",
+            "lemma_ids": [
+              "euro-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "евро",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "premier",
+            "lemma_ids": [
+              "premier-adj"
+            ],
+            "gloss_ru": "первый"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "cours",
+            "lemma_ids": [
+              "cours-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "занятие"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "gratuit",
+            "lemma_ids": [
+              "gratuit-adj"
+            ],
+            "gloss_ru": "бесплатный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m6-l7/d06.mp3"
+      },
+      {
+        "id": "a1-m6-l7-d07",
+        "translation_ru": "Нужно что-нибудь принести?",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "apporter",
+            "lemma_ids": [
+              "apporter-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "приносить"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "quelque",
+            "lemma_ids": [
+              "quelque-det"
+            ],
+            "gloss_ru": "какой-то"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "chose",
+            "lemma_ids": [
+              "chose-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вещь"
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "expression",
+            "token_ids": [
+              "d07-t6",
+              "d07-t7"
+            ],
+            "lemma_ids": [
+              "quelque-det",
+              "chose-noun"
+            ],
+            "gloss_ru": "что-то, что-нибудь"
+          },
+          {
+            "unit_id": "d07-u2",
+            "type": "expression",
+            "token_ids": [
+              "d07-t1",
+              "d07-t2"
+            ],
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron",
+              "que-pron"
+            ],
+            "gloss_ru": "(начало вопроса)"
+          },
+          {
+            "unit_id": "d07-u3",
+            "type": "expression",
+            "token_ids": [
+              "d07-t3",
+              "d07-t4"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l7/d07.mp3"
+      },
+      {
+        "id": "a1-m6-l7-d08",
+        "translation_ru": "Да, бумагу и карандаши.",
+        "speaker": "Преподаватель",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "papier",
+            "lemma_ids": [
+              "papier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "бумага"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "crayons",
+            "lemma_ids": [
+              "crayon-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "карандаши",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m6-l7/d08.mp3"
+      },
+      {
+        "id": "a1-m6-l7-d09",
+        "translation_ru": "Отлично. Я приду во вторник!",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "Très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": "venir",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "приезжать"
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "mardi",
+            "lemma_ids": [
+              "mardi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вторник"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d09-u1",
+            "type": "near_future",
+            "token_ids": [
+              "d09-t5",
+              "d09-t6"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "venir-verb"
+            ],
+            "gloss_ru": "приду"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l7/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m6-l7-q001",
+      "a1-m6-l7-q002",
+      "a1-m6-l7-q003",
+      "a1-m6-l7-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m6-l7-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "На какой курс хочет записаться Галина?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Рисование"
+        },
+        {
+          "id": "b",
+          "text": "Танцы"
+        },
+        {
+          "id": "c",
+          "text": "Йога"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Les cours de dessin. »"
+    },
+    {
+      "id": "a1-m6-l7-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Рисовала ли она раньше?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Никогда"
+        },
+        {
+          "id": "b",
+          "text": "Один раз"
+        },
+        {
+          "id": "c",
+          "text": "Много лет"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je n'ai jamais fait de dessin. »"
+    },
+    {
+      "id": "a1-m6-l7-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько стоит курс?",
+      "options": [
+        {
+          "id": "a",
+          "text": "30 евро в месяц"
+        },
+        {
+          "id": "b",
+          "text": "20 евро в месяц"
+        },
+        {
+          "id": "c",
+          "text": "30 евро в год"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Trente euros. »"
+    },
+    {
+      "id": "a1-m6-l7-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Галине нужно принести бумагу и карандаши.",
+      "answer": true,
+      "explanation_ru": "« Du papier et des crayons. »"
+    },
+    {
+      "id": "a1-m6-l7-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le cours",
+          "right": "занятие"
+        },
+        {
+          "id": "p2",
+          "left": "le niveau",
+          "right": "уровень"
+        },
+        {
+          "id": "p3",
+          "left": "l'annonce",
+          "right": "объявление"
+        },
+        {
+          "id": "p4",
+          "left": "l'essai",
+          "right": "проба"
+        },
+        {
+          "id": "p5",
+          "left": "le débutant",
+          "right": "начинающий"
+        }
+      ],
+      "explanation_ru": "Cours d'essai: пробный урок."
+    },
+    {
+      "id": "a1-m6-l7-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Un cours ___ danse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "de la"
+        },
+        {
+          "id": "c",
+          "text": "du"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Курс чего: de без артикля."
+    },
+    {
+      "id": "a1-m6-l7-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je n'ai ___ fait de yoga.",
+      "options": [
+        {
+          "id": "a",
+          "text": "jamais"
+        },
+        {
+          "id": "b",
+          "text": "déjà"
+        },
+        {
+          "id": "c",
+          "text": "toujours"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ne … jamais: никогда."
+    },
+    {
+      "id": "a1-m6-l7-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous avez ___ essayé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "déjà"
+        },
+        {
+          "id": "b",
+          "text": "jamais"
+        },
+        {
+          "id": "c",
+          "text": "pas de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Déjà: уже."
+    },
+    {
+      "id": "a1-m6-l7-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как спросить цену в месяц?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C'est combien par mois ?"
+        },
+        {
+          "id": "b",
+          "text": "C'est quel mois ?"
+        },
+        {
+          "id": "c",
+          "text": "C'est combien de mois ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Par mois: в месяц."
+    },
+    {
+      "id": "a1-m6-l7-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} m'inscrire au cours {2} français.",
+      "text_ru": "Я запишусь на курс французского.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "vais"
+        },
+        {
+          "id": "b",
+          "text": "de"
+        },
+        {
+          "id": "c",
+          "text": "va"
+        },
+        {
+          "id": "d",
+          "text": "du"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Futur proche: je vais m'inscrire."
+    },
+    {
+      "id": "a1-m6-l7-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le {1} cours est {2}.",
+      "text_ru": "Первое занятие бесплатное.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "premier"
+        },
+        {
+          "id": "b",
+          "text": "gratuit"
+        },
+        {
+          "id": "c",
+          "text": "première"
+        },
+        {
+          "id": "d",
+          "text": "gratuite"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Cours мужского рода."
+    },
+    {
+      "id": "a1-m6-l7-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Человек только начинает учиться. Он…",
+      "options": [
+        {
+          "id": "a",
+          "text": "débutant"
+        },
+        {
+          "id": "b",
+          "text": "professeur"
+        },
+        {
+          "id": "c",
+          "text": "adulte"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Débutant, débutante."
+    },
+    {
+      "id": "a1-m6-l7-q019",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Un cours и des cours пишутся одинаково, с s.",
+      "answer": true,
+      "explanation_ru": "Слово не меняется."
+    },
+    {
+      "id": "a1-m6-l7-q020",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините вопрос с ответом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "C'est quel jour ?",
+          "right": "Le jeudi."
+        },
+        {
+          "id": "p2",
+          "left": "C'est combien ?",
+          "right": "Vingt euros."
+        },
+        {
+          "id": "p3",
+          "left": "C'est pour qui ?",
+          "right": "Pour les adultes."
+        },
+        {
+          "id": "p4",
+          "left": "C'est où ?",
+          "right": "À la mairie."
+        }
+      ],
+      "explanation_ru": "Вопросы с c'est самые простые."
+    },
+    {
+      "id": "a1-m6-l7-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle va ___ demain.",
+      "options": [
+        {
+          "id": "a",
+          "text": "s'inscrire"
+        },
+        {
+          "id": "b",
+          "text": "s'inscrit"
+        },
+        {
+          "id": "c",
+          "text": "inscrire"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Инфинитив возвратного глагола: s'inscrire."
+    },
+    {
+      "id": "a1-m6-l7-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il faut ___ des crayons.",
+      "options": [
+        {
+          "id": "a",
+          "text": "apporter"
+        },
+        {
+          "id": "b",
+          "text": "apporte"
+        },
+        {
+          "id": "c",
+          "text": "apporté"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После il faut инфинитив."
+    },
+    {
+      "id": "a1-m6-l7-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Un cours ___ anglais.",
+      "options": [
+        {
+          "id": "a",
+          "text": "d'"
+        },
+        {
+          "id": "b",
+          "text": "de l'"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Перед гласной d'."
+    },
+    {
+      "id": "a1-m6-l7-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai ___ une annonce.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vu"
+        },
+        {
+          "id": "b",
+          "text": "voir"
+        },
+        {
+          "id": "c",
+          "text": "vois"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Passé composé: j'ai vu."
+    },
+    {
+      "id": "a1-m6-l7-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Les cours ___ en septembre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "commencent"
+        },
+        {
+          "id": "b",
+          "text": "commence"
+        },
+        {
+          "id": "c",
+          "text": "commençons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils commencent."
+    },
+    {
+      "id": "a1-m6-l7-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что значит « cours d'essai »?",
+      "options": [
+        {
+          "id": "a",
+          "text": "пробный урок"
+        },
+        {
+          "id": "b",
+          "text": "урок письма"
+        },
+        {
+          "id": "c",
+          "text": "последний урок"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Essai: проба."
+    },
+    {
+      "id": "a1-m6-l7-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je n'{1} jamais {2} de guitare.",
+      "text_ru": "Я никогда не занимался гитарой.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ai"
+        },
+        {
+          "id": "b",
+          "text": "fait"
+        },
+        {
+          "id": "c",
+          "text": "suis"
+        },
+        {
+          "id": "d",
+          "text": "faire"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Passé composé: avoir + fait."
+    },
+    {
+      "id": "a1-m6-l7-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Est-ce qu'il {1} apporter {2} chose ?",
+      "text_ru": "Нужно что-нибудь принести?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "faut"
+        },
+        {
+          "id": "b",
+          "text": "quelque"
+        },
+        {
+          "id": "c",
+          "text": "fait"
+        },
+        {
+          "id": "d",
+          "text": "quelques"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Quelque chose: что-нибудь."
+    },
+    {
+      "id": "a1-m6-l7-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "la danse",
+          "right": "танец"
+        },
+        {
+          "id": "p2",
+          "left": "le dessin",
+          "right": "рисование"
+        },
+        {
+          "id": "p3",
+          "left": "la peinture",
+          "right": "живопись"
+        },
+        {
+          "id": "p4",
+          "left": "l'inscription",
+          "right": "запись"
+        }
+      ],
+      "explanation_ru": "Faire de la peinture: заниматься живописью."
+    },
+    {
+      "id": "a1-m6-l7-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« J'ai jamais fait » правильная письменная фраза.",
+      "answer": false,
+      "explanation_ru": "На письме нужно ne: je n'ai jamais fait."
+    },
+    {
+      "id": "a1-m6-l7-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Par semaine значит «в неделю».",
+      "answer": true,
+      "explanation_ru": "Deux fois par semaine."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m6-l7-q011",
+      "a1-m6-l7-q012",
+      "a1-m6-l7-q013",
+      "a1-m6-l7-q014",
+      "a1-m6-l7-q015",
+      "a1-m6-l7-q016",
+      "a1-m6-l7-q017",
+      "a1-m6-l7-q018",
+      "a1-m6-l7-q019",
+      "a1-m6-l7-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m6-l7-q031",
+          "a1-m6-l7-q032",
+          "a1-m6-l7-q033",
+          "a1-m6-l7-q034",
+          "a1-m6-l7-q035",
+          "a1-m6-l7-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m6-l7-q037",
+          "a1-m6-l7-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m6-l7-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m6-l7-q040",
+          "a1-m6-l7-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

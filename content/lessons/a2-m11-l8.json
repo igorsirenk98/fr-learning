@@ -1,0 +1,2671 @@
+{
+  "schema_version": 1,
+  "id": "a2-m11-l8",
+  "title_ru": "Отклик на вакансию",
+  "title_fr": "Répondre à une annonce",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a2-m11-l8-s01",
+        "translation_ru": "Я прочитала вакансию: «Булочной требуется продавщица на неполный день».",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "lu",
+            "lemma_ids": [
+              "lire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "прочитала"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "offre",
+            "lemma_ids": [],
+            "gloss_ru": "предложение"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "emploi",
+            "lemma_ids": [
+              "emploi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "работа"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "Boulangerie",
+            "lemma_ids": [
+              "boulangerie-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "булочная"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "cherche",
+            "lemma_ids": [
+              "chercher-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "ищет"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "vendeuse",
+            "lemma_ids": [
+              "vendeuse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "продавщица"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": "temps",
+            "lemma_ids": [
+              "temps-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "время"
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": "partiel",
+            "lemma_ids": [],
+            "gloss_ru": "неполный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t16",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t17",
+            "surface": "»",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t5",
+              "s01-t6",
+              "s01-t7"
+            ],
+            "lemma_ids": [
+              "de-prep",
+              "emploi-noun"
+            ],
+            "gloss_ru": "вакансия"
+          },
+          {
+            "unit_id": "s01-u2",
+            "type": "expression",
+            "token_ids": [
+              "s01-t13",
+              "s01-t14",
+              "s01-t15"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "temps-noun"
+            ],
+            "gloss_ru": "на неполный день"
+          },
+          {
+            "unit_id": "s01-u3",
+            "type": "compound_tense",
+            "token_ids": [
+              "s01-t2",
+              "s01-t3"
+            ],
+            "lemma_ids": [
+              "lire-verb"
+            ],
+            "gloss_ru": "прочитала"
+          }
+        ],
+        "note_ru": "В объявлениях артикли пропускают, чтобы было короче.",
+        "audio": "audio/dialogues/a2-m11-l8/s01.mp3"
+      },
+      {
+        "id": "a2-m11-l8-s02",
+        "translation_ru": "Можно без опыта, обучение обеспечено.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Débutants",
+            "lemma_ids": [
+              "débutant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "начинающие"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "acceptés",
+            "lemma_ids": [
+              "accepté-adj"
+            ],
+            "gloss_ru": "принимаются",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "formation",
+            "lemma_ids": [
+              "formation-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "обучение"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "assurée",
+            "lemma_ids": [],
+            "gloss_ru": "обеспечено",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l8/s02.mp3"
+      },
+      {
+        "id": "a2-m11-l8-s03",
+        "translation_ru": "Нужно быть улыбчивым, пунктуальным и свободным по субботам.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "faut",
+            "lemma_ids": [
+              "falloir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "нужно"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "être",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "быть"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "souriant",
+            "lemma_ids": [
+              "souriant-adj"
+            ],
+            "gloss_ru": "улыбчивый",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "ponctuel",
+            "lemma_ids": [
+              "ponctuel-adj"
+            ],
+            "gloss_ru": "пунктуальный"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "disponible",
+            "lemma_ids": [
+              "disponible-adj"
+            ],
+            "gloss_ru": "свободный"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "samedi",
+            "lemma_ids": [
+              "samedi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суббота",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t1",
+              "s03-t2"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "falloir-verb"
+            ],
+            "gloss_ru": "нужно"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l8/s03.mp3"
+      },
+      {
+        "id": "a2-m11-l8-s04",
+        "translation_ru": "Я решила откликнуться, потому что уже работала в магазине.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "décidé",
+            "lemma_ids": [
+              "décider-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "решила"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "postuler",
+            "lemma_ids": [
+              "postuler-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "подавать заявку",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "parce",
+            "lemma_ids": [
+              "parce-adv"
+            ],
+            "gloss_ru": "потому (в parce que)"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "déjà",
+            "lemma_ids": [
+              "déjà-adv"
+            ],
+            "gloss_ru": "уже"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "travaillé",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "работала"
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s04-t14",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s04-t15",
+            "surface": "magasin",
+            "lemma_ids": [
+              "magasin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "магазин",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s04-u1",
+            "type": "expression",
+            "token_ids": [
+              "s04-t7",
+              "s04-t8"
+            ],
+            "lemma_ids": [
+              "parce-adv",
+              "que-pron"
+            ],
+            "gloss_ru": "потому что"
+          },
+          {
+            "unit_id": "s04-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s04-t2",
+              "s04-t3"
+            ],
+            "lemma_ids": [
+              "décider-verb"
+            ],
+            "gloss_ru": "решила"
+          },
+          {
+            "unit_id": "s04-u3",
+            "type": "compound_tense",
+            "token_ids": [
+              "s04-t10",
+              "s04-t12"
+            ],
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "gloss_ru": "работала"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l8/s04.mp3"
+      },
+      {
+        "id": "a2-m11-l8-s05",
+        "translation_ru": "Я обновила резюме и написала короткое мотивационное письмо.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "mis",
+            "lemma_ids": [
+              "mettre-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "обновила"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "CV",
+            "lemma_ids": [
+              "CV-noun"
+            ],
+            "gloss_ru": "резюме"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "jour",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "écrit",
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "написала"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "courte",
+            "lemma_ids": [
+              "court-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "короткая"
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "lettre",
+            "lemma_ids": [
+              "lettre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "письмо"
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s05-t16",
+            "surface": "motivation",
+            "lemma_ids": [],
+            "gloss_ru": "мотивация",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t17",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t6",
+              "s05-t7"
+            ],
+            "lemma_ids": [
+              "à-prep",
+              "jour-noun"
+            ],
+            "gloss_ru": "актуальный"
+          },
+          {
+            "unit_id": "s05-u2",
+            "type": "expression",
+            "token_ids": [
+              "s05-t14",
+              "s05-t15",
+              "s05-t16"
+            ],
+            "lemma_ids": [
+              "lettre-noun",
+              "de-prep"
+            ],
+            "gloss_ru": "мотивационное письмо"
+          },
+          {
+            "unit_id": "s05-u3",
+            "type": "compound_tense",
+            "token_ids": [
+              "s05-t2",
+              "s05-t3"
+            ],
+            "lemma_ids": [
+              "mettre-verb"
+            ],
+            "gloss_ru": "обновила"
+          },
+          {
+            "unit_id": "s05-u4",
+            "type": "compound_tense",
+            "token_ids": [
+              "s05-t10",
+              "s05-t11"
+            ],
+            "lemma_ids": [
+              "écrire-verb"
+            ],
+            "gloss_ru": "написала"
+          }
+        ],
+        "note_ru": "Mettre à jour: «обновить».",
+        "audio": "audio/dialogues/a2-m11-l8/s05.mp3"
+      },
+      {
+        "id": "a2-m11-l8-s06",
+        "translation_ru": "В письме я рассказала о своём опыте и навыках.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "lettre",
+            "lemma_ids": [
+              "lettre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "письмо",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "parlé",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "говорила"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "expérience",
+            "lemma_ids": [
+              "expérience-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "опыт"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "mes",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мои",
+            "form_ru": "множественное число"
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": "compétences",
+            "lemma_ids": [
+              "compétence-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "навыки",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "expression",
+            "token_ids": [
+              "s06-t6",
+              "s06-t7"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "parler-verb"
+            ],
+            "gloss_ru": "рассказала"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l8/s06.mp3"
+      },
+      {
+        "id": "a2-m11-l8-s07",
+        "translation_ru": "Через два дня работодатель позвонил и пригласил на собеседование!",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "jours",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дни"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "plus",
+            "lemma_ids": [
+              "plus-adv"
+            ],
+            "gloss_ru": "более"
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "tard",
+            "lemma_ids": [
+              "tard-adv"
+            ],
+            "gloss_ru": "поздно",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "employeur",
+            "lemma_ids": [
+              "employeur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "работодатель"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "appelée",
+            "lemma_ids": [
+              "appeler-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "позвонил"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s07-t12",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s07-t13",
+            "surface": "entretien",
+            "lemma_ids": [
+              "entretien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собеседование"
+          },
+          {
+            "token_id": "s07-t14",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t3",
+              "s07-t4"
+            ],
+            "lemma_ids": [
+              "plus-adv",
+              "tard-adv"
+            ],
+            "gloss_ru": "позже"
+          },
+          {
+            "unit_id": "s07-u2",
+            "type": "compound_tense",
+            "token_ids": [
+              "s07-t9",
+              "s07-t10"
+            ],
+            "lemma_ids": [
+              "appeler-verb"
+            ],
+            "gloss_ru": "позвонила"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l8/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "offre-d-emploi-noun",
+        "example_fr": "L'offre d'emploi est intéressante.",
+        "example_ru": "Вакансия интересная.",
+        "example_audio": "audio/dialogues/a2-m11-l8/ex-offre-d-emploi-noun.mp3"
+      },
+      {
+        "lemma_id": "emploi-noun",
+        "example_fr": "Je cherche un emploi.",
+        "example_ru": "Я ищу работу.",
+        "example_audio": "audio/dialogues/a2-m11-l8/ex-emploi-noun.mp3"
+      },
+      {
+        "lemma_id": "candidature-noun",
+        "example_fr": "J'ai envoyé ma candidature.",
+        "example_ru": "Я отправил отклик.",
+        "example_audio": "audio/dialogues/a2-m11-l8/ex-candidature-noun.mp3"
+      },
+      {
+        "lemma_id": "lettre-de-motivation-noun",
+        "example_fr": "J'ai mis mon CV à jour et j'ai écrit une courte lettre de motivation.",
+        "example_ru": "Я обновила резюме и написала короткое мотивационное письмо.",
+        "example_audio": "audio/dialogues/a2-m11-l8/ex-lettre-de-motivation-noun.mp3"
+      },
+      {
+        "lemma_id": "CV-noun",
+        "example_fr": "J'ai mis mon CV à jour et j'ai écrit une courte lettre de motivation.",
+        "example_ru": "Я обновила резюме и написала короткое мотивационное письмо.",
+        "example_audio": "audio/dialogues/a2-m11-l8/ex-CV-noun.mp3"
+      },
+      {
+        "lemma_id": "expérience-noun",
+        "example_fr": "Après, je parle de mon expérience.",
+        "example_ru": "Потом я рассказываю об опыте.",
+        "example_audio": "audio/dialogues/a2-m11-l8/ex-experience-noun.mp3"
+      },
+      {
+        "lemma_id": "compétence-noun",
+        "example_fr": "Dans la lettre, j'ai parlé de mon expérience et de mes compétences.",
+        "example_ru": "В письме я рассказала о своём опыте и навыках.",
+        "example_audio": "audio/dialogues/a2-m11-l8/ex-competence-noun.mp3"
+      },
+      {
+        "lemma_id": "débutant-noun",
+        "example_fr": "Débutants acceptés, formation assurée.",
+        "example_ru": "Можно без опыта, обучение обеспечено.",
+        "example_audio": "audio/dialogues/a2-m11-l8/ex-debutant-noun.mp3"
+      },
+      {
+        "lemma_id": "à-temps-partiel-adv",
+        "example_fr": "Elle travaille à temps partiel.",
+        "example_ru": "Она работает неполный день.",
+        "example_audio": "audio/dialogues/a2-m11-l8/ex-a-temps-partiel-adv.mp3"
+      },
+      {
+        "lemma_id": "disponible-adj",
+        "example_fr": "Il faut être souriant, ponctuel et disponible le samedi.",
+        "example_ru": "Нужно быть улыбчивым, пунктуальным и свободным по субботам.",
+        "example_audio": "audio/dialogues/a2-m11-l8/ex-disponible-adj.mp3"
+      },
+      {
+        "lemma_id": "exiger-verb",
+        "example_fr": "Le chef exige le silence.",
+        "example_ru": "Начальник требует тишины.",
+        "example_audio": "audio/dialogues/a2-m11-l8/ex-exiger-verb.mp3"
+      },
+      {
+        "lemma_id": "postuler-verb",
+        "example_fr": "J'ai décidé de postuler, parce que j'ai déjà travaillé dans un magasin.",
+        "example_ru": "Я решила откликнуться, потому что уже работала в магазине.",
+        "example_audio": "audio/dialogues/a2-m11-l8/ex-postuler-verb.mp3"
+      },
+      {
+        "lemma_id": "employeur-noun",
+        "example_fr": "Deux jours plus tard, l'employeur m'a appelée pour un entretien !",
+        "example_ru": "Через два дня работодатель позвонил и пригласил на собеседование!",
+        "example_audio": "audio/dialogues/a2-m11-l8/ex-employeur-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a2-m11-l8-g01",
+        "title_ru": "Объявление: сокращения и слова",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "H/F",
+                "homme ou femme",
+                "мужчина или женщина"
+              ]
+            ]
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "CDI, CDD",
+                "ru": "бессрочный, срочный договор"
+              },
+              {
+                "fr": "débutant accepté",
+                "ru": "можно без опыта"
+              },
+              {
+                "fr": "expérience exigée",
+                "ru": "опыт обязателен"
+              },
+              {
+                "fr": "permis B",
+                "ru": "водительские права"
+              },
+              {
+                "fr": "SMIC",
+                "ru": "минимальная зарплата"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a2-m11-l8-g02",
+        "title_ru": "Письмо из четырёх абзацев",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Votre annonce m'intéresse.",
+                "ru": "1. Почему пишу"
+              },
+              {
+                "fr": "J'ai travaillé trois ans comme…",
+                "ru": "2. Что умею"
+              },
+              {
+                "fr": "Je suis sérieuse et ponctuelle.",
+                "ru": "3. Почему подхожу"
+              },
+              {
+                "fr": "Je suis disponible pour un entretien.",
+                "ru": "4. Что дальше"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Короткое письмо читают охотнее: одной страницы всегда достаточно."
+          }
+        ]
+      },
+      {
+        "id": "a2-m11-l8-g03",
+        "title_ru": "Comme + профессия",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "J'ai travaillé comme vendeuse.",
+                "ru": "Я работала продавщицей."
+              },
+              {
+                "fr": "Il cherche un poste de cuisinier.",
+                "ru": "Он ищет место повара."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "После comme и poste de профессия без артикля."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Подготовка письма",
+    "lines": [
+      {
+        "id": "a2-m11-l8-d01",
+        "translation_ru": "Поль, перечитаешь моё письмо?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Paul",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "peux",
+            "lemma_ids": [
+              "pouvoir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "можешь"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "relire",
+            "lemma_ids": [],
+            "gloss_ru": "перечитать"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "lettre",
+            "lemma_ids": [
+              "lettre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "письмо"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l8/d01.mp3"
+      },
+      {
+        "id": "a2-m11-l8-d02",
+        "translation_ru": "Конечно. «Мадам, месье, меня интересует ваше объявление». Хорошее начало!",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "sûr",
+            "lemma_ids": [
+              "sûr-adj"
+            ],
+            "gloss_ru": "уверенный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "Madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "Monsieur",
+            "lemma_ids": [
+              "monsieur-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "месье",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "votre",
+            "lemma_ids": [
+              "votre-det"
+            ],
+            "gloss_ru": "ваш"
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "annonce",
+            "lemma_ids": [
+              "annonce-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "объявление"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "intéresse",
+            "lemma_ids": [
+              "intéresser-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "интересует",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t14",
+            "surface": "»",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t15",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t16",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t17",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d02-t18",
+            "surface": "bon",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "gloss_ru": "хороший"
+          },
+          {
+            "token_id": "d02-t19",
+            "surface": "début",
+            "lemma_ids": [
+              "début-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "начало"
+          },
+          {
+            "token_id": "d02-t20",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t1",
+              "d02-t2"
+            ],
+            "lemma_ids": [
+              "bien-adv",
+              "sûr-adj"
+            ],
+            "gloss_ru": "конечно"
+          },
+          {
+            "unit_id": "d02-u2",
+            "type": "expression",
+            "token_ids": [
+              "d02-t15",
+              "d02-t16"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "Если имени не знаете, пишут Madame, Monsieur через запятую.",
+        "audio": "audio/dialogues/a2-m11-l8/d02.mp3"
+      },
+      {
+        "id": "a2-m11-l8-d03",
+        "translation_ru": "Потом я рассказываю об опыте.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Après",
+            "lemma_ids": [
+              "après-prep"
+            ],
+            "gloss_ru": "после",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "parle",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "говорю"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "expérience",
+            "lemma_ids": [
+              "expérience-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "опыт",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l8/d03.mp3"
+      },
+      {
+        "id": "a2-m11-l8-d04",
+        "translation_ru": "«Я три года работала продавщицей в Харькове». Отлично!",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "travaillé",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "работал"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "comme",
+            "lemma_ids": [
+              "comme-conj"
+            ],
+            "gloss_ru": "как"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "vendeuse",
+            "lemma_ids": [
+              "vendeuse-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "продавщица"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "Kharkiv",
+            "lemma_ids": [],
+            "gloss_ru": "Харьков",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "»",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t13",
+            "surface": "Parfait",
+            "lemma_ids": [
+              "parfait-adj"
+            ],
+            "gloss_ru": "прекрасный"
+          },
+          {
+            "token_id": "d04-t14",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "compound_tense",
+            "token_ids": [
+              "d04-t3",
+              "d04-t4"
+            ],
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "gloss_ru": "работал"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l8/d04.mp3"
+      },
+      {
+        "id": "a2-m11-l8-d05",
+        "translation_ru": "Мой французский не идеален. Сказать об этом?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "français",
+            "lemma_ids": [
+              "français-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "французский язык"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "является"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "parfait",
+            "lemma_ids": [
+              "parfait-adj"
+            ],
+            "gloss_ru": "прекрасный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "le",
+            "lemma_ids": [
+              "le-pron"
+            ],
+            "gloss_ru": "его"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "dis",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "говорю"
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d05-u1",
+            "type": "negation",
+            "token_ids": [
+              "d05-t3",
+              "d05-t4",
+              "d05-t5"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "être-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не является"
+          }
+        ],
+        "audio": "audio/dialogues/a2-m11-l8/d05.mp3"
+      },
+      {
+        "id": "a2-m11-l8-d06",
+        "translation_ru": "Скажи лучше: «Я быстро учусь и с каждым днём говорю лучше».",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Dis",
+            "lemma_ids": [
+              "dire-verb"
+            ],
+            "form_ru": "повелительное наклонение",
+            "gloss_ru": "говори"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "plutôt",
+            "lemma_ids": [
+              "plutôt-adv"
+            ],
+            "gloss_ru": "скорее"
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "apprends",
+            "lemma_ids": [
+              "apprendre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "учу"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "vite",
+            "lemma_ids": [
+              "vite-adv"
+            ],
+            "gloss_ru": "быстро"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "progresse",
+            "lemma_ids": [
+              "progresser-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "делаю успехи"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "chaque",
+            "lemma_ids": [
+              "chaque-det"
+            ],
+            "gloss_ru": "каждый"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "jour",
+            "lemma_ids": [
+              "jour-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": "»",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Dis plutôt: «скажи лучше». Слабость подают как движение вперёд.",
+        "audio": "audio/dialogues/a2-m11-l8/d06.mp3"
+      },
+      {
+        "id": "a2-m11-l8-d07",
+        "translation_ru": "Хорошая идея. А как закончить?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "idée",
+            "lemma_ids": [
+              "idée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "идея",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "comment",
+            "lemma_ids": [
+              "comment-adv"
+            ],
+            "gloss_ru": "как"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "finir",
+            "lemma_ids": [
+              "finir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "закончить"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l8/d07.mp3"
+      },
+      {
+        "id": "a2-m11-l8-d08",
+        "translation_ru": "«Готова прийти на собеседование. С уважением, Нина».",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "«",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "disponible",
+            "lemma_ids": [
+              "disponible-adj"
+            ],
+            "gloss_ru": "свободный"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "entretien",
+            "lemma_ids": [
+              "entretien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "собеседование",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "Cordialement",
+            "lemma_ids": [
+              "cordialement-adv"
+            ],
+            "gloss_ru": "с уважением",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "Nina",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": "»",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a2-m11-l8/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a2-m11-l8-q001",
+      "a2-m11-l8-q002",
+      "a2-m11-l8-q003",
+      "a2-m11-l8-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a2-m11-l8-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "О чём просит Нина?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Перечитать письмо"
+        },
+        {
+          "id": "b",
+          "text": "Написать резюме"
+        },
+        {
+          "id": "c",
+          "text": "Найти работу"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Tu peux relire ma lettre ? »"
+    },
+    {
+      "id": "a2-m11-l8-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кем она работала в Харькове?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Продавщицей"
+        },
+        {
+          "id": "b",
+          "text": "Учительницей"
+        },
+        {
+          "id": "c",
+          "text": "Поваром"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Comme vendeuse à Kharkiv. »"
+    },
+    {
+      "id": "a2-m11-l8-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько лет?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Три"
+        },
+        {
+          "id": "b",
+          "text": "Два"
+        },
+        {
+          "id": "c",
+          "text": "Десять"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« J'ai travaillé trois ans. »"
+    },
+    {
+      "id": "a2-m11-l8-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Поль советует написать, что её французский плохой.",
+      "answer": false,
+      "explanation_ru": "« Dis plutôt : j'apprends vite. »"
+    },
+    {
+      "id": "a2-m11-l8-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "l'offre d'emploi",
+          "right": "вакансия"
+        },
+        {
+          "id": "p2",
+          "left": "le poste",
+          "right": "должность"
+        },
+        {
+          "id": "p3",
+          "left": "l'expérience",
+          "right": "опыт"
+        },
+        {
+          "id": "p4",
+          "left": "la compétence",
+          "right": "навык"
+        },
+        {
+          "id": "p5",
+          "left": "l'employeur",
+          "right": "работодатель"
+        }
+      ],
+      "explanation_ru": "Le poste: должность. La poste: почта."
+    },
+    {
+      "id": "a2-m11-l8-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« Débutant accepté » значит…",
+      "options": [
+        {
+          "id": "a",
+          "text": "можно без опыта"
+        },
+        {
+          "id": "b",
+          "text": "нужен опыт"
+        },
+        {
+          "id": "c",
+          "text": "только для студентов"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Accepté: принимается."
+    },
+    {
+      "id": "a2-m11-l8-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'ai travaillé ___ vendeuse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "comme"
+        },
+        {
+          "id": "b",
+          "text": "comme une"
+        },
+        {
+          "id": "c",
+          "text": "en tant"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Comme + профессия без артикля."
+    },
+    {
+      "id": "a2-m11-l8-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как начать письмо незнакомому?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Madame, Monsieur,"
+        },
+        {
+          "id": "b",
+          "text": "Salut !"
+        },
+        {
+          "id": "c",
+          "text": "Cher ami,"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Официально и нейтрально."
+    },
+    {
+      "id": "a2-m11-l8-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je suis ___ pour un entretien.",
+      "options": [
+        {
+          "id": "a",
+          "text": "disponible"
+        },
+        {
+          "id": "b",
+          "text": "ouverte de"
+        },
+        {
+          "id": "c",
+          "text": "exigée"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Disponible: свободен, готов."
+    },
+    {
+      "id": "a2-m11-l8-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Votre {1} m'{2} beaucoup.",
+      "text_ru": "Ваше объявление меня очень интересует.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "annonce"
+        },
+        {
+          "id": "b",
+          "text": "intéresse"
+        },
+        {
+          "id": "c",
+          "text": "annonces"
+        },
+        {
+          "id": "d",
+          "text": "intéressent"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Annonce, единственное число."
+    },
+    {
+      "id": "a2-m11-l8-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'ai {1} mon CV et une lettre de {2}.",
+      "text_ru": "Я приложила резюме и мотивационное письмо.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "joint"
+        },
+        {
+          "id": "b",
+          "text": "motivation"
+        },
+        {
+          "id": "c",
+          "text": "joindre"
+        },
+        {
+          "id": "d",
+          "text": "moteur"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Joindre: joint."
+    },
+    {
+      "id": "a2-m11-l8-q018",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "« H/F » в вакансии значит…",
+      "options": [
+        {
+          "id": "a",
+          "text": "мужчина или женщина"
+        },
+        {
+          "id": "b",
+          "text": "полный день"
+        },
+        {
+          "id": "c",
+          "text": "час и франк"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Homme/femme."
+    },
+    {
+      "id": "a2-m11-l8-q019",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините качества с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "souriant",
+          "right": "улыбчивый"
+        },
+        {
+          "id": "p2",
+          "left": "ponctuel",
+          "right": "пунктуальный"
+        },
+        {
+          "id": "p3",
+          "left": "sérieux",
+          "right": "серьёзный"
+        },
+        {
+          "id": "p4",
+          "left": "motivé",
+          "right": "заинтересованный"
+        }
+      ],
+      "explanation_ru": "Подберите два или три, не больше."
+    },
+    {
+      "id": "a2-m11-l8-q020",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Expérience exigée » значит, что опыт обязателен.",
+      "answer": true,
+      "explanation_ru": "Exiger: требовать."
+    },
+    {
+      "id": "a2-m11-l8-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je cherche un poste ___ cuisinier.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "d'un"
+        },
+        {
+          "id": "c",
+          "text": "à"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Poste de + профессия."
+    },
+    {
+      "id": "a2-m11-l8-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Чем заканчивают деловое письмо?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cordialement,"
+        },
+        {
+          "id": "b",
+          "text": "Bisous,"
+        },
+        {
+          "id": "c",
+          "text": "À plus !"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Cordialement: с уважением."
+    },
+    {
+      "id": "a2-m11-l8-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Работа на 20 часов в неделю:",
+      "options": [
+        {
+          "id": "a",
+          "text": "à temps partiel"
+        },
+        {
+          "id": "b",
+          "text": "à temps plein"
+        },
+        {
+          "id": "c",
+          "text": "à temps"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Partiel: неполный."
+    },
+    {
+      "id": "a2-m11-l8-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle a décidé ___ postuler.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "pour"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Décider de + инфинитив."
+    },
+    {
+      "id": "a2-m11-l8-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "L'employeur m'a ___ hier. (Нина говорит о себе)",
+      "options": [
+        {
+          "id": "a",
+          "text": "appelée"
+        },
+        {
+          "id": "b",
+          "text": "appeler"
+        },
+        {
+          "id": "c",
+          "text": "appelés"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "M' = Нина, женский род."
+    },
+    {
+      "id": "a2-m11-l8-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Mettre à jour son CV:",
+      "options": [
+        {
+          "id": "a",
+          "text": "обновить резюме"
+        },
+        {
+          "id": "b",
+          "text": "отправить резюме"
+        },
+        {
+          "id": "c",
+          "text": "напечатать резюме"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "À jour: актуальный."
+    },
+    {
+      "id": "a2-m11-l8-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "J'{1} vite et je {2} chaque jour.",
+      "text_ru": "Я быстро учусь и с каждым днём делаю успехи.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "apprends"
+        },
+        {
+          "id": "b",
+          "text": "progresse"
+        },
+        {
+          "id": "c",
+          "text": "apprend"
+        },
+        {
+          "id": "d",
+          "text": "progresses"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "С je."
+    },
+    {
+      "id": "a2-m11-l8-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je suis {1} et {2}. (говорит женщина)",
+      "text_ru": "Я пунктуальна и серьёзна.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "ponctuelle"
+        },
+        {
+          "id": "b",
+          "text": "sérieuse"
+        },
+        {
+          "id": "c",
+          "text": "ponctuel"
+        },
+        {
+          "id": "d",
+          "text": "sérieux"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Женский род."
+    },
+    {
+      "id": "a2-m11-l8-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините части письма.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Начало",
+          "right": "Madame, Monsieur,"
+        },
+        {
+          "id": "p2",
+          "left": "Опыт",
+          "right": "J'ai travaillé trois ans."
+        },
+        {
+          "id": "p3",
+          "left": "Предложение",
+          "right": "Je suis disponible pour un entretien."
+        },
+        {
+          "id": "p4",
+          "left": "Конец",
+          "right": "Cordialement,"
+        }
+      ],
+      "explanation_ru": "Четыре шага одного письма."
+    },
+    {
+      "id": "a2-m11-l8-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В объявлениях о работе часто пропускают артикли.",
+      "answer": true,
+      "explanation_ru": "Так короче: Boulangerie cherche vendeur."
+    },
+    {
+      "id": "a2-m11-l8-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Мотивационное письмо должно занимать три страницы.",
+      "answer": false,
+      "explanation_ru": "Достаточно одной."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a2-m11-l8-q011",
+      "a2-m11-l8-q012",
+      "a2-m11-l8-q013",
+      "a2-m11-l8-q014",
+      "a2-m11-l8-q015",
+      "a2-m11-l8-q016",
+      "a2-m11-l8-q017",
+      "a2-m11-l8-q018",
+      "a2-m11-l8-q019",
+      "a2-m11-l8-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a2-m11-l8-q031",
+          "a2-m11-l8-q032",
+          "a2-m11-l8-q033",
+          "a2-m11-l8-q034",
+          "a2-m11-l8-q035",
+          "a2-m11-l8-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a2-m11-l8-q037",
+          "a2-m11-l8-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m11-l8-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a2-m11-l8-q040",
+          "a2-m11-l8-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

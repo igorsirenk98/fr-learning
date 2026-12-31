@@ -1,0 +1,2216 @@
+{
+  "schema_version": 1,
+  "id": "a1-m2-l6",
+  "title_ru": "Языки и умения",
+  "title_fr": "Je parle trois langues",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m2-l6-s01",
+        "translation_ru": "Меня зовут Оксана, и я говорю на трёх языках.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "зовут"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "Oksana",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "parle",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "говорю"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "trois",
+            "lemma_ids": [
+              "trois-num"
+            ],
+            "gloss_ru": "три"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "langues",
+            "lemma_ids": [
+              "langue-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "языки",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s01-t2",
+              "s01-t3"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l6/s01.mp3"
+      },
+      {
+        "id": "a1-m2-l6-s02",
+        "translation_ru": "Мой родной язык украинский.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "langue",
+            "lemma_ids": [
+              "langue-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "язык"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "maternelle",
+            "lemma_ids": [
+              "maternel-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "родная"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "l'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "ukrainien",
+            "lemma_ids": [
+              "ukrainien-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "украинский язык",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Названия языков всегда мужского рода и пишутся с маленькой буквы.",
+        "audio": "audio/dialogues/a1-m2-l6/s02.mp3"
+      },
+      {
+        "id": "a1-m2-l6-s03",
+        "translation_ru": "Я хорошо говорю по-польски и немного по-английски.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "parle",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "говорю"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "polonais",
+            "lemma_ids": [
+              "polonais-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "польский язык"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "peu",
+            "lemma_ids": [
+              "peu-adv"
+            ],
+            "gloss_ru": "мало"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "anglais",
+            "lemma_ids": [
+              "anglais-adj"
+            ],
+            "gloss_ru": "английский",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s03-u1",
+            "type": "expression",
+            "token_ids": [
+              "s03-t6",
+              "s03-t7"
+            ],
+            "lemma_ids": [
+              "un-det",
+              "peu-adv"
+            ],
+            "gloss_ru": "немного"
+          }
+        ],
+        "note_ru": "После parler язык обычно стоит без артикля: parler polonais.",
+        "audio": "audio/dialogues/a1-m2-l6/s03.mp3"
+      },
+      {
+        "id": "a1-m2-l6-s04",
+        "translation_ru": "Я учу французский два месяца.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "apprends",
+            "lemma_ids": [
+              "apprendre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "учу"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "français",
+            "lemma_ids": [
+              "français-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "французский язык"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "уже"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "mois",
+            "lemma_ids": [
+              "mois-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "месяца",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "А после apprendre артикль нужен: apprendre le français.",
+        "audio": "audio/dialogues/a1-m2-l6/s04.mp3"
+      },
+      {
+        "id": "a1-m2-l6-s05",
+        "translation_ru": "Мой муж не говорит по-французски, зато свободно говорит по-немецки.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "mari",
+            "lemma_ids": [
+              "mari-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "муж"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "parle",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "говорит"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "français",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "французский",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "parle",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "говорит"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "couramment",
+            "lemma_ids": [
+              "couramment-adv"
+            ],
+            "gloss_ru": "свободно"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "allemand",
+            "lemma_ids": [
+              "allemand-adj"
+            ],
+            "gloss_ru": "немецкий",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "negation",
+            "token_ids": [
+              "s05-t3",
+              "s05-t4",
+              "s05-t5"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "parler-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не говорит"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l6/s05.mp3"
+      },
+      {
+        "id": "a1-m2-l6-s06",
+        "translation_ru": "Он умеет читать по-испански, но не умеет петь!",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "sait",
+            "lemma_ids": [
+              "savoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "умеет"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "lire",
+            "lemma_ids": [
+              "lire-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "читать"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "по-"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "espagnol",
+            "lemma_ids": [
+              "espagnol-adj"
+            ],
+            "gloss_ru": "испанский",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "sait",
+            "lemma_ids": [
+              "savoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "умеет"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "chanter",
+            "lemma_ids": [
+              "chanter-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "петь"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "negation",
+            "token_ids": [
+              "s06-t9",
+              "s06-t10",
+              "s06-t11"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "savoir-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не умеет"
+          }
+        ],
+        "note_ru": "«Уметь» по-французски savoir + глагол.",
+        "audio": "audio/dialogues/a1-m2-l6/s06.mp3"
+      },
+      {
+        "id": "a1-m2-l6-s07",
+        "translation_ru": "А вы на каких языках говорите?",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "quelles",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какие",
+            "form_ru": "женский род, множественное число"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "langues",
+            "lemma_ids": [
+              "langue-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "языки"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "parlez-vous",
+            "lemma_ids": [
+              "parler-verb",
+              "vous-pron"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "говорите",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l6/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "langue-noun",
+        "example_fr": "Et vous, quelles langues parlez-vous ?",
+        "example_ru": "А вы на каких языках говорите?",
+        "example_audio": "audio/dialogues/a1-m2-l6/ex-langue-noun.mp3"
+      },
+      {
+        "lemma_id": "anglais-noun",
+        "example_fr": "Vous parlez anglais ?",
+        "example_ru": "Вы говорите по-английски?",
+        "example_audio": "audio/dialogues/a1-m2-l6/ex-anglais-noun.mp3"
+      },
+      {
+        "lemma_id": "allemand-noun",
+        "example_fr": "Elle parle allemand.",
+        "example_ru": "Она говорит по-немецки.",
+        "example_audio": "audio/dialogues/a1-m2-l6/ex-allemand-noun.mp3"
+      },
+      {
+        "lemma_id": "espagnol-noun",
+        "example_fr": "Je parle espagnol.",
+        "example_ru": "Я говорю по-испански.",
+        "example_audio": "audio/dialogues/a1-m2-l6/ex-espagnol-noun.mp3"
+      },
+      {
+        "lemma_id": "français-noun",
+        "example_fr": "J'apprends le français depuis deux mois.",
+        "example_ru": "Я учу французский два месяца.",
+        "example_audio": "audio/dialogues/a1-m2-l6/ex-francais-noun.mp3"
+      },
+      {
+        "lemma_id": "ukrainien-noun",
+        "example_fr": "Ma langue maternelle est l'ukrainien.",
+        "example_ru": "Мой родной язык украинский.",
+        "example_audio": "audio/dialogues/a1-m2-l6/ex-ukrainien-noun.mp3"
+      },
+      {
+        "lemma_id": "polonais-noun",
+        "example_fr": "Je parle bien polonais et un peu anglais.",
+        "example_ru": "Я хорошо говорю по-польски и немного по-английски.",
+        "example_audio": "audio/dialogues/a1-m2-l6/ex-polonais-noun.mp3"
+      },
+      {
+        "lemma_id": "apprendre-verb",
+        "example_fr": "J'apprends le français depuis deux mois.",
+        "example_ru": "Я учу французский два месяца.",
+        "example_audio": "audio/dialogues/a1-m2-l6/ex-apprendre-verb.mp3"
+      },
+      {
+        "lemma_id": "bien-adv",
+        "example_fr": "Je parle bien polonais et un peu anglais.",
+        "example_ru": "Я хорошо говорю по-польски и немного по-английски.",
+        "example_audio": "audio/dialogues/a1-m2-l6/ex-bien-adv.mp3"
+      },
+      {
+        "lemma_id": "mal-adv",
+        "example_fr": "J'apprends le français, mais je parle mal !",
+        "example_ru": "Я учу французский, но говорю плохо!",
+        "example_audio": "audio/dialogues/a1-m2-l6/ex-mal-adv.mp3"
+      },
+      {
+        "lemma_id": "un-peu-adv",
+        "example_fr": "Je parle un peu anglais.",
+        "example_ru": "Я немного говорю по-английски.",
+        "example_audio": "audio/dialogues/a1-m2-l6/ex-un-peu-adv.mp3"
+      },
+      {
+        "lemma_id": "savoir-verb",
+        "example_fr": "Tu sais lire en français ?",
+        "example_ru": "Ты умеешь читать по-французски?",
+        "example_audio": "audio/dialogues/a1-m2-l6/ex-savoir-verb.mp3"
+      },
+      {
+        "lemma_id": "nager-verb",
+        "example_fr": "Le week-end, ils font des randonnées ou ils nagent à la piscine.",
+        "example_ru": "По выходным они ходят в походы или плавают в бассейне.",
+        "example_audio": "audio/dialogues/a1-m2-l6/ex-nager-verb.mp3"
+      },
+      {
+        "lemma_id": "chanter-verb",
+        "example_fr": "Il sait lire en espagnol, mais il ne sait pas chanter !",
+        "example_ru": "Он умеет читать по-испански, но не умеет петь!",
+        "example_audio": "audio/dialogues/a1-m2-l6/ex-chanter-verb.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m2-l6-g01",
+        "title_ru": "Языки: с артиклем или без",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "parler",
+                "без артикля",
+                "Je parle anglais."
+              ],
+              [
+                "apprendre, aimer",
+                "с артиклем",
+                "J'apprends l'anglais."
+              ],
+              [
+                "en",
+                "без артикля",
+                "Je lis en anglais."
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Язык пишут с маленькой буквы: le français. С большой пишут людей: un Français «француз»."
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l6-g02",
+        "title_ru": "Savoir: знать и уметь",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je sais",
+                "nous savons",
+                "знаю, знаем"
+              ],
+              [
+                "tu sais",
+                "vous savez",
+                "знаешь, знаете"
+              ],
+              [
+                "il sait",
+                "ils savent",
+                "знает, знают"
+              ]
+            ]
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Elle sait nager.",
+                "ru": "Она умеет плавать."
+              },
+              {
+                "fr": "Je ne sais pas conduire.",
+                "ru": "Я не умею водить."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "«Уметь» это savoir. Pouvoir говорит о возможности: «могу сейчас»."
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l6-g03",
+        "title_ru": "Насколько хорошо?",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "couramment",
+                "свободно",
+                "Il parle couramment anglais."
+              ],
+              [
+                "bien",
+                "хорошо",
+                "Elle parle bien français."
+              ],
+              [
+                "un peu",
+                "немного",
+                "Je parle un peu polonais."
+              ],
+              [
+                "mal",
+                "плохо",
+                "Tu parles mal ? Mais non !"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Языковое кафе",
+    "lines": [
+      {
+        "id": "a1-m2-l6-d01",
+        "translation_ru": "Привет! На каких языках ты говоришь?",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Salut",
+            "lemma_ids": [
+              "salut-intj"
+            ],
+            "gloss_ru": "привет"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "parles",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "говоришь"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "quelles",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какие",
+            "form_ru": "женский род, множественное число"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "langues",
+            "lemma_ids": [
+              "langue-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "языки"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l6/d01.mp3"
+      },
+      {
+        "id": "a1-m2-l6-d02",
+        "translation_ru": "На украинском и английском. А ты?",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "parle",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "говорю"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "ukrainien",
+            "lemma_ids": [
+              "ukrainien-adj"
+            ],
+            "gloss_ru": "украинский"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "anglais",
+            "lemma_ids": [
+              "anglais-adj"
+            ],
+            "gloss_ru": "английский",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "toi",
+            "lemma_ids": [
+              "toi-pron"
+            ],
+            "gloss_ru": "ты, тебя"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l6/d02.mp3"
+      },
+      {
+        "id": "a1-m2-l6-d03",
+        "translation_ru": "А я на французском и немного на испанском.",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "а я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "parle",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "говорю"
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "français",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "французский"
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": "peu",
+            "lemma_ids": [
+              "peu-adv"
+            ],
+            "gloss_ru": "мало"
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "espagnol",
+            "lemma_ids": [
+              "espagnol-adj"
+            ],
+            "gloss_ru": "испанский",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t7",
+              "d03-t8"
+            ],
+            "lemma_ids": [
+              "un-det",
+              "peu-adv"
+            ],
+            "gloss_ru": "немного"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l6/d03.mp3"
+      },
+      {
+        "id": "a1-m2-l6-d04",
+        "translation_ru": "Я учу французский, но говорю плохо!",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "apprends",
+            "lemma_ids": [
+              "apprendre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "учу"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "français",
+            "lemma_ids": [
+              "français-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "французский язык",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "parle",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "говорю"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "mal",
+            "lemma_ids": [
+              "mal-adv"
+            ],
+            "gloss_ru": "плохо"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l6/d04.mp3"
+      },
+      {
+        "id": "a1-m2-l6-d05",
+        "translation_ru": "Да нет, ты говоришь очень хорошо!",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "non",
+            "lemma_ids": [
+              "non-adv"
+            ],
+            "gloss_ru": "нет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "parles",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "говоришь"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "bien",
+            "lemma_ids": [
+              "bien-adv"
+            ],
+            "gloss_ru": "хорошо"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Mais non ! здесь значит «да что ты!».",
+        "audio": "audio/dialogues/a1-m2-l6/d05.mp3"
+      },
+      {
+        "id": "a1-m2-l6-d06",
+        "translation_ru": "Спасибо, очень мило. Это трудный язык.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "gentil",
+            "lemma_ids": [
+              "gentil-adj"
+            ],
+            "gloss_ru": "добрый",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "langue",
+            "lemma_ids": [
+              "langue-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "язык"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "difficile",
+            "lemma_ids": [
+              "difficile-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "трудная",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t3",
+              "d06-t4"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          },
+          {
+            "unit_id": "d06-u2",
+            "type": "expression",
+            "token_ids": [
+              "d06-t7",
+              "d06-t8"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l6/d06.mp3"
+      },
+      {
+        "id": "a1-m2-l6-d07",
+        "translation_ru": "Ты умеешь читать по-французски?",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Tu",
+            "lemma_ids": [
+              "tu-pron"
+            ],
+            "gloss_ru": "ты"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "sais",
+            "lemma_ids": [
+              "savoir-verb"
+            ],
+            "form_ru": "настоящее время, tu",
+            "gloss_ru": "умеешь"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "lire",
+            "lemma_ids": [
+              "lire-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "читать"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "по-"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "français",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "французский"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l6/d07.mp3"
+      },
+      {
+        "id": "a1-m2-l6-d08",
+        "translation_ru": "Да, немного. Но понимаю не всё.",
+        "speaker": "Нина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "peu",
+            "lemma_ids": [
+              "peu-adv"
+            ],
+            "gloss_ru": "мало",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "Mais",
+            "lemma_ids": [
+              "mais-conj"
+            ],
+            "gloss_ru": "но"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "ne",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "comprends",
+            "lemma_ids": [
+              "comprendre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "понимаю"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "tout",
+            "lemma_ids": [
+              "tout-pron"
+            ],
+            "gloss_ru": "всё",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t3",
+              "d08-t4"
+            ],
+            "lemma_ids": [
+              "un-det",
+              "peu-adv"
+            ],
+            "gloss_ru": "немного"
+          },
+          {
+            "unit_id": "d08-u2",
+            "type": "negation",
+            "token_ids": [
+              "d08-t8",
+              "d08-t9",
+              "d08-t10"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "comprendre-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не понимаю"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l6/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m2-l6-q001",
+      "a1-m2-l6-q002",
+      "a1-m2-l6-q003",
+      "a1-m2-l6-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m2-l6-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "На каких языках говорит Нина?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Украинский и английский"
+        },
+        {
+          "id": "b",
+          "text": "Английский и испанский"
+        },
+        {
+          "id": "c",
+          "text": "Только французский"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Je parle ukrainien et anglais. »"
+    },
+    {
+      "id": "a1-m2-l6-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Какой язык Поль знает немного?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Испанский"
+        },
+        {
+          "id": "b",
+          "text": "Английский"
+        },
+        {
+          "id": "c",
+          "text": "Украинский"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Un peu espagnol. »"
+    },
+    {
+      "id": "a1-m2-l6-q003",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Поль говорит, что Нина плохо говорит по-французски.",
+      "answer": false,
+      "explanation_ru": "« Mais non, tu parles très bien ! »"
+    },
+    {
+      "id": "a1-m2-l6-q004",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Каким Нина считает французский?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Трудным"
+        },
+        {
+          "id": "b",
+          "text": "Лёгким"
+        },
+        {
+          "id": "c",
+          "text": "Скучным"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« C'est une langue difficile. »"
+    },
+    {
+      "id": "a1-m2-l6-q011",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "l'anglais",
+          "right": "английский"
+        },
+        {
+          "id": "p2",
+          "left": "l'allemand",
+          "right": "немецкий"
+        },
+        {
+          "id": "p3",
+          "left": "l'espagnol",
+          "right": "испанский"
+        },
+        {
+          "id": "p4",
+          "left": "le polonais",
+          "right": "польский"
+        },
+        {
+          "id": "p5",
+          "left": "l'ukrainien",
+          "right": "украинский"
+        }
+      ],
+      "explanation_ru": "Все языки мужского рода."
+    },
+    {
+      "id": "a1-m2-l6-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'apprends ___ français.",
+      "options": [
+        {
+          "id": "a",
+          "text": "le"
+        },
+        {
+          "id": "b",
+          "text": "—"
+        },
+        {
+          "id": "c",
+          "text": "du"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После apprendre артикль нужен."
+    },
+    {
+      "id": "a1-m2-l6-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle ___ nager.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sait"
+        },
+        {
+          "id": "b",
+          "text": "sais"
+        },
+        {
+          "id": "c",
+          "text": "savoir"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Elle sait: на конце t."
+    },
+    {
+      "id": "a1-m2-l6-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Я умею читать»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je sais lire."
+        },
+        {
+          "id": "b",
+          "text": "Je peux lire bien."
+        },
+        {
+          "id": "c",
+          "text": "Je lis savoir."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Умение: savoir + инфинитив."
+    },
+    {
+      "id": "a1-m2-l6-q015",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} bien anglais et j'{2} l'allemand.",
+      "text_ru": "Я хорошо говорю по-английски и учу немецкий.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "parle"
+        },
+        {
+          "id": "b",
+          "text": "apprends"
+        },
+        {
+          "id": "c",
+          "text": "parles"
+        },
+        {
+          "id": "d",
+          "text": "apprend"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Je parle, j'apprends."
+    },
+    {
+      "id": "a1-m2-l6-q016",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Il parle ___ français : c'est sa langue maternelle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "couramment"
+        },
+        {
+          "id": "b",
+          "text": "mal"
+        },
+        {
+          "id": "c",
+          "text": "un peu"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Couramment: свободно."
+    },
+    {
+      "id": "a1-m2-l6-q017",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините наречия с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "bien",
+          "right": "хорошо"
+        },
+        {
+          "id": "p2",
+          "left": "mal",
+          "right": "плохо"
+        },
+        {
+          "id": "p3",
+          "left": "un peu",
+          "right": "немного"
+        },
+        {
+          "id": "p4",
+          "left": "couramment",
+          "right": "свободно"
+        },
+        {
+          "id": "p5",
+          "left": "très",
+          "right": "очень"
+        }
+      ],
+      "explanation_ru": "Наречие стоит после глагола."
+    },
+    {
+      "id": "a1-m2-l6-q018",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Язык по-французски пишут с большой буквы.",
+      "answer": false,
+      "explanation_ru": "С маленькой: le français."
+    },
+    {
+      "id": "a1-m2-l6-q019",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Quelles ___ parlez-vous ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "langues"
+        },
+        {
+          "id": "b",
+          "text": "langue"
+        },
+        {
+          "id": "c",
+          "text": "mots"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Quelles: множественное число."
+    },
+    {
+      "id": "a1-m2-l6-q020",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Nous {1} le français {2} deux mois.",
+      "text_ru": "Мы учим французский два месяца.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "apprenons"
+        },
+        {
+          "id": "b",
+          "text": "depuis"
+        },
+        {
+          "id": "c",
+          "text": "apprennent"
+        },
+        {
+          "id": "d",
+          "text": "pendant"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Действие ещё продолжается: depuis."
+    },
+    {
+      "id": "a1-m2-l6-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je lis ___ français.",
+      "options": [
+        {
+          "id": "a",
+          "text": "en"
+        },
+        {
+          "id": "b",
+          "text": "le"
+        },
+        {
+          "id": "c",
+          "text": "au"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "По-французски: en français."
+    },
+    {
+      "id": "a1-m2-l6-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Vous ___ conduire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "savez"
+        },
+        {
+          "id": "b",
+          "text": "savons"
+        },
+        {
+          "id": "c",
+          "text": "sait"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vous savez."
+    },
+    {
+      "id": "a1-m2-l6-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ma langue ___ est l'ukrainien.",
+      "options": [
+        {
+          "id": "a",
+          "text": "maternelle"
+        },
+        {
+          "id": "b",
+          "text": "maternel"
+        },
+        {
+          "id": "c",
+          "text": "mère"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Langue женского рода: maternelle."
+    },
+    {
+      "id": "a1-m2-l6-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils ___ chanter.",
+      "options": [
+        {
+          "id": "a",
+          "text": "savent"
+        },
+        {
+          "id": "b",
+          "text": "sait"
+        },
+        {
+          "id": "c",
+          "text": "savons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils savent."
+    },
+    {
+      "id": "a1-m2-l6-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Я немного говорю по-польски»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je parle un peu polonais."
+        },
+        {
+          "id": "b",
+          "text": "Je parle petit polonais."
+        },
+        {
+          "id": "c",
+          "text": "Je sais peu le polonais."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Un peu: немного."
+    },
+    {
+      "id": "a1-m2-l6-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Mon mari ne parle ___ français.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pas"
+        },
+        {
+          "id": "b",
+          "text": "non"
+        },
+        {
+          "id": "c",
+          "text": "rien"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Отрицание ne … pas."
+    },
+    {
+      "id": "a1-m2-l6-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Tu {1} nager, mais tu ne sais pas {2}.",
+      "text_ru": "Ты умеешь плавать, но не умеешь петь.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "sais"
+        },
+        {
+          "id": "b",
+          "text": "chanter"
+        },
+        {
+          "id": "c",
+          "text": "sait"
+        },
+        {
+          "id": "d",
+          "text": "chantes"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "После savoir стоит инфинитив."
+    },
+    {
+      "id": "a1-m2-l6-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle parle {1} anglais, mais elle parle {2} espagnol.",
+      "text_ru": "Она хорошо говорит по-английски, но плохо по-испански.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "bien"
+        },
+        {
+          "id": "b",
+          "text": "mal"
+        },
+        {
+          "id": "c",
+          "text": "bon"
+        },
+        {
+          "id": "d",
+          "text": "mauvais"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "С глаголом наречия bien и mal, а не bon и mauvais."
+    },
+    {
+      "id": "a1-m2-l6-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините местоимение с формой savoir.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "je",
+          "right": "sais"
+        },
+        {
+          "id": "p2",
+          "left": "il",
+          "right": "sait"
+        },
+        {
+          "id": "p3",
+          "left": "nous",
+          "right": "savons"
+        },
+        {
+          "id": "p4",
+          "left": "vous",
+          "right": "savez"
+        },
+        {
+          "id": "p5",
+          "left": "ils",
+          "right": "savent"
+        }
+      ],
+      "explanation_ru": "Неправильный глагол."
+    },
+    {
+      "id": "a1-m2-l6-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« J'apprends français » правильная фраза.",
+      "answer": false,
+      "explanation_ru": "Нужен артикль: j'apprends le français."
+    },
+    {
+      "id": "a1-m2-l6-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Savoir с другим глаголом значит «уметь».",
+      "answer": true,
+      "explanation_ru": "Je sais nager: я умею плавать."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m2-l6-q011",
+      "a1-m2-l6-q012",
+      "a1-m2-l6-q013",
+      "a1-m2-l6-q014",
+      "a1-m2-l6-q015",
+      "a1-m2-l6-q016",
+      "a1-m2-l6-q017",
+      "a1-m2-l6-q018",
+      "a1-m2-l6-q019",
+      "a1-m2-l6-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m2-l6-q031",
+          "a1-m2-l6-q032",
+          "a1-m2-l6-q033",
+          "a1-m2-l6-q034",
+          "a1-m2-l6-q035",
+          "a1-m2-l6-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l6-q037",
+          "a1-m2-l6-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l6-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l6-q040",
+          "a1-m2-l6-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,2382 @@
+{
+  "schema_version": 1,
+  "id": "a1-m2-l7",
+  "title_ru": "Лёгкая беседа",
+  "title_fr": "Parler de tout et de rien",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m2-l7-s01",
+        "translation_ru": "Я живу в тихом районе в Нанте.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "vis",
+            "lemma_ids": [
+              "vivre-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "живу"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "dans",
+            "lemma_ids": [
+              "dans-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "quartier",
+            "lemma_ids": [
+              "quartier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "район"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "calme",
+            "lemma_ids": [
+              "calme-adj"
+            ],
+            "gloss_ru": "спокойный"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "Nantes",
+            "lemma_ids": [],
+            "gloss_ru": "Нант",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Vivre и habiter: оба «жить». О городе и доме говорят и так, и так.",
+        "audio": "audio/dialogues/a1-m2-l7/s01.mp3"
+      },
+      {
+        "id": "a1-m2-l7-s02",
+        "translation_ru": "Мою соседку зовут Софи.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "voisine",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "соседка"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "зовут"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "Sophie",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "s02-t3",
+              "s02-t4"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l7/s02.mp3"
+      },
+      {
+        "id": "a1-m2-l7-s03",
+        "translation_ru": "Она замужем, у неё двое детей.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "mariée",
+            "lemma_ids": [
+              "marié-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "замужем"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "детей",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l7/s03.mp3"
+      },
+      {
+        "id": "a1-m2-l7-s04",
+        "translation_ru": "Она работает здесь десять лет.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "travaille",
+            "lemma_ids": [
+              "travailler-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "работает"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "ici",
+            "lemma_ids": [
+              "ici-adv"
+            ],
+            "gloss_ru": "здесь"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "уже"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "лет",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Depuis + настоящее время: началось раньше и продолжается сейчас.",
+        "audio": "audio/dialogues/a1-m2-l7/s04.mp3"
+      },
+      {
+        "id": "a1-m2-l7-s05",
+        "translation_ru": "Она любит музыку и украинскую кухню.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Elle",
+            "lemma_ids": [
+              "elle-pron"
+            ],
+            "gloss_ru": "она"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "aime",
+            "lemma_ids": [
+              "aimer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "любит"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "musique",
+            "lemma_ids": [
+              "musique-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "музыка"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "cuisine",
+            "lemma_ids": [
+              "cuisine-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кухня"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "ukrainienne",
+            "lemma_ids": [
+              "ukrainien-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "украинская",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l7/s05.mp3"
+      },
+      {
+        "id": "a1-m2-l7-s06",
+        "translation_ru": "А я не замужем, и у меня маленький кот.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "а я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "suis",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "célibataire",
+            "lemma_ids": [
+              "célibataire-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "не замужем"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "j'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "petit",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "gloss_ru": "маленький"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "chat",
+            "lemma_ids": [
+              "chat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кот",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l7/s06.mp3"
+      },
+      {
+        "id": "a1-m2-l7-s07",
+        "translation_ru": "Мы говорим о погоде, о работе и о детях.",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Nous",
+            "lemma_ids": [
+              "nous-pron"
+            ],
+            "gloss_ru": "мы"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "parlons",
+            "lemma_ids": [
+              "parler-verb"
+            ],
+            "form_ru": "настоящее время, nous",
+            "gloss_ru": "говорим"
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "temps",
+            "lemma_ids": [
+              "temps-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "погода",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(чего? откуда?)",
+            "note_ru": "De и le всегда сливаются в du."
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "travail",
+            "lemma_ids": [
+              "travail-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "работа"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l7/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "voisin-noun",
+        "example_fr": "Vous êtes la nouvelle voisine ?",
+        "example_ru": "Вы новая соседка?",
+        "example_audio": "audio/dialogues/a1-m2-l7/ex-voisin-noun.mp3"
+      },
+      {
+        "lemma_id": "quartier-noun",
+        "example_fr": "Je vis dans un quartier calme à Nantes.",
+        "example_ru": "Я живу в тихом районе в Нанте.",
+        "example_audio": "audio/dialogues/a1-m2-l7/ex-quartier-noun.mp3"
+      },
+      {
+        "lemma_id": "vivre-verb",
+        "example_fr": "Je vis dans un quartier calme à Nantes.",
+        "example_ru": "Я живу в тихом районе в Нанте.",
+        "example_audio": "audio/dialogues/a1-m2-l7/ex-vivre-verb.mp3"
+      },
+      {
+        "lemma_id": "ici-adv",
+        "example_fr": "Elle travaille ici depuis dix ans.",
+        "example_ru": "Она работает здесь десять лет.",
+        "example_audio": "audio/dialogues/a1-m2-l7/ex-ici-adv.mp3"
+      },
+      {
+        "lemma_id": "depuis-prep",
+        "example_fr": "Elle travaille ici depuis dix ans.",
+        "example_ru": "Она работает здесь десять лет.",
+        "example_audio": "audio/dialogues/a1-m2-l7/ex-depuis-prep.mp3"
+      },
+      {
+        "lemma_id": "travailler-verb",
+        "example_fr": "Elle travaille ici depuis dix ans.",
+        "example_ru": "Она работает здесь десять лет.",
+        "example_audio": "audio/dialogues/a1-m2-l7/ex-travailler-verb.mp3"
+      },
+      {
+        "lemma_id": "enfant-noun",
+        "example_fr": "Elle est mariée et elle a deux enfants.",
+        "example_ru": "Она замужем, у неё двое детей.",
+        "example_audio": "audio/dialogues/a1-m2-l7/ex-enfant-noun.mp3"
+      },
+      {
+        "lemma_id": "marié-adj",
+        "example_fr": "Elle est mariée et elle a deux enfants.",
+        "example_ru": "Она замужем, у неё двое детей.",
+        "example_audio": "audio/dialogues/a1-m2-l7/ex-marie-adj.mp3"
+      },
+      {
+        "lemma_id": "célibataire-adj",
+        "example_fr": "Moi, je suis célibataire et j'ai un petit chat.",
+        "example_ru": "А я не замужем, и у меня маленький кот.",
+        "example_audio": "audio/dialogues/a1-m2-l7/ex-celibataire-adj.mp3"
+      },
+      {
+        "lemma_id": "aimer-verb",
+        "example_fr": "Elle aime la musique et la cuisine ukrainienne.",
+        "example_ru": "Она любит музыку и украинскую кухню.",
+        "example_audio": "audio/dialogues/a1-m2-l7/ex-aimer-verb.mp3"
+      },
+      {
+        "lemma_id": "musique-noun",
+        "example_fr": "Elle aime la musique et la cuisine ukrainienne.",
+        "example_ru": "Она любит музыку и украинскую кухню.",
+        "example_audio": "audio/dialogues/a1-m2-l7/ex-musique-noun.mp3"
+      },
+      {
+        "lemma_id": "cuisine-noun",
+        "example_fr": "Elle aime la musique et la cuisine ukrainienne.",
+        "example_ru": "Она любит музыку и украинскую кухню.",
+        "example_audio": "audio/dialogues/a1-m2-l7/ex-cuisine-noun.mp3"
+      },
+      {
+        "lemma_id": "temps-noun",
+        "example_fr": "Nous parlons du temps, du travail et des enfants.",
+        "example_ru": "Мы говорим о погоде, о работе и о детях.",
+        "example_audio": "audio/dialogues/a1-m2-l7/ex-temps-noun.mp3"
+      },
+      {
+        "lemma_id": "content-adj",
+        "example_fr": "Elle est contente.",
+        "example_ru": "Она довольна.",
+        "example_audio": "audio/dialogues/a1-m2-l7/ex-content-adj.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m2-l7-g01",
+        "title_ru": "О чём говорят с соседями",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Il fait beau !",
+                "ru": "Хорошая погода!"
+              },
+              {
+                "fr": "Vous vivez ici depuis longtemps ?",
+                "ru": "Вы давно здесь живёте?"
+              },
+              {
+                "fr": "Vous avez des enfants ?",
+                "ru": "У вас есть дети?"
+              },
+              {
+                "fr": "Vous venez d'où ?",
+                "ru": "Вы откуда?"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "О зарплате, вере и политике с малознакомыми людьми обычно не заговаривают."
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l7-g02",
+        "title_ru": "Depuis: с какого времени",
+        "blocks": [
+          {
+            "type": "text",
+            "text_ru": "Действие началось раньше и ещё идёт. Глагол в настоящем времени."
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "J'habite ici depuis deux ans.",
+                "ru": "Я живу здесь два года."
+              },
+              {
+                "fr": "Il travaille depuis lundi.",
+                "ru": "Он работает с понедельника."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "По-русски «я живу здесь два года», без предлога. По-французски depuis обязателен."
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l7-g03",
+        "title_ru": "Глагол vivre",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je vis",
+                "nous vivons",
+                "живу, живём"
+              ],
+              [
+                "tu vis",
+                "vous vivez",
+                "живёшь, живёте"
+              ],
+              [
+                "il vit",
+                "ils vivent",
+                "живёт, живут"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m2-l7-g04",
+        "title_ru": "Как закончить разговор",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Bonne journée !",
+                "ru": "Хорошего дня!"
+              },
+              {
+                "fr": "Bonne soirée !",
+                "ru": "Хорошего вечера!"
+              },
+              {
+                "fr": "À bientôt !",
+                "ru": "До скорого!"
+              },
+              {
+                "fr": "Vous aussi !",
+                "ru": "И вам!"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Знакомство во дворе",
+    "lines": [
+      {
+        "id": "a1-m2-l7-d01",
+        "translation_ru": "Здравствуйте! Вы новая соседка?",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "êtes",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "nouvelle",
+            "lemma_ids": [
+              "nouveau-adj"
+            ],
+            "gloss_ru": "новая"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "voisine",
+            "lemma_ids": [
+              "voisin-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "соседка"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l7/d01.mp3"
+      },
+      {
+        "id": "a1-m2-l7-d02",
+        "translation_ru": "Да, здравствуйте! Меня зовут Галина. Очень приятно!",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "m'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "мне, меня",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "appelle",
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "зовут"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "Halyna",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": "Enchantée",
+            "lemma_ids": [
+              "enchanté-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "очень приятно"
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d02-t6",
+              "d02-t7"
+            ],
+            "lemma_ids": [
+              "s-appeler-verb"
+            ],
+            "gloss_ru": "зовут"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l7/d02.mp3"
+      },
+      {
+        "id": "a1-m2-l7-d03",
+        "translation_ru": "Очень приятно! Я Поль. Сегодня хорошая погода!",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Enchanté",
+            "lemma_ids": [
+              "enchanté-adj"
+            ],
+            "gloss_ru": "очень приятно"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "Moi",
+            "lemma_ids": [
+              "moi-pron"
+            ],
+            "gloss_ru": "а я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "c'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": "Paul",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t8",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t9",
+            "surface": "Il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d03-t10",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "participe passé",
+            "gloss_ru": "сделал"
+          },
+          {
+            "token_id": "d03-t11",
+            "surface": "beau",
+            "lemma_ids": [
+              "beau-adj"
+            ],
+            "gloss_ru": "красивый"
+          },
+          {
+            "token_id": "d03-t12",
+            "surface": "aujourd'hui",
+            "lemma_ids": [
+              "aujourd-hui-adv"
+            ],
+            "gloss_ru": "сегодня"
+          },
+          {
+            "token_id": "d03-t13",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d03-u1",
+            "type": "expression",
+            "token_ids": [
+              "d03-t9",
+              "d03-t10",
+              "d03-t11"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "faire-verb",
+              "beau-adj"
+            ],
+            "gloss_ru": "хорошая погода"
+          },
+          {
+            "unit_id": "d03-u2",
+            "type": "expression",
+            "token_ids": [
+              "d03-t5",
+              "d03-t6"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "Moi, c'est Paul: разговорный способ представиться.",
+        "audio": "audio/dialogues/a1-m2-l7/d03.mp3"
+      },
+      {
+        "id": "a1-m2-l7-d04",
+        "translation_ru": "Да, прекрасная! Вы давно здесь живёте?",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Oui",
+            "lemma_ids": [
+              "oui-adv"
+            ],
+            "gloss_ru": "да",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "très",
+            "lemma_ids": [
+              "très-adv"
+            ],
+            "gloss_ru": "очень"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "beau",
+            "lemma_ids": [
+              "beau-adj"
+            ],
+            "gloss_ru": "красивый"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "vivez",
+            "lemma_ids": [
+              "vivre-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "живёте"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "ici",
+            "lemma_ids": [
+              "ici-adv"
+            ],
+            "gloss_ru": "здесь"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "уже"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "longtemps",
+            "lemma_ids": [
+              "longtemps-adv"
+            ],
+            "gloss_ru": "долго"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l7/d04.mp3"
+      },
+      {
+        "id": "a1-m2-l7-d05",
+        "translation_ru": "Двадцать лет. А вы откуда?",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Depuis",
+            "lemma_ids": [
+              "depuis-prep"
+            ],
+            "gloss_ru": "уже"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "vingt",
+            "lemma_ids": [
+              "vingt-num"
+            ],
+            "gloss_ru": "двадцать"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "лет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "venez",
+            "lemma_ids": [
+              "venir-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "приехали (откуда)"
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t11",
+            "surface": "où",
+            "lemma_ids": [
+              "où-adv"
+            ],
+            "gloss_ru": "откуда"
+          },
+          {
+            "token_id": "d05-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l7/d05.mp3"
+      },
+      {
+        "id": "a1-m2-l7-d06",
+        "translation_ru": "Из Харькова, из Украины. У меня дочка и сын.",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "De",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": "Kharkiv",
+            "lemma_ids": [],
+            "gloss_ru": "Харьков",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "Ukraine",
+            "lemma_ids": [],
+            "gloss_ru": "Украина",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "J'",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "ai",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "имею"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дочь"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": "garçon",
+            "lemma_ids": [
+              "garçon-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сын",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l7/d06.mp3"
+      },
+      {
+        "id": "a1-m2-l7-d07",
+        "translation_ru": "Сколько им лет?",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Ils",
+            "lemma_ids": [
+              "ils-pron"
+            ],
+            "gloss_ru": "они"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "ont",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "имеют"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "quel",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какой"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "âge",
+            "lemma_ids": [
+              "âge-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "возраст"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l7/d07.mp3"
+      },
+      {
+        "id": "a1-m2-l7-d08",
+        "translation_ru": "Дочке десять, а сыну шесть.",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Ma",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "моя",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": "fille",
+            "lemma_ids": [
+              "fille-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "дочь"
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "dix",
+            "lemma_ids": [
+              "dix-num"
+            ],
+            "gloss_ru": "десять"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "mon",
+            "lemma_ids": [
+              "mon-det"
+            ],
+            "gloss_ru": "мой"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "garçon",
+            "lemma_ids": [
+              "garçon-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сын"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "six",
+            "lemma_ids": [
+              "six-num"
+            ],
+            "gloss_ru": "шесть"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "ans",
+            "lemma_ids": [
+              "an-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "годы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t3",
+              "d08-t4",
+              "d08-t5"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "dix-num",
+              "an-noun"
+            ],
+            "gloss_ru": "(возраст) десять лет"
+          },
+          {
+            "unit_id": "d08-u2",
+            "type": "expression",
+            "token_ids": [
+              "d08-t9",
+              "d08-t10",
+              "d08-t11"
+            ],
+            "lemma_ids": [
+              "avoir-verb",
+              "six-num",
+              "an-noun"
+            ],
+            "gloss_ru": "(возраст) шесть лет"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l7/d08.mp3"
+      },
+      {
+        "id": "a1-m2-l7-d09",
+        "translation_ru": "Это приятный район. Хорошего дня и до скорого!",
+        "speaker": "Поль",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "quartier",
+            "lemma_ids": [
+              "quartier-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "район"
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "sympathique",
+            "lemma_ids": [
+              "sympathique-adj"
+            ],
+            "gloss_ru": "симпатичный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "Bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "journée",
+            "lemma_ids": [
+              "journée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "день"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d09-t11",
+            "surface": "bientôt",
+            "lemma_ids": [
+              "bientôt-adv"
+            ],
+            "gloss_ru": "скоро"
+          },
+          {
+            "token_id": "d09-t12",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d09-u1",
+            "type": "expression",
+            "token_ids": [
+              "d09-t1",
+              "d09-t2"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m2-l7/d09.mp3"
+      },
+      {
+        "id": "a1-m2-l7-d10",
+        "translation_ru": "Спасибо, и вам!",
+        "speaker": "Галина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d10-t1",
+            "surface": "Merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d10-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d10-t3",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d10-t4",
+            "surface": "aussi",
+            "lemma_ids": [
+              "aussi-adv"
+            ],
+            "gloss_ru": "тоже"
+          },
+          {
+            "token_id": "d10-t5",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m2-l7/d10.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m2-l7-q001",
+      "a1-m2-l7-q002",
+      "a1-m2-l7-q003",
+      "a1-m2-l7-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m2-l7-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Кто такой Поль?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Сосед"
+        },
+        {
+          "id": "b",
+          "text": "Учитель"
+        },
+        {
+          "id": "c",
+          "text": "Муж Галины"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Vous êtes la nouvelle voisine ? »"
+    },
+    {
+      "id": "a1-m2-l7-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько лет Поль живёт в этом районе?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Двадцать"
+        },
+        {
+          "id": "b",
+          "text": "Десять"
+        },
+        {
+          "id": "c",
+          "text": "Два"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Depuis vingt ans. »"
+    },
+    {
+      "id": "a1-m2-l7-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько детей у Галины?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Двое"
+        },
+        {
+          "id": "b",
+          "text": "Один"
+        },
+        {
+          "id": "c",
+          "text": "Трое"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Une fille et un garçon. »"
+    },
+    {
+      "id": "a1-m2-l7-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Дочке Галины шесть лет.",
+      "answer": false,
+      "explanation_ru": "« Ma fille a dix ans. »"
+    },
+    {
+      "id": "a1-m2-l7-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "J'habite ici ___ trois ans.",
+      "options": [
+        {
+          "id": "a",
+          "text": "depuis"
+        },
+        {
+          "id": "b",
+          "text": "pendant"
+        },
+        {
+          "id": "c",
+          "text": "dans"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Началось раньше и продолжается: depuis."
+    },
+    {
+      "id": "a1-m2-l7-q012",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините вопрос с ответом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Vous venez d'où ?",
+          "right": "De Lviv."
+        },
+        {
+          "id": "p2",
+          "left": "Vous avez des enfants ?",
+          "right": "Oui, un garçon."
+        },
+        {
+          "id": "p3",
+          "left": "Ils ont quel âge ?",
+          "right": "Six ans."
+        },
+        {
+          "id": "p4",
+          "left": "Vous vivez ici depuis longtemps ?",
+          "right": "Depuis dix ans."
+        }
+      ],
+      "explanation_ru": "Этих вопросов достаточно для первой беседы."
+    },
+    {
+      "id": "a1-m2-l7-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ à Nantes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vivons"
+        },
+        {
+          "id": "b",
+          "text": "vivez"
+        },
+        {
+          "id": "c",
+          "text": "vit"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Nous vivons."
+    },
+    {
+      "id": "a1-m2-l7-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Что ответить на « Bonne journée ! »?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Merci, vous aussi !"
+        },
+        {
+          "id": "b",
+          "text": "Oui, ça va."
+        },
+        {
+          "id": "c",
+          "text": "De rien, merci."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vous aussi: и вам."
+    },
+    {
+      "id": "a1-m2-l7-q015",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Elle est {1} et elle {2} deux enfants.",
+      "text_ru": "Она замужем, у неё двое детей.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "mariée"
+        },
+        {
+          "id": "b",
+          "text": "a"
+        },
+        {
+          "id": "c",
+          "text": "marié"
+        },
+        {
+          "id": "d",
+          "text": "est"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Mariée: женский род. Дети: avoir."
+    },
+    {
+      "id": "a1-m2-l7-q016",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Женщина не замужем. Она…",
+      "options": [
+        {
+          "id": "a",
+          "text": "célibataire"
+        },
+        {
+          "id": "b",
+          "text": "mariée"
+        },
+        {
+          "id": "c",
+          "text": "enchantée"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Célibataire одинаково для мужчины и женщины."
+    },
+    {
+      "id": "a1-m2-l7-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Vous {1} ici {2} longtemps ?",
+      "text_ru": "Вы давно здесь живёте?",
+      "bank": [
+        {
+          "id": "a",
+          "text": "vivez"
+        },
+        {
+          "id": "b",
+          "text": "depuis"
+        },
+        {
+          "id": "c",
+          "text": "vivent"
+        },
+        {
+          "id": "d",
+          "text": "de"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Vous vivez."
+    },
+    {
+      "id": "a1-m2-l7-q018",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le voisin",
+          "right": "сосед"
+        },
+        {
+          "id": "p2",
+          "left": "le quartier",
+          "right": "район"
+        },
+        {
+          "id": "p3",
+          "left": "la cuisine",
+          "right": "кухня"
+        },
+        {
+          "id": "p4",
+          "left": "le temps",
+          "right": "погода"
+        }
+      ],
+      "explanation_ru": "Temps это и «время», и «погода»."
+    },
+    {
+      "id": "a1-m2-l7-q019",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Enchantée ! » говорит женщина.",
+      "answer": true,
+      "explanation_ru": "Мужчина пишет enchanté. Звучит одинаково."
+    },
+    {
+      "id": "a1-m2-l7-q020",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как сказать «Сегодня хорошая погода»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il fait beau aujourd'hui."
+        },
+        {
+          "id": "b",
+          "text": "Il est beau aujourd'hui."
+        },
+        {
+          "id": "c",
+          "text": "C'est bien aujourd'hui."
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "О погоде: il fait."
+    },
+    {
+      "id": "a1-m2-l7-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Elle travaille ici depuis dix ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ans"
+        },
+        {
+          "id": "b",
+          "text": "an"
+        },
+        {
+          "id": "c",
+          "text": "année"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Десять лет: dix ans."
+    },
+    {
+      "id": "a1-m2-l7-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils ___ dans une maison.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vivent"
+        },
+        {
+          "id": "b",
+          "text": "vit"
+        },
+        {
+          "id": "c",
+          "text": "vivons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils vivent."
+    },
+    {
+      "id": "a1-m2-l7-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "___ journée !",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bonne"
+        },
+        {
+          "id": "b",
+          "text": "Bon"
+        },
+        {
+          "id": "c",
+          "text": "Beau"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Journée женского рода: bonne."
+    },
+    {
+      "id": "a1-m2-l7-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как прощаются, если скоро увидятся?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À bientôt !"
+        },
+        {
+          "id": "b",
+          "text": "Enchanté !"
+        },
+        {
+          "id": "c",
+          "text": "Bonsoir !"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "À bientôt: до скорого."
+    },
+    {
+      "id": "a1-m2-l7-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Moi, ___ Paul.",
+      "options": [
+        {
+          "id": "a",
+          "text": "c'est"
+        },
+        {
+          "id": "b",
+          "text": "est"
+        },
+        {
+          "id": "c",
+          "text": "suis"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Moi, c'est Paul."
+    },
+    {
+      "id": "a1-m2-l7-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je suis ici ___ lundi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "depuis"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "pendant"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "С понедельника: depuis lundi."
+    },
+    {
+      "id": "a1-m2-l7-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Ma {1} s'appelle Sophie. Elle a deux {2}.",
+      "text_ru": "Мою соседку зовут Софи. У неё двое детей.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "voisine"
+        },
+        {
+          "id": "b",
+          "text": "enfants"
+        },
+        {
+          "id": "c",
+          "text": "voisin"
+        },
+        {
+          "id": "d",
+          "text": "enfant"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Voisin, voisine."
+    },
+    {
+      "id": "a1-m2-l7-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Il {1} à Lyon et il {2} la musique.",
+      "text_ru": "Он живёт в Лионе и любит музыку.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "vit"
+        },
+        {
+          "id": "b",
+          "text": "aime"
+        },
+        {
+          "id": "c",
+          "text": "vis"
+        },
+        {
+          "id": "d",
+          "text": "aimes"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Il vit, il aime."
+    },
+    {
+      "id": "a1-m2-l7-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините местоимение с формой vivre.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "je",
+          "right": "vis"
+        },
+        {
+          "id": "p2",
+          "left": "il",
+          "right": "vit"
+        },
+        {
+          "id": "p3",
+          "left": "nous",
+          "right": "vivons"
+        },
+        {
+          "id": "p4",
+          "left": "vous",
+          "right": "vivez"
+        },
+        {
+          "id": "p5",
+          "left": "ils",
+          "right": "vivent"
+        }
+      ],
+      "explanation_ru": "Корень viv- во множественном числе."
+    },
+    {
+      "id": "a1-m2-l7-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "После depuis с длящимся действием ставят настоящее время.",
+      "answer": true,
+      "explanation_ru": "J'habite ici depuis deux ans."
+    },
+    {
+      "id": "a1-m2-l7-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "« Vous venez d'où ? » значит «Куда вы идёте?»",
+      "answer": false,
+      "explanation_ru": "«Откуда вы?» Куда идёте: vous allez où ?"
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m2-l7-q011",
+      "a1-m2-l7-q012",
+      "a1-m2-l7-q013",
+      "a1-m2-l7-q014",
+      "a1-m2-l7-q015",
+      "a1-m2-l7-q016",
+      "a1-m2-l7-q017",
+      "a1-m2-l7-q018",
+      "a1-m2-l7-q019",
+      "a1-m2-l7-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m2-l7-q031",
+          "a1-m2-l7-q032",
+          "a1-m2-l7-q033",
+          "a1-m2-l7-q034",
+          "a1-m2-l7-q035",
+          "a1-m2-l7-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l7-q037",
+          "a1-m2-l7-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l7-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m2-l7-q040",
+          "a1-m2-l7-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

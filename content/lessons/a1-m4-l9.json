@@ -1,0 +1,2110 @@
+{
+  "schema_version": 1,
+  "id": "a1-m4-l9",
+  "title_ru": "Остановка 2: французский стол",
+  "title_fr": "Halte 2 : à table en France",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m4-l9-s01",
+        "translation_ru": "Французский завтрак лёгкий: хлеб, масло, кофе.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "petit",
+            "lemma_ids": [
+              "petit-adj"
+            ],
+            "gloss_ru": "маленький"
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": "déjeuner",
+            "lemma_ids": [
+              "déjeuner-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "обед"
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "français",
+            "lemma_ids": [
+              "français-adj"
+            ],
+            "gloss_ru": "французский"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "léger",
+            "lemma_ids": [
+              "léger-adj"
+            ],
+            "gloss_ru": "лёгкий (по весу)"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "pain",
+            "lemma_ids": [
+              "pain-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "хлеб",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "du",
+            "lemma_ids": [
+              "de-prep",
+              "le-det"
+            ],
+            "gloss_ru": "(немного)",
+            "note_ru": "Частичный артикль: какое-то количество."
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "beurre",
+            "lemma_ids": [
+              "beurre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "масло сливочное",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s01-t15",
+            "surface": "café",
+            "lemma_ids": [
+              "café-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кофе",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t16",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t2",
+              "s01-t3"
+            ],
+            "lemma_ids": [
+              "petit-adj",
+              "déjeuner-noun"
+            ],
+            "gloss_ru": "завтрак"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l9/s01.mp3"
+      },
+      {
+        "id": "a1-m4-l9-s02",
+        "translation_ru": "Обедают между двенадцатью и двумя.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "déjeune",
+            "lemma_ids": [],
+            "gloss_ru": "обедают"
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": "entre",
+            "lemma_ids": [
+              "entre-prep"
+            ],
+            "gloss_ru": "между"
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "midi",
+            "lemma_ids": [
+              "midi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "полдень"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Многие рестораны после двух уже не кормят до самого вечера.",
+        "audio": "audio/dialogues/a1-m4-l9/s02.mp3"
+      },
+      {
+        "id": "a1-m4-l9-s03",
+        "translation_ru": "Вечером ужинают около восьми.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "dîne",
+            "lemma_ids": [
+              "dîner-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "ужинает"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "vers",
+            "lemma_ids": [
+              "vers-prep"
+            ],
+            "gloss_ru": "около"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "huit",
+            "lemma_ids": [
+              "huit-num"
+            ],
+            "gloss_ru": "восемь"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l9/s03.mp3"
+      },
+      {
+        "id": "a1-m4-l9-s04",
+        "translation_ru": "В ресторане хлеб и графин воды бесплатные.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "Au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "restaurant",
+            "lemma_ids": [
+              "restaurant-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "ресторан",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "pain",
+            "lemma_ids": [
+              "pain-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "хлеб"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": "carafe",
+            "lemma_ids": [
+              "carafe-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "графин"
+          },
+          {
+            "token_id": "s04-t9",
+            "surface": "d'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t10",
+            "surface": "eau",
+            "lemma_ids": [
+              "eau-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вода"
+          },
+          {
+            "token_id": "s04-t11",
+            "surface": "sont",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, ils",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s04-t12",
+            "surface": "gratuits",
+            "lemma_ids": [
+              "gratuit-adj"
+            ],
+            "form_ru": "множественное число",
+            "gloss_ru": "бесплатные",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Попросите une carafe d'eau, и вам принесут обычную воду из-под крана.",
+        "audio": "audio/dialogues/a1-m4-l9/s04.mp3"
+      },
+      {
+        "id": "a1-m4-l9-s05",
+        "translation_ru": "Чаевые не обязательны.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "pourboire",
+            "lemma_ids": [
+              "pourboire-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "чаевые"
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": "n'",
+            "lemma_ids": [
+              "ne-particle"
+            ],
+            "gloss_ru": "не",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "является"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "pas",
+            "lemma_ids": [
+              "pas-particle"
+            ],
+            "gloss_ru": "не"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "obligatoire",
+            "lemma_ids": [
+              "obligatoire-adj"
+            ],
+            "gloss_ru": "обязательный",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "negation",
+            "token_ids": [
+              "s05-t3",
+              "s05-t4",
+              "s05-t5"
+            ],
+            "lemma_ids": [
+              "ne-particle",
+              "être-verb",
+              "pas-particle"
+            ],
+            "gloss_ru": "не является"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l9/s05.mp3"
+      },
+      {
+        "id": "a1-m4-l9-s06",
+        "translation_ru": "В каждом регионе свой сыр и своё блюдо.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Chaque",
+            "lemma_ids": [
+              "chaque-det"
+            ],
+            "gloss_ru": "каждый"
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": "région",
+            "lemma_ids": [
+              "région-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "регион"
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "fromage",
+            "lemma_ids": [
+              "fromage-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "сыр"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": "son",
+            "lemma_ids": [
+              "son-det"
+            ],
+            "gloss_ru": "его, её"
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "plat",
+            "lemma_ids": [
+              "plat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "блюдо",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l9/s06.mp3"
+      },
+      {
+        "id": "a1-m4-l9-s07",
+        "translation_ru": "А вы больше любите круассаны или хлеб?",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "préférez",
+            "lemma_ids": [
+              "préférer-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "предпочитаете"
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "croissants",
+            "lemma_ids": [
+              "croissant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "круассаны"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "ou",
+            "lemma_ids": [
+              "ou-conj"
+            ],
+            "gloss_ru": "или"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "pain",
+            "lemma_ids": [
+              "pain-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "хлеб"
+          },
+          {
+            "token_id": "s07-t11",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l9/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "goût-noun",
+        "example_fr": "Dans ma famille, tout le monde a ses goûts.",
+        "example_ru": "В моей семье у каждого свои вкусы.",
+        "example_audio": "audio/dialogues/a1-m4-l9/ex-gout-noun.mp3"
+      },
+      {
+        "lemma_id": "repas-noun",
+        "example_fr": "Et les comprimés, avant ou après le repas ?",
+        "example_ru": "А таблетки до или после еды?",
+        "example_audio": "audio/dialogues/a1-m4-l9/ex-repas-noun.mp3"
+      },
+      {
+        "lemma_id": "midi-noun",
+        "example_fr": "On déjeune entre midi et deux heures.",
+        "example_ru": "Обедают между двенадцатью и двумя.",
+        "example_audio": "audio/dialogues/a1-m4-l9/ex-midi-noun.mp3"
+      },
+      {
+        "lemma_id": "déjeuner-noun",
+        "example_fr": "Le petit déjeuner français est léger : du pain, du beurre, un café.",
+        "example_ru": "Французский завтрак лёгкий: хлеб, масло, кофе.",
+        "example_audio": "audio/dialogues/a1-m4-l9/ex-dejeuner-noun.mp3"
+      },
+      {
+        "lemma_id": "dîner-noun",
+        "example_fr": "Pour le dîner, je fais du riz avec des légumes.",
+        "example_ru": "На ужин я готовлю рис с овощами.",
+        "example_audio": "audio/dialogues/a1-m4-l9/ex-diner-noun.mp3"
+      },
+      {
+        "lemma_id": "fromage-noun",
+        "example_fr": "Chaque région a son fromage et son plat.",
+        "example_ru": "В каждом регионе свой сыр и своё блюдо.",
+        "example_audio": "audio/dialogues/a1-m4-l9/ex-fromage-noun.mp3"
+      },
+      {
+        "lemma_id": "croissant-noun",
+        "example_fr": "Et vous, vous préférez les croissants ou le pain ?",
+        "example_ru": "А вы больше любите круассаны или хлеб?",
+        "example_audio": "audio/dialogues/a1-m4-l9/ex-croissant-noun.mp3"
+      },
+      {
+        "lemma_id": "chocolat-noun",
+        "example_fr": "Deux croissants et un pain au chocolat, s'il vous plaît.",
+        "example_ru": "Два круассана и булочку с шоколадом, пожалуйста.",
+        "example_audio": "audio/dialogues/a1-m4-l9/ex-chocolat-noun.mp3"
+      },
+      {
+        "lemma_id": "pain-noun",
+        "example_fr": "Et vous, vous préférez les croissants ou le pain ?",
+        "example_ru": "А вы больше любите круассаны или хлеб?",
+        "example_audio": "audio/dialogues/a1-m4-l9/ex-pain-noun.mp3"
+      },
+      {
+        "lemma_id": "boulangerie-noun",
+        "example_fr": "Il y a une boulangerie ?",
+        "example_ru": "А булочная есть?",
+        "example_audio": "audio/dialogues/a1-m4-l9/ex-boulangerie-noun.mp3"
+      },
+      {
+        "lemma_id": "gratuit-adj",
+        "example_fr": "Au restaurant, le pain et la carafe d'eau sont gratuits.",
+        "example_ru": "В ресторане хлеб и графин воды бесплатные.",
+        "example_audio": "audio/dialogues/a1-m4-l9/ex-gratuit-adj.mp3"
+      },
+      {
+        "lemma_id": "pourboire-noun",
+        "example_fr": "Le pourboire n'est pas obligatoire.",
+        "example_ru": "Чаевые не обязательны.",
+        "example_audio": "audio/dialogues/a1-m4-l9/ex-pourboire-noun.mp3"
+      },
+      {
+        "lemma_id": "heure-noun",
+        "example_fr": "On déjeune entre midi et deux heures.",
+        "example_ru": "Обедают между двенадцатью и двумя.",
+        "example_audio": "audio/dialogues/a1-m4-l9/ex-heure-noun.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m4-l9-g01",
+        "title_ru": "U и ou: два разных звука",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "u",
+                "[y]",
+                "tu, une, sucre, jus"
+              ],
+              [
+                "ou",
+                "[u]",
+                "vous, soupe, goût, poulet"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text_ru": "Чтобы получить [y], скажите «и» и, не двигая языком, округлите губы как для «у»."
+          },
+          {
+            "type": "note",
+            "text_ru": "Разница меняет смысл: dessus [dəsy] «сверху», dessous [dəsu] «снизу»."
+          }
+        ]
+      },
+      {
+        "id": "a1-m4-l9-g02",
+        "title_ru": "É и è",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "é, -er, -ez, et",
+                "[e], губы в улыбке",
+                "café, manger, mangez"
+              ],
+              [
+                "è, ê, ai, -et",
+                "[ɛ], рот шире",
+                "père, fête, lait, poulet"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m4-l9-g03",
+        "title_ru": "Одинаково звучит, по-разному пишется",
+        "blocks": [
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "mangé, manger, mangez",
+                "ru": "[mɑ̃ʒe]"
+              },
+              {
+                "fr": "vin, vingt",
+                "ru": "[vɛ̃]"
+              },
+              {
+                "fr": "mère, mer",
+                "ru": "[mɛʁ]"
+              },
+              {
+                "fr": "cent, sans",
+                "ru": "[sɑ̃]"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m4-l9-g04",
+        "title_ru": "Начинка: à + le, la, les",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "au",
+                "м. р.",
+                "une tarte au citron"
+              ],
+              [
+                "à la",
+                "ж. р.",
+                "une glace à la vanille"
+              ],
+              [
+                "à l'",
+                "гласная",
+                "une soupe à l'oignon"
+              ],
+              [
+                "aux",
+                "мн. ч.",
+                "une tarte aux pommes"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Остановка 2: в пекарне утром",
+    "lines": [
+      {
+        "id": "a1-m4-l9-d01",
+        "translation_ru": "Здравствуйте, мадам! Что желаете?",
+        "speaker": "Пекарь",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте",
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "Vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "désirez",
+            "lemma_ids": [
+              "désirer-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "желаете"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l9/d01.mp3"
+      },
+      {
+        "id": "a1-m4-l9-d02",
+        "translation_ru": "Здравствуйте! Два круассана и булочку с шоколадом, пожалуйста.",
+        "speaker": "Ирина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Bonjour",
+            "lemma_ids": [
+              "bonjour-intj"
+            ],
+            "gloss_ru": "здравствуйте"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "Deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "croissants",
+            "lemma_ids": [
+              "croissant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "круассаны"
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "pain",
+            "lemma_ids": [
+              "pain-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "хлеб"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "chocolat",
+            "lemma_ids": [
+              "chocolat-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "шоколад",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t10",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t11",
+            "surface": "s'",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t12",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "d02-t13",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вам, вас"
+          },
+          {
+            "token_id": "d02-t14",
+            "surface": "plaît",
+            "lemma_ids": [
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "угодно",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t7",
+              "d02-t8",
+              "d02-t9"
+            ],
+            "lemma_ids": [
+              "pain-noun",
+              "à-prep",
+              "le-det",
+              "chocolat-noun"
+            ],
+            "gloss_ru": "булочка с шоколадом"
+          },
+          {
+            "unit_id": "d02-u2",
+            "type": "expression",
+            "token_ids": [
+              "d02-t11",
+              "d02-t12",
+              "d02-t13",
+              "d02-t14"
+            ],
+            "lemma_ids": [
+              "se-pron",
+              "il-pron",
+              "vous-pron",
+              "s-il-vous-plaît-intj"
+            ],
+            "gloss_ru": "пожалуйста"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l9/d02.mp3"
+      },
+      {
+        "id": "a1-m4-l9-d03",
+        "translation_ru": "Что-нибудь ещё?",
+        "speaker": "Пекарь",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l9/d03.mp3"
+      },
+      {
+        "id": "a1-m4-l9-d04",
+        "translation_ru": "Лимонный тарт. Он на сколько человек?",
+        "speaker": "Ирина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "tarte",
+            "lemma_ids": [
+              "tarte-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пирог"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "с",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "citron",
+            "lemma_ids": [
+              "citron-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "лимон",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d04-t6",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d04-t7",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d04-t8",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d04-t9",
+            "surface": "combien",
+            "lemma_ids": [
+              "combien-adv"
+            ],
+            "gloss_ru": "сколько"
+          },
+          {
+            "token_id": "d04-t10",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "d04-t11",
+            "surface": "personnes",
+            "lemma_ids": [
+              "personne-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "люди"
+          },
+          {
+            "token_id": "d04-t12",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d04-u1",
+            "type": "expression",
+            "token_ids": [
+              "d04-t6",
+              "d04-t7"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "note_ru": "Начинку называют с à: au citron, aux pommes, au chocolat.",
+        "audio": "audio/dialogues/a1-m4-l9/d04.mp3"
+      },
+      {
+        "id": "a1-m4-l9-d05",
+        "translation_ru": "На четверых, мадам.",
+        "speaker": "Пекарь",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "quatre",
+            "lemma_ids": [
+              "quatre-num"
+            ],
+            "gloss_ru": "четыре"
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": "personnes",
+            "lemma_ids": [
+              "personne-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "люди",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "madame",
+            "lemma_ids": [
+              "madame-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "мадам",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l9/d05.mp3"
+      },
+      {
+        "id": "a1-m4-l9-d06",
+        "translation_ru": "Отлично. Сколько с меня?",
+        "speaker": "Ирина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Parfait",
+            "lemma_ids": [
+              "parfait-adj"
+            ],
+            "gloss_ru": "прекрасный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "Ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "fait",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "будет"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "combien",
+            "lemma_ids": [
+              "combien-adv"
+            ],
+            "gloss_ru": "сколько"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d06-u1",
+            "type": "expression",
+            "token_ids": [
+              "d06-t3",
+              "d06-t4"
+            ],
+            "lemma_ids": [
+              "ça-pron",
+              "faire-verb"
+            ],
+            "gloss_ru": "это будет"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l9/d06.mp3"
+      },
+      {
+        "id": "a1-m4-l9-d07",
+        "translation_ru": "Шестнадцать евро двадцать.",
+        "speaker": "Пекарь",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Seize",
+            "lemma_ids": [
+              "seize-num"
+            ],
+            "gloss_ru": "шестнадцать"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "euros",
+            "lemma_ids": [
+              "euro-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "евро"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "vingt",
+            "lemma_ids": [
+              "vingt-num"
+            ],
+            "gloss_ru": "двадцать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m4-l9/d07.mp3"
+      },
+      {
+        "id": "a1-m4-l9-d08",
+        "translation_ru": "Вот. Спасибо, до свидания!",
+        "speaker": "Ирина",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Voilà",
+            "lemma_ids": [
+              "voilà-prep"
+            ],
+            "gloss_ru": "вот",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "Merci",
+            "lemma_ids": [
+              "merci-intj"
+            ],
+            "gloss_ru": "спасибо",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "au",
+            "lemma_ids": [],
+            "gloss_ru": "до"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "revoir",
+            "lemma_ids": [],
+            "gloss_ru": "свидания"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "expression",
+            "token_ids": [
+              "d08-t5",
+              "d08-t6"
+            ],
+            "lemma_ids": [],
+            "gloss_ru": "до свидания"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m4-l9/d08.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m4-l9-q001",
+      "a1-m4-l9-q002",
+      "a1-m4-l9-q003",
+      "a1-m4-l9-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m4-l9-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько круассанов берёт Ирина?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Два"
+        },
+        {
+          "id": "b",
+          "text": "Один"
+        },
+        {
+          "id": "c",
+          "text": "Четыре"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Deux croissants. »"
+    },
+    {
+      "id": "a1-m4-l9-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "С чем тарт?",
+      "options": [
+        {
+          "id": "a",
+          "text": "С лимоном"
+        },
+        {
+          "id": "b",
+          "text": "С яблоками"
+        },
+        {
+          "id": "c",
+          "text": "С шоколадом"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Une tarte au citron. »"
+    },
+    {
+      "id": "a1-m4-l9-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "На сколько человек тарт?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На четверых"
+        },
+        {
+          "id": "b",
+          "text": "На двоих"
+        },
+        {
+          "id": "c",
+          "text": "На шестерых"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Pour quatre personnes. »"
+    },
+    {
+      "id": "a1-m4-l9-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Покупка стоит 16,20 €.",
+      "answer": true,
+      "explanation_ru": "« Seize euros vingt. »"
+    },
+    {
+      "id": "a1-m4-l9-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "В каком слове звук [y]?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sucre"
+        },
+        {
+          "id": "b",
+          "text": "soupe"
+        },
+        {
+          "id": "c",
+          "text": "goût"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "U читается [y], ou читается [u]."
+    },
+    {
+      "id": "a1-m4-l9-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "В каком слове звук [u]?",
+      "options": [
+        {
+          "id": "a",
+          "text": "poulet"
+        },
+        {
+          "id": "b",
+          "text": "jus"
+        },
+        {
+          "id": "c",
+          "text": "tu"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ou: [u]."
+    },
+    {
+      "id": "a1-m4-l9-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "В каком слове есть открытый звук [ɛ]?",
+      "options": [
+        {
+          "id": "a",
+          "text": "lait"
+        },
+        {
+          "id": "b",
+          "text": "café"
+        },
+        {
+          "id": "c",
+          "text": "manger"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ai на конце: [ɛ]."
+    },
+    {
+      "id": "a1-m4-l9-q014",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Une tarte ___ pommes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aux"
+        },
+        {
+          "id": "b",
+          "text": "à"
+        },
+        {
+          "id": "c",
+          "text": "des"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "À + les = aux."
+    },
+    {
+      "id": "a1-m4-l9-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Une glace ___ vanille.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à la"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "de la"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Vanille женского рода."
+    },
+    {
+      "id": "a1-m4-l9-q016",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините пары, которые звучат одинаково.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "vin",
+          "right": "vingt"
+        },
+        {
+          "id": "p2",
+          "left": "mère",
+          "right": "mer"
+        },
+        {
+          "id": "p3",
+          "left": "cent",
+          "right": "sans"
+        },
+        {
+          "id": "p4",
+          "left": "manger",
+          "right": "mangé"
+        }
+      ],
+      "explanation_ru": "Различить их помогает только смысл."
+    },
+    {
+      "id": "a1-m4-l9-q017",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "On déjeune à {1} et on dîne à huit {2}.",
+      "text_ru": "Обедают в полдень, а ужинают в восемь.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "midi"
+        },
+        {
+          "id": "b",
+          "text": "heures"
+        },
+        {
+          "id": "c",
+          "text": "minuit"
+        },
+        {
+          "id": "d",
+          "text": "heure"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Восемь часов: huit heures."
+    },
+    {
+      "id": "a1-m4-l9-q018",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "В ресторане во Франции за хлеб берут отдельную плату.",
+      "answer": false,
+      "explanation_ru": "Хлеб и графин воды бесплатные."
+    },
+    {
+      "id": "a1-m4-l9-q019",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "le repas",
+          "right": "приём пищи"
+        },
+        {
+          "id": "p2",
+          "left": "le déjeuner",
+          "right": "обед"
+        },
+        {
+          "id": "p3",
+          "left": "le dîner",
+          "right": "ужин"
+        },
+        {
+          "id": "p4",
+          "left": "le goût",
+          "right": "вкус"
+        },
+        {
+          "id": "p5",
+          "left": "le pourboire",
+          "right": "чаевые"
+        }
+      ],
+      "explanation_ru": "Pourboire буквально «чтобы выпить»."
+    },
+    {
+      "id": "a1-m4-l9-q020",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} du pain et je bois {2} jus.",
+      "text_ru": "Я ем хлеб и пью сок.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "mange"
+        },
+        {
+          "id": "b",
+          "text": "du"
+        },
+        {
+          "id": "c",
+          "text": "manges"
+        },
+        {
+          "id": "d",
+          "text": "de"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Повторяем частичный артикль."
+    },
+    {
+      "id": "a1-m4-l9-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как попросить бесплатную воду?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une carafe d'eau"
+        },
+        {
+          "id": "b",
+          "text": "une bouteille d'eau"
+        },
+        {
+          "id": "c",
+          "text": "un verre à eau"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Бутылка платная."
+    },
+    {
+      "id": "a1-m4-l9-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "В каком слове буква é?",
+      "options": [
+        {
+          "id": "a",
+          "text": "café"
+        },
+        {
+          "id": "b",
+          "text": "pere"
+        },
+        {
+          "id": "c",
+          "text": "fete"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Café; остальные пишутся père, fête."
+    },
+    {
+      "id": "a1-m4-l9-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Un pain ___ chocolat.",
+      "options": [
+        {
+          "id": "a",
+          "text": "au"
+        },
+        {
+          "id": "b",
+          "text": "à la"
+        },
+        {
+          "id": "c",
+          "text": "de"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Chocolat мужского рода: au."
+    },
+    {
+      "id": "a1-m4-l9-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Je voudrais un kilo ___ pommes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de"
+        },
+        {
+          "id": "b",
+          "text": "des"
+        },
+        {
+          "id": "c",
+          "text": "les"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "После количества de."
+    },
+    {
+      "id": "a1-m4-l9-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Когда во Франции обычно обедают?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Между 12 и 14"
+        },
+        {
+          "id": "b",
+          "text": "Между 15 и 17"
+        },
+        {
+          "id": "c",
+          "text": "В 11 утра"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Entre midi et deux heures. »"
+    },
+    {
+      "id": "a1-m4-l9-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как звучат слова mangez и manger?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Одинаково"
+        },
+        {
+          "id": "b",
+          "text": "По-разному"
+        },
+        {
+          "id": "c",
+          "text": "Mangez с z"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Оба [mɑ̃ʒe]."
+    },
+    {
+      "id": "a1-m4-l9-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Une soupe {1} oignon et une tarte {2} citron.",
+      "text_ru": "Луковый суп и лимонный тарт.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "à l'"
+        },
+        {
+          "id": "b",
+          "text": "au"
+        },
+        {
+          "id": "c",
+          "text": "à la"
+        },
+        {
+          "id": "d",
+          "text": "aux"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Oignon на гласную, citron м. р."
+    },
+    {
+      "id": "a1-m4-l9-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je n'ai plus de {1}, je prends {2} confiture.",
+      "text_ru": "У меня больше нет масла, беру варенье.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "beurre"
+        },
+        {
+          "id": "b",
+          "text": "de la"
+        },
+        {
+          "id": "c",
+          "text": "huile"
+        },
+        {
+          "id": "d",
+          "text": "du"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "После plus de без артикля."
+    },
+    {
+      "id": "a1-m4-l9-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините буквы со звуком.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "ou",
+          "right": "u"
+        },
+        {
+          "id": "p2",
+          "left": "u",
+          "right": "y"
+        },
+        {
+          "id": "p3",
+          "left": "é",
+          "right": "e"
+        },
+        {
+          "id": "p4",
+          "left": "è",
+          "right": "ɛ"
+        }
+      ],
+      "explanation_ru": "Тренируйте парами: tu и tout, café и lait."
+    },
+    {
+      "id": "a1-m4-l9-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Чаевые во французском ресторане обязательны.",
+      "answer": false,
+      "explanation_ru": "Le pourboire n'est pas obligatoire."
+    },
+    {
+      "id": "a1-m4-l9-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Слова vin и vingt звучат одинаково.",
+      "answer": true,
+      "explanation_ru": "Оба [vɛ̃]."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m4-l9-q011",
+      "a1-m4-l9-q012",
+      "a1-m4-l9-q013",
+      "a1-m4-l9-q014",
+      "a1-m4-l9-q015",
+      "a1-m4-l9-q016",
+      "a1-m4-l9-q017",
+      "a1-m4-l9-q018",
+      "a1-m4-l9-q019",
+      "a1-m4-l9-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m4-l9-q031",
+          "a1-m4-l9-q032",
+          "a1-m4-l9-q033",
+          "a1-m4-l9-q034",
+          "a1-m4-l9-q035",
+          "a1-m4-l9-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l9-q037",
+          "a1-m4-l9-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l9-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m4-l9-q040",
+          "a1-m4-l9-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}

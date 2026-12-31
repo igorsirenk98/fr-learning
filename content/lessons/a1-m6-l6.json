@@ -1,0 +1,2530 @@
+{
+  "schema_version": 1,
+  "id": "a1-m6-l6",
+  "title_ru": "Афиша на выходные",
+  "title_fr": "On sort ce week-end ?",
+  "intro": {
+    "sentences": [
+      {
+        "id": "a1-m6-l6-s01",
+        "translation_ru": "В эти выходные в городе есть на что посмотреть.",
+        "tokens": [
+          {
+            "token_id": "s01-t1",
+            "surface": "Ce",
+            "lemma_ids": [
+              "ce-det"
+            ],
+            "gloss_ru": "этот"
+          },
+          {
+            "token_id": "s01-t2",
+            "surface": "week-end",
+            "lemma_ids": [
+              "week-end-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "выходные",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s01-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s01-t5",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s01-t6",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s01-t7",
+            "surface": "beaucoup",
+            "lemma_ids": [
+              "beaucoup-adv"
+            ],
+            "gloss_ru": "много"
+          },
+          {
+            "token_id": "s01-t8",
+            "surface": "de",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от"
+          },
+          {
+            "token_id": "s01-t9",
+            "surface": "choses",
+            "lemma_ids": [
+              "chose-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "вещи"
+          },
+          {
+            "token_id": "s01-t10",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "(которые можно)"
+          },
+          {
+            "token_id": "s01-t11",
+            "surface": "voir",
+            "lemma_ids": [
+              "voir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "видеть"
+          },
+          {
+            "token_id": "s01-t12",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s01-t13",
+            "surface": "ville",
+            "lemma_ids": [
+              "ville-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "город",
+            "glue_next": true
+          },
+          {
+            "token_id": "s01-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s01-u1",
+            "type": "expression",
+            "token_ids": [
+              "s01-t7",
+              "s01-t8"
+            ],
+            "lemma_ids": [
+              "beaucoup-adv",
+              "de-prep"
+            ],
+            "gloss_ru": "много"
+          },
+          {
+            "unit_id": "s01-u2",
+            "type": "expression",
+            "token_ids": [
+              "s01-t12",
+              "s01-t13"
+            ],
+            "lemma_ids": [
+              "en-prep",
+              "ville-noun"
+            ],
+            "gloss_ru": "в городе"
+          },
+          {
+            "unit_id": "s01-u3",
+            "type": "expression",
+            "token_ids": [
+              "s01-t4",
+              "s01-t5",
+              "s01-t6"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "Beaucoup de choses à voir: «много что посмотреть».",
+        "audio": "audio/dialogues/a1-m6-l6/s01.mp3"
+      },
+      {
+        "id": "a1-m6-l6-s02",
+        "translation_ru": "В субботу вечером украинская группа даст концерт в парке.",
+        "tokens": [
+          {
+            "token_id": "s02-t1",
+            "surface": "Samedi",
+            "lemma_ids": [
+              "samedi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суббота"
+          },
+          {
+            "token_id": "s02-t2",
+            "surface": "soir",
+            "lemma_ids": [
+              "soir-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вечер",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s02-t4",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t5",
+            "surface": "groupe",
+            "lemma_ids": [],
+            "gloss_ru": "группа"
+          },
+          {
+            "token_id": "s02-t6",
+            "surface": "ukrainien",
+            "lemma_ids": [
+              "ukrainien-adj"
+            ],
+            "gloss_ru": "украинский"
+          },
+          {
+            "token_id": "s02-t7",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "s02-t8",
+            "surface": "donner",
+            "lemma_ids": [
+              "donner-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "давать"
+          },
+          {
+            "token_id": "s02-t9",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s02-t10",
+            "surface": "concert",
+            "lemma_ids": [
+              "concert-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "концерт"
+          },
+          {
+            "token_id": "s02-t11",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s02-t12",
+            "surface": "parc",
+            "lemma_ids": [
+              "parc-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "парк",
+            "glue_next": true
+          },
+          {
+            "token_id": "s02-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s02-u1",
+            "type": "near_future",
+            "token_ids": [
+              "s02-t7",
+              "s02-t8"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "donner-verb"
+            ],
+            "gloss_ru": "даст"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l6/s02.mp3"
+      },
+      {
+        "id": "a1-m6-l6-s03",
+        "translation_ru": "Концерт начинается в восемь и длится два часа.",
+        "tokens": [
+          {
+            "token_id": "s03-t1",
+            "surface": "Le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s03-t2",
+            "surface": "concert",
+            "lemma_ids": [
+              "concert-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "концерт"
+          },
+          {
+            "token_id": "s03-t3",
+            "surface": "commence",
+            "lemma_ids": [
+              "commencer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "начинается"
+          },
+          {
+            "token_id": "s03-t4",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "s03-t5",
+            "surface": "vingt",
+            "lemma_ids": [
+              "vingt-num"
+            ],
+            "gloss_ru": "двадцать"
+          },
+          {
+            "token_id": "s03-t6",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "s03-t7",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s03-t8",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s03-t9",
+            "surface": "dure",
+            "lemma_ids": [
+              "durer-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "длится"
+          },
+          {
+            "token_id": "s03-t10",
+            "surface": "deux",
+            "lemma_ids": [
+              "deux-num"
+            ],
+            "gloss_ru": "два"
+          },
+          {
+            "token_id": "s03-t11",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s03-t12",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m6-l6/s03.mp3"
+      },
+      {
+        "id": "a1-m6-l6-s04",
+        "translation_ru": "Для детей вход бесплатный.",
+        "tokens": [
+          {
+            "token_id": "s04-t1",
+            "surface": "L'",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t2",
+            "surface": "entrée",
+            "lemma_ids": [
+              "entrée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "вход"
+          },
+          {
+            "token_id": "s04-t3",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s04-t4",
+            "surface": "gratuite",
+            "lemma_ids": [
+              "gratuit-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "бесплатная"
+          },
+          {
+            "token_id": "s04-t5",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "s04-t6",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s04-t7",
+            "surface": "enfants",
+            "lemma_ids": [
+              "enfant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "дети",
+            "glue_next": true
+          },
+          {
+            "token_id": "s04-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m6-l6/s04.mp3"
+      },
+      {
+        "id": "a1-m6-l6-s05",
+        "translation_ru": "В кино идёт фильм на языке оригинала с субтитрами.",
+        "tokens": [
+          {
+            "token_id": "s05-t1",
+            "surface": "Au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "s05-t2",
+            "surface": "cinéma",
+            "lemma_ids": [
+              "cinéma-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "кино",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s05-t4",
+            "surface": "il",
+            "lemma_ids": [
+              "il-pron"
+            ],
+            "gloss_ru": "он"
+          },
+          {
+            "token_id": "s05-t5",
+            "surface": "y",
+            "lemma_ids": [
+              "y-pron"
+            ],
+            "gloss_ru": "туда, там"
+          },
+          {
+            "token_id": "s05-t6",
+            "surface": "a",
+            "lemma_ids": [
+              "avoir-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "имеет"
+          },
+          {
+            "token_id": "s05-t7",
+            "surface": "un",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), один"
+          },
+          {
+            "token_id": "s05-t8",
+            "surface": "film",
+            "lemma_ids": [
+              "film-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "фильм"
+          },
+          {
+            "token_id": "s05-t9",
+            "surface": "en",
+            "lemma_ids": [
+              "en-prep"
+            ],
+            "gloss_ru": "в"
+          },
+          {
+            "token_id": "s05-t10",
+            "surface": "version",
+            "lemma_ids": [
+              "version-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "версия"
+          },
+          {
+            "token_id": "s05-t11",
+            "surface": "originale",
+            "lemma_ids": [
+              "original-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "оригинальная"
+          },
+          {
+            "token_id": "s05-t12",
+            "surface": "avec",
+            "lemma_ids": [
+              "avec-prep"
+            ],
+            "gloss_ru": "с"
+          },
+          {
+            "token_id": "s05-t13",
+            "surface": "des",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s05-t14",
+            "surface": "sous-titres",
+            "lemma_ids": [
+              "sous-titre-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "субтитры",
+            "glue_next": true
+          },
+          {
+            "token_id": "s05-t15",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s05-u1",
+            "type": "expression",
+            "token_ids": [
+              "s05-t4",
+              "s05-t5",
+              "s05-t6"
+            ],
+            "lemma_ids": [
+              "il-pron",
+              "y-pron",
+              "avoir-verb"
+            ],
+            "gloss_ru": "есть, имеется"
+          }
+        ],
+        "note_ru": "На афишах это пишут сокращённо: VO или VOST.",
+        "audio": "audio/dialogues/a1-m6-l6/s05.mp3"
+      },
+      {
+        "id": "a1-m6-l6-s06",
+        "translation_ru": "В воскресенье музей бесплатный: пойдём на новую выставку.",
+        "tokens": [
+          {
+            "token_id": "s06-t1",
+            "surface": "Dimanche",
+            "lemma_ids": [
+              "dimanche-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "воскресенье",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t3",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t4",
+            "surface": "musée",
+            "lemma_ids": [
+              "musée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "музей"
+          },
+          {
+            "token_id": "s06-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "s06-t6",
+            "surface": "gratuit",
+            "lemma_ids": [
+              "gratuit-adj"
+            ],
+            "gloss_ru": "бесплатный"
+          },
+          {
+            "token_id": "s06-t7",
+            "surface": ":",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s06-t8",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "s06-t9",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "s06-t10",
+            "surface": "voir",
+            "lemma_ids": [
+              "voir-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "посмотрим"
+          },
+          {
+            "token_id": "s06-t11",
+            "surface": "la",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "s06-t12",
+            "surface": "nouvelle",
+            "lemma_ids": [
+              "nouveau-adj"
+            ],
+            "gloss_ru": "новая"
+          },
+          {
+            "token_id": "s06-t13",
+            "surface": "exposition",
+            "lemma_ids": [
+              "exposition-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "выставка",
+            "glue_next": true
+          },
+          {
+            "token_id": "s06-t14",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s06-u1",
+            "type": "near_future",
+            "token_ids": [
+              "s06-t9",
+              "s06-t10"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "voir-verb"
+            ],
+            "gloss_ru": "посмотрим"
+          }
+        ],
+        "note_ru": "Многие музеи бесплатны в первое воскресенье месяца.",
+        "audio": "audio/dialogues/a1-m6-l6/s06.mp3"
+      },
+      {
+        "id": "a1-m6-l6-s07",
+        "translation_ru": "А вы что будете делать?",
+        "tokens": [
+          {
+            "token_id": "s07-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "s07-t2",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "s07-t4",
+            "surface": "qu'",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что",
+            "glue_next": true
+          },
+          {
+            "token_id": "s07-t5",
+            "surface": "est-ce",
+            "lemma_ids": [
+              "être-verb",
+              "ce-pron"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть",
+            "note_ru": "В вопросе глагол и местоимение поменялись местами. Между ними дефис."
+          },
+          {
+            "token_id": "s07-t6",
+            "surface": "que",
+            "lemma_ids": [
+              "que-pron"
+            ],
+            "gloss_ru": "что; который"
+          },
+          {
+            "token_id": "s07-t7",
+            "surface": "vous",
+            "lemma_ids": [
+              "vous-pron"
+            ],
+            "gloss_ru": "вы"
+          },
+          {
+            "token_id": "s07-t8",
+            "surface": "allez",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, vous",
+            "gloss_ru": "идёте"
+          },
+          {
+            "token_id": "s07-t9",
+            "surface": "faire",
+            "lemma_ids": [
+              "faire-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "делать"
+          },
+          {
+            "token_id": "s07-t10",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "s07-u1",
+            "type": "expression",
+            "token_ids": [
+              "s07-t4",
+              "s07-t5",
+              "s07-t6"
+            ],
+            "lemma_ids": [
+              "que-pron",
+              "être-verb",
+              "ce-pron"
+            ],
+            "gloss_ru": "что"
+          },
+          {
+            "unit_id": "s07-u2",
+            "type": "near_future",
+            "token_ids": [
+              "s07-t8",
+              "s07-t9"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "faire-verb"
+            ],
+            "gloss_ru": "сделаете"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l6/s07.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "lemma_id": "concert-noun",
+        "example_fr": "Maman, on va au concert samedi ?",
+        "example_ru": "Мам, идём в субботу на концерт?",
+        "example_audio": "audio/dialogues/a1-m6-l6/ex-concert-noun.mp3"
+      },
+      {
+        "lemma_id": "spectacle-noun",
+        "example_fr": "Le spectacle commence à huit heures.",
+        "example_ru": "Спектакль начинается в восемь.",
+        "example_audio": "audio/dialogues/a1-m6-l6/ex-spectacle-noun.mp3"
+      },
+      {
+        "lemma_id": "exposition-noun",
+        "example_fr": "Dimanche, le musée est gratuit : on va voir la nouvelle exposition.",
+        "example_ru": "В воскресенье музей бесплатный: пойдём на новую выставку.",
+        "example_audio": "audio/dialogues/a1-m6-l6/ex-exposition-noun.mp3"
+      },
+      {
+        "lemma_id": "place-noun",
+        "example_fr": "Alors, une place à vingt euros et une place à douze.",
+        "example_ru": "Значит, один билет за двадцать и один за двенадцать.",
+        "example_audio": "audio/dialogues/a1-m6-l6/ex-place-noun.mp3"
+      },
+      {
+        "lemma_id": "séance-noun",
+        "example_fr": "La séance est à vingt heures.",
+        "example_ru": "Сеанс в восемь вечера.",
+        "example_audio": "audio/dialogues/a1-m6-l6/ex-seance-noun.mp3"
+      },
+      {
+        "lemma_id": "billet-noun",
+        "example_fr": "Je vais acheter les billets sur Internet.",
+        "example_ru": "Я куплю билеты в интернете.",
+        "example_audio": "audio/dialogues/a1-m6-l6/ex-billet-noun.mp3"
+      },
+      {
+        "lemma_id": "film-noun",
+        "example_fr": "Au cinéma, il y a un film en version originale avec des sous-titres.",
+        "example_ru": "В кино идёт фильм на языке оригинала с субтитрами.",
+        "example_audio": "audio/dialogues/a1-m6-l6/ex-film-noun.mp3"
+      },
+      {
+        "lemma_id": "commencer-verb",
+        "example_fr": "Le concert commence à vingt heures et il dure deux heures.",
+        "example_ru": "Концерт начинается в восемь и длится два часа.",
+        "example_audio": "audio/dialogues/a1-m6-l6/ex-commencer-verb.mp3"
+      },
+      {
+        "lemma_id": "finir-verb",
+        "example_fr": "Les cours finissent tard, à neuf heures du soir.",
+        "example_ru": "Занятия заканчиваются поздно, в девять вечера.",
+        "example_audio": "audio/dialogues/a1-m6-l6/ex-finir-verb.mp3"
+      },
+      {
+        "lemma_id": "durer-verb",
+        "example_fr": "Le concert commence à vingt heures et il dure deux heures.",
+        "example_ru": "Концерт начинается в восемь и длится два часа.",
+        "example_audio": "audio/dialogues/a1-m6-l6/ex-durer-verb.mp3"
+      },
+      {
+        "lemma_id": "gratuit-adj",
+        "example_fr": "L'entrée est gratuite pour les enfants.",
+        "example_ru": "Для детей вход бесплатный.",
+        "example_audio": "audio/dialogues/a1-m6-l6/ex-gratuit-adj.mp3"
+      },
+      {
+        "lemma_id": "réduit-adj",
+        "example_fr": "Il y a un tarif réduit pour les enfants.",
+        "example_ru": "Для детей есть льготная цена.",
+        "example_audio": "audio/dialogues/a1-m6-l6/ex-reduit-adj.mp3"
+      },
+      {
+        "lemma_id": "se-retrouver-verb",
+        "example_fr": "On se retrouve devant le théâtre à dix-neuf heures trente ?",
+        "example_ru": "Встречаемся перед театром в половине восьмого?",
+        "example_audio": "audio/dialogues/a1-m6-l6/ex-se-retrouver-verb.mp3"
+      },
+      {
+        "lemma_id": "devant-prep",
+        "example_fr": "On se retrouve devant le théâtre à dix-neuf heures trente ?",
+        "example_ru": "Встречаемся перед театром в половине восьмого?",
+        "example_audio": "audio/dialogues/a1-m6-l6/ex-devant-prep.mp3"
+      }
+    ],
+    "grammar": [
+      {
+        "id": "a1-m6-l6-g01",
+        "title_ru": "Как договориться о встрече",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "Où ?",
+                "On se retrouve où ?",
+                "Где встречаемся?"
+              ],
+              [
+                "Quand ?",
+                "On se retrouve quand ?",
+                "Когда?"
+              ],
+              [
+                "À quelle heure ?",
+                "C'est à quelle heure ?",
+                "Во сколько?"
+              ],
+              [
+                "Combien ?",
+                "Ça coûte combien ?",
+                "Сколько стоит?"
+              ]
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Devant значит «перед» местом: devant le cinéma. Avant значит «до» по времени: avant le film."
+          }
+        ]
+      },
+      {
+        "id": "a1-m6-l6-g02",
+        "title_ru": "Place, billet, ticket",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "une place",
+                "место в зале",
+                "deux places pour ce soir"
+              ],
+              [
+                "un billet",
+                "билет: поезд, самолёт, концерт",
+                "un billet de train"
+              ],
+              [
+                "un ticket",
+                "билет: метро, автобус",
+                "un ticket de métro"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "a1-m6-l6-g03",
+        "title_ru": "Finir: заканчивать",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "je finis",
+                "nous finissons",
+                "заканчиваю, заканчиваем"
+              ],
+              [
+                "tu finis",
+                "vous finissez",
+                "заканчиваешь, заканчиваете"
+              ],
+              [
+                "il finit",
+                "ils finissent",
+                "заканчивает, заканчивают"
+              ]
+            ]
+          },
+          {
+            "type": "examples",
+            "items": [
+              {
+                "fr": "Le film finit à minuit.",
+                "ru": "Фильм заканчивается в полночь."
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text_ru": "Так же: choisir (выбирать), réussir (преуспевать). Nous choisissons, ils choisissent."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "title_ru": "Билеты на концерт",
+    "lines": [
+      {
+        "id": "a1-m6-l6-d01",
+        "translation_ru": "Мам, идём в субботу на концерт?",
+        "speaker": "Сын",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d01-t1",
+            "surface": "Maman",
+            "lemma_ids": [],
+            "glue_next": true
+          },
+          {
+            "token_id": "d01-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d01-t3",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d01-t4",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идём"
+          },
+          {
+            "token_id": "d01-t5",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d01-t6",
+            "surface": "concert",
+            "lemma_ids": [
+              "concert-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "концерт"
+          },
+          {
+            "token_id": "d01-t7",
+            "surface": "samedi",
+            "lemma_ids": [
+              "samedi-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "суббота"
+          },
+          {
+            "token_id": "d01-t8",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m6-l6/d01.mp3"
+      },
+      {
+        "id": "a1-m6-l6-d02",
+        "translation_ru": "Хорошая идея! Во сколько он?",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d02-t1",
+            "surface": "Bonne",
+            "lemma_ids": [
+              "bon-adj"
+            ],
+            "form_ru": "женский род",
+            "gloss_ru": "хорошая"
+          },
+          {
+            "token_id": "d02-t2",
+            "surface": "idée",
+            "lemma_ids": [
+              "idée-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "идея"
+          },
+          {
+            "token_id": "d02-t3",
+            "surface": "!",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d02-t4",
+            "surface": "C'",
+            "lemma_ids": [
+              "ce-pron"
+            ],
+            "gloss_ru": "это",
+            "glue_next": true
+          },
+          {
+            "token_id": "d02-t5",
+            "surface": "est",
+            "lemma_ids": [
+              "être-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "есть"
+          },
+          {
+            "token_id": "d02-t6",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d02-t7",
+            "surface": "quelle",
+            "lemma_ids": [
+              "quel-det"
+            ],
+            "gloss_ru": "какая",
+            "form_ru": "женский род"
+          },
+          {
+            "token_id": "d02-t8",
+            "surface": "heure",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "час"
+          },
+          {
+            "token_id": "d02-t9",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d02-u1",
+            "type": "expression",
+            "token_ids": [
+              "d02-t4",
+              "d02-t5"
+            ],
+            "lemma_ids": [
+              "ce-pron",
+              "être-verb"
+            ],
+            "gloss_ru": "это (есть)"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l6/d02.mp3"
+      },
+      {
+        "id": "a1-m6-l6-d03",
+        "translation_ru": "В восемь, в театре.",
+        "speaker": "Сын",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d03-t1",
+            "surface": "À",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d03-t2",
+            "surface": "vingt",
+            "lemma_ids": [
+              "vingt-num"
+            ],
+            "gloss_ru": "двадцать"
+          },
+          {
+            "token_id": "d03-t3",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t4",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d03-t5",
+            "surface": "au",
+            "lemma_ids": [
+              "à-prep",
+              "le-det"
+            ],
+            "gloss_ru": "в, к",
+            "note_ru": "À и le всегда сливаются в au."
+          },
+          {
+            "token_id": "d03-t6",
+            "surface": "théâtre",
+            "lemma_ids": [
+              "théâtre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "театр",
+            "glue_next": true
+          },
+          {
+            "token_id": "d03-t7",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m6-l6/d03.mp3"
+      },
+      {
+        "id": "a1-m6-l6-d04",
+        "translation_ru": "А сколько стоит?",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d04-t1",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d04-t2",
+            "surface": "ça",
+            "lemma_ids": [
+              "ça-pron"
+            ],
+            "gloss_ru": "это"
+          },
+          {
+            "token_id": "d04-t3",
+            "surface": "coûte",
+            "lemma_ids": [
+              "coûter-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "стоит"
+          },
+          {
+            "token_id": "d04-t4",
+            "surface": "combien",
+            "lemma_ids": [
+              "combien-adv"
+            ],
+            "gloss_ru": "сколько"
+          },
+          {
+            "token_id": "d04-t5",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m6-l6/d04.mp3"
+      },
+      {
+        "id": "a1-m6-l6-d05",
+        "translation_ru": "Двадцать евро, а для студентов двенадцать.",
+        "speaker": "Сын",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d05-t1",
+            "surface": "Vingt",
+            "lemma_ids": [
+              "vingt-num"
+            ],
+            "gloss_ru": "двадцать"
+          },
+          {
+            "token_id": "d05-t2",
+            "surface": "euros",
+            "lemma_ids": [
+              "euro-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "евро",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t3",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d05-t4",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d05-t5",
+            "surface": "douze",
+            "lemma_ids": [
+              "douze-num"
+            ],
+            "gloss_ru": "двенадцать"
+          },
+          {
+            "token_id": "d05-t6",
+            "surface": "euros",
+            "lemma_ids": [
+              "euro-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "евро"
+          },
+          {
+            "token_id": "d05-t7",
+            "surface": "pour",
+            "lemma_ids": [
+              "pour-prep"
+            ],
+            "gloss_ru": "для; чтобы"
+          },
+          {
+            "token_id": "d05-t8",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d05-t9",
+            "surface": "étudiants",
+            "lemma_ids": [
+              "étudiant-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "студенты",
+            "glue_next": true
+          },
+          {
+            "token_id": "d05-t10",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "audio": "audio/dialogues/a1-m6-l6/d05.mp3"
+      },
+      {
+        "id": "a1-m6-l6-d06",
+        "translation_ru": "Значит, один билет за двадцать и один за двенадцать.",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d06-t1",
+            "surface": "Alors",
+            "lemma_ids": [
+              "alors-adv"
+            ],
+            "gloss_ru": "итак",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t2",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d06-t3",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d06-t4",
+            "surface": "place",
+            "lemma_ids": [
+              "place-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "билет"
+          },
+          {
+            "token_id": "d06-t5",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "за"
+          },
+          {
+            "token_id": "d06-t6",
+            "surface": "vingt",
+            "lemma_ids": [
+              "vingt-num"
+            ],
+            "gloss_ru": "двадцать"
+          },
+          {
+            "token_id": "d06-t7",
+            "surface": "euros",
+            "lemma_ids": [
+              "euro-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "евро"
+          },
+          {
+            "token_id": "d06-t8",
+            "surface": "et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d06-t9",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d06-t10",
+            "surface": "place",
+            "lemma_ids": [
+              "place-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "билет"
+          },
+          {
+            "token_id": "d06-t11",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "за"
+          },
+          {
+            "token_id": "d06-t12",
+            "surface": "douze",
+            "lemma_ids": [
+              "douze-num"
+            ],
+            "gloss_ru": "двенадцать",
+            "glue_next": true
+          },
+          {
+            "token_id": "d06-t13",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [],
+        "note_ru": "Une place à 20 euros: предлог à указывает цену.",
+        "audio": "audio/dialogues/a1-m6-l6/d06.mp3"
+      },
+      {
+        "id": "a1-m6-l6-d07",
+        "translation_ru": "Я куплю билеты в интернете.",
+        "speaker": "Сын",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d07-t1",
+            "surface": "Je",
+            "lemma_ids": [
+              "je-pron"
+            ],
+            "gloss_ru": "я"
+          },
+          {
+            "token_id": "d07-t2",
+            "surface": "vais",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, je",
+            "gloss_ru": "иду"
+          },
+          {
+            "token_id": "d07-t3",
+            "surface": "acheter",
+            "lemma_ids": [
+              "acheter-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "покупать"
+          },
+          {
+            "token_id": "d07-t4",
+            "surface": "les",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d07-t5",
+            "surface": "billets",
+            "lemma_ids": [
+              "billet-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "билеты"
+          },
+          {
+            "token_id": "d07-t6",
+            "surface": "sur",
+            "lemma_ids": [
+              "sur-prep"
+            ],
+            "gloss_ru": "на"
+          },
+          {
+            "token_id": "d07-t7",
+            "surface": "Internet",
+            "lemma_ids": [],
+            "gloss_ru": "интернет",
+            "glue_next": true
+          },
+          {
+            "token_id": "d07-t8",
+            "surface": ".",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d07-u1",
+            "type": "near_future",
+            "token_ids": [
+              "d07-t2",
+              "d07-t3"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "acheter-verb"
+            ],
+            "gloss_ru": "куплю"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l6/d07.mp3"
+      },
+      {
+        "id": "a1-m6-l6-d08",
+        "translation_ru": "Отлично. Встречаемся перед театром в половине восьмого?",
+        "speaker": "Оксана",
+        "voice": "jessica",
+        "tokens": [
+          {
+            "token_id": "d08-t1",
+            "surface": "Parfait",
+            "lemma_ids": [
+              "parfait-adj"
+            ],
+            "gloss_ru": "прекрасный",
+            "glue_next": true
+          },
+          {
+            "token_id": "d08-t2",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d08-t3",
+            "surface": "On",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d08-t4",
+            "surface": "se",
+            "lemma_ids": [
+              "se-pron"
+            ],
+            "gloss_ru": "себя, -ся"
+          },
+          {
+            "token_id": "d08-t5",
+            "surface": "retrouve",
+            "lemma_ids": [
+              "se-retrouver-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "встречаемся"
+          },
+          {
+            "token_id": "d08-t6",
+            "surface": "devant",
+            "lemma_ids": [
+              "devant-prep"
+            ],
+            "gloss_ru": "перед"
+          },
+          {
+            "token_id": "d08-t7",
+            "surface": "le",
+            "lemma_ids": [
+              "le-det"
+            ],
+            "gloss_ru": "(артикль)"
+          },
+          {
+            "token_id": "d08-t8",
+            "surface": "théâtre",
+            "lemma_ids": [
+              "théâtre-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "театр"
+          },
+          {
+            "token_id": "d08-t9",
+            "surface": "à",
+            "lemma_ids": [
+              "à-prep"
+            ],
+            "gloss_ru": "в, к"
+          },
+          {
+            "token_id": "d08-t10",
+            "surface": "dix-neuf",
+            "lemma_ids": [
+              "dix-num",
+              "neuf-num"
+            ],
+            "gloss_ru": "девятнадцать"
+          },
+          {
+            "token_id": "d08-t11",
+            "surface": "heures",
+            "lemma_ids": [
+              "heure-noun"
+            ],
+            "number": "pl",
+            "gloss_ru": "часы"
+          },
+          {
+            "token_id": "d08-t12",
+            "surface": "trente",
+            "lemma_ids": [
+              "trente-num"
+            ],
+            "gloss_ru": "тридцать"
+          },
+          {
+            "token_id": "d08-t13",
+            "surface": "?",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d08-u1",
+            "type": "reflexive",
+            "token_ids": [
+              "d08-t4",
+              "d08-t5"
+            ],
+            "lemma_ids": [
+              "se-retrouver-verb"
+            ],
+            "gloss_ru": "встречаемся"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l6/d08.mp3"
+      },
+      {
+        "id": "a1-m6-l6-d09",
+        "translation_ru": "Хорошо. А потом поедим пиццу!",
+        "speaker": "Сын",
+        "voice": "pierre",
+        "tokens": [
+          {
+            "token_id": "d09-t1",
+            "surface": "D'",
+            "lemma_ids": [
+              "de-prep"
+            ],
+            "gloss_ru": "из, от",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t2",
+            "surface": "accord",
+            "lemma_ids": [
+              "accord-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "согласие",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t3",
+            "surface": ".",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t4",
+            "surface": "Et",
+            "lemma_ids": [
+              "et-conj"
+            ],
+            "gloss_ru": "и"
+          },
+          {
+            "token_id": "d09-t5",
+            "surface": "après",
+            "lemma_ids": [
+              "après-prep"
+            ],
+            "gloss_ru": "после",
+            "glue_next": true
+          },
+          {
+            "token_id": "d09-t6",
+            "surface": ",",
+            "lemma_ids": []
+          },
+          {
+            "token_id": "d09-t7",
+            "surface": "on",
+            "lemma_ids": [
+              "on-pron"
+            ],
+            "gloss_ru": "мы; все"
+          },
+          {
+            "token_id": "d09-t8",
+            "surface": "va",
+            "lemma_ids": [
+              "aller-verb"
+            ],
+            "form_ru": "настоящее время, il",
+            "gloss_ru": "идёт"
+          },
+          {
+            "token_id": "d09-t9",
+            "surface": "manger",
+            "lemma_ids": [
+              "manger-verb"
+            ],
+            "form_ru": "инфинитив",
+            "gloss_ru": "поедим"
+          },
+          {
+            "token_id": "d09-t10",
+            "surface": "une",
+            "lemma_ids": [
+              "un-det"
+            ],
+            "gloss_ru": "(артикль), одна"
+          },
+          {
+            "token_id": "d09-t11",
+            "surface": "pizza",
+            "lemma_ids": [
+              "pizza-noun"
+            ],
+            "number": "sg",
+            "gloss_ru": "пицца"
+          },
+          {
+            "token_id": "d09-t12",
+            "surface": "!",
+            "lemma_ids": []
+          }
+        ],
+        "units": [
+          {
+            "unit_id": "d09-u1",
+            "type": "expression",
+            "token_ids": [
+              "d09-t1",
+              "d09-t2"
+            ],
+            "lemma_ids": [
+              "de-prep",
+              "accord-noun"
+            ],
+            "gloss_ru": "хорошо, согласен"
+          },
+          {
+            "unit_id": "d09-u2",
+            "type": "near_future",
+            "token_ids": [
+              "d09-t8",
+              "d09-t9"
+            ],
+            "lemma_ids": [
+              "aller-verb",
+              "manger-verb"
+            ],
+            "gloss_ru": "поедим"
+          }
+        ],
+        "audio": "audio/dialogues/a1-m6-l6/d09.mp3"
+      }
+    ],
+    "exercise_ids": [
+      "a1-m6-l6-q001",
+      "a1-m6-l6-q002",
+      "a1-m6-l6-q003",
+      "a1-m6-l6-q004"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "a1-m6-l6-q001",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Куда они идут?",
+      "options": [
+        {
+          "id": "a",
+          "text": "На концерт"
+        },
+        {
+          "id": "b",
+          "text": "В кино"
+        },
+        {
+          "id": "c",
+          "text": "В музей"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« On va au concert samedi ? »"
+    },
+    {
+      "id": "a1-m6-l6-q002",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Сколько стоит билет для студента?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 евро"
+        },
+        {
+          "id": "b",
+          "text": "20 евро"
+        },
+        {
+          "id": "c",
+          "text": "Бесплатно"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Douze euros pour les étudiants. »"
+    },
+    {
+      "id": "a1-m6-l6-q003",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Где они встречаются?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Перед театром"
+        },
+        {
+          "id": "b",
+          "text": "Дома"
+        },
+        {
+          "id": "c",
+          "text": "В пиццерии"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "« Devant le théâtre. »"
+    },
+    {
+      "id": "a1-m6-l6-q004",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Встреча назначена на 20:00.",
+      "answer": false,
+      "explanation_ru": "В 19:30. В 20:00 начало концерта."
+    },
+    {
+      "id": "a1-m6-l6-q011",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "On se retrouve ___ le cinéma.",
+      "options": [
+        {
+          "id": "a",
+          "text": "devant"
+        },
+        {
+          "id": "b",
+          "text": "avant"
+        },
+        {
+          "id": "c",
+          "text": "depuis"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Место: devant."
+    },
+    {
+      "id": "a1-m6-l6-q012",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "On mange ___ le film.",
+      "options": [
+        {
+          "id": "a",
+          "text": "avant"
+        },
+        {
+          "id": "b",
+          "text": "devant"
+        },
+        {
+          "id": "c",
+          "text": "dans"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Время: avant."
+    },
+    {
+      "id": "a1-m6-l6-q013",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le film ___ à vingt heures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "commence"
+        },
+        {
+          "id": "b",
+          "text": "commencer"
+        },
+        {
+          "id": "c",
+          "text": "commences"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Il commence."
+    },
+    {
+      "id": "a1-m6-l6-q014",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините вопрос с ответом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "C'est où ?",
+          "right": "Au théâtre."
+        },
+        {
+          "id": "p2",
+          "left": "C'est quand ?",
+          "right": "Samedi soir."
+        },
+        {
+          "id": "p3",
+          "left": "C'est à quelle heure ?",
+          "right": "À vingt heures."
+        },
+        {
+          "id": "p4",
+          "left": "Ça coûte combien ?",
+          "right": "Douze euros."
+        }
+      ],
+      "explanation_ru": "Четыре вопроса для любой афиши."
+    },
+    {
+      "id": "a1-m6-l6-q015",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Для метро покупают…",
+      "options": [
+        {
+          "id": "a",
+          "text": "un ticket"
+        },
+        {
+          "id": "b",
+          "text": "un billet"
+        },
+        {
+          "id": "c",
+          "text": "une place"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Городской транспорт: ticket."
+    },
+    {
+      "id": "a1-m6-l6-q016",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Le concert {1} à huit heures et {2} à dix heures.",
+      "text_ru": "Концерт начинается в восемь и заканчивается в десять.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "commence"
+        },
+        {
+          "id": "b",
+          "text": "finit"
+        },
+        {
+          "id": "c",
+          "text": "commencent"
+        },
+        {
+          "id": "d",
+          "text": "finis"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Il commence, il finit."
+    },
+    {
+      "id": "a1-m6-l6-q017",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Nous ___ un film français.",
+      "options": [
+        {
+          "id": "a",
+          "text": "choisissons"
+        },
+        {
+          "id": "b",
+          "text": "choisons"
+        },
+        {
+          "id": "c",
+          "text": "choisissent"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Choisir, как finir: -issons."
+    },
+    {
+      "id": "a1-m6-l6-q018",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Deux {1}, s'il vous plaît. Une à plein tarif et une à tarif {2}.",
+      "text_ru": "Два билета, пожалуйста. Один полный и один льготный.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "places"
+        },
+        {
+          "id": "b",
+          "text": "réduit"
+        },
+        {
+          "id": "c",
+          "text": "tickets"
+        },
+        {
+          "id": "d",
+          "text": "réduite"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Une place; tarif мужского рода."
+    },
+    {
+      "id": "a1-m6-l6-q019",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "VO на афише значит «на языке оригинала».",
+      "answer": true,
+      "explanation_ru": "Version originale."
+    },
+    {
+      "id": "a1-m6-l6-q020",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините слова с переводом.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "l'exposition",
+          "right": "выставка"
+        },
+        {
+          "id": "p2",
+          "left": "la séance",
+          "right": "сеанс"
+        },
+        {
+          "id": "p3",
+          "left": "le spectacle",
+          "right": "представление"
+        },
+        {
+          "id": "p4",
+          "left": "l'entrée",
+          "right": "вход"
+        },
+        {
+          "id": "p5",
+          "left": "l'affiche",
+          "right": "афиша"
+        }
+      ],
+      "explanation_ru": "Entrée это ещё и «закуска»."
+    },
+    {
+      "id": "a1-m6-l6-q031",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "L'entrée est ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "gratuite"
+        },
+        {
+          "id": "b",
+          "text": "gratuit"
+        },
+        {
+          "id": "c",
+          "text": "gratuits"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Entrée женского рода."
+    },
+    {
+      "id": "a1-m6-l6-q032",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Le film ___ deux heures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dure"
+        },
+        {
+          "id": "b",
+          "text": "finit"
+        },
+        {
+          "id": "c",
+          "text": "commence"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Durer: длиться."
+    },
+    {
+      "id": "a1-m6-l6-q033",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Ils ___ à dix-huit heures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "finissent"
+        },
+        {
+          "id": "b",
+          "text": "finit"
+        },
+        {
+          "id": "c",
+          "text": "finissons"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Ils finissent."
+    },
+    {
+      "id": "a1-m6-l6-q034",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Как предложить встретиться в семь?",
+      "options": [
+        {
+          "id": "a",
+          "text": "On se retrouve à sept heures ?"
+        },
+        {
+          "id": "b",
+          "text": "On retrouve sept heures ?"
+        },
+        {
+          "id": "c",
+          "text": "On est sept ?"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Se retrouver: встречаться."
+    },
+    {
+      "id": "a1-m6-l6-q035",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "On va ___ une exposition.",
+      "options": [
+        {
+          "id": "a",
+          "text": "voir"
+        },
+        {
+          "id": "b",
+          "text": "voit"
+        },
+        {
+          "id": "c",
+          "text": "vu"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Aller + инфинитив."
+    },
+    {
+      "id": "a1-m6-l6-q036",
+      "type": "choice",
+      "weight": 1,
+      "prompt_ru": "Выберите подходящий вариант.",
+      "prompt_fr": "Un billet ___ quinze euros.",
+      "options": [
+        {
+          "id": "a",
+          "text": "à"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "par"
+        }
+      ],
+      "answer": "a",
+      "explanation_ru": "Цена: à."
+    },
+    {
+      "id": "a1-m6-l6-q037",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "Je {1} acheter les billets et tu {2} choisir le film.",
+      "text_ru": "Я куплю билеты, а ты выберешь фильм.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "vais"
+        },
+        {
+          "id": "b",
+          "text": "vas"
+        },
+        {
+          "id": "c",
+          "text": "va"
+        },
+        {
+          "id": "d",
+          "text": "allez"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Futur proche: aller + инфинитив."
+    },
+    {
+      "id": "a1-m6-l6-q038",
+      "type": "word_bank",
+      "weight": 1,
+      "text": "On se retrouve {1} le théâtre, une heure {2} le concert.",
+      "text_ru": "Встречаемся перед театром, за час до концерта.",
+      "bank": [
+        {
+          "id": "a",
+          "text": "devant"
+        },
+        {
+          "id": "b",
+          "text": "avant"
+        },
+        {
+          "id": "c",
+          "text": "derrière"
+        },
+        {
+          "id": "d",
+          "text": "après"
+        }
+      ],
+      "answer": {
+        "1": "a",
+        "2": "b"
+      },
+      "explanation_ru": "Место: devant, время: avant."
+    },
+    {
+      "id": "a1-m6-l6-q039",
+      "type": "matching",
+      "weight": 1,
+      "prompt_ru": "Соедините местоимение с формой finir.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "je",
+          "right": "finis"
+        },
+        {
+          "id": "p2",
+          "left": "il",
+          "right": "finit"
+        },
+        {
+          "id": "p3",
+          "left": "nous",
+          "right": "finissons"
+        },
+        {
+          "id": "p4",
+          "left": "vous",
+          "right": "finissez"
+        },
+        {
+          "id": "p5",
+          "left": "ils",
+          "right": "finissent"
+        }
+      ],
+      "explanation_ru": "Во множественном числе -iss-."
+    },
+    {
+      "id": "a1-m6-l6-q040",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Avant le cinéma и devant le cinéma значат одно и то же.",
+      "answer": false,
+      "explanation_ru": "Avant: до (время). Devant: перед (место)."
+    },
+    {
+      "id": "a1-m6-l6-q041",
+      "type": "true_false",
+      "weight": 0.5,
+      "prompt_ru": "Tarif réduit это льготная цена.",
+      "answer": true,
+      "explanation_ru": "Для студентов, детей, пенсионеров."
+    }
+  ],
+  "practice": {
+    "exercise_ids": [
+      "a1-m6-l6-q011",
+      "a1-m6-l6-q012",
+      "a1-m6-l6-q013",
+      "a1-m6-l6-q014",
+      "a1-m6-l6-q015",
+      "a1-m6-l6-q016",
+      "a1-m6-l6-q017",
+      "a1-m6-l6-q018",
+      "a1-m6-l6-q019",
+      "a1-m6-l6-q020"
+    ]
+  },
+  "final_test": {
+    "pass_percent": 80,
+    "pools": [
+      {
+        "exercise_ids": [
+          "a1-m6-l6-q031",
+          "a1-m6-l6-q032",
+          "a1-m6-l6-q033",
+          "a1-m6-l6-q034",
+          "a1-m6-l6-q035",
+          "a1-m6-l6-q036"
+        ],
+        "pick": 4
+      },
+      {
+        "exercise_ids": [
+          "a1-m6-l6-q037",
+          "a1-m6-l6-q038"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m6-l6-q039"
+        ],
+        "pick": 1
+      },
+      {
+        "exercise_ids": [
+          "a1-m6-l6-q040",
+          "a1-m6-l6-q041"
+        ],
+        "pick": 1
+      }
+    ]
+  }
+}
