@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { preload, stop } from '../audio';
 import { ClickableSentence, lemmaFacts } from '../components/Sentence';
-import { PlayAll, Sign, Speak, Coaster } from '../components/ui';
+import { Coaster, Percent, PlayAll, Sign, Speak } from '../components/ui';
 import { exercisesByIds, lexicon } from '../content';
 import { sentenceText } from '../content/text';
 import type { Exercise, GrammarBlock, Lesson } from '../content/types';
@@ -9,6 +9,7 @@ import { listAttempts, saveAttempt, type Section } from '../db';
 import { ExerciseView } from '../exercises/ExerciseView';
 import { fraction, isComplete, percent, type Responses } from '../exercises/score';
 import { drawTest } from '../exercises/shuffle';
+import { confetti } from '../motion';
 import { go, useLoad, useProfile } from '../state';
 
 const SECTIONS: { id: Section; title: string; hint: string }[] = [
@@ -145,7 +146,7 @@ function Listening({ lesson }: { lesson: Lesson }) {
 }
 
 const Progress = ({ at, of }: { at: number; of: number }) =>
-  <div class="progress"><progress value={at} max={of} aria-label="Пройдено" /><span>{Math.min(at + 1, of)} из {of}</span></div>;
+  <div class="progress"><div class="bar" role="progressbar" aria-label="Пройдено" aria-valuemin={0} aria-valuemax={of} aria-valuenow={at}><span style={{ transform: `scaleX(${at / of})` }} /></div><span>{Math.min(at + 1, of)} из {of}</span></div>;
 
 function Practice({ lesson }: { lesson: Lesson }) {
   const exercises = useMemo(() => exercisesByIds(lesson, lesson.practice.exercise_ids), [lesson]);
@@ -187,7 +188,7 @@ function Test({ lesson }: { lesson: Lesson }) {
   </section>;
   if (!e) {
     const passed = percent(exercises, responses) >= pass_percent;
-    return <Result exercises={exercises} responses={responses} notice={notice}
+    return <Result exercises={exercises} responses={responses} notice={notice} party={passed}
       verdict={passed ? 'Тест сдан.' : `Пока не сдан: нужно ${pass_percent}%. Посмотрите объяснения и попробуйте ещё раз.`}>
       <button type="button" class={passed ? 'big' : 'primary big'} onClick={restart}>Пересдать</button>
       <a class="button big" href={`#/lesson/${lesson.id}`}>К уроку</a>
@@ -204,12 +205,19 @@ function Test({ lesson }: { lesson: Lesson }) {
   </>;
 }
 
-function Result({ exercises, responses, verdict, notice, children }: {
-  exercises: Exercise[]; responses: Responses; verdict?: string; notice: preact.ComponentChildren; children: preact.ComponentChildren;
+function Result({ exercises, responses, verdict, notice, party, children }: {
+  exercises: Exercise[]; responses: Responses; verdict?: string; party?: boolean; notice: preact.ComponentChildren; children: preact.ComponentChildren;
 }) {
   const wrong = exercises.filter(e => fraction(e, responses[e.id]) < 1);
+  const score = useRef<HTMLElement>(null);
+  useEffect(() => {
+    if (!party && wrong.length) return;
+    // Конфетти вылетает, когда процент досчитался.
+    const t = setTimeout(() => confetti(score.current?.querySelector('.coaster'), 48), 900);
+    return () => clearTimeout(t);
+  }, []);
   return <>
-    <section class="score" role="status"><Coaster value={`${percent(exercises, responses)}%`} />
+    <section ref={score} class="score" role="status"><Percent value={percent(exercises, responses)} />
       <div>{verdict && <p>{verdict}</p>}
       <p class="muted">Без ошибок: {exercises.length - wrong.length} из {exercises.length}</p></div></section>
     {notice}

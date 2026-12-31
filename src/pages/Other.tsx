@@ -4,15 +4,21 @@ import { Empty, Speak } from '../components/ui';
 import { findExercise, lessons, lexicon, sources, wordAudio } from '../content';
 import { deleteProfile, exportProfile, listMistakes, listWords, removeWord, type Profile } from '../db';
 import { ExerciseView } from '../exercises/ExerciseView';
+import { play } from '../motion';
 import { useLoad, useProfile } from '../state';
-import { getTheme, setTheme, type Theme } from '../theme';
-
-const THEMES: [Theme, string][] = [['light', 'Светлая'], ['dark', 'Чёрная'], ['auto', 'Как на устройстве']];
+import { ThemeSwitch } from '../components/ThemeSwitch';
 
 export function WordsPage() {
   const profile = useProfile();
   const [words, reload] = useLoad(() => listWords(profile.id), [profile.id]);
   if (!words) return null;
+  // Строка схлопывается, и только потом исчезает из списка.
+  const remove = async (row: HTMLElement, id: string) => {
+    await removeWord(profile.id, id);
+    row.style.overflow = 'hidden';
+    await play(row, [{ height: `${row.offsetHeight}px` }, { opacity: 0, offset: .4 }, { height: 0, paddingBlock: 0, opacity: 0 }], 280, 'ease-in-out');
+    reload();
+  };
   return <main><h1>Мой словарь</h1>
     {!words.length && <Empty>Здесь появятся слова, которые вы добавите. Откройте введение к уроку и нажмите на слово в тексте.</Empty>}
     <ul class="vocabulary">{words.map(w => <li key={w.word_id}>
@@ -20,7 +26,7 @@ export function WordsPage() {
       <div><p><b lang="fr">{w.word}</b> {w.translation_ru}</p>
         <p class="example"><span><span lang="fr">{w.context}</span><br /><span class="muted">{w.context_ru}</span></span></p>
         <p class="muted small"><a href={`#/lesson/${w.lesson_id}`}>{lessons.get(w.lesson_id)?.title_ru ?? w.lesson_id}</a></p></div>
-      <button type="button" class="icon" aria-label={`Убрать ${w.word} из словаря`} onClick={() => void removeWord(profile.id, w.word_id).then(reload)}>×</button>
+      <button type="button" class="icon" aria-label={`Убрать ${w.word} из словаря`} onClick={e => void remove(e.currentTarget.closest('li')!, w.word_id)}>×</button>
     </li>)}</ul>
   </main>;
 }
@@ -59,7 +65,6 @@ export function ProfilePage({ onSwitch, onSelect }: { onSwitch: () => void; onSe
   const profile = useProfile();
   const [asking, setAsking] = useState(false);
   const [message, setMessage] = useState('');
-  const [theme, chooseTheme] = useState(getTheme);
   const save = async () => {
     const backup = await exportProfile(profile.id);
     const url = URL.createObjectURL(new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' }));
@@ -71,10 +76,7 @@ export function ProfilePage({ onSwitch, onSelect }: { onSwitch: () => void; onSe
     setMessage('Файл с прогрессом сохранён в загрузки.');
   };
   return <main class="narrow"><h1>{profile.name}</h1>
-    <section><h2>Тема</h2>
-      <div class="themes">{THEMES.map(([id, title]) =>
-        <button type="button" key={id} aria-pressed={theme === id} onClick={() => { setTheme(id); chooseTheme(id); }}>{title}</button>)}</div>
-    </section>
+    <div class="theme-row"><h2>Тёмная тема</h2><ThemeSwitch /></div>
     <section><h2>Перенос прогресса</h2>
       <p>Прогресс хранится только в этом браузере. Сохраняйте файл время от времени: с ним можно продолжить на другом устройстве.</p>
       <div class="row"><button type="button" class="primary" onClick={() => void save()}>Экспорт в файл</button>

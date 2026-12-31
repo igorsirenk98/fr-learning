@@ -1,6 +1,7 @@
 import '@fontsource-variable/rubik';
 import '@fontsource/yeseva-one';
 import './styles.css';
+import './motion.css';
 import { render } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
 import { registerSW } from 'virtual:pwa-register';

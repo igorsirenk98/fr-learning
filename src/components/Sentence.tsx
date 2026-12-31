@@ -3,6 +3,7 @@ import { lexicon } from '../content';
 import { gapAfter, sentenceText } from '../content/text';
 import type { Lemma, Sentence, Token, Unit } from '../content/types';
 import { hasWord, removeWord, saveWord } from '../db';
+import { confetti, play, pop } from '../motion';
 import { useProfile } from '../state';
 import { Speak } from './ui';
 
@@ -29,7 +30,8 @@ export function lemmaFacts(l: Lemma, t?: Token): string {
   return facts.join(', ');
 }
 
-interface Target { token: Token; unit: Unit | undefined; rect: DOMRect }
+let opened = 0;
+interface Target { id: number; token: Token; unit: Unit | undefined; rect: DOMRect }
 
 /** Предложение, в котором можно нажать любое слово. */
 export function ClickableSentence({ sentence, lessonId }: { sentence: Sentence; lessonId: string }) {
@@ -40,9 +42,15 @@ export function ClickableSentence({ sentence, lessonId }: { sentence: Sentence; 
 
   const open = (t: Token, el: HTMLElement) => {
     opener.current = el;
-    setTarget({ token: t, unit: unitOf(t), rect: el.getBoundingClientRect() });
+    setTarget({ id: ++opened, token: t, unit: unitOf(t), rect: el.getBoundingClientRect() });
   };
-  const close = () => { setTarget(undefined); opener.current?.focus({ preventScroll: true }); };
+  const close = (box: HTMLElement) => {
+    opener.current?.focus({ preventScroll: true });
+    box.style.pointerEvents = 'none';
+    const out = innerWidth < 700 ? { transform: 'translateY(100%)' } : { transform: 'scale(.95)', opacity: 0 };
+    // Пока карточка уходит, могли нажать другое слово: его карточку не закрываем.
+    void play(box, [{}, out], 160, 'ease-in').then(() => setTarget(now => now === target ? undefined : now));
+  };
 
   return <span lang="fr" class="fr">
     {tokens.map((t, i) => {
@@ -54,14 +62,15 @@ export function ClickableSentence({ sentence, lessonId }: { sentence: Sentence; 
         {gapAfter(t, tokens[i + 1])}
       </span>;
     })}
-    {target && <WordPopover key={target.token.token_id} target={target} sentence={sentence} lessonId={lessonId} onClose={close} />}
+    {target && <WordPopover key={target.id} target={target} sentence={sentence} lessonId={lessonId} onClose={close} />}
   </span>;
 }
 
-function WordPopover({ target, sentence, lessonId, onClose }: { target: Target; sentence: Sentence; lessonId: string; onClose: () => void }) {
+function WordPopover({ target, sentence, lessonId, onClose }: { target: Target; sentence: Sentence; lessonId: string; onClose: (box: HTMLElement) => void }) {
   const { token, unit, rect } = target;
   const profile = useProfile();
   const box = useRef<HTMLDivElement>(null);
+  const button = useRef<HTMLButtonElement>(null);
   const [place, setPlace] = useState<{ left: number; top: number }>();
 
   const parts = unit ? sentence.tokens.filter(t => unit.token_ids.includes(t.token_id)) : [token];
@@ -83,12 +92,15 @@ function WordPopover({ target, sentence, lessonId, onClose }: { target: Target; 
       context: sentenceText(sentence), context_ru: sentence.translation_ru, lesson_id: lessonId, lemma_ids: lemmas.map(l => l.id),
     });
     setSaved(!saved);
+    pop(button.current);
+    if (!saved) confetti(button.current, 14);
   };
 
   // На широком экране окно стоит у слова, на телефоне внизу (см. styles.css).
   useLayoutEffect(() => {
     const el = box.current!;
-    const { width, height } = el.getBoundingClientRect();
+    // Не getBoundingClientRect: он учёл бы анимацию появления.
+    const { offsetWidth: width, offsetHeight: height } = el;
     const below = rect.bottom + 8;
     setPlace({
       left: Math.max(12, Math.min(rect.left, innerWidth - width - 12)),
@@ -98,9 +110,9 @@ function WordPopover({ target, sentence, lessonId, onClose }: { target: Target; 
     const covered = rect.bottom + 24 - (innerHeight - height);
     if (innerWidth < 700 && covered > 0) scrollBy({ top: covered });
     el.focus({ preventScroll: true });
-    const outside = (e: PointerEvent) => { if (!el.contains(e.target as Node)) onClose(); };
-    const key = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
-    const scrolled = () => { if (innerWidth >= 700) onClose(); };
+    const outside = (e: PointerEvent) => { if (!el.contains(e.target as Node)) onClose(el); };
+    const key = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(el); };
+    const scrolled = () => { if (innerWidth >= 700) onClose(el); };
     document.addEventListener('pointerdown', outside);
     document.addEventListener('keydown', key);
     addEventListener('scroll', scrolled, { passive: true });
@@ -117,7 +129,7 @@ function WordPopover({ target, sentence, lessonId, onClose }: { target: Target; 
       <strong lang="fr">{title}</strong>
       {main?.ipa && isLemma && <span class="muted">[{main.ipa}]</span>}
       <Speak lemmaId={isLemma ? main?.id : undefined} text={title} />
-      <button type="button" class="icon close" aria-label="Закрыть" onClick={onClose}>×</button>
+      <button type="button" class="icon close" aria-label="Закрыть" onClick={() => onClose(box.current!)}>×</button>
     </div>
     <p class="translation">{translation}</p>
     {unit && <p class="muted">{UNIT[unit.type]}</p>}
@@ -138,6 +150,6 @@ function WordPopover({ target, sentence, lessonId, onClose }: { target: Target; 
       {(token.note_ru ?? main.note_ru) && <p>{token.note_ru ?? main.note_ru}</p>}
       <p class="example"><span lang="fr">{main.example_fr}</span><br />{main.example_ru}</p>
     </>}
-    <button type="button" class={saved ? '' : 'primary'} disabled={saved === undefined} onClick={toggle}>{saved ? 'Убрать из словаря' : 'Добавить в словарь'}</button>
+    <button ref={button} type="button" class={saved ? '' : 'primary'} disabled={saved === undefined} onClick={toggle}>{saved ? 'Убрать из словаря' : 'Добавить в словарь'}</button>
   </div>;
 }

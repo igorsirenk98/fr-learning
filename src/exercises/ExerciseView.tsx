@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'preact/hooks';
+import { useMemo, useRef, useState } from 'preact/hooks';
 import type { Exercise, MatchingExercise, Option, WordBankExercise } from '../content/types';
 import { fraction, type Response } from './score';
 import { shuffle } from './shuffle';
@@ -16,7 +16,9 @@ const mark = (revealed: boolean, chosen: boolean, right: boolean) =>
 export function ExerciseView(p: Props) {
   const { exercise: e, response, onChange, revealed } = p;
   const f = fraction(e, response);
-  return <section class="exercise" data-id={e.id}>
+  // Проверили сейчас или показали уже проверенное (разбор, «Мои ошибки»): во втором случае ничего не прыгает.
+  const before = useRef(revealed).current;
+  return <section class={`exercise${!revealed ? ' open' : before ? '' : ' live'}`} data-id={e.id}>
     {e.type === 'choice' && <>
       <h3>{e.prompt_ru}</h3>
       {e.prompt_fr && <p class="prompt fr" lang="fr">{e.prompt_fr.replace(/_+/, '……')}</p>}

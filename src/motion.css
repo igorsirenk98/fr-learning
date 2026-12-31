@@ -1,0 +1,67 @@
+/* Движение. Действует, только если на устройстве не включено «уменьшить движение».
+   В анимациях появления нет fill: forwards: оставшийся transform сломал бы position: fixed у карточки слова. */
+.confetti { position: fixed; z-index: 20; pointer-events: none; }
+.confetti i { position: absolute; width: 10px; height: 14px; margin: -7px -5px; border-radius: 2px; background: var(--button); }
+.confetti i:nth-child(4n + 1) { background: #ffc93c; }
+.confetti i:nth-child(4n + 2) { background: var(--stripe); }
+/* Полукруг, как край навеса. */
+.confetti i:nth-child(4n + 3) { width: 14px; height: 7px; border-radius: 0 0 7px 7px; background: var(--stripe-2); box-shadow: 0 0 0 1px var(--line); }
+.bars { display: inline-flex; align-items: center; gap: 3px; height: 1rem; margin-right: .6rem; }
+.bars i { width: 3px; height: 100%; border-radius: 2px; background: currentColor; transform: scaleY(.5); }
+
+@media (prefers-reduced-motion: no-preference) {
+  :root { --spring: cubic-bezier(.3, 1.5, .5, 1); --out: cubic-bezier(.2, .8, .3, 1); }
+  body { overflow-x: clip; }
+
+  /* Нажатия */
+  button, .button { transition: transform .25s var(--spring), background-color .18s, border-color .18s, color .18s, opacity .18s; }
+  button:active:not(:disabled), .button:active { transform: scale(.95); transition-duration: .06s, .18s, .18s, .18s, .18s; }
+  .word, .reading > p, .steps a, nav a { transition: background-color .2s, color .2s, box-shadow .2s; }
+  .steps a:active > span:first-child { transform: translateX(4px); }
+  .steps a > span:first-child { transition: transform .25s var(--spring); }
+
+  /* Появление страницы: разворачивается навес, на вывеску ложится подставка */
+  main { animation: appear .22s ease-out; }
+  .awning { transform-origin: top; animation: unroll .6s var(--spring) backwards; }
+  .coaster { animation: put-down .5s .2s var(--spring) backwards; }
+  .bars i { animation: sound .5s ease-in-out infinite alternate; }
+  .bars i:nth-child(2) { animation-duration: .38s; } .bars i:nth-child(3) { animation-duration: .62s; }
+
+  /* Переключатель темы: солнце катится и становится луной */
+  .sky { transition: transform .25s var(--spring), background-color .7s; }
+  .orb { transition: transform .8s cubic-bezier(.5, 0, .2, 1); }
+  .disc, .bite, .rays, .stars, .clouds { transition: transform .7s ease-in-out, opacity .5s, fill .7s; }
+
+  /* Карточка слова: на телефоне выезжает снизу, на компьютере вырастает от слова */
+  .popover { animation: slide-up .32s var(--out); }
+  .reading > p > .muted, .dialogue p > span > .muted { animation: drop .25s ease-out; }
+  .confirm, .error, .update { animation: drop .25s var(--out); }
+
+  /* Задания */
+  .bar span { transition: transform .5s var(--out); }
+  .progress + .exercise { animation: next-card .35s var(--out); }
+  .open .chosen, .open .gap:not(.blank), .open .badge { animation: pop .3s var(--spring); }
+  .live .right { animation: hooray .5s var(--spring); }
+  .live .wrong { animation: shake .4s ease-in-out; }
+  .live .feedback, .live .correction, .live .corrections { animation: drop .35s .12s var(--out) backwards; }
+
+  @supports selector(::details-content) {
+    :root { interpolate-size: allow-keywords; }
+    details::details-content { height: 0; overflow: clip; transition: height .3s ease, content-visibility .3s allow-discrete; }
+    details[open]::details-content { height: auto; }
+  }
+  @media (min-width: 700px) { .popover { transform-origin: 2rem top; animation: grow .22s var(--out); } }
+}
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+
+@keyframes appear { from { opacity: 0; } }
+@keyframes unroll { from { transform: scaleY(.1); } }
+@keyframes put-down { from { transform: scale(1.7) rotate(-25deg); opacity: 0; } }
+@keyframes slide-up { from { transform: translateY(100%); } }
+@keyframes grow { from { transform: scale(.9); opacity: 0; } }
+@keyframes drop { from { transform: translateY(-8px); opacity: 0; } }
+@keyframes next-card { from { transform: translateX(48px); opacity: 0; } }
+@keyframes pop { from { transform: scale(.9); } }
+@keyframes hooray { 40% { transform: scale(1.05); } }
+@keyframes shake { 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
+@keyframes sound { from { transform: scaleY(.25); } to { transform: scaleY(1); } }
