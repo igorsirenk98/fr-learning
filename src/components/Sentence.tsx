@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
+import { stop } from '../audio';
 import { lexicon } from '../content';
 import { gapAfter, sentenceText } from '../content/text';
 import type { Lemma, Sentence, Token, Unit } from '../content/types';
@@ -41,6 +42,7 @@ export function ClickableSentence({ sentence, lessonId }: { sentence: Sentence; 
   const unitOf = (t: Token) => units.find(u => u.token_ids.includes(t.token_id));
 
   const open = (t: Token, el: HTMLElement) => {
+    stop(); // текст ждёт на паузе, пока читают перевод
     opener.current = el;
     setTarget({ id: ++opened, token: t, unit: unitOf(t), rect: el.getBoundingClientRect() });
   };

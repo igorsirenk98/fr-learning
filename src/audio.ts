@@ -17,36 +17,65 @@ function blobUrl(path: string): Promise<string> {
 export const preload = (paths: (string | undefined)[]) =>
   paths.forEach(p => { if (p) blobUrl(p).catch(() => undefined); });
 
+/** Место, на котором остановилось аудио: номер файла и секунда в нём. */
+export interface Position { step: number; time: number }
+
 const player = new Audio();
 let session = 0;
+let interrupt: (() => void) | undefined;
 
+/** Останавливает всё, что звучит. Прерванный текст запоминает место и может продолжиться с него. */
 export function stop() {
   session++;
+  interrupt?.();
+  interrupt = undefined;
   player.pause();
   if ('speechSynthesis' in window) speechSynthesis.cancel();
 }
 
-/** Проигрывает файлы подряд. onStep получает номер текущего файла и -1 в конце. */
-export async function playFiles(paths: string[], onStep: (i: number) => void = () => undefined, rate = 1) {
+interface PlayOptions {
+  /** Номер файла, который начал звучать; -1, когда всё доиграло. */
+  onStep?: (i: number) => void;
+  /** Аудио прервали: паузой, другим звуком или открытым переводом. */
+  onInterrupt?: (at: Position) => void;
+  rate?: number;
+  from?: Position;
+}
+/** Проигрывает файлы подряд. */
+export async function playFiles(paths: string[], { onStep, onInterrupt, rate = 1, from = { step: 0, time: 0 } }: PlayOptions = {}) {
   stop();
   const mine = session;
+  const at = { ...from };
+  let sounding = false;
+  interrupt = () => onInterrupt?.({ step: at.step, time: sounding ? player.currentTime : at.time });
   try {
-    for (const [i, path] of paths.entries()) {
-      const url = await blobUrl(path);
+    for (; at.step < paths.length; at.step++, at.time = 0) {
+      const url = await blobUrl(paths[at.step]!);
       if (mine !== session) return;
-      onStep(i);
+      onStep?.(at.step);
       player.src = url;
       player.playbackRate = rate;
+      if (at.time) player.currentTime = at.time;
       await player.play();
+      if (mine !== session) return;
+      sounding = true;
       await new Promise<void>((done, fail) => {
         player.onended = () => done();
-        player.onpause = () => { if (!player.ended) done(); };
+        // Паузу могла поставить и сама система, например при звонке.
+        player.onpause = () => { if (player.ended) return; if (mine === session) stop(); done(); };
         player.onerror = () => fail(new Error('Не удалось проиграть аудио'));
       });
       if (mine !== session) return;
+      sounding = false;
     }
-  } finally {
-    if (mine === session) onStep(-1);
+    interrupt = undefined;
+    onStep?.(-1);
+  } catch (e) {
+    // Если остановили во время запуска, play() отклоняется, но это не ошибка.
+    if (mine !== session) return;
+    interrupt = undefined;
+    onStep?.(-1);
+    throw e;
   }
 }
 

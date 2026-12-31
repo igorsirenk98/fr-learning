@@ -125,7 +125,7 @@ function Listening({ lesson }: { lesson: Lesson }) {
     <section>
       <h2>{title_ru}</h2>
       {!done && <p class="muted">Текст диалога откроется после ответов.</p>}
-      <PlayAll files={lines.map(l => l.audio!)} onStep={setPlaying} />
+      <PlayAll key={round} files={lines.map(l => l.audio!)} onStep={setPlaying} />
       {!done && <p class="muted" aria-live="polite">{playing >= 0 ? `Реплика ${playing + 1} из ${lines.length}: ${lines[playing]!.speaker}` : `Реплик: ${lines.length}`}</p>}
       {done && <>
         <h2 ref={result} tabIndex={-1}>Результат: {percent(exercises, responses)}%</h2>
@@ -141,7 +141,7 @@ function Listening({ lesson }: { lesson: Lesson }) {
       ? <><button type="button" class="primary big" disabled={left > 0} onClick={() => { stop(); setDone(true); void save(exercises, responses); }}>Проверить</button>
           {left > 0 && <p class="muted">Осталось ответить: {left}</p>}</>
       : <div class="row"><a class="button primary big" href={`#/lesson/${lesson.id}/practice`}>Дальше: практика</a>
-          <button type="button" class="big" onClick={() => { setDone(false); setResponses({}); setRound(round + 1); scrollTo(0, 0); }}>Пройти ещё раз</button></div>}
+          <button type="button" class="big" onClick={() => { stop(); setPlaying(-1); setDone(false); setResponses({}); setRound(round + 1); scrollTo(0, 0); }}>Пройти ещё раз</button></div>}
   </>;
 }
 

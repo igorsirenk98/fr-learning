@@ -1,6 +1,6 @@
 import type { ComponentChildren } from 'preact';
 import { useState } from 'preact/hooks';
-import { playFiles, pronounce, stop } from '../audio';
+import { playFiles, pronounce, stop, type Position } from '../audio';
 import { play as animate, useCountUp } from '../motion';
 
 export function SpeakerIcon() {
@@ -23,18 +23,26 @@ export function Speak({ file, lemmaId, text }: { file?: string | undefined; lemm
 }
 
 export function PlayAll({ files, onStep }: { files: string[]; onStep?: (i: number) => void }) {
-  const [step, setStep] = useState(-1);
+  const [playing, setPlaying] = useState(false);
+  const [paused, setPaused] = useState<Position>();
+  const [rate, setRate] = useState(1);
   const [error, setError] = useState('');
-  const start = (rate: number) => {
-    setError('');
-    playFiles(files, i => { setStep(i); onStep?.(i); }, rate).catch(() => setError('Не удалось включить аудио. Проверьте связь и попробуйте снова.'));
+  const start = (speed: number, from?: Position) => {
+    setError(''); setRate(speed); setPlaying(true); setPaused(undefined);
+    playFiles(files, {
+      rate: speed, ...(from && { from }),
+      onStep: i => { if (i < 0) setPlaying(false); onStep?.(i); },
+      onInterrupt: at => { setPlaying(false); setPaused(at); },
+    }).catch(() => { setPlaying(false); setError('Не удалось включить аудио. Проверьте связь и попробуйте снова.'); });
   };
-  const halt = () => { stop(); setStep(-1); onStep?.(-1); };
   return <div class="row">
-    {step >= 0
-      ? <button type="button" class="primary" onClick={halt}><span class="bars" aria-hidden="true"><i /><i /><i /></span>Остановить</button>
-      : <><button type="button" class="primary" onClick={() => start(1)}>Слушать</button>
-          <button type="button" onClick={() => start(0.8)}>Медленнее</button></>}
+    {playing
+      ? <button key="pause" type="button" class="primary" onClick={stop}><span class="bars" aria-hidden="true"><i /><i /><i /></span>Пауза</button>
+      : paused
+        ? <><button key="resume" type="button" class="primary" onClick={() => start(rate, paused)}>Продолжить</button>
+            <button key="again" type="button" onClick={() => start(rate)}>Сначала</button></>
+        : <><button key="play" type="button" class="primary" onClick={() => start(1)}>Слушать</button>
+            <button key="slow" type="button" onClick={() => start(0.8)}>Медленнее</button></>}
     {error && <span class="error" role="alert">{error}</span>}
   </div>;
 }
